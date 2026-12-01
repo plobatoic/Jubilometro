@@ -1,0 +1,106 @@
+[
+ {
+  "id": "01-demorada",
+  "tema": "JUBILACIÓN DEMORADA",
+  "hook": [
+   "Jubilarte tarde",
+   "+4 %",
+   "al año"
+  ],
+  "voz": "¿Sabías que retrasar tu jubilación tiene premio?\n\nPor cada año completo que sigas trabajando después de tu edad ordinaria, eliges: un cuatro por ciento más de pensión para siempre...\n\no un pago único de entre cuatro mil ochocientos y trece mil quinientos euros por año.\n\nO una mezcla de los dos, pero ojo: desde agosto de dos mil veintiséis, la opción mixta exige al menos dos años de demora.\n\nY a partir del segundo año, cuentan los semestres: un dos por ciento cada seis meses.\n\nGuárdatelo antes de decidir cuándo jubilarte.",
+  "cards": [
+   [
+    "4 %",
+    "más de pensión por año, para siempre"
+   ],
+   [
+    "4.800 – 13.500 €",
+    "pago único por año de demora"
+   ],
+   [
+    "Mixta",
+    "mínimo 2 años de demora desde 28/08/2026"
+   ],
+   [
+    "2 %",
+    "por semestre desde el 2.º año"
+   ]
+  ]
+ },
+ {
+  "id": "02-subsidio-52",
+  "tema": "SUBSIDIO +52",
+  "hook": [
+   "Parado con +52",
+   "480 €",
+   "hasta jubilarte"
+  ],
+  "voz": "Si tienes cincuenta y dos años o más y estás en paro, esto te interesa.\n\nEl subsidio para mayores de cincuenta y dos paga cuatrocientos ochenta euros al mes, y dura hasta tu edad ordinaria de jubilación.\n\nPero lo mejor no es eso: mientras lo cobras, el SEPE cotiza por ti para la jubilación, sobre mil setecientos ochenta euros al mes.\n\nEso sí: tus rentas propias no pueden pasar de novecientos quince euros al mes. Y necesitas tener cotizado lo necesario para jubilarte, salvo la edad.\n\nGuárdatelo, y compártelo con quien lo necesite.",
+  "cards": [
+   [
+    "480 €/mes",
+    "hasta tu edad ordinaria"
+   ],
+   [
+    "1.780,50 €",
+    "base por la que cotiza el SEPE"
+   ],
+   [
+    "915,75 €",
+    "límite de rentas propias al mes"
+   ]
+  ]
+ },
+ {
+  "id": "03-activa",
+  "tema": "JUBILACIÓN ACTIVA",
+  "hook": [
+   "Cobrar pensión",
+   "y trabajar",
+   "a la vez"
+  ],
+  "voz": "¿Se puede cobrar la pensión y seguir trabajando? Sí, con la jubilación activa.\n\nDesde abril de dos mil veinticinco, la condición es haber retrasado la jubilación al menos un año.\n\nY cuanto más retrases, más cobras: un cuarenta y cinco por ciento con un año, cincuenta y cinco con dos, sesenta y cinco con tres, ochenta con cuatro... y el cien por cien con cinco o más.\n\nAdemás, sube cinco puntos por cada año seguido en jubilación activa.\n\nGuárdatelo si piensas seguir trabajando.",
+  "cards": [
+   [
+    "1 año",
+    "de retraso mínimo desde 01/04/2025"
+   ],
+   [
+    "45→100\u00a0%",
+    "de la pensión según años de retraso"
+   ],
+   [
+    "+5 puntos",
+    "por cada 12 meses en activa"
+   ]
+  ]
+ },
+ {
+  "id": "04-involuntaria",
+  "tema": "DESPIDO O ERE",
+  "hook": [
+   "Despedido",
+   "¿jubilarte",
+   "antes?"
+  ],
+  "voz": "¿Te han despedido o estás en un ERE? Puede que te jubiles antes de lo que crees.\n\nCon la jubilación anticipada involuntaria puedes adelantarla hasta cuatro años.\n\nNecesitas treinta y tres años cotizados, y seis meses inscrito como demandante de empleo.\n\nEn dos mil veintisiete, la edad mínima es sesenta y tres años. O sesenta y uno, si has cotizado treinta y ocho años y seis meses.\n\nOjo: el recorte puede llegar al treinta por ciento, y es para siempre.\n\nGuárdatelo antes de firmar nada.",
+  "cards": [
+   [
+    "Hasta 4 años",
+    "antes de tu edad ordinaria"
+   ],
+   [
+    "33 años",
+    "cotizados + 6 meses en el paro"
+   ],
+   [
+    "63 · 61",
+    "edad mínima en 2027"
+   ],
+   [
+    "Hasta −30 %",
+    "de recorte, para siempre"
+   ]
+  ]
+ }
+]
