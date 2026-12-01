@@ -549,6 +549,11 @@ Para ganar enlaces y visitas: cualquier web puede insertar nuestras calculadoras
 - Debajo de cada calculadora y en el índice de calculadoras hay una invitación a ponerla en otra web.
 - Siguiente paso (punto 3c): ofrecerlas a asociaciones de mayores, sindicatos, gestorías y blogs de finanzas personales.
 
+### Resultado del 29N y portada de profesiones (1/12/2026, noche, tema 2.11.50)
+
+- **Elecciones y pensiones:** apartado «El resultado del 29N y qué cambia para tu pensión» con la tabla de diputados de los resultados provisionales del Ministerio del Interior (99,99 % escrutado, participación 79,52 %), la fecha de las nuevas Cortes (23/12, artículo 5 del RD 806/2026) y lo que proponían PP y Vox con su número de medida. Quitado lo del voto por correo y los enlaces a las guías de partidos, que están en borrador. Pregunta nueva sobre qué cambia con el nuevo Gobierno.
+- **Portada:** vuelve la sección «Tu jubilación según tu profesión» (12 guías), que había hecho la otra conversación y se perdió al subir el tema por la mañana. Ahora está en el repositorio (`parts/home-oficios.html` y `front-page.php`).
+
 ### Repaso para AdSense, primera parte (1/12/2026, tarde)
 
 - **Contacto** (tenía 147 palabras): apartado nuevo con qué contar al avisar de un error, cómo se corrige (historial de cambios) y dónde resolver los trámites (cita previa, trámites por internet, pedir la jubilación y la dependencia). Copia en `publicacion/paginas-vivas/contacto.html`.

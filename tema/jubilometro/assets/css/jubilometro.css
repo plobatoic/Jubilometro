@@ -1118,6 +1118,7 @@ body.jm-live:not(.logged-in) .jm-zone { display: none; }
 .jm-toolist strong { display: block; font-size: 1.125rem; }
 .jm-toolist small { font-size: .9375rem; font-weight: 500; line-height: 1.3; color: var(--jm-muted); }
 .jm-toolist .jm-tile__icon { width: 3rem; height: 3rem; }
+.jm-oficios { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
 .jm-split { display: grid; gap: 2.5rem; }
 .jm-cols2 { display: grid; gap: 2.5rem; }
 @media (min-width: 900px) { .jm-cols2 { grid-template-columns: 1fr 1fr; gap: 4rem; } }

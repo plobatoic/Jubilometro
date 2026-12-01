@@ -41,6 +41,7 @@ echo jm_part( 'home-figures' ); // phpcs:ignore
 echo str_replace( '<span>09·2026</span><span>Cotizado hasta hoy</span>', '<span>' . esc_html( wp_date( 'm·Y' ) ) . '</span><span>Cotizado hasta hoy</span>', jm_part( 'home-toolband' ) ); // phpcs:ignore
 echo jm_temas_grid( $used ); // phpcs:ignore
 echo jm_part( 'home-life' ); // phpcs:ignore
+echo jm_part( 'home-oficios' ); // phpcs:ignore
 echo jm_part( 'home-bento' ); // phpcs:ignore
 echo jm_part( 'home-updates' ); // phpcs:ignore
 echo jm_part( 'home-method' ); // phpcs:ignore
