@@ -4,6 +4,8 @@
 
 **Datos (estadísticas propias, 26/09-24/11):** 150 guías; 15 con 0 vistas y 63 con 2 o menos. Solo 4 bajan de 900 palabras: el problema no es la longitud. Lo que más se lee son las guías con cifras y cálculos propios (porcentaje por años cotizados, 131; pensión mínima, 106; calendario de pago, 88).
 
+**Cambio del 1/12/2026:** el plan pasa a la conversación de posicionamiento (ver COORDINACION.md) y el titular decide no pedir la revisión el 15/12, sino cuando Search Console vuelva a dar 300-500 impresiones al día durante una semana.
+
 **Decisión del titular (24/11):** no volver a pedirla todavía. Se pide de nuevo hacia mediados de diciembre, cuando esté hecho lo de abajo. No se toca el código de AdSense.
 
 ## Hecho
