@@ -46,7 +46,7 @@ Leyenda: ✅ terminado (vídeo listo) · 🎙️ falta la voz (guion y escenas l
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 19-compensa | Se jubiló 2 años antes… y a los 79 empezó a PERDER dinero | 🎙️ |
+| 1 | 19-compensa | Se jubiló 2 años antes… y años después empezó a PERDER dinero | 🎙️ |
 | 2 | 20-discapacidad | Se jubiló a los 56… y sin recorte en la pensión | 🎙️ |
 | 3 | 21-edad-1960 | Nació en 1960 y creía que se jubilaba a los 66 y 8 meses. Error | 🎙️ |
 | 4 | 22-documentos | Fue con una carpeta llena de papeles… y solo necesitaba 3 | 🎙️ |

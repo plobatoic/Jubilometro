@@ -3,7 +3,7 @@
 Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-05`.
 
 ## 19-compensa
-**Título:** Se jubiló 2 años antes… y a los 79 empezó a PERDER dinero #shorts
+**Título:** Se jubiló 2 años antes… y años después empezó a PERDER dinero #shorts
 **Texto:** Se jubiló dos años antes para disfrutar... y a partir de los setenta y tantos empezó a perder dinero. Cada año. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 
