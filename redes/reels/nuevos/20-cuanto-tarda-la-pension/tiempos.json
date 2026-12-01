@@ -1,0 +1,465 @@
+{
+ "duracion": 32.637,
+ "escenas": [
+  {
+   "ini": -1,
+   "fin": 4.934
+  },
+  {
+   "ini": 4.934,
+   "fin": 13.334
+  },
+  {
+   "ini": 13.334,
+   "fin": 19.345
+  },
+  {
+   "ini": 19.345,
+   "fin": 29.118
+  },
+  {
+   "ini": 29.118,
+   "fin": 33.637
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Cuánto",
+   "ini": 0.1,
+   "fin": 0.461,
+   "tramo": 0
+  },
+  {
+   "texto": "tarda",
+   "ini": 0.461,
+   "fin": 0.77,
+   "tramo": 0
+  },
+  {
+   "texto": "en",
+   "ini": 0.77,
+   "fin": 0.925,
+   "tramo": 0
+  },
+  {
+   "texto": "llegar",
+   "ini": 0.925,
+   "fin": 1.285,
+   "tramo": 0
+  },
+  {
+   "texto": "tu",
+   "ini": 1.285,
+   "fin": 1.44,
+   "tramo": 0
+  },
+  {
+   "texto": "pensión",
+   "ini": 1.44,
+   "fin": 1.852,
+   "tramo": 0
+  },
+  {
+   "texto": "de",
+   "ini": 1.852,
+   "fin": 2.007,
+   "tramo": 0
+  },
+  {
+   "texto": "jubilación?",
+   "ini": 2.007,
+   "fin": 2.574,
+   "tramo": 0
+  },
+  {
+   "texto": "Menos",
+   "ini": 2.992,
+   "fin": 3.391,
+   "tramo": 1
+  },
+  {
+   "texto": "de",
+   "ini": 3.391,
+   "fin": 3.59,
+   "tramo": 1
+  },
+  {
+   "texto": "lo",
+   "ini": 3.59,
+   "fin": 3.789,
+   "tramo": 1
+  },
+  {
+   "texto": "que",
+   "ini": 3.789,
+   "fin": 4.055,
+   "tramo": 1
+  },
+  {
+   "texto": "crees.",
+   "ini": 4.055,
+   "fin": 4.454,
+   "tramo": 1
+  },
+  {
+   "texto": "La",
+   "ini": 5.054,
+   "fin": 5.225,
+   "tramo": 2
+  },
+  {
+   "texto": "ley",
+   "ini": 5.225,
+   "fin": 5.454,
+   "tramo": 2
+  },
+  {
+   "texto": "da",
+   "ini": 5.454,
+   "fin": 5.626,
+   "tramo": 2
+  },
+  {
+   "texto": "a",
+   "ini": 5.626,
+   "fin": 5.741,
+   "tramo": 2
+  },
+  {
+   "texto": "la",
+   "ini": 5.741,
+   "fin": 5.912,
+   "tramo": 2
+  },
+  {
+   "texto": "Seguridad",
+   "ini": 5.912,
+   "fin": 6.485,
+   "tramo": 2
+  },
+  {
+   "texto": "Social",
+   "ini": 6.485,
+   "fin": 6.886,
+   "tramo": 2
+  },
+  {
+   "texto": "90",
+   "ini": 6.886,
+   "fin": 7.344,
+   "tramo": 2
+  },
+  {
+   "texto": "días",
+   "ini": 7.344,
+   "fin": 7.63,
+   "tramo": 2
+  },
+  {
+   "texto": "para",
+   "ini": 7.63,
+   "fin": 7.916,
+   "tramo": 2
+  },
+  {
+   "texto": "resolver.",
+   "ini": 7.916,
+   "fin": 8.431,
+   "tramo": 2
+  },
+  {
+   "texto": "Pero",
+   "ini": 8.874,
+   "fin": 9.159,
+   "tramo": 3
+  },
+  {
+   "texto": "en",
+   "ini": 9.159,
+   "fin": 9.329,
+   "tramo": 3
+  },
+  {
+   "texto": "julio",
+   "ini": 9.329,
+   "fin": 9.67,
+   "tramo": 3
+  },
+  {
+   "texto": "de",
+   "ini": 9.67,
+   "fin": 9.841,
+   "tramo": 3
+  },
+  {
+   "texto": "2026",
+   "ini": 9.841,
+   "fin": 10.807,
+   "tramo": 3
+  },
+  {
+   "texto": "tardó",
+   "ini": 10.807,
+   "fin": 11.149,
+   "tramo": 3
+  },
+  {
+   "texto": "de",
+   "ini": 11.149,
+   "fin": 11.319,
+   "tramo": 3
+  },
+  {
+   "texto": "media",
+   "ini": 11.319,
+   "fin": 11.66,
+   "tramo": 3
+  },
+  {
+   "texto": "unos",
+   "ini": 11.66,
+   "fin": 11.944,
+   "tramo": 3
+  },
+  {
+   "texto": "7 días y medio.",
+   "ini": 11.944,
+   "fin": 12.854,
+   "tramo": 3
+  },
+  {
+   "texto": "Tarda",
+   "ini": 13.454,
+   "fin": 13.888,
+   "tramo": 4
+  },
+  {
+   "texto": "más",
+   "ini": 13.888,
+   "fin": 14.177,
+   "tramo": 4
+  },
+  {
+   "texto": "si",
+   "ini": 14.177,
+   "fin": 14.394,
+   "tramo": 4
+  },
+  {
+   "texto": "trabajaste",
+   "ini": 14.394,
+   "fin": 15.19,
+   "tramo": 4
+  },
+  {
+   "texto": "en",
+   "ini": 15.19,
+   "fin": 15.407,
+   "tramo": 4
+  },
+  {
+   "texto": "otro",
+   "ini": 15.407,
+   "fin": 15.768,
+   "tramo": 4
+  },
+  {
+   "texto": "país",
+   "ini": 15.768,
+   "fin": 16.13,
+   "tramo": 4
+  },
+  {
+   "texto": "o",
+   "ini": 16.13,
+   "fin": 16.274,
+   "tramo": 4
+  },
+  {
+   "texto": "si",
+   "ini": 16.532,
+   "fin": 16.744,
+   "tramo": 5
+  },
+  {
+   "texto": "tu",
+   "ini": 16.744,
+   "fin": 16.956,
+   "tramo": 5
+  },
+  {
+   "texto": "vida",
+   "ini": 16.956,
+   "fin": 17.31,
+   "tramo": 5
+  },
+  {
+   "texto": "laboral",
+   "ini": 17.31,
+   "fin": 17.875,
+   "tramo": 5
+  },
+  {
+   "texto": "tiene",
+   "ini": 17.875,
+   "fin": 18.3,
+   "tramo": 5
+  },
+  {
+   "texto": "errores.",
+   "ini": 18.3,
+   "fin": 18.865,
+   "tramo": 5
+  },
+  {
+   "texto": "Y",
+   "ini": 19.465,
+   "fin": 19.742,
+   "tramo": 6
+  },
+  {
+   "texto": "si",
+   "ini": 19.742,
+   "fin": 20.158,
+   "tramo": 6
+  },
+  {
+   "texto": "se",
+   "ini": 20.158,
+   "fin": 20.575,
+   "tramo": 6
+  },
+  {
+   "texto": "retrasa,",
+   "ini": 20.575,
+   "fin": 21.684,
+   "tramo": 6
+  },
+  {
+   "texto": "no",
+   "ini": 21.991,
+   "fin": 22.44,
+   "tramo": 7
+  },
+  {
+   "texto": "pierdes",
+   "ini": 22.44,
+   "fin": 23.638,
+   "tramo": 7
+  },
+  {
+   "texto": "dinero:",
+   "ini": 23.638,
+   "fin": 24.685,
+   "tramo": 7
+  },
+  {
+   "texto": "cobras",
+   "ini": 25.285,
+   "fin": 25.751,
+   "tramo": 8
+  },
+  {
+   "texto": "los",
+   "ini": 25.751,
+   "fin": 26.017,
+   "tramo": 8
+  },
+  {
+   "texto": "atrasos",
+   "ini": 26.272,
+   "fin": 26.897,
+   "tramo": 9
+  },
+  {
+   "texto": "desde",
+   "ini": 26.897,
+   "fin": 27.366,
+   "tramo": 9
+  },
+  {
+   "texto": "la",
+   "ini": 27.366,
+   "fin": 27.6,
+   "tramo": 9
+  },
+  {
+   "texto": "fecha",
+   "ini": 27.6,
+   "fin": 28.069,
+   "tramo": 9
+  },
+  {
+   "texto": "de",
+   "ini": 28.069,
+   "fin": 28.303,
+   "tramo": 9
+  },
+  {
+   "texto": "efectos.",
+   "ini": 28.303,
+   "fin": 28.928,
+   "tramo": 9
+  },
+  {
+   "texto": "Guárdatelo,",
+   "ini": 29.238,
+   "fin": 29.807,
+   "tramo": 10
+  },
+  {
+   "texto": "o",
+   "ini": 30.02,
+   "fin": 30.081,
+   "tramo": 11
+  },
+  {
+   "texto": "pásaselo",
+   "ini": 30.081,
+   "fin": 30.356,
+   "tramo": 11
+  },
+  {
+   "texto": "a",
+   "ini": 30.356,
+   "fin": 30.417,
+   "tramo": 11
+  },
+  {
+   "texto": "quien",
+   "ini": 30.417,
+   "fin": 30.6,
+   "tramo": 11
+  },
+  {
+   "texto": "esté",
+   "ini": 30.6,
+   "fin": 30.753,
+   "tramo": 11
+  },
+  {
+   "texto": "a",
+   "ini": 30.753,
+   "fin": 30.814,
+   "tramo": 11
+  },
+  {
+   "texto": "punto",
+   "ini": 30.814,
+   "fin": 30.997,
+   "tramo": 11
+  },
+  {
+   "texto": "de",
+   "ini": 31.538,
+   "fin": 31.592,
+   "tramo": 12
+  },
+  {
+   "texto": "pedirla.",
+   "ini": 31.592,
+   "fin": 31.737,
+   "tramo": 12
+  }
+ ]
+}
