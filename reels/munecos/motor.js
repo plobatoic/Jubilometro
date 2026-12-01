@@ -26,6 +26,7 @@
   const CAST = {
     luis:  { skin: '#ffffff', shirt: '#3d7ee0', shirtDark: '#2a5fb0', pants: '#33415c', hair: 'gray', glasses: true, mustache: true },
     jefe:  { skin: '#ffffff', shirt: '#b8323a', shirtDark: '#8a2228', pants: '#2b2b33', hair: 'bald', tie: '#f2c14e', unibrow: true },
+    paco:  { skin: '#ffffff', shirt: '#f2b630', shirtDark: '#c98f1c', pants: '#4a3b2b', hair: 'black' },
     carmen:{ skin: '#ffffff', shirt: '#2fae7d', shirtDark: '#1f8a61', pants: '#3b3b48', hair: 'bun', earrings: true },
   };
 
@@ -132,6 +133,7 @@
     s += `<ellipse cx="-172" cy="10" rx="20" ry="34" fill="#fff" stroke="#111" stroke-width="6"/><ellipse cx="172" cy="10" rx="20" ry="34" fill="#fff" stroke="#111" stroke-width="6"/>`;
     if (c.earrings) s += `<circle cx="-172" cy="54" r="10" fill="#f2c14e" stroke="#111" stroke-width="3"/><circle cx="172" cy="54" r="10" fill="#f2c14e" stroke="#111" stroke-width="3"/>`;
     if (c.hair === 'gray') s += `<path d="M-150,-70 Q-180,-150 -110,-150 Q-150,-110 -120,-96Z M150,-70 Q180,-150 110,-150 Q150,-110 120,-96Z" fill="#b7bcc6" stroke="#111" stroke-width="5"/><path d="M-30,-158 q20,-40 50,-10 q10,-30 30,-4" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+    if (c.hair === 'black') s += `<path d="M-160,-50 Q-175,-175 0,-165 Q175,-175 160,-50 Q120,-130 40,-118 Q60,-150 0,-128 Q-90,-140 -160,-50Z" fill="#1d1d24" stroke="#111" stroke-width="6"/>`;
     if (c.hair === 'bald') s += `<path d="M-60,-140 Q0,-170 60,-140" stroke="#e8ebf1" stroke-width="16" fill="none" stroke-linecap="round"/>`;
     if (c.hair === 'bun') s += `<path d="M-168,-20 Q-170,-170 0,-168 Q170,-170 168,-20 Q140,-120 0,-120 Q-140,-120 -168,-20Z" fill="#4a2c20" stroke="#111" stroke-width="6"/><circle cx="0" cy="-190" r="52" fill="#4a2c20" stroke="#111" stroke-width="6"/>`;
     s += face(c, a.expr || 'neutral', a.talk || 0, a.look || 0, a.blink);
@@ -142,6 +144,8 @@
 
   // ---------- Atrezo
   const PROPS = {
+    bandera: (cols) => `<g><rect x="-6" y="-260" width="12" height="260" fill="#555" stroke="#111" stroke-width="4"/><g transform="translate(6,-255)">${cols.map((c,i)=>`<rect x="0" y="${i*40}" width="180" height="40" fill="${c}"/>`).join('')}<rect width="180" height="${cols.length*40}" fill="none" stroke="#111" stroke-width="6"/></g></g>`,
+    sobre: (txt) => `<g transform="rotate(-6)"><rect x="-110" y="-75" width="220" height="150" rx="10" fill="#fdfaf2" stroke="#111" stroke-width="6"/><path d="M-110,-75 L0,10 L110,-75" fill="none" stroke="#111" stroke-width="6"/><text x="0" y="55" text-anchor="middle" font-size="26" font-weight="900" fill="#2fae7d">${txt}</text></g>`,
     carta: (txt = 'DESPIDO') => `<g transform="rotate(-8)"><rect x="-95" y="-125" width="190" height="240" rx="10" fill="#fdfaf2" stroke="#111" stroke-width="6"/><rect x="-70" y="-95" width="140" height="34" rx="6" fill="#d33b43"/><text x="0" y="-70" text-anchor="middle" font-size="26" font-weight="900" fill="#fff">${txt}</text>${[0,1,2,3,4].map(i=>`<rect x="-70" y="${-40+i*30}" width="${140-(i%2)*40}" height="10" rx="5" fill="#c9ccd4"/>`).join('')}</g>`,
     contrato: () => `<g transform="rotate(6)"><rect x="-100" y="-130" width="200" height="250" rx="10" fill="#fdfaf2" stroke="#111" stroke-width="6"/><text x="0" y="-80" text-anchor="middle" font-size="30" font-weight="900" fill="#111">CONTRATO</text>${[0,1,2,3].map(i=>`<rect x="-72" y="${-50+i*30}" width="144" height="10" rx="5" fill="#c9ccd4"/>`).join('')}<path d="M-70,90 l140,0" stroke="#111" stroke-width="4" stroke-dasharray="10 8"/></g>`,
     boli: () => `<g transform="rotate(-40)"><rect x="-10" y="-90" width="20" height="120" rx="6" fill="#2b5fd9" stroke="#111" stroke-width="5"/><path d="M-10,30 L0,58 L10,30Z" fill="#f2c14e" stroke="#111" stroke-width="4"/></g>`,

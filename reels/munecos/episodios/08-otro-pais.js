@@ -1,0 +1,16 @@
+window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, PROPS: P, bigText: B } = M; const DE = P.bandera(['#111', '#d33b43', '#f2c14e']), ES = P.bandera(['#c8102e', '#f2c14e', '#c8102e']), EU = `<g><rect x="-6" y="-260" width="12" height="260" fill="#555" stroke="#111" stroke-width="4"/><rect x="6" y="-255" width="180" height="120" fill="#1f3fa8" stroke="#111" stroke-width="6"/>${[...Array(12)].map((_, i) => `<circle cx="${96 + 38 * Math.cos(i * Math.PI / 6)}" cy="${-195 + 38 * Math.sin(i * Math.PI / 6)}" r="5" fill="#f2c14e"/>`).join('')}</g>`; return [
+ { scene: S.casa, close: { x: 780, y: 860, z: 1.6 },
+   fg: (u, h, t, d, env) => `<g transform="translate(160,1300)">${DE}</g>` + C({ who: 'paco', x: 330, y: 1620, s: .84, pose: 'point', expr: 'smug', talk: h ? 0 : env(t) }, t) + C({ who: 'luis', x: 790, y: 1640, s: .86, pose: h ? 'shrug' : 'idle', expr: h ? 'smug' : 'worried', look: -1 }, t),
+   hud: (u, h) => h ? B('SE EQUIVOCABA', 540, 500, 120, '#34c791', '#1f7f5a', u / .3, -4) : B('10 AÑOS', 540, 500, 170, '#ffc24b', '#b5801f', (u - .2) / .4, 3) },
+ { scene: S.escenario, close: { x: 540, y: 1000, z: 1.15 },
+   fg: (u, h, t) => `<g transform="translate(180,1440)">${EU}</g><g transform="translate(720,1440)">${ES}</g>` + C({ who: 'luis', x: 540, y: 1700, s: .7, pose: 'cheer', expr: 'happy' }, t),
+   hud: (u) => B('SE SUMAN', 540, 500, 190, '#34c791', '#1f7f5a', (u - .3) / .5, -3) },
+ { scene: S.camino, close: { x: 560, y: 1050, z: 1.12 },
+   fg: (u, h, t, d) => M.signpost(700, 1180, '15', 'AÑOS MÍNIMOS', '#34c791', (u - .2) / .5) + C({ who: 'luis', x: 140 + Math.min(u / d, 1) * 360, y: 1720, s: .8, pose: 'idle', walk: u < d * .85, expr: 'happy', look: 1 }, t) },
+ { scene: S.escenario, close: { x: 540, y: 1000, z: 1.15 },
+   fg: (u, h, t) => `<g transform="translate(150,1420) scale(1.1)">${M.coinStack(0, 0, 4, u / .8)}</g><g transform="translate(930,1420) scale(1.1)">${M.coinStack(0, 0, 8, u / 1.2)}</g><g transform="translate(110,1180)">${DE}</g><g transform="translate(860,1180)">${ES}</g>` + C({ who: 'luis', x: 540, y: 1680, s: .78, pose: 'shrug', expr: 'happy' }, t),
+   hud: (u) => B('CADA PAÍS', 540, 470, 170, '#5aa0ff', '#2a5fb0', (u - .3) / .5, -3) + B('PAGA SU PARTE', 540, 630, 96, '#fff', '#6b7790', (u - .7) / .5) },
+ { scene: S.oficina, close: { x: 600, y: 900, z: 1.3 },
+   fg: (u, h, t) => C({ who: 'luis', x: 640, y: 1640, s: .86, pose: h ? 'point' : 'stop', expr: h ? 'smug' : 'worried', look: -1 }, t),
+   hud: (u, h) => h ? B('GUÁRDATELO', 540, 560, 140, '#ffc24b', '#b5801f', u / .4, -3) + `<text x="540" y="700" text-anchor="middle" font-size="56" font-weight="900" fill="#fff" stroke="#111" stroke-width="10" paint-order="stroke">jubilometro.com</text>` : B('SIN CONVENIO = 0', 540, 560, 110, '#ff6b6b', '#a8323a', (u - .2) / .4, 3) },
+]; });
