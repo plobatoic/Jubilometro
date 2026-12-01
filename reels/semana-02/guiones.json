@@ -1,6 +1,50 @@
 [
- {"id":"05-15-anos","titulo":"Cotizó 15 años justos… y le dieron la MITAD","voz":"Luis cotizó quince años justos. Pidió la jubilación... y le dieron la mitad.\n\nCon quince años tienes derecho a pensión, pero solo al cincuenta por ciento de tu base reguladora. Y a los sesenta y siete.\n\nY ojo: dos de esos quince años tienen que estar dentro de los últimos quince antes de jubilarte.\n\nSi te sale baja y no ganas más de nueve mil cuatrocientos cuarenta y dos euros al año, el complemento a mínimos puede subirla hasta novecientos treinta y seis euros al mes, si vives solo.\n\nGuárdatelo, y cuenta cuántos años llevas."},
- {"id":"06-convenio","titulo":"Sin trabajo y sin paro: el truco para seguir sumando años","voz":"Se quedó sin trabajo, sin paro... y aun así siguió sumando años para la jubilación. ¿Cómo?\n\nCon el convenio especial: firmas un acuerdo con la Seguridad Social y cotizas tú.\n\nEn dos mil veintiséis cuesta unos trescientos noventa y dos euros al mes, por la base mínima.\n\nY compensa si te faltan pocos años: para los quince mínimos, los treinta y siete del cien por cien, o los treinta y ocho y medio para jubilarte a los sesenta y cinco.\n\nGuárdatelo antes de que se te pase."},
- {"id":"07-cuanto-tarda","titulo":"Pidió la jubilación y en una semana ya la tenía","voz":"Pidió la jubilación... y a la semana ya la tenía. ¿Suerte? No.\n\nLa Seguridad Social tiene noventa días para resolver, pero en julio de dos mil veintiséis la media fue de siete días y medio.\n\nSi pasan noventa días sin respuesta, se entiende denegada. Y puedes reclamar.\n\nY tranquilo: aunque tarden, cobras los atrasos desde la fecha de efectos.\n\nGuárdatelo para cuando la pidas."},
- {"id":"08-otro-pais","titulo":"Su cuñado le dijo que sus años en Alemania no valían","voz":"Trabajó diez años en Alemania. Su cuñado le dijo que esos años no valían para nada. Se equivocaba.\n\nSi cotizaste en la Unión Europea, Suiza, el Reino Unido o un país con convenio, esos años se suman a los de España.\n\nAsí llegas antes a los quince años mínimos.\n\nLuego cada país te paga su parte, según lo que cotizaste allí, y con su propia edad de jubilación.\n\nOjo: si el país no tiene convenio, no cuentan. Guárdatelo."}
+ {
+  "id": "05-15-anos",
+  "titulo": "Cotizó 15 años justos… y le dieron la MITAD",
+  "voz": "Luis cotizó quince años justos. Pidió la jubilación... y le dieron la mitad.\n\nCon quince años tienes derecho a pensión, pero solo al cincuenta por ciento de tu base reguladora. Y a los sesenta y siete.\n\nY ojo: dos de esos quince años tienen que estar dentro de los últimos quince antes de jubilarte.\n\nSi te sale baja y no ganas más de nueve mil cuatrocientos cuarenta y dos euros al año, el complemento a mínimos puede subirla hasta novecientos treinta y seis euros al mes, si vives solo.\n\nGuárdatelo, y cuenta cuántos años llevas."
+ },
+ {
+  "id": "06-convenio",
+  "titulo": "Sin trabajo y sin paro: el truco para seguir sumando años",
+  "voz": "Se quedó sin trabajo, sin paro... y aun así siguió sumando años para la jubilación. ¿Cómo?\n\nCon el convenio especial: firmas un acuerdo con la Seguridad Social y cotizas tú.\n\nEn dos mil veintiséis cuesta unos trescientos noventa y dos euros al mes, por la base mínima.\n\nY compensa si te faltan pocos años: para los quince mínimos, los treinta y siete del cien por cien, o los treinta y ocho y medio para jubilarte a los sesenta y cinco.\n\nGuárdatelo antes de que se te pase."
+ },
+ {
+  "id": "07-cuanto-tarda",
+  "titulo": "Pidió la jubilación y en una semana ya la tenía",
+  "voz": "Pidió la jubilación... y a la semana ya la tenía. ¿Suerte? No.\n\nLa Seguridad Social tiene noventa días para resolver, pero en julio de dos mil veintiséis la media fue de siete días y medio.\n\nSi pasan noventa días sin respuesta, se entiende denegada. Y puedes reclamar.\n\nY tranquilo: aunque tarden, cobras los atrasos desde la fecha de efectos.\n\nGuárdatelo para cuando la pidas."
+ },
+ {
+  "id": "08-otro-pais",
+  "titulo": "Su cuñado le dijo que sus años en Alemania no valían",
+  "voz": "Trabajó diez años en Alemania. Su cuñado le dijo que esos años no valían para nada. Se equivocaba.\n\nSi cotizaste en la Unión Europea, Suiza, el Reino Unido o un país con convenio, esos años se suman a los de España.\n\nAsí llegas antes a los quince años mínimos.\n\nLuego cada país te paga su parte, según lo que cotizaste allí, y con su propia edad de jubilación.\n\nOjo: si el país no tiene convenio, no cuentan. Guárdatelo."
+ },
+ {
+  "id": "04-involuntaria",
+  "tema": "DESPIDO O ERE",
+  "hook": [
+   "Despedido",
+   "¿jubilarte",
+   "antes?"
+  ],
+  "voz": "¿Te han despedido o estás en un ERE? Puede que te jubiles antes de lo que crees.\n\nCon la jubilación anticipada involuntaria puedes adelantarla hasta cuatro años.\n\nNecesitas treinta y tres años cotizados, y seis meses inscrito como demandante de empleo.\n\nEn dos mil veintisiete, la edad mínima es sesenta y tres años. O sesenta y uno, si has cotizado treinta y ocho años y seis meses.\n\nOjo: el recorte puede llegar al treinta por ciento, y es para siempre.\n\nGuárdatelo antes de firmar nada.",
+  "cards": [
+   [
+    "Hasta 4 años",
+    "antes de tu edad ordinaria"
+   ],
+   [
+    "33 años",
+    "cotizados + 6 meses en el paro"
+   ],
+   [
+    "63 · 61",
+    "edad mínima en 2027"
+   ],
+   [
+    "Hasta −30 %",
+    "de recorte, para siempre"
+   ]
+  ]
+ }
 ]

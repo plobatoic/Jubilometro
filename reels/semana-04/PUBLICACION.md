@@ -1,6 +1,6 @@
-# Reels semana 04 — muñequitos
+# Reels semana 04 — muñequitos (5 reels, a todas las redes)
 
-Guiones y escenas listos y revisados. **Falta solo la voz** (grabación del usuario, que se clonará). Después: `sh reels/munecos/hacer-semana.sh reels/semana-04`.
+Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-04`.
 
 ## 13-demorada
 **Título:** Se jubiló TARDE a propósito… y le pagaron 13.500 € #shorts
@@ -20,5 +20,10 @@ Guiones y escenas listos y revisados. **Falta solo la voz** (grabación del usua
 ## 16-despido-60
 **Título:** Despedido a los 60: el plan en 3 pasos hasta la jubilación #shorts
 **Texto:** Le despidieron a los sesenta. Pensó que lo había perdido todo. Pero hay un camino en tres pasos. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+#jubilacion #pensiones #seguridadsocial #jubilometro
+
+## 18-profesion
+**Título:** Bombero: se jubila antes… y sin perder ni un euro #shorts
+**Texto:** Es bombero. Se jubila antes que tú... y no pierde ni un euro de pensión. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 

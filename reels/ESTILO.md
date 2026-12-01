@@ -1,5 +1,7 @@
 # Estilo de los reels de Jubilómetro
 
+**Programa: 5 reels por semana, publicados los 5 en TikTok, Instagram, Facebook, YouTube y X.**
+
 **Obligatorio desde la semana 02, en todas las redes (TikTok, Instagram, Facebook, YouTube y X): reels con muñequitos.**
 
 Referencia de estilo: personajes 2D de palito (cabeza blanca grande, brazos y piernas finos, caras muy expresivas) en escenarios con volumen, contados por un narrador, con cortes de cámara cada 1-2 s, subtítulos blancos en mayúsculas con borde negro (palabra activa en amarillo), cifras grandes en 3D que «saltan» y efectos de sonido. Los personajes son propios de Jubilómetro: no se copian los de otras cuentas.

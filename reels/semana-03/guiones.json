@@ -1,6 +1,27 @@
 [
- {"id":"09-autonomos","titulo":"Autónomo 40 años… y cobra casi 700 € menos que su vecino","voz":"Cuarenta años de autónomo... y cobra casi setecientos euros menos que su vecino asalariado. ¿Por qué?\n\nLa pensión media de un autónomo fue de mil sesenta y dos euros al mes en agosto de dos mil veintiséis. En el Régimen General, mil setecientos treinta y cuatro.\n\nLa razón: casi todos cotizan por la base mínima.\n\nY lo que más cuenta para tu pensión es lo que cotizas en los últimos veinticinco años. Ojo: además, tienes que estar al corriente de pago de las cuotas.\n\nGuárdatelo, y revisa tu base de cotización."},
- {"id":"10-parcial","titulo":"Trabaja media jornada y cobra media pensión… con 64 años","voz":"Con sesenta y cuatro años trabaja media jornada... y cobra media pensión a la vez.\n\nSe llama jubilación parcial: reduces tu jornada en tu empresa y cobras una parte de la pensión.\n\nPuedes hacerlo hasta tres años antes de tu edad ordinaria, con treinta y tres años cotizados y seis en la empresa.\n\nPero ojo: tu empresa tiene que contratar a alguien con un contrato de relevo indefinido y a jornada completa.\n\nGuárdatelo, y pregúntalo en tu empresa."},
- {"id":"11-flexible","titulo":"Jubilado, volvió a trabajar… y le SUBEN la pensión","voz":"Se jubiló, volvió a trabajar... y encima le subieron la pensión.\n\nEs la jubilación flexible: si ya estás jubilado, puedes trabajar a tiempo parcial y cobrar una parte de la pensión.\n\nDesde agosto de dos mil veintiséis, la jornada puede ir del treinta y tres al ochenta por ciento.\n\nY si empiezas a trabajar al menos seis meses después de jubilarte, te dan un quince o un veinticinco por ciento más, según la jornada.\n\nGuárdatelo, que es nuevo."},
- {"id":"12-anticipada-voluntaria","titulo":"Se jubiló 2 años antes… y perdió un 21 % para siempre","voz":"Se jubiló dos años antes por su cuenta... y perdió un veintiuno por ciento de pensión. Para siempre.\n\nLa jubilación anticipada voluntaria te deja adelantarla hasta dos años, si tienes treinta y cinco años cotizados.\n\nPero el recorte va del dos coma ochenta y uno al veintiuno por ciento, según cuánto adelantes y cuánto hayas cotizado.\n\nEn dos mil veintisiete puedes desde los sesenta y cinco... o desde los sesenta y tres si llegas a treinta y ocho años y medio cotizados.\n\nGuárdatelo antes de decidir."}
+ {
+  "id": "09-autonomos",
+  "titulo": "Autónomo 40 años… y cobra casi 700 € menos que su vecino",
+  "voz": "Cuarenta años de autónomo... y cobra casi setecientos euros menos que su vecino asalariado. ¿Por qué?\n\nLa pensión media de un autónomo fue de mil sesenta y dos euros al mes en agosto de dos mil veintiséis. En el Régimen General, mil setecientos treinta y cuatro.\n\nLa razón: casi todos cotizan por la base mínima.\n\nY lo que más cuenta para tu pensión es lo que cotizas en los últimos veinticinco años. Ojo: además, tienes que estar al corriente de pago de las cuotas.\n\nGuárdatelo, y revisa tu base de cotización."
+ },
+ {
+  "id": "10-parcial",
+  "titulo": "Trabaja media jornada y cobra media pensión… con 64 años",
+  "voz": "Con sesenta y cuatro años trabaja media jornada... y cobra media pensión a la vez.\n\nSe llama jubilación parcial: reduces tu jornada en tu empresa y cobras una parte de la pensión.\n\nPuedes hacerlo hasta tres años antes de tu edad ordinaria, con treinta y tres años cotizados y seis en la empresa.\n\nPero ojo: tu empresa tiene que contratar a alguien con un contrato de relevo indefinido y a jornada completa.\n\nGuárdatelo, y pregúntalo en tu empresa."
+ },
+ {
+  "id": "11-flexible",
+  "titulo": "Jubilado, volvió a trabajar… y le SUBEN la pensión",
+  "voz": "Se jubiló, volvió a trabajar... y encima le subieron la pensión.\n\nEs la jubilación flexible: si ya estás jubilado, puedes trabajar a tiempo parcial y cobrar una parte de la pensión.\n\nDesde agosto de dos mil veintiséis, la jornada puede ir del treinta y tres al ochenta por ciento.\n\nY si empiezas a trabajar al menos seis meses después de jubilarte, te dan un quince o un veinticinco por ciento más, según la jornada.\n\nGuárdatelo, que es nuevo."
+ },
+ {
+  "id": "12-anticipada-voluntaria",
+  "titulo": "Se jubiló 2 años antes… y perdió un 21 % para siempre",
+  "voz": "Se jubiló dos años antes por su cuenta... y perdió un veintiuno por ciento de pensión. Para siempre.\n\nLa jubilación anticipada voluntaria te deja adelantarla hasta dos años, si tienes treinta y cinco años cotizados.\n\nPero el recorte va del dos coma ochenta y uno al veintiuno por ciento, según cuánto adelantes y cuánto hayas cotizado.\n\nEn dos mil veintisiete puedes desde los sesenta y cinco... o desde los sesenta y tres si llegas a treinta y ocho años y medio cotizados.\n\nGuárdatelo antes de decidir."
+ },
+ {
+  "id": "17-pedir-por-internet",
+  "titulo": "Pidió la jubilación desde el sofá, sin cita y sin certificado",
+  "voz": "Pidió la jubilación desde el sofá. Sin cita, y sin certificado digital.\n\nPuedes pedir la pensión por internet de dos formas.\n\nCon Clave, certificado digital o DNI electrónico, en Tu Seguridad Social.\n\nO sin certificado: te identificas con tu correo, una foto de tu documento y un selfi.\n\nGuárdatelo, y ahórrate la cola."
+ }
 ]
