@@ -154,7 +154,8 @@
 
   // número con volumen (extruido)
   function bigText(txt, x, y, size, col, colDark, k = 1, rot = 0) {
-    const sc = back(k);
+    const fit = Math.min(1, 940 / (String(txt).length * size * .6));
+    const sc = back(k) * fit;
     let s = `<g transform="translate(${x},${y}) rotate(${rot}) scale(${sc})" font-weight="900" font-size="${size}" text-anchor="middle" font-family="Inter,Arial,sans-serif">`;
     for (let i = 14; i > 0; i -= 2) s += `<text x="${i * .7}" y="${i}" fill="${colDark}" stroke="${colDark}" stroke-width="10" stroke-linejoin="round">${txt}</text>`;
     s += `<text x="0" y="0" fill="${col}" stroke="#111" stroke-width="10" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`;
