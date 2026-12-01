@@ -20,7 +20,7 @@ console.error(id, 'dur', dur.toFixed(1), 'párrafos', n, 'cortes', cuts.length);
 (async () => {
   const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   await pg.goto('file://' + path.join(__dirname, 'plantilla.html'));
-  await pg.addScriptTag({ path: path.join(__dirname, 'episodios', '_base.js') }); await pg.addScriptTag({ path: path.join(__dirname, 'episodios', '_cta.js') }); await pg.addScriptTag({ path: path.join(__dirname, 'episodios', id + '.js') });
+  await pg.addScriptTag({ path: path.join(__dirname, 'episodios', '_base.js') }); await pg.addScriptTag({ path: path.join(__dirname, 'episodios', '_cta.js') }); await pg.addScriptTag({ path: path.join(__dirname, 'episodios', '_simple.js') }); await pg.addScriptTag({ path: path.join(__dirname, 'episodios', id + '.js') });
   await pg.evaluate(d => init(d), { segs, words, env });
   const fps = 30, N = Math.ceil((dur + .6) * fps); const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'mu-'));
   const only = process.env.FRAMES ? process.env.FRAMES.split(',').map(Number) : null;
