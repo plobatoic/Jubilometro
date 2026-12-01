@@ -8,7 +8,7 @@ miga: Qué proponen los partidos
 palabra_clave_principal: propuestas pensiones partidos elecciones
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
-fecha_actualizacion: 2026-11-24
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-11-17
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Qué proponen los partidos sobre las pensiones en las elecciones del 29 de noviembre de 2026
 
-*Actualizado el 24 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Solo con los programas oficiales de cada partido*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Solo con los programas oficiales de cada partido*
 
 > **Respuesta rápida**
 >
@@ -61,7 +61,7 @@ Los programas se leyeron el 17 de noviembre de 2026, y el de EH Bildu, el 19. La
 
 ## La subida de las pensiones con el IPC
 
-Hoy ya es la ley: las pensiones contributivas suben cada enero lo que ha subido de media el IPC en los doce meses anteriores a diciembre ([artículo 58 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58)). Para 2027 apunta a entre el 3,4 % y el 3,6 %, como explicamos en [la subida de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/). Esto dicen los programas:
+Hoy ya es la ley: las pensiones contributivas suben cada enero lo que ha subido de media el IPC en los doce meses anteriores a diciembre ([artículo 58 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58)). Para 2027 será del 3,5 % (provisional, con el IPC adelantado de noviembre), como explicamos en [la subida de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/). Esto dicen los programas:
 
 - **PP**: «Aseguraremos que mantengan su poder adquisitivo y suban cada año con el IPC» (medida 108, páginas 42 y 43 del PDF).
 - **PSOE**: «Blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al IPC» (medida 100, página 40).
@@ -186,4 +186,4 @@ No. Un programa electoral no cambia nada: hace falta que el Gobierno o las Corte
 
 *Este artículo es informativo. No recoge opiniones políticas ni recomienda el voto: solo lo que dicen los programas oficiales de cada partido, con su página. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 24 de noviembre de 2026, páginas de Frente Amplio ajustadas a la versión nueva de su programa (23 de noviembre; el texto no cambia). 19 de noviembre de 2026, programa de EH Bildu y salario mínimo de 2027 (1.286 euros al mes). 18 de noviembre de 2026, páginas de Frente Amplio ajustadas a la versión nueva de su PDF (el texto no cambia); ERC también renovó su PDF sin cambios en lo citado. 17 de noviembre de 2026, primera versión, con los programas oficiales de PP, PSOE, Vox, Frente Amplio, ERC y PNV.*
+*Historial de cambios: 1 de diciembre de 2026, subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 24 de noviembre de 2026, páginas de Frente Amplio ajustadas a la versión nueva de su programa (23 de noviembre; el texto no cambia). 19 de noviembre de 2026, programa de EH Bildu y salario mínimo de 2027 (1.286 euros al mes). 18 de noviembre de 2026, páginas de Frente Amplio ajustadas a la versión nueva de su PDF (el texto no cambia); ERC también renovó su PDF sin cambios en lo citado. 17 de noviembre de 2026, primera versión, con los programas oficiales de PP, PSOE, Vox, Frente Amplio, ERC y PNV.*

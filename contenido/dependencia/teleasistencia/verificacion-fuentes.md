@@ -11,3 +11,14 @@
 | 7 | Madrid capital: quien vive solo (según padrón) puede pedirla en el 010 | Sede electrónica del Ayuntamiento de Madrid, ficha «Teleasistencia» (resultado de búsqueda; la sede bloquea el acceso automático) | Coincide con la carta de servicios | Verificado |
 | 8 | Andalucía: acceso al Servicio Andaluz de Teleasistencia para titulares de la Tarjeta Junta 65 | Agencia de Servicios Sociales y Dependencia de Andalucía, «Tarjeta Andalucía Junta 65: qué es» | Texto de la página | Verificado |
 | 9 | Funcionamiento (terminal, pulsador, central, custodia de llaves, llamadas de seguimiento) y consejos | — | Descripción general del servicio | Redacción propia |
+
+## 01/12/2026 · Mínimos del servicio, anexo V y ejemplo
+
+Cotejo en el BOE (01/12/2026), versión consolidada vigente a través de la API de datos abiertos.
+
+- Contenido mínimo, 24 horas los 365 días, atención a zonas rurales, fronterizas o menos pobladas, videointerpretación en lengua de signos, modalidades fijadas por cada comunidad y orientación comunitaria en atención residencial: Real Decreto 1051/2013 (BOE-A-2013-13811), artículo 7, apartados 2 a 5, con la redacción de la disposición final segunda, apartado dos, del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605; publicado el 11/11/2026, en vigor el 12/11/2026).
+- Derecho en cualquier grado y como servicio complementario: Ley 39/2006 (BOE-A-2006-21990), artículo 22.4 y 22.5 (redacción de la Ley 4/2026, BOE-A-2026-20528), y Real Decreto 1051/2013, artículo 7.2.
+- La norma estatal no define teleasistencia «básica» y «avanzada»: el artículo 22.1 de la Ley habla de tecnologías avanzadas y el artículo 7.5 del Real Decreto remite a la comunidad la determinación de las modalidades.
+- Cuantías mínimas de la prestación económica vinculada (100 € grado I, 150 € grado II, 200 € grado III) y su no aplicación a la vinculada a teleasistencia: Real Decreto 1051/2013, anexo V (BOE-A-2013-13811, añadido por el RD 675/2023).
+- Corrección de la fila 3 de la tabla anterior: el artículo 25 bis de la Ley 39/2006 ya no regula incompatibilidades (ahora trata los productos de apoyo; la sección 4.ª quedó suprimida por el artículo 2.23 de la Ley 4/2026). La compatibilidad está en el artículo 16 del Real Decreto 1051/2013 (redacción del RDL 36/2026) y en la disposición adicional 21.ª de la Ley 39/2006.
+- Ejemplo de Carmen: cifras de Madrid capital ya verificadas en la fila 6 (72 y 144 € al año, gratis con más de 87 años en 2026 y más de 85 desde 2027, renta per cápita inferior a 614 €/mes). El 01/12/2026 la página del Ayuntamiento devolvió 403 a la consulta automática y no se pudo releer; se mantienen las cifras ya verificadas el 29/09/2026. Cuentas: 72 ÷ 12 = 6 €/mes; 144 ÷ 12 = 12 €/mes.

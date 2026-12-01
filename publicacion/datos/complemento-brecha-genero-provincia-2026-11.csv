@@ -1,0 +1,53 @@
+provincia,comunidad,pensiones_con_complemento,importe_medio_eur,por_1_hijo,por_2_hijos,por_3_hijos,por_4_o_mas_hijos
+"Madrid","Comunidad de Madrid",213215,75,52051,110737,35312,15114
+"Barcelona","Cataluña",192104,74,49554,102339,29098,11112
+"Valencia","Comunitat Valenciana",98303,74,23785,53219,15314,5985
+"Sevilla","Andalucía",73985,83,12769,36661,16414,8140
+"Alicante","Comunitat Valenciana",64438,77,13412,33863,11979,5184
+"Málaga","Andalucía",54654,82,9972,27227,11911,5544
+"A Coruña","Galicia",51626,70,16476,24787,7260,3103
+"Murcia","Región de Murcia",50988,85,7983,24603,11903,6499
+"Bizkaia","País Vasco",50469,70,16077,25615,6161,2616
+"Asturias","Principado de Asturias",45558,67,17295,20473,5515,2275
+"Pontevedra","Galicia",42860,75,10997,21152,7386,3325
+"Cádiz","Andalucía",41087,84,7357,19571,8896,5262
+"Zaragoza","Aragón",39045,71,11013,20990,5097,1945
+"Córdoba","Andalucía",37454,85,5341,19638,8461,4014
+"Granada","Andalucía",37125,85,5881,18172,8634,4438
+"Las Palmas","Canarias",34664,80,8888,15090,6619,4067
+"Illes Balears","Illes Balears",34470,76,8399,17760,5932,2379
+"Santa Cruz de Tenerife","Canarias",33173,78,8150,15421,6280,3322
+"Tarragona","Cataluña",32287,75,7773,17370,5200,1944
+"Jaén","Andalucía",31230,86,4175,15991,7446,3618
+"Gipuzkoa","País Vasco",30371,74,7355,16979,4376,1661
+"Girona","Cataluña",29015,73,7743,15223,4254,1795
+"Badajoz","Extremadura",28468,83,5019,13991,6362,3096
+"Cantabria","Cantabria",25335,73,7241,12505,3842,1747
+"Toledo","Castilla-La Mancha",25124,81,4413,13123,5265,2323
+"Castellón","Comunitat Valenciana",24981,73,6124,13813,3639,1405
+"Navarra","Navarra",24915,76,5662,13450,3965,1838
+"Almería","Andalucía",23746,83,4142,11409,5445,2749
+"Valladolid","Castilla y León",22411,74,6022,11513,3304,1572
+"León","Castilla y León",21416,73,6098,10695,3114,1509
+"Ciudad Real","Castilla-La Mancha",21064,83,3419,10975,4612,2058
+"Huelva","Andalucía",20921,83,3534,10544,4641,2202
+"Cáceres","Extremadura",19383,81,3455,10244,3807,1877
+"Lugo","Galicia",17481,68,6566,7817,2180,918
+"Lleida","Cataluña",16625,72,4618,8600,2471,936
+"Burgos","Castilla y León",16203,76,3738,8617,2575,1273
+"Ourense","Galicia",16141,67,5529,7626,2154,832
+"Albacete","Castilla-La Mancha",15557,83,2466,8039,3394,1658
+"Salamanca","Castilla y León",14672,76,3600,7586,2277,1209
+"Álava","País Vasco",13975,72,3903,7529,1778,765
+"La Rioja","La Rioja",13369,73,3593,7102,1899,775
+"Huesca","Aragón",9392,72,2498,5067,1327,500
+"Guadalajara","Castilla-La Mancha",8768,77,1906,4715,1519,628
+"Cuenca","Castilla-La Mancha",8588,82,1359,4672,1800,757
+"Zamora","Castilla y León",8020,76,1979,4002,1370,669
+"Palencia","Castilla y León",7684,76,1986,3856,1204,638
+"Ávila","Castilla y León",7240,79,1517,3720,1332,671
+"Segovia","Castilla y León",6765,80,1200,3628,1347,590
+"Teruel","Aragón",6272,75,1328,3640,949,355
+"Soria","Castilla y León",3926,79,789,2124,663,350
+"Ceuta","Ceuta",2146,89,349,935,484,378
+"Melilla","Melilla",1997,94,314,712,487,484

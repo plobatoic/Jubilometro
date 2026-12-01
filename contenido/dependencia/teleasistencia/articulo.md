@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "teleasistencia como se solicita"
 intencion: informativa
 fase_plan: F3 (artículo n.º 74)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Teleasistencia para personas mayores: qué es, cuánto cuesta y cómo pedirla con o sin dependencia
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y en las administraciones que la prestan*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y en las administraciones que la prestan*
 
 > **Respuesta rápida**
 >
@@ -53,6 +53,18 @@ Añade **dispositivos** que avisan solos, sin que tengas que pulsar nada:
 - **Detectores de humo, de gas** o de **inactividad** (si no te mueves por casa a las horas habituales).
 
 En Madrid capital, por ejemplo, más de 40.700 personas usan ya la pulsera con detector de caídas y más de 13.100 el reloj con GPS ([Ayuntamiento de Madrid, 30 de junio de 2026](https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias/Las-personas-mayores-de-85-anos-disfrutaran-de-la-Teleasistencia-Avanzada-de-forma-gratuita-desde-2027/?vgnextfmt=default&vgnextoid=15b3ebe83281f910VgnVCM100000891ecb1aRCRD&vgnextchannel=a12149fa40ec9410VgnVCM100000171f5a0aRCRD)).
+
+### Qué debe incluir como mínimo la teleasistencia de la dependencia
+
+Desde el **12 de noviembre de 2026**, el [artículo 7 del Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#a7), con la redacción del [Real Decreto-ley 36/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-23605), fija lo que no puede faltar:
+
+- **Atención ante emergencias.**
+- **Seguimiento proactivo periódico**: la central te llama, no solo atiende tus avisos.
+- **Detección de situaciones de soledad y aislamiento.**
+- Servicio **las 24 horas del día, todos los días del año**, con especial atención a las zonas **rurales, fronterizas o menos pobladas**.
+- **Videointerpretación en lengua de signos** o comunicación directa en lengua de signos con los agentes.
+
+La norma estatal **no define dos niveles llamados «básica» y «avanzada»**: las modalidades las determina cada comunidad autónoma (artículo 7.5). Por eso lo que te dan depende de dónde vivas. Si hay una **ayuda económica vinculada** a la teleasistencia, no se aplican las cuantías mínimas de 100, 150 y 200 euros al mes que el [anexo V](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#anv) fija para el resto de ayudas vinculadas.
 
 ## Vía 1: con la dependencia reconocida
 
@@ -98,6 +110,15 @@ Varias empresas la ofrecen por una **cuota mensual**, a veces con dispositivos a
 4. **Prueba el pulsador** en la instalación desde el baño y el dormitorio, los sitios donde más caídas hay.
 5. **Llévalo siempre**, también en la ducha: los pulsadores suelen ser resistentes al agua.
 
+## Ejemplo
+
+**Carmen, 86 años, vive sola en Madrid capital.** Pide la teleasistencia del Ayuntamiento. En 2026 todavía no es gratuita para ella, porque la gratuidad por edad es para mayores de 87 años. Paga entre **72 y 144 euros al año**, según su renta. La cuenta:
+
+- 72 € ÷ 12 meses = **6 euros al mes**.
+- 144 € ÷ 12 meses = **12 euros al mes**.
+
+Desde 2027 la gratuidad por edad baja a más de 85 años, así que Carmen dejará de pagar: se ahorra entre **72 y 144 euros al año**. Antes, si su renta per cápita fuera inferior a 614 euros al mes, ya la tendría gratis. Si además le reconocen la dependencia, la teleasistencia entra en su plan de atención y la comunidad le fija las condiciones. Las cifras de Madrid son las de la nota del Ayuntamiento de 30 de junio de 2026; en otros municipios cambian.
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta la teleasistencia?
@@ -112,6 +133,14 @@ No. Puedes pedirla también en los servicios sociales de tu ayuntamiento como se
 
 Sí. La teleasistencia es compatible con todas las prestaciones económicas de la dependencia y con la ayuda a domicilio y el centro de día. Desde el 23 de octubre de 2026, la ley la reconoce como derecho en cualquier grado, además de cualquier otra ayuda.
 
+### ¿Qué tiene que ofrecer como mínimo la teleasistencia de la dependencia?
+
+Atención ante emergencias, llamadas periódicas de seguimiento y detección de soledad y aislamiento, las 24 horas del día todos los días del año, con comunicación en lengua de signos. Lo fija el artículo 7 del Real Decreto 1051/2013 desde el 12 de noviembre de 2026.
+
+### ¿Tengo derecho a la teleasistencia si vivo en una residencia?
+
+La ley ya no te lo niega. Si tienes dependencia, el servicio se reconoce en cualquier grado. En una residencia, la norma dice que se orienta a apoyar tu participación en el entorno comunitario, no a sustituir la atención del centro.
+
 ### ¿Funciona la teleasistencia fuera de casa?
 
 La básica, no: el pulsador funciona dentro del domicilio. Para la calle hace falta un dispositivo con GPS, como el reloj que ofrece la teleasistencia avanzada.
@@ -124,7 +153,8 @@ Nada: la central te habla, compruebas que estás bien y se cierra el aviso. Es m
 
 - [Ley 39/2006, de dependencia, artículo 22](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Ley 4/2026, de reforma de la ley de dependencia (en vigor desde el 23 de octubre de 2026)](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) (BOE).
-- [Real Decreto 1051/2013, de prestaciones de dependencia, artículos 7 y 16](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
+- [Real Decreto 1051/2013, de prestaciones de dependencia, artículos 7 y 16 y anexo V](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
+- [Real Decreto-ley 36/2026, de 10 de noviembre, que modifica los artículos 7, 8 y 16 del Real Decreto 1051/2013 (en vigor desde el 12 de noviembre de 2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2026-23605) (BOE).
 - [Imserso: estadística del Sistema para la Autonomía y Atención a la Dependencia a 30 de septiembre de 2026 (tablas 4.1 y 5.3)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ayuntamiento de Madrid: la teleasistencia avanzada será gratuita para mayores de 85 años desde 2027 (30 de junio de 2026)](https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias/Las-personas-mayores-de-85-anos-disfrutaran-de-la-Teleasistencia-Avanzada-de-forma-gratuita-desde-2027/?vgnextfmt=default&vgnextoid=15b3ebe83281f910VgnVCM100000891ecb1aRCRD&vgnextchannel=a12149fa40ec9410VgnVCM100000171f5a0aRCRD).
 - [Junta de Andalucía: Tarjeta Andalucía Junta 65 y Servicio Andaluz de Teleasistencia](https://www.juntadeandalucia.es/agenciadeserviciossocialesydependencia/index.php/m-tarjeta-andalucia-junta-sesentaycinco/m-que-es).
@@ -139,4 +169,4 @@ Nada: la central te habla, compruebas que estás bien y se cierra el aviso. Es m
 
 *Este artículo es informativo. Las condiciones y el precio de la teleasistencia pública los fija cada ayuntamiento o comunidad autónoma. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): la teleasistencia pasa a ser un derecho en cualquier grado y compatible con todo, y datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 1 de diciembre de 2026, qué debe incluir como mínimo la teleasistencia de la dependencia (Real Decreto-ley 36/2026), ejemplo con números y dos preguntas frecuentes nuevas. 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): la teleasistencia pasa a ser un derecho en cualquier grado y compatible con todo, y datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*

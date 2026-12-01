@@ -12,7 +12,7 @@ palabras_clave_secundarias:
   - "venta vivienda habitual mayores 65 años irpf"
 intencion: informativa
 fase_plan: F2 (artículo n.º 83)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -23,7 +23,7 @@ fuentes_legales:
 
 # Vender tu vivienda habitual con más de 65 años: por qué no pagas IRPF, qué impuestos sí pagas y qué hacer con el dinero
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y la Agencia Tributaria*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y la Agencia Tributaria*
 
 > **Respuesta rápida**
 >
@@ -71,6 +71,58 @@ Con una ganancia como la de Luisa (180.000 euros) repartida entre dos, la mitad 
 - **Los gastos de la venta**: notaría, inmobiliaria o certificado energético, según lo que pactes con el comprador.
 - **El IBI del año**: lo paga quien era propietario el 1 de enero, aunque es habitual repartirlo en la compraventa.
 
+## La plusvalía municipal: el máximo que puede cobrarte tu ayuntamiento
+
+La paga **quien vende** ([artículo 106 de la Ley de Haciendas Locales](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a106)) y se calcula en tres pasos ([artículo 107](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a107)):
+
+1. Se toma el **valor catastral del suelo** el día de la venta, no el de toda la vivienda.
+2. Se multiplica por un **coeficiente que depende de los años completos** que has sido propietario, sin contar fracciones de año y con un máximo de 20 años.
+3. Al resultado se le aplica el **tipo de gravamen** que fije tu ayuntamiento, que **no puede pasar del 30 %** ([artículo 108](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a108)).
+
+Cada ayuntamiento aprueba sus coeficientes y su tipo, pero **no pueden superar estos máximos**. Con efectos desde el **1 de diciembre de 2026** son los del [Real Decreto-ley 29/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20823), que ya está convalidado:
+
+<!-- tabla: Coeficientes máximos de la plusvalía municipal desde el 1 de diciembre de 2026 -->
+| Años que has sido propietario | Coeficiente máximo |
+|---|---|
+| Menos de 1 año | 0,17 |
+| 1 año | 0,16 |
+| 2 años | 0,16 |
+| 3 años | 0,17 |
+| 4 años | 0,17 |
+| 5 años | 0,19 |
+| 6 años | 0,21 |
+| 7 años | 0,23 |
+| 8 años | 0,24 |
+| 9 años | 0,25 |
+| 10 años | 0,22 |
+| 11 años | 0,18 |
+| 12 años | 0,14 |
+| 13 años | 0,12 |
+| 14 años | 0,11 |
+| 15 años | 0,11 |
+| 16 años | 0,11 |
+| 17 años | 0,11 |
+| 18 años | 0,13 |
+| 19 años | 0,20 |
+| 20 años o más | 0,30 |
+
+Hasta el 30 de noviembre de 2026, el máximo para 20 años o más era **0,40**. Si tu ordenanza fija un coeficiente más alto que el nuevo máximo, se aplica directamente el máximo legal.
+
+**Ejemplo:** Manuel, 72 años, compró su piso en marzo de 1996 por 90.000 euros y lo vende el 10 de diciembre de 2026 por 210.000. Su ganancia es de unos 120.000 euros (sin contar gastos), y **no paga IRPF**. De plusvalía municipal, en cambio:
+
+<!-- tabla: Ejemplo de cálculo de la plusvalía municipal con los máximos legales de diciembre de 2026 -->
+| Paso | Cuenta | Resultado |
+|---|---|---|
+| Valor catastral del suelo | Dato del Catastro | 36.000 € |
+| Años completos como propietario | De marzo de 1996 a diciembre de 2026 | 30 años (20 o más) |
+| Coeficiente máximo | Tabla de arriba | 0,30 |
+| Base imponible | 36.000 × 0,30 | 10.800 € |
+| Cuota con el tipo máximo del 30 % | 10.800 × 0,30 | **3.240 €** |
+
+Es lo **máximo** que le podrían cobrar: si su ayuntamiento tiene un tipo o unos coeficientes más bajos, pagará menos. Con el máximo anterior de 0,40 habrían sido 4.320 euros. Manuel también puede pedir que se calcule con la ganancia real del suelo, pero no le sale a cuenta: el valor catastral total de su casa es de 80.000 euros y el suelo es el 45 %, así que su ganancia real en el suelo sería de 94.500 − 40.500 = 54.000 euros, mucho más que la base de 10.800.
+
+**Plazo**: la declaración de la plusvalía se presenta ante el ayuntamiento en **30 días hábiles** desde la fecha de la venta ([artículo 110](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a110)). Si tu ayuntamiento tiene autoliquidación, tú calculas la cuota y la pagas dentro de ese mismo plazo.
+
 ## Qué hacer con el dinero
 
 - **Cuidado con las ayudas**: si cobras **complemento a mínimos** o una **pensión no contributiva**, las ganancias patrimoniales y los intereses del dinero cuentan como rentas para esas ayudas ([artículo 59 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a59)). Consúltalo antes con la Seguridad Social o tu comunidad.
@@ -99,11 +151,20 @@ Sí. La plusvalía municipal no tiene exención por edad. Solo no se paga si no 
 
 La ganancia tributa aunque tengas más de 65 años. Puedes evitarlo si reinviertes lo obtenido en una renta vitalicia asegurada en seis meses, con un máximo de 240.000 euros.
 
+### ¿Cuánto es lo máximo que me pueden cobrar de plusvalía municipal?
+
+La base es el valor catastral del suelo multiplicado por un coeficiente según los años completos que has sido propietario (desde el 1 de diciembre de 2026, como máximo 0,30 si son 20 años o más), y a eso se le aplica el tipo de tu ayuntamiento, con un tope del 30 %. Con un valor catastral del suelo de 36.000 euros y 20 años o más, lo máximo son 3.240 euros.
+
+### ¿Cuántos días tengo para declarar la plusvalía municipal?
+
+Treinta días hábiles desde la fecha de la venta. Si tu ayuntamiento tiene autoliquidación, en ese mismo plazo tienes que pagar la cuota.
+
 ## Fuentes oficiales
 
 - [Ley del IRPF: artículos 11.5, 33.4.b, 38, 66 y 76 y disposición adicional 23.ª](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
 - [Reglamento del IRPF: artículo 41](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820) (BOE).
-- [Ley de Haciendas Locales: artículos 104, 105 y 107 (plusvalía municipal)](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214) (BOE).
+- [Ley de Haciendas Locales: artículos 104 a 110 (plusvalía municipal)](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214) (BOE).
+- [Real Decreto-ley 29/2026, de 6 de octubre, de medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible: artículo 10 (coeficientes máximos de la plusvalía)](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20823) (BOE).
 - [Agencia Tributaria: transmisión de la vivienda habitual por mayores de 65 años](https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/que-ocurre-cuando-vendo-inmueble/transmision-vivienda-habitual-mayores-65-anos.html).
 
 ## Siguiente paso
@@ -116,4 +177,4 @@ La ganancia tributa aunque tengas más de 65 años. Puedes evitarlo si reinviert
 
 *Este artículo es informativo y no sustituye el asesoramiento fiscal profesional ni la información de la Agencia Tributaria. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, dos precisiones. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 1 de diciembre de 2026, apartado sobre el máximo de la plusvalía municipal con la tabla de coeficientes vigente desde esa fecha, ejemplo con números y dos preguntas frecuentes nuevas. 20 de octubre de 2026, dos precisiones. 28 de septiembre de 2026, primera versión.*

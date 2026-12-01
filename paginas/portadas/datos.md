@@ -6,10 +6,10 @@ La Seguridad Social publica cada mes las pensiones en vigor el día 1. Nosotros 
 
 ## Pensión media de jubilación por provincia
 
-La primera tabla es la [pensión media de jubilación por provincia](/datos/pension-media-provincia/), con la nómina de **octubre de 2026**: la media nacional es de **1.577,61 euros al mes**, repartidos entre **6.777.927 pensiones** de jubilación.
+La primera tabla es la [pensión media de jubilación por provincia](/datos/pension-media-provincia/), con la nómina de **noviembre de 2026**: la media nacional es de **1.580,58 euros al mes**, repartidos entre **6.787.474 pensiones** de jubilación.
 
-- La más alta es la de **Bizkaia (1.943,10 euros)**, seguida de Álava, Gipuzkoa, Asturias y Madrid.
-- La más baja es la de **Ourense (1.144,37 euros)**. Entre las dos hay **799 euros al mes** de diferencia.
+- La más alta es la de **Bizkaia (1.945,59 euros)**, seguida de Álava, Gipuzkoa, Asturias y Madrid.
+- La más baja es la de **Ourense (1.150,92 euros)**. Entre las dos hay **795 euros al mes** de diferencia.
 - Solo **17 de las 52 provincias** superan la media nacional, porque las provincias más pobladas (Madrid, Barcelona) tiran de la media hacia arriba.
 
 Puedes buscar tu provincia, filtrar por comunidad autónoma y descargar la tabla completa en CSV.
@@ -20,18 +20,18 @@ La segunda tabla muestra la [evolución de la pensión media](/datos/evolucion-p
 
 ## Complemento a mínimos y brecha de género por provincia
 
-Dos tablas más, con la nómina de **octubre de 2026**, muestran los dos complementos que más pensiones cambian:
+Dos tablas más, con la nómina de **noviembre de 2026**, muestran los dos complementos que más pensiones cambian:
 
-- [Pensiones con complemento a mínimos por provincia](/datos/complemento-minimos-provincia/): **2.118.230 pensiones**, una de cada cinco, necesitan el complemento para llegar a la mínima. Va del **38,9 % en Badajoz** al **8,8 % en Gipuzkoa**, y entre las pensiones de mujeres es casi el doble que entre las de hombres.
-- [Complemento de brecha de género por provincia](/datos/complemento-brecha-genero-provincia/): **1.736.331 pensiones** lo cobran, con **76,68 euros al mes** de media. Lo más habitual es cobrarlo por dos hijos, y el importe medio más alto está en Melilla y Ceuta.
+- [Pensiones con complemento a mínimos por provincia](/datos/complemento-minimos-provincia/): **2.117.633 pensiones**, una de cada cinco, necesitan el complemento para llegar a la mínima. Va del **38,8 % en Badajoz** al **8,8 % en Gipuzkoa**, y entre las pensiones de mujeres es casi el doble que entre las de hombres.
+- [Complemento de brecha de género por provincia](/datos/complemento-brecha-genero-provincia/): **1.770.706 pensiones** lo cobran, con **76,63 euros al mes** de media. Lo más habitual es cobrarlo por dos hijos, y el importe medio más alto está en Melilla y Ceuta.
 
 ## Pensión media por régimen: autónomos y Régimen General
 
-La [pensión media por régimen](/datos/pension-media-regimen/) compara lo que cobran los jubilados de cada régimen de la Seguridad Social. En **octubre de 2026**, un jubilado del Régimen General cobraba de media **1.735,91 euros al mes**, y uno autónomo, **1.063,53 euros**: 672 euros menos, sobre todo porque la mayoría de los autónomos cotizó por la base mínima. La tabla incluye también la viudedad y la incapacidad permanente de cada régimen.
+La [pensión media por régimen](/datos/pension-media-regimen/) compara lo que cobran los jubilados de cada régimen de la Seguridad Social. En **noviembre de 2026**, un jubilado del Régimen General cobraba de media **1.738,87 euros al mes**, y uno autónomo, **1.064,82 euros**: 674 euros menos, sobre todo porque la mayoría de los autónomos cotizó por la base mínima. La tabla incluye también la viudedad y la incapacidad permanente de cada régimen.
 
 ## Cómo leer una pensión media
 
-La pensión media es la de **todas las pensiones de jubilación que se cobran hoy**, también las de quienes se jubilaron hace veinte años con carreras más cortas y salarios más bajos. Por eso es menor que la de quienes se jubilan ahora: las nuevas altas de jubilación rondan ya los **1.758 euros al mes**.
+La pensión media es la de **todas las pensiones de jubilación que se cobran hoy**, también las de quienes se jubilaron hace veinte años con carreras más cortas y salarios más bajos. Por eso es menor que la de quienes se jubilan ahora: las nuevas altas de jubilación rondan ya los **1.681 euros al mes**.
 
 Tampoco te dice cuánto vas a cobrar tú. Tu pensión depende de tu base reguladora y de los años que hayas cotizado, como explicamos en [cómo se calcula la pensión de jubilación](/cuanto-cobrare/como-se-calcula-la-pension/). Para una primera cifra, usa la [calculadora de pensión de jubilación](/calculadoras/pension-jubilacion/) o mira los ejemplos de [cuánto se cobra según el sueldo](/cuanto-cobrare/pension-segun-sueldo/).
 

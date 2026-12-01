@@ -10,7 +10,7 @@ palabras_clave_secundarias:
   - "grado de discapacidad y grado de dependencia"
 intencion: informativa
 fase_plan: F2 (artículo n.º 77)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -22,7 +22,7 @@ fuentes_legales:
 
 # Grado de discapacidad del 33 % y del 65 %: qué ventajas da cada uno, cómo se pide y cómo se valora
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -47,6 +47,43 @@ Cuantías del [artículo 60](https://www.boe.es/buscar/act.php?id=BOE-A-2006-207
 **Cuánto supone en el IRPF**: el mínimo por discapacidad se aplica en los tramos más bajos de la escala. Con la escala de retenciones como referencia, un **33 %** te ahorra unos **570 euros al año** y un **65 %**, unos **2.590 euros** (si tu base llega a 18.700 euros con el mínimo personal de 6.700 de los mayores de 65). Lo explicamos en [pensión bruta y neta](/cuanto-cobrare/pension-bruta-y-neta/).
 
 Si quieres adelantar la jubilación, mira [jubilación anticipada por discapacidad](/jubilacion/anticipada-discapacidad/); si no tienes ingresos, la [pensión no contributiva de invalidez](/ayudas/pnc-invalidez/).
+
+### Un ejemplo con números
+
+**Antonio, 68 años, con un 67 % de discapacidad.** Su base liquidable general es de 25.000 euros. Su mínimo personal es 5.550 + 1.150 (por tener más de 65 años) = **6.700 euros**. Con su grado, el mínimo por discapacidad es 9.000 + 3.000 de asistencia = **12.000 euros**, así que su mínimo total sube a 6.700 + 12.000 = **18.700 euros**.
+
+La cuota se calcula con la escala del [artículo 63](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a63): la escala aplicada a la base menos la escala aplicada al mínimo. Solo con la **parte estatal**:
+
+<!-- tabla: Cuota estatal del IRPF de Antonio según su discapacidad -->
+| Situación | Mínimo | Escala sobre 25.000 € | Escala sobre el mínimo | Cuota estatal |
+|---|---|---|---|---|
+| Sin discapacidad | 6.700 € | 2.832,75 € | 636,50 € | 2.196,25 € |
+| Con un 33 % | 9.700 € | 2.832,75 € | 921,50 € | 1.911,25 € |
+| Con un 67 % | 18.700 € | 2.832,75 € | 1.932,75 € | 900,00 € |
+
+Con el 67 %, Antonio paga **1.296,25 euros menos** de cuota estatal al año (2.196,25 − 900,00). Con un 33 % ahorraría 285 euros (3.000 × 9,5 %). Tu comunidad aplica además su propia escala (artículo 74), así que el ahorro total es mayor. Es un cálculo orientativo, con una base supuesta y sin otras reducciones ni deducciones.
+
+## Qué significan el 33 % y el 65 % en el baremo
+
+El anexo I del Real Decreto 888/2022 reparte la discapacidad en cinco clases:
+
+<!-- tabla: Clases de discapacidad del baremo de 2022 -->
+| Clase | Nombre | Porcentaje |
+|---|---|---|
+| 0 | Discapacidad nula | 0 a 4 % |
+| 1 | Leve | 5 a 24 % |
+| 2 | Moderada | 25 a 49 % |
+| 3 | Grave | 50 a 95 % |
+| 4 | Total | 96 a 100 % |
+
+Un **33 %** está en la clase 2 (moderada) y un **65 %** en la clase 3 (grave). Las barreras de tu entorno suman puntos, pero no te cambian de clase.
+
+Dos datos más del [artículo 4.3](https://www.boe.es/buscar/act.php?id=BOE-A-2022-17105#a4):
+
+- Se da por acreditada la **necesidad de ayuda de otra persona** cuando el baremo de la dependencia te da cualquiera de sus grados.
+- Tienes **movilidad reducida** cuando la limitación final en el dominio de movilidad llega al **25 % o más**.
+
+Ambos datos son los que suben el mínimo del IRPF en 3.000 euros.
 
 ## Pensionistas de incapacidad permanente
 
@@ -106,6 +143,14 @@ Un mínimo de 9.000 euros más 3.000 por gastos de asistencia en el IRPF, el acc
 
 La comunidad autónoma tiene seis meses desde la solicitud, o la mitad si acuerda la tramitación urgente. El grado se reconoce con efectos desde la fecha de la solicitud.
 
+### ¿Cómo se sabe si necesito ayuda de otra persona o tengo movilidad reducida?
+
+Lo decide el equipo de valoración con el baremo. Se acredita la ayuda de tercera persona si el baremo de dependencia te da algún grado, y la movilidad reducida si tu limitación de movilidad es del 25 % o más.
+
+### ¿Un 33 % y un 65 % son lo mismo que «discapacidad moderada» y «grave»?
+
+Sí: el 33 % cae en la clase 2 (moderada, de 25 a 49 %) y el 65 % en la clase 3 (grave, de 50 a 95 %), según el anexo I del Real Decreto 888/2022.
+
 ### ¿Un grado de dependencia da la discapacidad automáticamente?
 
 Desde el 23 de octubre de 2026, el grado I de dependencia equivale a un 33 % de discapacidad y los grados II y III a un 65 %, pero solo donde una norma lo prevea expresamente, nunca a efectos fiscales. Para el IRPF necesitas el certificado de discapacidad.
@@ -136,4 +181,4 @@ En la fecha que indique la resolución, o a petición tuya cuando pasen dos año
 
 *Este artículo es informativo y no sustituye la información de los servicios sociales de tu comunidad autónoma, que son quienes reconocen el grado de discapacidad. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, equivalencia entre grado de dependencia y discapacidad de la Ley 4/2026 (en vigor el 23 de octubre). 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 1 de diciembre de 2026, tabla de clases del baremo (qué son el 33 % y el 65 %), cuándo se reconoce ayuda de tercera persona y movilidad reducida, ejemplo con números del IRPF y dos preguntas frecuentes nuevas. 20 de octubre de 2026, equivalencia entre grado de dependencia y discapacidad de la Ley 4/2026 (en vigor el 23 de octubre). 29 de septiembre de 2026, primera versión.*

@@ -549,6 +549,13 @@ Para ganar enlaces y visitas: cualquier web puede insertar nuestras calculadoras
 - Debajo de cada calculadora y en el índice de calculadoras hay una invitación a ponerla en otra web.
 - Siguiente paso (punto 3c): ofrecerlas a asociaciones de mayores, sindicatos, gestorías y blogs de finanzas personales.
 
+### Nómina de noviembre, subida de 2027 y 7 guías mejoradas (1/12/2026, tema 2.11.49)
+
+- **Datos:** las cinco tablas de /datos/ y la portada /datos/ con la nómina de noviembre (nota de la Seguridad Social del 27/11 y su Excel): jubilación 1.580,58 €, Régimen General 1.738,87 €, autónomos 1.064,82 €, brecha 1.770.706 pensiones. CSV de noviembre en `publicacion/datos/`. Cifras al día también en autónomos, complemento a mínimos, complemento de brecha y cuánto tarda la jubilación (8,9 días en octubre).
+- **Subida de 2027: 3,5 % provisional** (IPC adelantado de noviembre, 4,1 %; media 3,525 %; la Seguridad Social da la misma cifra y entre el 8,8 % y el 14,2 % para mínimas y no contributivas). Cambiados la guía de la revalorización, la calculadora (motor en `calculadoras.js`, `subida.minimas`; la página se genera con `herramientas/calculadoras/subida-pensiones.mjs`, que ahora sabe que están los doce meses), elecciones y pensiones y la comparativa.
+- **Plan AdSense:** mejoradas las 7 guías que quedaban sin lectores, con ejemplo, dato propio del BOE y preguntas nuevas (coeficientes máximos de la plusvalía desde el 1/12/2026, RDL 29/2026; teleasistencia y ayuda a domicilio con el RDL 36/2026; baremo del RD 888/2022; topes de farmacia del RDL 11/2026; viudedad igual a la compensatoria no se completa hasta la mínima, RD 241/2026, entre otros). Dependencia por comunidades: se quedan las 17.
+- Comprobado en vivo: `comprobar-web` con 131 páginas bien; los 13 avisos son de la sección de elecciones (ver informe del día).
+
 ### IndexNow: aviso de Bing (1/12/2026, tema 2.11.48)
 
 Bing Webmaster Tools avisó de que `/dependencia/aragon/` y `/jubilacion/bomberos/` (cambiadas) no le habían llegado por IndexNow. La clave respondía bien; el aviso automático se mandaba «sin esperar respuesta», así que si fallaba nadie lo veía. Arreglado: el aviso espera hasta 5 segundos y guarda la respuesta (`/wp-json/jm/v1/indexnow`, solo administradores), y también salta cuando solo cambia el título o la descripción de Rank Math. Enviadas a mano las 170 páginas de los mapas del sitio a api.indexnow.org y bing.com/indexnow (200 las dos). Probado en vivo: un guardado de bomberos dio 200. Herramienta nueva `herramientas/revision/indexnow.mjs` (pasos en `herramientas/revision/LEEME.md`).

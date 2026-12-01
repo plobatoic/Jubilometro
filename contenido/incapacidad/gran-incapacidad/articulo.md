@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "gran incapacidad y gran invalidez es lo mismo"
 intencion: informativa
 fase_plan: F3 (artículo extra de incapacidad)
-fecha_actualizacion: 2026-09-29
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,7 +26,7 @@ fuentes_legales:
 
 # Gran incapacidad en 2026: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia
 
-*Actualizado el 29 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -78,6 +78,26 @@ Otras reglas que conviene saber ([Real Decreto 241/2026](https://www.boe.es/diar
 
 **Rosa, base reguladora de 900 euros y última base de 1.424,40 euros.** Complemento: 640,98 + 427,32 = 1.068,30 euros. Total, **1.968,30 euros**, por encima de la mínima: no necesita complemento a mínimos.
 
+## Cómo evoluciona tu pensión con los años
+
+Las cifras de arriba son las de una gran incapacidad reconocida en 2026. Si la tuya es anterior, cuenta esto:
+
+<!-- tabla: Cómo cambia la pensión y el complemento de gran incapacidad con los años -->
+| Cuándo | Qué pasa |
+|---|---|
+| El día que se reconoce | El complemento suma el 45 % de la base mínima de cotización **vigente en la fecha del hecho causante** (no la de hoy) y el 30 % de tu última base de cotización. Los 640,98 euros son solo para quien tenga el hecho causante en 2026 ([artículo 196.4](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a196)) |
+| Cada enero | La pensión y el complemento se revalorizan **por separado**. En 2026, un **2,7 %** a cada parte ([Real Decreto 241/2026, artículos 6 y 7.2](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)) |
+| Si la suma es baja | La mínima incluye **las dos partes** juntas, no solo la pensión |
+| Al cumplir 67 años | La pensión pasa a llamarse **de jubilación** y no cambia nada más ([artículo 200.4](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a200)). La mínima de jubilación de quien viene de una gran incapacidad es la misma: 1.404,30 euros sin cónyuge |
+
+**Ejemplo:** a Pedro le reconocieron la gran incapacidad en 2023. El 31 de diciembre de 2025 cobraba **1.350,00 euros** de pensión y **980,00 euros** de complemento: 2.330,00 euros al mes. En 2026 se aplica el 2,7 % a cada parte:
+
+- Pensión: 1.350,00 × 1,027 = **1.386,45 euros**.
+- Complemento: 980,00 × 1,027 = **1.006,46 euros**.
+- Total: 1.386,45 + 1.006,46 = **2.392,91 euros al mes**, en 14 pagas.
+
+Supera la mínima (1.404,30 euros), así que no necesita complemento a mínimos. Si sumara menos, la Seguridad Social le pagaría la diferencia hasta la mínima, siempre que cumpla el límite de ingresos.
+
 ## Gran incapacidad y dependencia
 
 Son dos cosas distintas y puedes tener las dos: la gran incapacidad la reconoce el INSS y la [dependencia](/dependencia/ley-dependencia/), tu comunidad autónoma. Pero **de las prestaciones económicas de la dependencia se descuenta el complemento de gran incapacidad**, porque tienen la misma finalidad ([artículo 31 de la Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990)).
@@ -114,11 +134,19 @@ Puedes tener reconocidas las dos, pero el complemento de gran incapacidad se des
 
 Sí. El tope de 3.359,60 euros al mes se aplica solo a la pensión, no al complemento.
 
+### Mi gran incapacidad es de hace años: ¿me corresponde el complemento de 640,98 euros?
+
+No necesariamente. Esa cifra es el 45 % de la base mínima de 2026 y vale para quien tenga el hecho causante en 2026. Si la tuya es anterior, tu complemento se calculó con la base mínima de la fecha en que se causó y desde entonces ha subido cada año con la revalorización. La cifra exacta está en tu resolución del INSS.
+
+### ¿Qué pasa con la gran incapacidad cuando cumplo 67 años?
+
+La pensión pasa a llamarse pensión de jubilación, pero no cambia ni la cuantía ni las condiciones. Lo explicamos en [incapacidad permanente y jubilación](/incapacidad/incapacidad-y-jubilacion/).
+
 ## Fuentes oficiales
 
 - [Ley General de la Seguridad Social: artículos 195, 196, 198 y 200 y disposición transitoria 26.ª](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724) (BOE).
 - [Orden de 15 de abril de 1969, prestaciones por invalidez: artículos 12 y 18](https://www.boe.es/buscar/act.php?id=BOE-A-1969-575) (BOE).
-- [Real Decreto 241/2026, revalorización de pensiones: artículos 3, 7 y 9 y anexo I](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (BOE).
+- [Real Decreto 241/2026, revalorización de pensiones: artículos 3, 6, 7 y 9 y anexo I](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (BOE).
 - [Orden PJC/297/2026, de cotización: base mínima de 2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296) (BOE).
 - [Ley 39/2006, de dependencia: artículo 31](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Ley del IRPF: artículo 7.f](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
@@ -133,4 +161,4 @@ Sí. El tope de 3.359,60 euros al mes se aplica solo a la pensión, no al comple
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 29 de septiembre de 2026, primera versión; ese mismo día, suspensión de la pensión si se trabaja con alta (artículo 198.2).*
+*Historial de cambios: 1 de diciembre de 2026, apartado sobre cómo cambia la pensión con los años (hecho causante, revalorización por separado y paso a jubilación), ejemplo con la subida del 2,7 % y dos preguntas frecuentes nuevas. 29 de septiembre de 2026, primera versión; ese mismo día, suspensión de la pensión si se trabaja con alta (artículo 198.2).*

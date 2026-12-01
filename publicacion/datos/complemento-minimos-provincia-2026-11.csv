@@ -1,0 +1,53 @@
+provincia,comunidad,pensiones_con_minimos,porcentaje_mujeres,porcentaje_hombres,porcentaje_total
+"Badajoz","Extremadura",57459,45.0,33.2,38.8
+"Cuenca","Castilla-La Mancha",17150,44.2,30.2,36.7
+"Zamora","Castilla y León",16530,41.4,28.1,34.7
+"Cáceres","Extremadura",34531,40.0,27.1,33.6
+"Ciudad Real","Castilla-La Mancha",35768,42.3,24.9,32.8
+"Albacete","Castilla-La Mancha",25353,40.5,25.2,32.5
+"Jaén","Andalucía",50303,39.7,24.6,32.4
+"Ávila","Castilla y León",12785,39.5,24.0,31.4
+"Ourense","Galicia",32269,35.9,21.8,29.5
+"Toledo","Castilla-La Mancha",37940,38.9,20.2,28.8
+"Córdoba","Andalucía",53690,34.2,22.2,28.7
+"Salamanca","Castilla y León",24171,35.1,22.2,28.7
+"Almería","Andalucía",35455,34.9,21.4,28.6
+"Granada","Andalucía",57622,33.5,20.9,27.8
+"Lugo","Galicia",31274,32.1,22.5,27.8
+"Santa Cruz de Tenerife","Canarias",49739,32.2,22.1,27.3
+"Cádiz","Andalucía",65634,34.0,21.0,27.2
+"Huelva","Andalucía",29227,33.6,19.7,26.8
+"Sevilla","Andalucía",108245,31.3,19.9,25.9
+"Murcia","Región de Murcia",71096,33.2,18.1,25.9
+"Alicante","Comunitat Valenciana",89637,30.8,18.6,25.0
+"Málaga","Andalucía",75856,31.4,17.9,25.0
+"Melilla","Melilla",2319,28.7,21.1,24.9
+"A Coruña","Galicia",74240,30.9,14.9,23.6
+"Las Palmas","Canarias",47161,28.2,17.9,23.1
+"Segovia","Castilla y León",8404,31.3,14.7,23.0
+"Pontevedra","Galicia",58397,30.3,14.2,22.8
+"Palencia","Castilla y León",9550,29.2,13.8,21.3
+"Valencia","Comunitat Valenciana",124077,28.1,13.3,21.2
+"Ceuta","Ceuta",2038,26.5,15.3,21.1
+"Huesca","Aragón",11310,28.0,12.2,20.3
+"Castellón","Comunitat Valenciana",29206,27.1,12.5,20.2
+"Teruel","Aragón",7349,26.8,13.5,20.0
+"Soria","Castilla y León",4536,26.6,12.2,19.5
+"León","Castilla y León",26729,25.6,12.0,19.0
+"La Rioja","La Rioja",14125,25.2,11.2,18.4
+"Valladolid","Castilla y León",23369,25.7,11.3,18.3
+"Lleida","Cataluña",19032,23.8,11.1,18.0
+"Guadalajara","Castilla-La Mancha",8547,25.7,10.1,17.5
+"Tarragona","Cataluña",31068,22.3,9.9,16.5
+"Burgos","Castilla y León",15425,22.9,9.2,16.1
+"Cantabria","Cantabria",23978,21.5,9.8,15.9
+"Zaragoza","Aragón",36406,22.4,8.4,15.8
+"Illes Balears","Illes Balears",32134,19.1,9.5,14.8
+"Asturias","Principado de Asturias",42640,19.9,7.8,14.0
+"Girona","Cataluña",24351,18.1,8.8,14.0
+"Madrid","Comunidad de Madrid",179233,19.0,7.4,13.7
+"Navarra","Navarra",20212,19.7,6.7,13.4
+"Barcelona","Cataluña",171423,17.0,6.9,12.6
+"Bizkaia","País Vasco",32999,15.5,5.4,10.7
+"Álava","País Vasco",8072,14.0,4.5,9.4
+"Gipuzkoa","País Vasco",17569,12.9,4.1,8.8

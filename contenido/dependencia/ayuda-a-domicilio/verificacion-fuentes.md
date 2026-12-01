@@ -13,3 +13,15 @@
 | 9 | Compatibilidades: con teleasistencia, prevención y promoción; con centro de día o cuidados familiares si la comunidad lo establece sin superar la intensidad máxima | Ley 39/2006, art. 25 bis; RD 1051/2013, art. 16 | Texto del BOE | Verificado en BOE |
 | 10 | Ayuda a domicilio + teleasistencia: 275.137 personas | Imserso, estadística SAAD, hoja 53combprest | Hoja de cálculo oficial | Verificado |
 | 11 | Equivalencia horas/día laborable y ejemplo de Pilar | — | Cálculo propio (21,7 días laborables al mes) | Cálculo propio |
+
+## 01/12/2026 · Mínimo de la vinculada, servicio compartido, copago y ejemplo
+
+Cotejo en el BOE (01/12/2026), versión consolidada vigente a través de la API de datos abiertos.
+
+- Cuantías mínimas de la prestación económica vinculada (100, 150 y 200 € para grados I, II y III) y aplicación de un coeficiente reductor sin bajar de ellas: Real Decreto 1051/2013 (BOE-A-2013-13811), anexo V y artículo 13.2 (redacción del RDL 36/2026, BOE-A-2026-23605, disposición final segunda, apartado cuatro).
+- Máximos de la vinculada (313,50 / 445,30 / 747,25 €): anexo IV, sin cambios. Grado III+: máximo de 9.859 € para la vinculada a ayuda a domicilio y la asistencia personal, anexo IV (redacción del RDL 11/2025, BOE-A-2025-21205, artículo 3); el RDL fija el nivel mínimo garantizado de 4.930 €/mes. La cifra se lee en el anexo IV sin unidad escrita; se trata como mensual igual que el resto del anexo.
+- Servicio de ayuda a domicilio organizado de forma conjunta: Ley 39/2006, artículo 23.2 y 23.3 (Ley 4/2026); Real Decreto 1051/2013, artículo 8.7 y 8.8 (RDL 36/2026, en vigor el 12/11/2026): cada persona conserva su intensidad, horas compartidas imputadas por igual, sin reducir cuidados personales, derecho a volver al servicio individual; la contratación conjunta no altera la cuantía individual.
+- Prioridad de acceso (grado, tiempo de espera, capacidad económica), derecho a la vinculada y servicio o prestación transitoria para grados II y III: Ley 39/2006, artículo 14.4 y 14.5 (Ley 4/2026).
+- Copago: mínimo exento, que no tenga efecto disuasorio y publicación anual: Ley 39/2006, artículo 33.3 y 33.6 (Ley 4/2026, artículo 2.33). Corrección de la fila 6: «nadie queda fuera por falta de recursos» es ahora el artículo 33.5 (antes 33.4), y la capacidad económica del 33.1 sigue igual.
+- Corrección de la fila 9: el artículo 25 bis de la Ley 39/2006 ya no regula incompatibilidades (sección 4.ª suprimida por el artículo 2.23 de la Ley 4/2026). La compatibilidad está en el artículo 16 del Real Decreto 1051/2013 (RDL 36/2026) y en la disposición adicional 21.ª de la Ley (comunidades adaptadas antes del 1/01/2030). El artículo 8.5 del Real Decreto, citado en la fila 1, mantiene su contenido con otra redacción.
+- Ejemplo de Mercedes: 80 horas dentro de 65-94 (anexo II). 80 ÷ 21,7 = 3,69 ≈ 3,7 h al día laborable. 94 − 80 = 14 h. Media real de la vinculada en grado III 614,47 € (fila 8, Imserso) ÷ máximo 747,25 € = 0,8223 ≈ 82 %. Mínimo 200 € (anexo V).

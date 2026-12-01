@@ -12,3 +12,8 @@
 | 7 | Cotización por ingresos reales desde 2023 con posibilidad de elegir base superior | RDL 13/2022 | Conocimiento general | Cotejar |
 | 8 | 30 años cotizados → 84,20 % (escala desde 2027) | DT 9.ª LGSS | 50 + 180 × 0,19 | Cálculo propio |
 | 9 | Flexible para autónomos: 25 % sin alta en RETA en los 3 años previos | RD 416/2026 | Ver artículo de flexible | Verificado |
+
+
+## 01/12/2026 · Nómina de noviembre de 2026
+
+- Cifras tomadas de la nota de la Seguridad Social del 27/11/2026 (https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026) y de su Excel «Pensiones 11_2026.xlsx», con las herramientas de herramientas/datos/ (CSV en publicacion/datos/*-2026-11.csv). Coinciden con la nota: jubilación Régimen General 1.738,9 €, autónomos 1.064,8 €; complemento de brecha 1.770.706 pensiones y 76,6 € de media.

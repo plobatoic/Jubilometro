@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "complemento brecha de genero requisitos"
 intencion: informativa
 fase_plan: F2 (artículo n.º 29)
-fecha_actualizacion: 2026-11-01
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Complemento de brecha de género en 2026: 36,90 euros por hijo, quién lo cobra y cómo se pide
 
-*Actualizado el 1 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -50,7 +50,7 @@ Además, el complemento:
 - **No cuenta como ingreso para el complemento a mínimos**: si te corresponde la pensión mínima, este complemento se suma encima.
 - **Se cobra en 14 pagas**, junto con la pensión.
 
-**Cuántos lo cobran.** En octubre de 2026 lo tenían **1.736.331 pensiones**, con un importe medio de 76,68 euros al mes. Lo más habitual es cobrarlo por dos hijos (el 51 % de los casos), y el 31 % de los complementos son de hombres. Puedes ver tu provincia en [el complemento de brecha de género por provincia](/datos/complemento-brecha-genero-provincia/).
+**Cuántos lo cobran.** En noviembre de 2026 lo tenían **1.770.706 pensiones**, con un importe medio de 76,63 euros al mes. Lo más habitual es cobrarlo por dos hijos (el 51 % de los casos), y el 31 % de los complementos son de hombres. Puedes ver tu provincia en [el complemento de brecha de género por provincia](/datos/complemento-brecha-genero-provincia/).
 
 ## Quién tiene derecho
 
@@ -138,4 +138,4 @@ Si ya cobras una pensión de jubilación, incapacidad permanente o viudedad caus
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, requisitos de los padres más precisos. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, requisitos de los padres más precisos. 28 de septiembre de 2026, primera versión.*

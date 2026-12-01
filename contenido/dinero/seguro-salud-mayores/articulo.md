@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "seguros salud mayores de 60 años"
 intencion: informativa
 fase_plan: F2 (artículo n.º 86)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-01
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Seguros de salud para mayores de 65: lo que ya cubre la sanidad pública, lo que pagas en la farmacia y qué mirar en una póliza privada
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -53,6 +53,31 @@ Desde el **14 de mayo de 2026** ([Real Decreto-ley 11/2026](https://www.boe.es/b
 - **Medicamentos de aportación reducida** (algunos para enfermedades crónicas): el 10 %, con un máximo de 4,98 euros.
 - **Si eres mutualista** de MUFACE, ISFAS o MUGEJU, pagas el 30 % con carácter general.
 
+**Ejemplo:** Carmen tiene 72 años, cobra una pensión de jubilación sin complemento a mínimos y su renta (base liquidable del IRPF) es de **14.200 euros**: le corresponde el tope de **8,23 euros al mes**. En seis meses compra medicinas por estos precios, y en la farmacia le cobran el 10 %:
+
+<!-- tabla: Ejemplo de lo que paga una pensionista con renta inferior a 18.000 euros en seis meses -->
+| Mes | Precio de las medicinas | 10 % que le cobran | Lo que debe pagar con el tope | Le devuelven |
+|---|---|---|---|---|
+| Enero | 130 € | 13,00 € | 8,23 € | 4,77 € |
+| Febrero | 82 € | 8,20 € | 8,20 € | 0,00 € |
+| Marzo | 165 € | 16,50 € | 8,23 € | 8,27 € |
+| Abril | 95 € | 9,50 € | 8,23 € | 1,27 € |
+| Mayo | 150 € | 15,00 € | 8,23 € | 6,77 € |
+| Junio | 60 € | 6,00 € | 6,00 € | 0,00 € |
+| **Total** | **682 €** | **68,20 €** | **47,12 €** | **21,08 €** |
+
+Carmen paga al final **47,12 euros** en vez de 68,20, y su comunidad autónoma le **devuelve 21,08 euros**, como muy tarde cada seis meses. El tope se cuenta **mes a mes**: el mes que gastas poco no compensa el que gastas mucho. Guarda los tiques de la farmacia.
+
+Con el tope, lo máximo que puedes pagar en un año (12 meses) es:
+
+<!-- tabla: Lo máximo que paga un pensionista por medicamentos en un año según su renta -->
+| Tu renta anual | Tope al mes | Máximo al año |
+|---|---|---|
+| Menos de 18.000 € | 8,23 € | 98,76 € |
+| De 18.000 a 60.000 € | 13,37 € | 160,44 € |
+| De 60.000 a 100.000 € | 18,52 € | 222,24 € |
+| 100.000 € o más | 61,75 € | 741,00 € |
+
 ### Quién no paga nada
 
 - Los pensionistas que cobran el **complemento a mínimos** (desde mayo de 2026). Lo explicamos en [complemento a mínimos](/cuanto-cobrare/complemento-a-minimos/).
@@ -75,6 +100,22 @@ Un seguro de salud privado es un complemento, no un sustituto. Estas son las cla
 | Copagos | Muchas pólizas cobran una cantidad por consulta o prueba: súmalos al coste |
 
 **Antes de contratar**, pide por escrito la prima de este año, cómo evolucionará con la edad, las exclusiones, las carencias y la cláusula de renovación. Pregunta también si hay una edad máxima para contratar.
+
+## Si no pagas una cuota o enfermas después de contratar
+
+Son dos situaciones que preocupan a muchos mayores y que la [Ley de Contrato de Seguro](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) regula con plazos concretos:
+
+<!-- tabla: Plazos de la Ley de Contrato de Seguro en un seguro de salud privado -->
+| Situación | Qué dice la ley |
+|---|---|
+| No pagas una cuota que no es la primera | La cobertura queda **suspendida un mes después del día del vencimiento**. Si la aseguradora no te reclama el pago en los **seis meses** siguientes al vencimiento, el contrato se entiende **extinguido** (artículo 15) |
+| Pagas con retraso, pero el contrato sigue vivo | La cobertura **vuelve a las 24 horas** del día en que pagas. Mientras estaba suspendido, solo pueden exigirte la prima del periodo en curso (artículo 15) |
+| No pagas la primera cuota | La aseguradora puede **resolver el contrato** o exigirte el pago. Salvo pacto en contrario, si el siniestro ocurre antes de pagarla, no cubre nada (artículo 15) |
+| Enfermas después de contratar | **No tienes que avisar**: los cambios en tu estado de salud nunca se consideran un agravamiento del riesgo (artículo 11.2) |
+| La aseguradora descubre que ocultaste algo en el cuestionario | Tiene **un mes** desde que lo sabe para rescindir el contrato (artículo 10) |
+| Quieres dejar de renovar | Avisa por escrito con **un mes** de antelación como mínimo (artículo 22.2) |
+
+**Ejemplo:** a Fernando le cobran la cuota el día 1 de marzo y no la paga. Hasta el 1 de abril sigue cubierto; desde esa fecha, su cobertura queda suspendida. Si paga el 20 de abril, vuelve a estar cubierto a las 24 horas de ese día. Si pasan seis meses desde el vencimiento sin que la aseguradora le reclame nada, el contrato se da por extinguido.
 
 ## ¿Desgrava el seguro de salud?
 
@@ -104,12 +145,20 @@ Tienes que declarar lo que te pregunten en el cuestionario. Si ocultas algo, la 
 
 En el IRPF estatal, no. La deducción es para autónomos en activo (hasta 500 euros por persona) y la exención, para seguros pagados por la empresa.
 
+### ¿Qué pasa si me retraso en pagar una cuota del seguro de salud?
+
+Un mes después del vencimiento, la cobertura queda suspendida. Si pagas antes de que pasen seis meses y la aseguradora no ha resuelto el contrato, vuelves a estar cubierto a las 24 horas de pagar. Si la aseguradora no te reclama el pago en esos seis meses, el contrato se entiende extinguido.
+
+### ¿Tengo que avisar a la aseguradora si empeora mi salud después de contratar?
+
+No. En los seguros de personas no tienes obligación de comunicar los cambios en tu estado de salud, y la ley dice que nunca se consideran un agravamiento del riesgo. Lo que sí debes hacer es contestar con verdad el cuestionario antes de firmar.
+
 ## Fuentes oficiales
 
 - [Ley de garantías y uso racional de los medicamentos (Real Decreto Legislativo 1/2015): artículo 102](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343) (BOE).
 - [Real Decreto-ley 11/2026, aportación de los usuarios en la prestación farmacéutica (convalidado el 28 de mayo de 2026)](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-10324) (BOE).
 - [Ley 16/2003 de cohesión y calidad del Sistema Nacional de Salud: artículo 3](https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715) (BOE).
-- [Ley 50/1980 de Contrato de Seguro: artículos 10, 22, 105, 106 y 106 quáter](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) (BOE).
+- [Ley 50/1980 de Contrato de Seguro: artículos 10, 11, 15, 22, 105, 106 y 106 quáter](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) (BOE).
 - [Ley del IRPF: artículos 30 y 42](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
 
 ## Siguiente paso
@@ -122,4 +171,4 @@ En el IRPF estatal, no. La deducción es para autónomos en activo (hasta 500 eu
 
 *Este artículo es informativo y no sustituye la lectura de tu póliza ni la información de tu servicio de salud. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, descripción más precisa. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 1 de diciembre de 2026, ejemplo con números de la farmacia y máximo anual, plazos de la ley si no pagas una cuota o enfermas después de contratar, y dos preguntas frecuentes nuevas. 20 de octubre de 2026, descripción más precisa. 29 de septiembre de 2026, primera versión.*

@@ -11,6 +11,10 @@
 - [x] 24/11: tandas 3 y 4 de fusiones; ya están hechas las 13 fusiones aprobadas (hoy, 6 guías menos).
 - [x] 25/11: el titular delega todo el plan («ves haciéndolo tú todo para mejorar la web de cara a AdSense»). Tanda 5 hecha: seguro de decesos → auxilio por defunción y domiciliar la pensión → calendario de pago (tema 2.11.46).
 - [x] 25/11: mejoradas 2 de las 9 guías sin lectores: empleadas de hogar (escala de bases de 2026 y ejemplo) y anticipada por discapacidad (ejemplos, tiempo trabajado y dos preguntas).
+- [x] 1/12: mejoradas las 7 guías que quedaban (divorcio y viudedad, seguro de salud, vender la vivienda con más de 65, gran incapacidad, teleasistencia, ayuda a domicilio y grado de discapacidad): ejemplo con números, dato propio leído en el BOE y dos preguntas frecuentes en cada una. Con esto están las 9.
+- [x] 1/12: tablas de datos con la nómina de noviembre; subida de 2027 del 3,5 % provisional (IPC adelantado de noviembre) en la guía, la calculadora y las guías que la citan.
+- [x] 1/12: dependencia por comunidades: **se quedan las 17** (datos propios de cada comunidad; solo comparten un 26 % de las frases).
+- [~] Elecciones: el 26/11 alguien pasó a borrador las 7 páginas de partidos (301 a la comparativa) y puso noindex a las 6 por tema; no está apuntado en ninguna rama. Pendiente de que el titular confirme y decida la portada y la comparativa.
 
 ## Calendario hasta la nueva solicitud
 

@@ -1,0 +1,54 @@
+puesto,provincia,comunidad,pensiones,pension_media,diferencia_con_la_media
+1,Bizkaia,País Vasco,203359,1945.59,365.01
+2,Álava,País Vasco,59788,1930.04,349.46
+3,Gipuzkoa,País Vasco,138050,1864.38,283.80
+4,Asturias,Principado de Asturias,189609,1841.83,261.25
+5,Madrid,Comunidad de Madrid,899216,1803.58,223.00
+6,Ceuta,Ceuta,5123,1766.46,185.88
+7,Navarra,Navarra,105872,1764.72,184.14
+8,Valladolid,Castilla y León,82841,1722.55,141.97
+9,Zaragoza,Aragón,157139,1701.23,120.65
+10,Melilla,Melilla,4871,1678.50,97.92
+11,Guadalajara,Castilla-La Mancha,31118,1676.70,96.12
+12,Burgos,Castilla y León,67074,1669.88,89.30
+13,Cantabria,Cantabria,96256,1666.00,85.42
+14,Barcelona,Cataluña,913926,1659.47,78.89
+15,Cádiz,Andalucía,134153,1621.25,40.67
+16,Palencia,Castilla y León,29252,1611.95,31.37
+17,León,Castilla y León,88613,1584.33,3.75
+18,Tarragona,Cataluña,122924,1539.81,-40.77
+19,Teruel,Aragón,24097,1537.20,-43.38
+20,Valencia,Comunitat Valenciana,370134,1532.70,-47.88
+21,La Rioja,La Rioja,53272,1527.74,-52.84
+22,Ciudad Real,Castilla-La Mancha,59905,1522.80,-57.78
+23,Soria,Castilla y León,16205,1517.46,-63.12
+24,Huesca,Aragón,36717,1514.08,-66.50
+25,Segovia,Castilla y León,24399,1504.32,-76.26
+26,Sevilla,Andalucía,241217,1494.17,-86.41
+27,Las Palmas,Canarias,114108,1483.48,-97.10
+28,Salamanca,Castilla y León,55501,1472.18,-108.40
+29,Girona,Cataluña,119272,1471.79,-108.79
+30,Illes Balears,Illes Balears,147213,1462.85,-117.73
+31,Toledo,Castilla-La Mancha,83943,1462.01,-118.57
+32,Huelva,Andalucía,64278,1460.85,-119.73
+33,Albacete,Castilla-La Mancha,49254,1450.94,-129.64
+34,Málaga,Andalucía,187641,1445.81,-134.77
+35,Santa Cruz de Tenerife,Canarias,105888,1441.78,-138.80
+36,Murcia,Región de Murcia,165931,1434.52,-146.06
+37,A Coruña,Galicia,196757,1433.30,-147.28
+38,Lleida,Cataluña,67480,1430.30,-150.28
+39,Pontevedra,Galicia,160231,1420.43,-160.15
+40,Castellón,Comunitat Valenciana,93310,1411.23,-169.35
+41,Ávila,Castilla y León,26173,1385.57,-195.01
+42,Cuenca,Castilla-La Mancha,27500,1374.82,-205.76
+43,Badajoz,Extremadura,84620,1371.12,-209.46
+44,Granada,Andalucía,128761,1365.25,-215.33
+45,Alicante,Comunitat Valenciana,235674,1354.99,-225.59
+46,Zamora,Castilla y León,31598,1353.13,-227.45
+47,Córdoba,Andalucía,118309,1331.81,-248.77
+48,Cáceres,Extremadura,64608,1324.56,-256.02
+49,Jaén,Andalucía,89969,1321.86,-258.72
+50,Almería,Andalucía,76527,1303.19,-277.39
+51,Lugo,Galicia,70266,1246.21,-334.37
+52,Ourense,Galicia,67532,1150.92,-429.66
+,Total nacional,,6787474,1580.58,

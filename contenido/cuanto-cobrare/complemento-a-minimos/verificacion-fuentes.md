@@ -13,3 +13,8 @@
 | 9 | Ejemplos (Julián 186,20 €; Pilar 2.948,80 €/año y 210,63 €/mes frente a 236,20 €) | — | Cálculo propio | Cálculo propio |
 | 10 | Exención del copago farmacéutico para pensionistas con complemento a mínimos y sus beneficiarios, desde el 14/05/2026 | RDLeg 1/2015, art. 102.8.i (redacción del RDL 11/2026, convalidado el 28/05/2026) | Texto consolidado del BOE | Verificado en BOE (29/09/2026) |
 | 11 | 2.118.230 pensiones con complemento a mínimos a 1/10/2026 (20,0 %; 25,7 % de las de mujeres y 13,8 % de las de hombres); Badajoz 38,9 %, Gipuzkoa 8,8 % | Seguridad Social, nota de pensiones de octubre de 2026 y archivo adjunto (hojas «Pensiones - mínimos» y «Minimos prov») | Lectura del Excel oficial con herramientas/datos/complementos-provincia.mjs; la suma de las 52 provincias da el total | Verificado en la estadística oficial (01/11/2026) |
+
+
+## 01/12/2026 · Nómina de noviembre de 2026
+
+- Cifras tomadas de la nota de la Seguridad Social del 27/11/2026 (https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026) y de su Excel «Pensiones 11_2026.xlsx», con las herramientas de herramientas/datos/ (CSV en publicacion/datos/*-2026-11.csv). Coinciden con la nota: jubilación Régimen General 1.738,9 €, autónomos 1.064,8 €; complemento de brecha 1.770.706 pensiones y 76,6 € de media.

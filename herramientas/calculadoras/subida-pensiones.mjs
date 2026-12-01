@@ -35,22 +35,24 @@ const resultado = J.render.subida(EJ, true);
 
 const tabla = (caption, cabecera, filas, numCols = []) => `<div class="jm-table-card"><div class="jm-table-wrap"><table class="jm-table"><caption class="jm-sr">${caption}</caption><thead><tr>${cabecera.map((c, k) => `<th scope="col"${numCols.includes(k) ? ' class="n"' : ''}>${c}</th>`).join('')}</tr></thead><tbody>${filas.map((f) => `<tr${f.hl ? ' class="is-hl"' : ''}>${f.map((c, k) => `<td${numCols.includes(k) ? ' class="n"' : ''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
 
-const IPC = [['Diciembre de 2025', 2.9], ['Enero de 2026', 2.3], ['Febrero de 2026', 2.3], ['Marzo de 2026', 3.4], ['Abril de 2026', 3.2], ['Mayo de 2026', 3.2], ['Junio de 2026', 3.2], ['Julio de 2026', 3.6], ['Agosto de 2026', 4.3], ['Septiembre de 2026', 4.9], ['Octubre de 2026', 4.9]];
+const IPC = [['Diciembre de 2025', 2.9], ['Enero de 2026', 2.3], ['Febrero de 2026', 2.3], ['Marzo de 2026', 3.4], ['Abril de 2026', 3.2], ['Mayo de 2026', 3.2], ['Junio de 2026', 3.2], ['Julio de 2026', 3.6], ['Agosto de 2026', 4.3], ['Septiembre de 2026', 4.9], ['Octubre de 2026', 4.9], ['Noviembre de 2026 (adelantado)', 4.1]];
+const COMPLETO = IPC.length === 12; // con los doce meses ya no hay escenarios: la cifra es provisional hasta el IPC definitivo
 const suma = IPC.reduce((a, x) => a + x[1], 0);
 const media = suma / IPC.length;
 const escenario = (x) => Math.round(((suma + (12 - IPC.length) * x) / 12) * 10) / 10; // los meses que faltan, con la inflación x
 const ESC = [3.0, 4.0, 4.5, 4.9, 5.5].map((x) => [x === 4.9 ? '4,9 % (como en octubre)' : pc(x), pc(escenario(x))]);
 if (escenario(4.9) !== S.pct) throw new Error('La estimación de CFG no cuadra con el IPC: ' + escenario(4.9));
+const EJ_SUBIDAS = [...new Set([S.min, S.pct, S.max])];
 const PENS = [800, 1000, 1200, 1500, 2000, 2500, 3000];
 const r2 = (x) => Math.round(x * 100) / 100;
-const filasEj = PENS.map((p) => { const f = [eur(p), eur(r2(p * (1 + S.min / 100))), eur(r2(p * (1 + S.pct / 100))), eur(r2(p * (1 + S.max / 100)))]; if (p === 1200) f.hl = true; return f; });
+const filasEj = PENS.map((p) => { const f = COMPLETO ? [eur(p), eur(r2(p * (1 + S.pct / 100))), '+' + eur(r2(p * S.pct / 100)), '+' + eur(r2(p * S.pct / 100 * 14))] : [eur(p), ...EJ_SUBIDAS.map((x) => eur(r2(p * (1 + x / 100))))]; if (p === 1200) f.hl = true; return f; });
 
 const faq = [
-  ['¿Cuánto subirán las pensiones en 2027?', `Lo que marque la inflación media de diciembre de 2025 a noviembre de 2026, redondeada a un decimal. Con los datos del INE hasta octubre, la subida apunta a entre el ${pc(S.min)} y el ${pc(S.max)}; si noviembre se queda como octubre, sería del ${pc(S.pct)}.`],
-  ['¿Cuándo se sabrá la subida exacta?', 'A finales de noviembre de 2026, cuando el INE publique el dato adelantado del IPC de noviembre. El Gobierno suele aprobarla a finales de diciembre (este año, con las elecciones del 29 de noviembre, podría ser más tarde, con efectos desde el 1 de enero) y la actualizaremos aquí ese mismo día.'],
+  ['¿Cuánto subirán las pensiones en 2027?', `Lo que marque la inflación media de diciembre de 2025 a noviembre de 2026, redondeada a un decimal. ${COMPLETO ? `Con el IPC adelantado de noviembre (4,1 %), la media es del ${J.num(media, 3)} %, así que la subida será del <strong>${pc(S.pct)}</strong>, a falta de que el INE confirme el dato a mediados de diciembre. La Seguridad Social da la misma cifra.` : `Con los datos del INE hasta octubre, la subida apunta a entre el ${pc(S.min)} y el ${pc(S.max)}; si noviembre se queda como octubre, sería del ${pc(S.pct)}.`}`],
+  ['¿Cuándo será definitiva la subida?', 'El INE publica el IPC definitivo de noviembre a mediados de diciembre; solo cambiaría la cifra si se aparta mucho del adelantado (tendría que quedarse por debajo del 3,2 % o llegar al 4,4 %, frente al 4,1 % adelantado). Después, el Gobierno la aprueba por real decreto-ley; este año, con el Gobierno en funciones tras las elecciones del 29 de noviembre, podría llegar más tarde, pero con efectos desde el 1 de enero. La actualizaremos aquí ese mismo día.'],
   ['¿Cuándo cobraré la pensión con la subida?', 'Con la pensión de enero de 2027, que muchos bancos adelantan a los últimos días de enero. La subida tiene efectos desde el 1 de enero y no hay que pedirla.'],
   ['¿La subida es sobre la pensión bruta o la neta?', 'Sobre la bruta. Lo que llega al banco puede subir algo menos, porque la retención de IRPF se recalcula en enero con la pensión nueva. Puedes verlo con la <a href="/calculadoras/pension-neta-irpf/">calculadora de pensión neta</a>.'],
-  ['¿Suben igual las pensiones mínimas y las no contributivas?', 'No: suben más. Además del porcentaje general, la ley obliga en 2027 a que la pensión mínima con cónyuge a cargo alcance el umbral de la pobreza de un hogar de dos adultos, y las no contributivas se acercan al 75 % del umbral de una persona. En 2026 subieron un 11,4 %.'],
+  ['¿Suben igual las pensiones mínimas y las no contributivas?', 'No: suben más. Además del porcentaje general, la ley obliga en 2027 a que la pensión mínima con cónyuge a cargo alcance el umbral de la pobreza de un hogar de dos adultos, y las no contributivas se acercan al 75 % del umbral de una persona. En 2026 subieron un 11,4 %. Para 2027, la Seguridad Social calcula una subida de entre el 8,8 % y el 14,2 %, según el tipo de pensión (provisional).'],
   ['¿Habrá paga compensatoria por la subida de 2027?', 'No. Desde 2022 la subida se calcula con la inflación ya conocida de los doce meses anteriores, así que no queda ninguna desviación que compensar después.'],
 ];
 const faqHtml = `<div class="jm-faq">${faq.map(([q, a]) => `<details><summary>${q}${icon('plus')}</summary><div><p>${a}</p></div></details>`).join('')}</div>`;
@@ -58,6 +60,8 @@ const faqHtml = `<div class="jm-faq">${faq.map(([q, a]) => `<details><summary>${
 const fuentes = [
   ['BOE', 'Ley General de la Seguridad Social: arts. 58 y 62 y disposición adicional 53.ª', 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724', 'BOE-A-2015-11724'],
   ['BOE', 'Real Decreto 241/2026, revalorización de las pensiones en 2026', 'https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977', 'BOE-A-2026-6977'],
+  ['INE', 'Indicador adelantado del IPC, noviembre de 2026 (27/11/2026)', 'https://www.ine.es/dyngs/Prensa/adIPC1126.htm', 'ine.es'],
+  ['Seguridad Social', 'Las pensiones contributivas subirán el 3,5 % en 2027 (nota de 27/11/2026)', 'https://revista.seg-social.es/-/mas-de-10-6-millones-de-pensiones-contributivas%C2%A0subiran-el-3-5-por-ciento-y-las-minimas-y-no-contributivas-lo-haran-entre-el-8-8-y-el-14-2-en-2027', 'revista.seg-social.es'],
   ['INE', 'Índice de Precios de Consumo: últimos datos', 'https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607', 'ine.es'],
 ];
 
@@ -78,7 +82,7 @@ const html = `<!-- wp:html -->
       <div class="jm-field"><label for="csub-bruta">Tu pensión bruta al mes en ${S.anio - 1}</label><span class="jm-hint" id="csub-bruta-h">Antes de impuestos, como aparece en la carta de revalorización o en el certificado de pensión. Si cobras complemento a mínimos, pon el total.</span><div class="jm-input-group"><input class="jm-input" id="csub-bruta" name="bruta" type="number" inputmode="decimal" value="1200" min="0" max="10000" step="0.01" required aria-describedby="csub-bruta-h"><span class="jm-unit">€/mes</span></div></div>
       <div class="jm-field"><label for="csub-tipo">Tipo de pensión</label><select class="jm-select" id="csub-tipo" name="tipo"><option value="contributiva" selected>Contributiva: jubilación, viudedad, incapacidad, orfandad o Clases Pasivas</option><option value="minimos">Contributiva con complemento a mínimos</option><option value="pnc">No contributiva (PNC)</option></select></div>
       <fieldset class="jm-fieldset"><legend>Número de pagas</legend><div class="jm-seg"><label><input type="radio" name="pagas" value="14" checked>14 pagas</label><label><input type="radio" name="pagas" value="12">12 pagas</label></div></fieldset>
-      <div class="jm-field"><label for="csub-pct">Subida que quieres aplicar</label><span class="jm-hint" id="csub-pct-h">Estimación con el IPC hasta octubre: entre el ${pc(S.min)} y el ${pc(S.max)}. Cuando se apruebe la cifra oficial, la pondremos aquí.</span><div class="jm-input-group"><input class="jm-input" id="csub-pct" name="pct" type="number" inputmode="decimal" value="${S.pct}" min="0" max="15" step="0.1" required aria-describedby="csub-pct-h"><span class="jm-unit">%</span></div></div>
+      <div class="jm-field"><label for="csub-pct">Subida que quieres aplicar</label><span class="jm-hint" id="csub-pct-h">${COMPLETO ? `Subida provisional con el IPC adelantado de noviembre: ${pc(S.pct)}. Cuando se apruebe la cifra oficial, la pondremos aquí.` : `Estimación con el IPC hasta octubre: entre el ${pc(S.min)} y el ${pc(S.max)}. Cuando se apruebe la cifra oficial, la pondremos aquí.`}</span><div class="jm-input-group"><input class="jm-input" id="csub-pct" name="pct" type="number" inputmode="decimal" value="${S.pct}" min="0" max="15" step="0.1" required aria-describedby="csub-pct-h"><span class="jm-unit">%</span></div></div>
     </div>
         <div class="jm-tool__actions"><button class="jm-btn" type="submit">${icon('calculator')}Calcular</button><span class="jm-hint">Tus datos no salen de tu navegador.</span></div>
       </form>
@@ -89,22 +93,22 @@ const html = `<!-- wp:html -->
 <section class="jm-section--tight jm-section">
   <div class="jm-wrap jm-split">
     <div class="jm-stack" style="gap:1.5rem">
-      <section class="jm-answer" aria-labelledby="respuesta-rapida"><h2 class="jm-answer__title" id="respuesta-rapida">${icon('check')}Respuesta rápida</h2><p>En enero de ${S.anio} las pensiones contributivas subirán la <strong>inflación media de diciembre de 2025 a noviembre de 2026</strong>. Con los datos del INE hasta octubre, la subida apunta a <strong>entre el ${pc(S.min)} y el ${pc(S.max)}</strong>; si la inflación de noviembre se queda como la de octubre, sería del <strong>${pc(S.pct)}</strong>. Así, una pensión de 1.200 euros pasaría a unos ${eur(r2(1200 * (1 + S.pct / 100)))} al mes. La cifra exacta se sabrá a finales de noviembre.</p></section>
+      <section class="jm-answer" aria-labelledby="respuesta-rapida"><h2 class="jm-answer__title" id="respuesta-rapida">${icon('check')}Respuesta rápida</h2><p>En enero de ${S.anio} las pensiones contributivas subirán la <strong>inflación media de diciembre de 2025 a noviembre de 2026</strong>. ${COMPLETO ? `Con el IPC adelantado de noviembre, publicado el 27 de noviembre, esa media es del ${J.num(media, 3)} %: la subida será del <strong>${pc(S.pct)}</strong>, a falta de confirmarse con el IPC definitivo a mediados de diciembre. Así, una pensión de 1.200 euros pasará a ${eur(r2(1200 * (1 + S.pct / 100)))} al mes.` : `Con los datos del INE hasta octubre, la subida apunta a <strong>entre el ${pc(S.min)} y el ${pc(S.max)}</strong>; si la inflación de noviembre se queda como la de octubre, sería del <strong>${pc(S.pct)}</strong>. Así, una pensión de 1.200 euros pasaría a unos ${eur(r2(1200 * (1 + S.pct / 100)))} al mes. La cifra exacta se sabrá a finales de noviembre.`}</p></section>
       <div class="jm-prose">
         <h2>Cómo calculamos tu subida</h2>
         <p>Multiplicamos tu pensión bruta por el porcentaje de subida y redondeamos al céntimo, como hace la Seguridad Social. La subida al año es la mensual por tus pagas: con 14 pagas, las de junio y noviembre también suben.</p>
         <p>El porcentaje sale de la regla del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58" rel="noopener" target="_blank">artículo 58 de la Ley General de la Seguridad Social</a>: cada 1 de enero, las pensiones contributivas suben el <strong>valor medio de la inflación interanual</strong> de los doce meses que van de diciembre a noviembre, redondeado a un decimal. En 2026 la media fue del 2,67 % y las pensiones subieron un 2,7 %.</p>
         <h2>Cuánto subirán las pensiones en ${S.anio}</h2>
-        <p>Estos son los datos del IPC que cuentan para la subida de ${S.anio}. Falta noviembre:</p>
+        <p>Estos son los datos del IPC que cuentan para la subida de ${S.anio}${COMPLETO ? ' (el de noviembre es el adelantado; el definitivo sale a mediados de diciembre)' : '. Falta noviembre'}:</p>
       </div>
-      ${tabla(`Inflación interanual (IPC general) que cuenta para la subida de ${S.anio}`, ['Mes', 'IPC interanual'], [...IPC.map((x) => [x[0], pc(x[1])]), ['Noviembre de 2026', 'Pendiente'], Object.assign([`<strong>Media de los ${IPC.length} meses conocidos</strong>`, `<strong>${J.num(media, 2)} %</strong>`], { hl: true })], [1])}
-      <div class="jm-prose"><p>Según la inflación de noviembre, el mes que falta, la subida quedaría así:</p></div>
-      ${tabla(`Subida de las pensiones en ${S.anio} según la inflación de noviembre de 2026`, ['Si la inflación de noviembre es del…', `La subida de ${S.anio} sería del…`], ESC.map((f) => Object.assign(f, { hl: f[0].startsWith('4,9') })), [1])}
+      ${tabla(`Inflación interanual (IPC general) que cuenta para la subida de ${S.anio}`, ['Mes', 'IPC interanual'], [...IPC.map((x) => [x[0], pc(x[1])]), ...(COMPLETO ? [] : [['Noviembre de 2026', 'Pendiente']]), Object.assign([COMPLETO ? '<strong>Media de los 12 meses</strong>' : `<strong>Media de los ${IPC.length} meses conocidos</strong>`, COMPLETO ? `<strong>${J.num(media, 3)} % → ${pc(S.pct)}</strong>` : `<strong>${J.num(media, 2)} %</strong>`], { hl: true })], [1])}
+      ${COMPLETO ? '' : `<div class="jm-prose"><p>Según la inflación de noviembre, el mes que falta, la subida quedaría así:</p></div>
+      ${tabla(`Subida de las pensiones en ${S.anio} según la inflación de noviembre de 2026`, ['Si la inflación de noviembre es del…', `La subida de ${S.anio} sería del…`], ESC.map((f) => Object.assign(f, { hl: f[0].startsWith('4,9') })), [1])}`}
       <div class="jm-prose">
         <h2>Ejemplos: tu pensión de ${S.anio - 1} y la de ${S.anio}</h2>
-        <p>Pensión bruta al mes, en 14 pagas, con la horquilla de subida que dan los datos de hoy:</p>
+        <p>Pensión bruta al mes, en 14 pagas, ${COMPLETO ? `con la subida provisional del ${pc(S.pct)}:` : 'con la horquilla de subida que dan los datos de hoy:'}</p>
       </div>
-      ${tabla(`Pensión al mes en ${S.anio} según la subida final`, [`Tu pensión en ${S.anio - 1}`, `Con un ${pc(S.min)}`, `Con un ${pc(S.pct)}`, `Con un ${pc(S.max)}`], filasEj, [1, 2, 3])}
+      ${tabla(`Pensión al mes en ${S.anio} según la subida final`, COMPLETO ? [`Tu pensión en ${S.anio - 1}`, `Tu pensión en ${S.anio}`, 'Más al mes', 'Más al año (14 pagas)'] : [`Tu pensión en ${S.anio - 1}`, ...EJ_SUBIDAS.map((x) => `Con un ${pc(x)}`)], filasEj, [1, 2, 3])}
       <aside class="jm-ad" aria-label="Publicidad"><span class="jm-ad__label">Publicidad</span><div class="jm-ad__slot">Espacio reservado para anuncio manual de AdSense<br>Colocado tras la explicación, lejos de los botones de la calculadora</div></aside>
       <div class="jm-prose">
         <h2>Qué pensiones suben y cuánto</h2>
@@ -117,7 +121,8 @@ const html = `<!-- wp:html -->
         </ul>
         <h2>Cuándo se cobra la subida</h2>
         <ol>
-          <li><strong>Finales de noviembre de 2026</strong>: el INE publica el IPC adelantado de noviembre y ya se conoce la media de los doce meses.</li>
+          <li><strong>27 de noviembre de 2026</strong>: el INE publicó el IPC adelantado de noviembre (4,1 %) y con él la media de los doce meses: ${pc(S.pct)}.</li>
+          <li><strong>Mediados de diciembre</strong>: el INE publica el IPC definitivo de noviembre y se confirma la cifra.</li>
           <li><strong>Finales de diciembre</strong>: el Gobierno aprueba la subida y las cuantías mínimas.</li>
           <li><strong>1 de enero de ${S.anio}</strong>: la subida tiene efectos desde ese día, sin pedir nada.</li>
           <li><strong>Pensión de enero</strong>: la primera con el importe nuevo. Mira qué día llega en el <a href="/cuanto-cobrare/calendario-pago-pensiones/">calendario de pago de las pensiones</a>.</li>
@@ -138,7 +143,7 @@ const html = `<!-- wp:html -->
 </section>
 <!-- /wp:html -->`;
 
-const tile = `<a href="/calculadoras/subida-pensiones/"><span class="jm-tile__icon">${icon('trending')}</span><span><strong>Subida de las pensiones ${S.anio}</strong><small>Cuánto cobrarás en ${S.anio}: al mes, al año y según la inflación que falta por conocer.</small></span>${icon('arrow')}</a>`;
+const tile = `<a href="/calculadoras/subida-pensiones/"><span class="jm-tile__icon">${icon('trending')}</span><span><strong>Subida de las pensiones ${S.anio}</strong><small>Cuánto cobrarás en ${S.anio}: al mes y al año, con la subida provisional del ${pc(S.pct)}.</small></span>${icon('arrow')}</a>`;
 
 if (PRUEBA) { writeFileSync(process.argv[2], html); console.log('Prueba escrita', html.length, 'caracteres'); process.exit(0); }
 
@@ -148,7 +153,7 @@ const p = ex.length ? await api('/wp/v2/pages/' + ex[0].id, { method: 'POST', bo
 console.log(ex.length ? 'Actualizada' : 'Creada', p.id, p.link);
 await api('/rankmath/v1/updateMeta', { method: 'POST', body: JSON.stringify({ objectType: 'post', objectID: p.id, meta: {
   rank_math_title: `Calculadora subida pensiones ${S.anio}: cuánto cobrarás`,
-  rank_math_description: `Calcula cuánto subirá tu pensión en ${S.anio}: al mes, al año y con 14 pagas. Estimación con el IPC oficial, actualizada cada mes hasta la cifra definitiva.`,
+  rank_math_description: `Calcula cuánto subirá tu pensión en ${S.anio}: al mes, al año y con 14 pagas. Subida provisional del ${pc(S.pct)} con el IPC adelantado de noviembre.`,
   rank_math_focus_keyword: `calculadora subida pensiones ${S.anio}` } }) });
 console.log('Rank Math OK');
 writeFileSync(process.argv[2], `<!-- id ${p.id} · publish · ${p.link} -->\n${html}\n`);

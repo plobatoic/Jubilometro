@@ -24,3 +24,13 @@
 
 - IPC de noviembre (adelantado el 27/11, definitivo a mediados de diciembre): con él la subida ya es la definitiva. El definitivo de octubre (13/11) confirmó el 4,9 %.
 - Finales de noviembre: cifra definitiva de la subida. Finales de diciembre: norma que la aprueba y cuantías mínimas y máxima de 2027.
+
+
+## 01/12/2026 · IPC adelantado de noviembre y subida provisional del 3,5 %
+
+- IPC adelantado de noviembre de 2026: 4,1 % anual (INE, nota de 27/11/2026, https://www.ine.es/dyngs/Prensa/adIPC1126.htm). La misma nota da la serie: dic-25 2,9; ene-26 2,3; feb 2,3; mar 3,4; abr 3,2; may 3,2; jun 3,2; jul 3,6; ago 4,3; sep 4,9; oct 4,9; nov 4,1.
+- Media: 42,3 / 12 = 3,525 % → 3,5 % (art. 58.2 LGSS, redondeo a un decimal).
+- Umbrales: con los once meses definitivos (38,2), la media baja de 3,45 si noviembre < 3,2 ((38,2+3,2)/12 = 3,45) y llega a 3,55 si noviembre ≥ 4,4 ((38,2+4,4)/12 = 3,55).
+- Seguridad Social, nota de 27/11/2026 (https://revista.seg-social.es/-/mas-de-10-6-millones-de-pensiones-contributivas%C2%A0subiran-el-3-5-por-ciento-y-las-minimas-y-no-contributivas-lo-haran-entre-el-8-8-y-el-14-2-en-2027): contributivas 3,5 % «a falta de confirmación definitiva»; mínimas y no contributivas, incluido el IMV, entre el 8,8 % y el 14,2 % (IMV 14,1 %); 774,5 € al año más para la pensión media de jubilación y 676 € para la media del sistema; 2,1 millones de mínimas, 475.000 PNC; real decreto-ley cuando se conozca el IPC definitivo.
+- Ejemplos: p × 1,035 y p × 0,035 × 14 (1.000 → 1.035 y 490; 1.450 → 1.500,75 y 710,50).
+- Pensión media de jubilación de noviembre de 2026: 1.580,58 € (Excel «Pensiones 11_2026.xlsx»; la nota redondea a 1.580,6).

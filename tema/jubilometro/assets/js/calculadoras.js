@@ -26,7 +26,9 @@
     // noviembre, redondeada a un decimal. Mientras no se publique el IPC de noviembre es una
     // estimación: pct supone que los meses que faltan repiten el último dato; min y max son la
     // horquilla de la guía de revalorización. Al aprobarse, poner oficial: true y la cifra.
-    subida: { anio: 2027, pct: 3.6, min: 3.4, max: 3.6, oficial: false, datos: 'el IPC definitivo hasta octubre de 2026', pnc: 628.80 }
+    // Desde el 27/11/2026, con los doce meses (noviembre adelantado), min = pct = max = 3,5 % provisional;
+    // minimas: horquilla de subida de mínimas y no contributivas que da la Seguridad Social (nota de 27/11/2026).
+    subida: { anio: 2027, pct: 3.5, min: 3.5, max: 3.5, oficial: false, datos: 'la inflación media con el IPC adelantado de noviembre de 2026', minimas: [8.8, 14.2], pnc: 628.80 }
   };
 
   // Edad ordinaria (art. 205.1.a y DT 7ª LGSS): año -> [meses cotizados para 65, edad exigida en meses si no]
@@ -373,13 +375,14 @@
   /* ---------- 5. RESULTADOS -------------------------------------------------- */
   var RENDER = {
     subida: function (i, ej) {
-      var r = subida(i), S = CFG.subida, est = S.oficial ? '' : ' estimada';
+      var r = subida(i), S = CFG.subida, est = S.oficial ? '' : ' provisional';
       var out = head(ej) + '<div class="jm-result__hero"><p class="jm-result__figure">' + eur(r.nueva) + ' <small>/ mes en ' + S.anio + '</small></p><p class="jm-result__sub">' + (r.tipo === 'contributiva' ? '' : 'Como mínimo: ') + eur(r.mas) + ' más al mes con una subida' + est + ' del ' + pct(r.pct, 1) + '. En un año, ' + eur(r.masAnio) + ' más con ' + r.pagas + ' pagas.</p></div>';
-      if (r.tipo === 'minimos') out += alert('Con complemento a mínimos cobrarás la pensión mínima de ' + S.anio + ', que sube más que el resto porque la ley obliga a acercarla al umbral de la pobreza: esta cifra es lo mínimo que cobrarás, contando el complemento. En ' + (S.anio - 1) + ' las mínimas subieron entre un 7 % y un 11,4 %. Las cuantías nuevas llegan con el decreto de la subida, normalmente a finales de diciembre.');
-      if (r.tipo === 'pnc') out += alert('Las pensiones no contributivas suben al menos este porcentaje y, además, un extra para acercarlas al 75 % del umbral de la pobreza. En ' + (S.anio - 1) + ' subieron un 11,4 %, hasta ' + eur(S.pnc) + ' al mes. La cuantía de ' + S.anio + ' llega con el decreto de la subida, normalmente a finales de diciembre.');
+      if (r.tipo === 'minimos') out += alert('Con complemento a mínimos cobrarás la pensión mínima de ' + S.anio + ', que sube más que el resto porque la ley obliga a acercarla al umbral de la pobreza: esta cifra es lo mínimo que cobrarás, contando el complemento. Según la Seguridad Social, en ' + S.anio + ' las mínimas subirán entre un ' + pct(S.minimas[0], 1) + ' y un ' + pct(S.minimas[1], 1) + ', según el tipo (cifra provisional). Las cuantías nuevas llegan con el decreto de la subida, normalmente a finales de diciembre.');
+      if (r.tipo === 'pnc') out += alert('Las pensiones no contributivas suben al menos este porcentaje y, además, un extra para acercarlas al 75 % del umbral de la pobreza. En ' + (S.anio - 1) + ' subieron un 11,4 %, hasta ' + eur(S.pnc) + ' al mes; para ' + S.anio + ' la Seguridad Social calcula una subida de entre el ' + pct(S.minimas[0], 1) + ' y el ' + pct(S.minimas[1], 1) + ' para mínimas y no contributivas (provisional). La cuantía de ' + S.anio + ' llega con el decreto de la subida, normalmente a finales de diciembre.');
       if (r.tipo !== 'pnc' && r.bruta > CFG.pensionMax) out += alert('La pensión máxima de ' + CFG.anio + ' es de ' + eur(CFG.pensionMax) + ' al mes. Revisa la cifra: solo se supera en casos especiales, como varias pensiones a la vez.');
-      out += kv([['Tu pensión en ' + (S.anio - 1), eur(r.bruta)], ['Subida aplicada', pct(r.pct, 1) + (S.oficial ? ' (oficial)' : ' (estimación)')], ['Subida al mes', '+' + eur(r.mas)], ['Subida al año (' + r.pagas + ' pagas)', '+' + eur(r.masAnio)], ['Pensión en ' + S.anio, eur(r.nueva) + ' / mes', 'is-win'], ['Total bruto en ' + S.anio, eur(r.anual, 0) + ' al año']]);
-      if (!S.oficial) out += '<div class="jm-explain"><p>Hasta finales de noviembre no se conoce la cifra exacta. Con ' + S.datos + ', tu pensión de ' + S.anio + ' quedaría así:</p></div>' + kv(r.esc.map(function (e) { return ['Si la subida es del ' + pct(e[0], 1), eur(e[1]) + ' / mes', e[0] === r.pct ? 'is-win' : '']; }));
+      out += kv([['Tu pensión en ' + (S.anio - 1), eur(r.bruta)], ['Subida aplicada', pct(r.pct, 1) + (S.oficial ? ' (oficial)' : ' (provisional)')], ['Subida al mes', '+' + eur(r.mas)], ['Subida al año (' + r.pagas + ' pagas)', '+' + eur(r.masAnio)], ['Pensión en ' + S.anio, eur(r.nueva) + ' / mes', 'is-win'], ['Total bruto en ' + S.anio, eur(r.anual, 0) + ' al año']]);
+      if (!S.oficial && r.esc.length > 1) out += '<div class="jm-explain"><p>Todavía no se conoce la cifra exacta. Con ' + S.datos + ', tu pensión de ' + S.anio + ' quedaría así:</p></div>' + kv(r.esc.map(function (e) { return ['Si la subida es del ' + pct(e[0], 1), eur(e[1]) + ' / mes', e[0] === r.pct ? 'is-win' : '']; }));
+      else if (!S.oficial) out += '<div class="jm-explain"><p>El ' + pct(S.pct, 1) + ' sale de ' + S.datos + ' y es provisional: se confirma con el IPC definitivo, que el INE publica a mediados de diciembre, y con el decreto del Gobierno.</p></div>';
       out += '<div class="jm-explain"><p>La subida se aplica sola sobre la pensión <strong>bruta</strong> desde el 1 de enero y se cobra con la pensión de enero. Lo que llega al banco puede subir algo menos, porque la retención de IRPF se recalcula con la pensión nueva.</p></div>';
       return out + notes('art. 58 de la Ley General de la Seguridad Social (Ley 21/2021); disposición adicional 53.ª (pensiones mínimas) y art. 62 (no contributivas).', S.oficial ? 'Cifra aprobada para ' + S.anio + '. No incluye el extra de las pensiones mínimas ni de las no contributivas.' : 'Subida estimada con ' + S.datos + '. La cifra oficial se conocerá a finales de noviembre y la actualizaremos aquí.');
     },
