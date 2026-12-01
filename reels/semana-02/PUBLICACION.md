@@ -1,4 +1,4 @@
-# Reels semana 02 — muñequitos (5 reels, a todas las redes)
+# Reels semana 02 — muñequitos (5 reels; se guardan, no se suben)
 
 Guiones y escenas listos. **Falta la voz de 05-08** (el 04-involuntaria ya tiene audio).
 Cuando haya créditos: generar cada `voz` de `guiones.json` con la voz `iP95p4xoKVk53GoZ742B` (multilingual v2),

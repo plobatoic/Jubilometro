@@ -1,6 +1,6 @@
 # Estilo de los reels de Jubilómetro
 
-**Programa: 5 reels por semana, publicados los 5 en TikTok, Instagram, Facebook, YouTube y X.**
+**Programa: 5 reels por semana para TikTok, Instagram, Facebook, YouTube y X. Solo se hacen y se guardan; no se suben.
 
 **Obligatorio desde la semana 02, en todas las redes (TikTok, Instagram, Facebook, YouTube y X): reels con muñequitos.**
 

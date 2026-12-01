@@ -1,4 +1,4 @@
-# Reels semana 03 — muñequitos (5 reels, a todas las redes)
+# Reels semana 03 — muñequitos (5 reels; se guardan, no se suben)
 
 Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-03`.
 
