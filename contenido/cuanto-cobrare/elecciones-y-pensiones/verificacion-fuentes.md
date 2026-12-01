@@ -25,3 +25,10 @@
 | 17 | A 17/11/2026 han publicado programa oficial PP, PSOE, Vox, Frente Amplio, ERC y PNV; Junts y EH Bildu, no | Webs oficiales de los partidos | Lectura de cada programa (detalle en /elecciones/propuestas-pensiones-partidos/) | Verificado (17/11/2026) |
 
 **20/11/2026 · Convalidación:** la Diputación Permanente del Congreso convalidó el 18/11/2026 el Real Decreto-ley 31/2026 (Resolución de 18 de noviembre de 2026, BOE-A-2026-24292, BOE n.º 289 de 20/11/2026). Leído en el texto del BOE. Verificado en BOE.
+
+
+## 01/12/2026 · Resultado del 29N
+
+- Diputados y participación: resultados provisionales del Ministerio del Interior (https://resultados.29neleccionesgenerales.es/, «Totalizado 99,99 %», actualizado 03:12 del 30/11/2026), leídos el 1/12/2026: PP 132, PSOE 116, VOX 52, ERC 11, FA 10, EH Bildu 7, JxCat 5, Adelante Andalucía 4, Compromís-EUPV-Podem-ERPV 3, BNG 3, EAJ-PNV 3, CCa 2, UPN-PP 2; participación 79,52 %; mayoría absoluta 176. PP + Vox + UPN = 132 + 52 + 2 = 186. No se dan porcentajes de voto (las crónicas difieren en el del PSOE: 28,9 % y 29,2 %).
+- Sesión constitutiva de las Cámaras el 23 de diciembre a las 10:00: Real Decreto 806/2026, artículo 5 (BOE-A-2026-20742), leído en el BOE.
+- Citas y medidas del PP (108, 18, 177, 114) y de Vox (7, 95, 96): las mismas, ya comprobadas en los PDF, de la comparativa /elecciones/propuestas-pensiones-partidos/ y su verificación. Texto de partida: el de la otra conversación (revisión 1515 de WordPress, 1/12/2026), con las cifras de escaños vueltas a comprobar en la fuente oficial.

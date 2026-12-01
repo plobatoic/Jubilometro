@@ -33,13 +33,8 @@ Lo comprobamos en la fuente oficial. Si hay que corregirlo, cambiamos el artícu
 
 ## Si lo que necesitas es hablar con la Seguridad Social
 
-Nosotros no podemos ver tu expediente, pero estas guías te dicen cómo hacerlo tú:
-
-- [Cómo pedir cita previa en la Seguridad Social](/jubilacion/cita-previa-seguridad-social/).
-- [Los trámites que puedes hacer por internet](/ayudas/tramites-online/), con Cl@ve, certificado digital o un SMS.
-- [Cómo pedir la jubilación por internet](/jubilacion/solicitar-jubilacion-internet/).
-- [Cómo pedir la dependencia](/dependencia/solicitar-dependencia/), que se tramita en tu comunidad autónoma, no en la Seguridad Social.
+Nosotros no podemos ver tu expediente. En la web tienes guías para pedir cita previa, hacer trámites por internet, pedir la jubilación o la dependencia.
 
 Intentamos responder a todos los correos, aunque puede que tardemos unos días.
 
-Los datos que nos envíes por correo solo se usan para responderte. Más información en la [política de privacidad](/politica-privacidad/).
+Los datos que nos envíes por correo solo se usan para responderte. Más información en la [política de privacidad](/politica-de-privacidad/).
