@@ -1,0 +1,15 @@
+window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, bigText: B } = M; return [
+ { scene: S.escenario, close: { x: 540, y: 1050, z: 1.15 },
+   fg: (u, h, t) => C({ who: 'luis', x: 240, y: 1700, s: .66, pose: 'point', expr: 'happy' }, t) + C({ who: 'carmen', x: 540, y: 1700, s: .66, pose: 'cheer', expr: 'happy' }, t) + C({ who: 'paco', x: 840, y: 1700, s: .66, pose: 'hips', expr: 'smug' }, t),
+   hud: (u, h) => h ? B('NO SON LO MISMO', 540, 480, 130, '#ff6b6b', '#a8323a', u / .3, -3) : B('PARCIAL · ACTIVA · FLEXIBLE', 540, 480, 80, '#ffc24b', '#b5801f', (u - .2) / .4) },
+ { scene: S.oficina, close: { x: 560, y: 880, z: 1.5 },
+   fg: (u, h, t) => MESA + C({ who: 'luis', x: 560, y: 1640, s: .88, pose: 'hold', expr: 'happy' }, t),
+   hud: (u) => B('PARCIAL', 540, 460, 190, '#5aa0ff', '#2a5fb0', (u - .2) / .4, -3) + B('ANTES · CON RELEVO', 540, 620, 90, '#fff', '#6b7790', (u - .6) / .4) },
+ { scene: S.escenario, close: { x: 640, y: 900, z: 1.3 },
+   fg: (u, h, t) => C({ who: 'carmen', x: 540, y: 1660, s: .84, pose: 'cheer', expr: 'happy' }, t),
+   hud: (u) => B('ACTIVA', 540, 460, 200, '#ffc24b', '#b5801f', (u - .2) / .4, 3) + B('RETRASAS 1 AÑO · 45-100 %', 540, 620, 76, '#fff', '#6b7790', (u - .6) / .4) },
+ { scene: S.casa, close: { x: 560, y: 840, z: 1.4 },
+   fg: (u, h, t) => C({ who: 'paco', x: 560, y: 1580, s: .9, pose: 'hips', expr: 'smug' }, t),
+   hud: (u) => B('FLEXIBLE', 540, 460, 190, '#34c791', '#1f7f5a', (u - .2) / .4, -3) + B('YA JUBILADO · VUELVES', 540, 620, 82, '#fff', '#6b7790', (u - .6) / .4) },
+ CTA(M),
+]; });
