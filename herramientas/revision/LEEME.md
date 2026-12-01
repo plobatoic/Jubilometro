@@ -81,3 +81,12 @@ Pedida por el titular el 26/11/2026. La lanza la tarea «Auditoría SEO y rastre
 2. `python3 herramientas/revision/auditoria-analiza.py <carpeta>`. Revisa título (≤ 60 caracteres y sin duplicados), descripción, canonical, robots, H1 único y orden de encabezados, texto, datos estructurados, imágenes (alt y tamaño), http mixto, imagen para redes, páginas huérfanas y profundidad, enlaces fuera del mapa del sitio y anclas (#) rotas.
 3. Lighthouse en móvil en 6 páginas tipo: portada, una guía larga, el calendario de pago, una calculadora, una tabla de /datos/ y una portada de tema. Lighthouse se instala en el scratchpad (`npm i lighthouse@12.6.1`) y se lanza con `CHROME_PATH=/opt/pw-browsers/chromium/chrome-linux/chrome` y `--chrome-flags="--headless --no-sandbox"`.
 4. Se compara con la auditoría anterior. Se arregla lo que salga, sin tocar AdSense, y se apunta.
+
+## IndexNow (Bing)
+
+La web avisa sola a IndexNow cada vez que se publica o cambia una página (también si solo cambia el título o la descripción de Rank Math) y guarda la respuesta del último envío. Para comprobarlo o para reenviar todo:
+
+- `node herramientas/revision/indexnow.mjs` envía todas las páginas de los mapas del sitio a api.indexnow.org y a bing.com/indexnow (deben dar 200 o 202) y enseña el último envío automático (`/wp-json/jm/v1/indexnow`, solo con credenciales).
+- `node herramientas/revision/indexnow.mjs --solo=/ruta/,/otra/` envía solo esas páginas.
+
+Si Bing Webmaster Tools avisa de «páginas importantes no enviadas por IndexNow», pasa la herramienta y mira que el último envío automático tenga código 200.

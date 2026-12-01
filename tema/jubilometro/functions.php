@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.47' );
+define( 'JM_THEME_VER', '2.11.48' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -1176,12 +1176,20 @@ function jm_indexnow_add( $urls ) {
 		$cola = array();
 		add_action( 'shutdown', function () use ( &$cola ) {
 			if ( ! $cola ) { return; }
-			wp_remote_post( 'https://api.indexnow.org/indexnow', array(
-				'blocking' => false,
-				'timeout'  => 3,
+			$lista = array_values( array_unique( array_filter( $cola ) ) );
+			// Con espera corta y anotando la respuesta: antes se enviaba «sin esperar» y, si fallaba, nadie lo veía
+			// (Bing avisó el 1/12/2026 de páginas cambiadas que no le habían llegado).
+			$r = wp_remote_post( 'https://api.indexnow.org/indexnow', array(
+				'timeout'  => 5,
 				'headers'  => array( 'Content-Type' => 'application/json; charset=utf-8' ),
-				'body'     => wp_json_encode( array( 'host' => wp_parse_url( home_url(), PHP_URL_HOST ), 'key' => JM_INDEXNOW_KEY, 'keyLocation' => home_url( '/' . JM_INDEXNOW_KEY . '.txt' ), 'urlList' => array_values( array_unique( $cola ) ) ) ),
+				'body'     => wp_json_encode( array( 'host' => wp_parse_url( home_url(), PHP_URL_HOST ), 'key' => JM_INDEXNOW_KEY, 'keyLocation' => home_url( '/' . JM_INDEXNOW_KEY . '.txt' ), 'urlList' => $lista ) ),
 			) );
+			update_option( 'jm_indexnow_ultimo', array(
+				'fecha'  => gmdate( 'c' ),
+				'codigo' => is_wp_error( $r ) ? $r->get_error_message() : wp_remote_retrieve_response_code( $r ),
+				'urls'   => array_slice( $lista, 0, 20 ),
+				'total'  => count( $lista ),
+			), false );
 		} );
 	}
 	foreach ( (array) $urls as $u ) { $cola[] = $u; }
@@ -1190,6 +1198,20 @@ add_action( 'transition_post_status', function ( $new, $old, $post ) {
 	if ( 'publish' !== $new || wp_is_post_revision( $post ) || ! in_array( $post->post_type, array( 'post', 'page' ), true ) ) { return; }
 	jm_indexnow_add( get_permalink( $post ) );
 }, 10, 3 );
+// También cuando solo cambian los datos de Rank Math (título o descripción) sin tocar el texto
+add_action( 'updated_post_meta', function ( $meta_id, $post_id, $key ) {
+	if ( 0 !== strpos( (string) $key, 'rank_math_' ) || 'publish' !== get_post_status( $post_id ) ) { return; }
+	if ( ! in_array( get_post_type( $post_id ), array( 'post', 'page' ), true ) ) { return; }
+	jm_indexnow_add( get_permalink( $post_id ) );
+}, 10, 3 );
+// Para la revisión diaria: el último envío y su respuesta (solo administradores)
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'jm/v1', '/indexnow', array(
+		'methods'             => 'GET',
+		'permission_callback' => function () { return current_user_can( 'manage_options' ); },
+		'callback'            => function () { return get_option( 'jm_indexnow_ultimo', array() ); },
+	) );
+} );
 // Una vez: todas las páginas publicadas, para que Bing tenga la web completa al día
 add_action( 'init', function () {
 	if ( 'v1' === get_option( 'jm_indexnow_todo' ) ) { return; }

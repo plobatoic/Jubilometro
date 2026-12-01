@@ -549,6 +549,10 @@ Para ganar enlaces y visitas: cualquier web puede insertar nuestras calculadoras
 - Debajo de cada calculadora y en el índice de calculadoras hay una invitación a ponerla en otra web.
 - Siguiente paso (punto 3c): ofrecerlas a asociaciones de mayores, sindicatos, gestorías y blogs de finanzas personales.
 
+### IndexNow: aviso de Bing (1/12/2026, tema 2.11.48)
+
+Bing Webmaster Tools avisó de que `/dependencia/aragon/` y `/jubilacion/bomberos/` (cambiadas) no le habían llegado por IndexNow. La clave respondía bien; el aviso automático se mandaba «sin esperar respuesta», así que si fallaba nadie lo veía. Arreglado: el aviso espera hasta 5 segundos y guarda la respuesta (`/wp-json/jm/v1/indexnow`, solo administradores), y también salta cuando solo cambia el título o la descripción de Rank Math. Enviadas a mano las 170 páginas de los mapas del sitio a api.indexnow.org y bing.com/indexnow (200 las dos). Probado en vivo: un guardado de bomberos dio 200. Herramienta nueva `herramientas/revision/indexnow.mjs` (pasos en `herramientas/revision/LEEME.md`).
+
 ### Auditoría de SEO y rastreo (25/11/2026, tema 2.11.47)
 
 Detalle en `publicacion/seo/auditoria-seo-2026-11-25.md`. Arreglado: feeds de guías, categorías y comentarios con 301 a su página y noindex en /feed/; sin enlace corto ?p= ni feeds extra en la cabecera; mayúsculas con 301 a minúsculas; títulos acortados en las cuatro tablas de /datos/ y en Dependencia, título nuevo en /elecciones/ (Rank Math, y en los programas de herramientas/datos/); enlace de eSTADISS en https; enlaces a las tablas de datos desde cuatro guías.
