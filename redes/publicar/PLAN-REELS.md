@@ -24,7 +24,10 @@ Excepción ya acordada: los reels de partidos del 25 al 27/11 (y E3 el 26/11) se
 | 17 | 60.000 € (nuevo) | https://storage.orshot.com/cloud/w-31139/renders/videos/reel-17-sesenta-mil-munecosmp4-7aegRkNTGTJ.mp4 | https://storage.orshot.com/cloud/w-31139/renders/brand_assets/portada-reel-17-munecosjpg-fo7d7hxi2qO.jpg |
 | 18 | 15 años cotizados (nuevo) | https://storage.orshot.com/cloud/w-31139/renders/videos/reel-18-quince-anos-munecosmp4-ng1iXPAoR3d.mp4 | https://storage.orshot.com/cloud/w-31139/renders/brand_assets/portada-reel-18jpg-keEDxig4Uhh.jpg |
 | 19 | Despido: jubilación involuntaria (nuevo) | https://storage.orshot.com/cloud/w-31139/renders/videos/reel-19-despido-involuntariamp4-h2OxkueQsQy.mp4 | https://storage.orshot.com/cloud/w-31139/renders/brand_assets/portada-reel-19jpg-omItj08Ewd0.jpg |
-| N1-N4 | Reels nuevos de las tareas del 2 y 5/12 | Se pasan en cuanto estén | — |
+| 20 | ¿Cuánto tarda la pensión? (nuevo) | VIDEO20 | PORTADA20 |
+| 21 | Te faltan años: 4 salidas (nuevo) | VIDEO21 | PORTADA21 |
+| 22 | Autónomos (nuevo) | VIDEO22 | PORTADA22 |
+| 23 | Discapacidad sin recorte (nuevo) | VIDEO23 | PORTADA23 |
 
 Textos: los de cada reel en su `publicacion.md` (`redes/reels/nuevos/` o `redes/reels/semana-0N/`) y, para X, los de `2026-11-30_12-06/reels.md`.
 
@@ -49,16 +52,16 @@ M = ya está en Metricool (sale solo; no programarlo en otro sitio). **Partidos*
 | Sáb 5/12 | R7 (M) | 18 | R7 | R7 (M) | — |
 | Dom 6/12 | 15 | 15 | 15 | — | — |
 | **Semana 7-13/12** | | | | **4** | **4** |
-| Lun 7/12 | N1 | N1 | N1 | — | — |
-| Mar 8/12 | N2 | N2 | N2 | — | 11 Jubilación parcial |
+| Lun 7/12 | 20 | 20 | 20 | — | — |
+| Mar 8/12 | 21 | 21 | 21 | — | 11 Jubilación parcial |
 | Mié 9/12 | TD (M) | TD (M) | TD | TD (M) | — |
-| Jue 10/12 | N3 | N3 | N3 | N3 | 60.000 € (versión anterior) |
+| Jue 10/12 | 22 | 22 | 22 | 22 | 60.000 € (versión anterior) |
 | Vie 11/12 | R5 (M) | R5 | R5 | R5 (M) | — |
-| Sáb 12/12 | N4 | N4 | N4 | — | 13 Convenio especial |
+| Sáb 12/12 | 23 | 23 | 23 | — | 13 Convenio especial |
 | Dom 13/12 | SV (M) | SV | SV | Vender la casa (M) | 12 Jubilación flexible |
 
 Horas si no se dice otra: Instagram 19:30 · Facebook 20:43 · X 20:43. El 27/11 el reel del día va después de los de partidos.
 
 Cuentas: Instagram, Facebook y X, 1 reel al día del 26/11 al 13/12 (más los de partidos del 25 al 27/11). YouTube: 23-29/11 E2, E1, E3 y R8 (más partidos) · 1, 3, 4 y 5/12 · 9, 10, 11 y 13/12. TikTok: 25, 26, 27 y 29/11 · 30/11, 1, 2 y 3/12 · 8, 10, 12 y 13/12.
 
-N1-N4: reels nuevos que hacen las tareas del miércoles 2/12 y del sábado 5/12.
+Semana del 7 al 13/12: hoja completa en `2026-12-07_13/` (reels, textos de X y Facebook, posts de las 10:00, carruseles e historias).
