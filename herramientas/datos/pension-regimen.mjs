@@ -156,7 +156,7 @@ const body = { title: 'Pensión media por régimen', slug: SLUG, parent: 22, sta
 const p = await api('/wp/v2/pages' + (ex ? '/' + ex.id : ''), { method: 'POST', body: JSON.stringify(body) });
 await api('/rankmath/v1/updateMeta', { method: 'POST', body: JSON.stringify({ objectType: 'post', objectID: p.id, meta: {
   rank_math_title: `Pensión media por régimen y de los autónomos (${MESES[M]} ${ANIO})`,
-  rank_math_description: `Un jubilado del Régimen General cobra de media ${eur(gen.jub.media)} y uno autónomo, ${eur(aut.jub.media)}. Pensión media por régimen y clase, con datos oficiales de ${mesTxt}.`,
+  rank_math_description: `Un jubilado del Régimen General cobra de media ${eur(gen.jub.media)} y uno autónomo, ${eur(aut.jub.media)}. Por régimen y clase, con datos oficiales de ${mesTxt}.`,
   rank_math_focus_keyword: 'pensión media autónomos' } }) });
 writeFileSync(join(RAIZ, `publicacion/paginas-vivas/datos__${SLUG}.html`), `<!-- id ${p.id} · publish · ${p.link} -->\n${html}\n`);
 console.log(ex ? 'Actualizada' : 'Creada', p.id, p.link);

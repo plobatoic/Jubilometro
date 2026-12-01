@@ -549,6 +549,10 @@ Para ganar enlaces y visitas: cualquier web puede insertar nuestras calculadoras
 - Debajo de cada calculadora y en el índice de calculadoras hay una invitación a ponerla en otra web.
 - Siguiente paso (punto 3c): ofrecerlas a asociaciones de mayores, sindicatos, gestorías y blogs de finanzas personales.
 
+### Auditoría de SEO y rastreo (1/12/2026)
+
+Detalle en `publicacion/seo/auditoria-seo-2026-12-01.md`. 164 páginas, todas bien; SEO y accesibilidad 100 en Lighthouse. Arregladas dos descripciones largas de /datos/ (en vivo y en sus programas). Aviso: la guía de elecciones y pensiones se sobrescribió por error a las 14:22; no subirla desde el repositorio hasta que el titular decida.
+
 ### Nómina de noviembre, subida de 2027 y 7 guías mejoradas (1/12/2026, tema 2.11.49)
 
 - **Datos:** las cinco tablas de /datos/ y la portada /datos/ con la nómina de noviembre (nota de la Seguridad Social del 27/11 y su Excel): jubilación 1.580,58 €, Régimen General 1.738,87 €, autónomos 1.064,82 €, brecha 1.770.706 pensiones. CSV de noviembre en `publicacion/datos/`. Cifras al día también en autónomos, complemento a mínimos, complemento de brecha y cuánto tarda la jubilación (8,9 días en octubre).

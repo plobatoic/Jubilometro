@@ -20,6 +20,8 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
 
 ## Choques abiertos
 
+- **1/12/2026, 14:22: esta conversación tapó por error cambios de otra.** Alguien (sin rama conocida) subió a las 14:17 `/cuanto-cobrare/elecciones-y-pensiones/` con los resultados del 29N (revisión 1515 de WordPress, entrada 806) y cambió /elecciones/ a las 14:19. La revisión diaria volvió a subir esa guía desde el repositorio a las 14:22 (revisión 1518), sin esos resultados. Pendiente de que el titular diga si se restaura la 1515. **Nadie debe subir esa guía desde el repositorio hasta resolverlo**, y quien lleve las elecciones debería guardar sus cambios en una rama.
+
 - **1/12/2026, para la conversación de los reels: cifras que ya no están en su guía** (`comprobar-cifras --desde=2026-12-01`). Instagram 14/12, plazas libres del Imserso: «132,91»; Instagram 16/12, complemento a mínimos: «1.256,60»; Instagram 15/01/2027, pedir la jubilación: «9,63 días», que ahora son **8,9 días** (octubre, nota de la Seguridad Social del 27/11). Además, la subida de 2027 ya es del **3,5 % provisional** (IPC adelantado de noviembre; mínimas y no contributivas entre el 8,8 % y el 14,2 %): cualquier publicación que diga «entre el 3,4 % y el 3,6 %» o «se sabrá a finales de noviembre» está desfasada. La revisión no lo cambia: lo hace la conversación de los reels.
 - **1/12/2026, sección de elecciones cambiada sin nota:** el 26/11 hacia las 00:30 alguien pasó a borrador las 7 guías de partidos (301 a la comparativa) y puso noindex a las 6 guías por tema. Ninguna rama lo apunta. Preguntado al titular; no se toca hasta su respuesta.
 
