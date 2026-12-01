@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Jubilación demorada: cuánto sube tu pensión por año extra"
 h1: "Jubilación demorada: cuánto sube tu pensión por cada año extra (porcentaje, cheque o mixto)"
-meta_descripcion: "Jubilación demorada: si retrasas la jubilación ganas un 4 % más por cada año, un pago único de hasta 13.500 € o una mezcla. Requisitos y ejemplos de 2026."
+meta_descripcion: "Jubilación demorada: si retrasas la jubilación ganas un 4 % más por cada año, un pago único de 6.000 a 13.800 € por año o una mezcla. Fórmula y ejemplos."
 url: /jubilacion/demorada/
 categoria: Jubilación
 miga: Jubilación demorada
@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "jubilacion demorada y pension maxima"
 intencion: informativa
 fase_plan: F2 (artículo n.º 5)
-fecha_actualizacion: 2026-09-27
+fecha_actualizacion: 2026-12-01
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Jubilación demorada: cuánto sube tu pensión por cada año extra (porcentaje, cheque o mixto)
 
-*Actualizado el 27 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -77,6 +77,29 @@ Parten de una pensión de 2.000 euros al mes a la edad ordinaria. Los importes s
 
 El paso de 2 a 2 años y medio es la novedad de 2025: antes, esos 6 meses extra no contaban.
 
+## Cuánto es el pago único: la fórmula y ejemplos
+
+El [artículo 210.2.b) de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a210) da la fórmula exacta. Por **cada año completo de demora** cobras:
+
+**Pago único = 800 × (pensión inicial anual ÷ 500) elevado a (1 ÷ 1,65)**
+
+Si al cumplir tu edad ordinaria tenías **44 años y 6 meses cotizados o más**, se usa 880 en lugar de 800 (un 10 % más). Desde el segundo año, cada **semestre completo** extra suma la mitad de esa cantidad. La pensión inicial anual es la de un año entero: tu pensión mensual por las 14 pagas.
+
+<!-- tabla: Pago único por cada año de demora según la pensión (artículo 210.2.b LGSS) -->
+| Pensión al mes | Pensión anual (14 pagas) | Pago único por año | Con 44 años y 6 meses cotizados |
+|---|---|---|---|
+| 1.000 € | 14.000 € | 6.027,75 € | 6.630,53 € |
+| 1.500 € | 21.000 € | 7.706,86 € | 8.477,55 € |
+| 2.000 € | 28.000 € | 9.174,83 € | 10.092,31 € |
+| 2.500 € | 35.000 € | 10.503,43 € | 11.553,78 € |
+| 3.359,60 € (la máxima de 2026) | 47.034,40 € | 12.563,70 € | 13.820,07 € |
+
+La fórmula sube menos que la pensión: con el doble de pensión no cobras el doble de cheque. Por eso, con pensiones bajas el pago único rinde algo más en proporción.
+
+**Ejemplo: Javier se jubila con dos años y medio de demora** y una pensión de 2.000 euros al mes, con 40 años cotizados. Si elige el pago único, cobra 9.174,83 € por cada uno de los dos años y la mitad por el semestre extra: 9.174,83 × 2,5 = **22.937,07 euros**, en bruto y de una vez. Si elige el porcentaje, su pensión sube un 10 % (4 % + 4 % + 2 %): 200 euros más al mes, **2.800 euros más al año** para toda la vida. En unos ocho años de jubilación habría cobrado con el porcentaje más de lo que le daba el cheque, sin contar la subida anual de las pensiones ni el IRPF.
+
+Estas cifras son orientativas: la Seguridad Social calcula la tuya con tu pensión real, y el pago único tributa en el IRPF el año en que lo cobras.
+
 Además, mientras sigues trabajando cobras tu salario y sigues cotizando. Si tenías menos de 37 años cotizados, esos años de más también suben el porcentaje de tu base reguladora.
 
 ## ¿Compensa retrasar la jubilación?
@@ -107,6 +130,10 @@ Según el Ministerio de Inclusión, el **11,6 % de las jubilaciones** registrada
 ### ¿Cuánto sube la pensión si me jubilo un año más tarde?
 
 Un 4 % para siempre, si eliges la opción de porcentaje. Con una pensión de 1.500 euros, son 60 euros más al mes.
+
+### ¿Cuánto me dan de pago único por un año de demora?
+
+Depende de tu pensión, con la fórmula del artículo 210 de la ley: con 1.000 euros al mes, unos 6.028 euros; con 2.000, unos 9.175; con la pensión máxima de 2026, unos 12.564. Si tenías 44 años y 6 meses cotizados, un 10 % más.
 
 ### ¿Cuándo se cobra el pago único?
 
@@ -141,4 +168,4 @@ No hay una edad máxima para pedir la pensión. Ojo: algunos convenios colectivo
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 1 de diciembre de 2026, fórmula del pago único del artículo 210.2.b), tabla por pensión, ejemplo de Javier y pregunta frecuente nueva. 27 de septiembre de 2026, primera versión.*

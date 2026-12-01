@@ -14,6 +14,7 @@
 - [x] 1/12: mejoradas las 7 guías que quedaban (divorcio y viudedad, seguro de salud, vender la vivienda con más de 65, gran incapacidad, teleasistencia, ayuda a domicilio y grado de discapacidad): ejemplo con números, dato propio leído en el BOE y dos preguntas frecuentes en cada una. Con esto están las 9.
 - [x] 1/12: tablas de datos con la nómina de noviembre; subida de 2027 del 3,5 % provisional (IPC adelantado de noviembre) en la guía, la calculadora y las guías que la citan.
 - [x] 1/12: dependencia por comunidades: **se quedan las 17** (datos propios de cada comunidad; solo comparten un 26 % de las frases).
+- [x] 1/12 (tarde): primera parte del repaso final adelantada: contacto ampliado, metodología al día, enlaces externos sin rotos, pago único de la jubilación demorada con su fórmula.
 - [~] Elecciones: el 26/11 alguien pasó a borrador las 7 páginas de partidos (301 a la comparativa) y puso noindex a las 6 por tema; no está apuntado en ninguna rama. Pendiente de que el titular confirme y decida la portada y la comparativa.
 
 ## Calendario hasta la nueva solicitud

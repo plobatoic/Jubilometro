@@ -549,6 +549,13 @@ Para ganar enlaces y visitas: cualquier web puede insertar nuestras calculadoras
 - Debajo de cada calculadora y en el índice de calculadoras hay una invitación a ponerla en otra web.
 - Siguiente paso (punto 3c): ofrecerlas a asociaciones de mayores, sindicatos, gestorías y blogs de finanzas personales.
 
+### Repaso para AdSense, primera parte (1/12/2026, tarde)
+
+- **Contacto** (tenía 147 palabras): apartado nuevo con qué contar al avisar de un error, cómo se corrige (historial de cambios) y dónde resolver los trámites (cita previa, trámites por internet, pedir la jubilación y la dependencia). Copia en `publicacion/paginas-vivas/contacto.html`.
+- **Metodología** (/metodologia/): fecha al día y apartado «Menos guías, más completas» sobre las guías juntadas con 301.
+- **Jubilación demorada**: fórmula del pago único del artículo 210.2.b) LGSS (imagen del BOE, versión del RDL 11/2024), tabla por pensión, ejemplo de Javier (2 años y medio: 22.937,07 € de cheque frente a 2.800 € al año con el porcentaje) y pregunta nueva. Descripción con la horquilla real (6.000 a 13.800 € por año).
+- **Enlaces externos**: 551 comprobados, 0 rotos (404/410). Los 42 que no responden son webs oficiales que bloquean visitas automáticas desde fuera de España, como siempre; comprobados a mano bbvamijubilacion.es y support.apple.com (bien).
+
 ### Auditoría de SEO y rastreo (1/12/2026)
 
 Detalle en `publicacion/seo/auditoria-seo-2026-12-01.md`. 164 páginas, todas bien; SEO y accesibilidad 100 en Lighthouse. Arregladas dos descripciones largas de /datos/ (en vivo y en sus programas). Aviso: la guía de elecciones y pensiones se sobrescribió por error a las 14:22; no subirla desde el repositorio hasta que el titular decida.
