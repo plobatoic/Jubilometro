@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 34 terminados · 115 pendientes.**
+**Total: 149 reels en 30 semanas · 39 terminados · 110 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -74,15 +74,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | 32-complemento-minimos | Su pensión era muy baja… y hay una ayuda que la sube | ✅ |
 | 5 | 33-2027 | En 2027 se acaba el calendario de jubilación. Esto cambia | ✅ |
 
-## Semana 08 — 0/5 terminados
+## Semana 08 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s08-ley-dependencia | Ley de dependencia 2026: hasta 747,25 € al mes | 🎙️ |
-| 2 | s08-grados | Grados de dependencia: 25, 50 y 75 puntos | 🎙️ |
-| 3 | s08-solicitar | Cómo pedir la dependencia paso a paso: documentos y visita | 🎙️ |
-| 4 | s08-tiempos | Dependencia: de 75 días en Ceuta a 529 en Murcia | 🎙️ |
-| 5 | s08-reclamar | Reclamar la dependencia: qué hacer si no te contestan | 🎙️ |
+| 1 | s08-ley-dependencia | Ley de dependencia 2026: hasta 747,25 € al mes | ✅ |
+| 2 | s08-grados | Grados de dependencia: 25, 50 y 75 puntos | ✅ |
+| 3 | s08-solicitar | Cómo pedir la dependencia paso a paso: documentos y visita | ✅ |
+| 4 | s08-tiempos | Dependencia: de 75 días en Ceuta a 529 en Murcia | ✅ |
+| 5 | s08-reclamar | Reclamar la dependencia: qué hacer si no te contestan | ✅ |
 
 ## Semana 09 — 0/5 terminados
 
