@@ -10,3 +10,8 @@
 | 6 | PIA 9.749; con prestación efectiva 9.746 | Misma estadística, tabla 12 | Hoja de cálculo oficial | Verificado |
 | 7 | Prestaciones por tipo; ratio 1,49 (España 1,45); ayuda a domicilio 24,23 % (16,24 %); residencial 14,95 % (7,50 %); centros de día 8,11 % (4,40 %); cuidados familiares 8,46 %, el porcentaje más bajo de España (31,37 %) | Misma estadística, tabla 4.1 | Hoja de cálculo oficial | Verificado |
 | 8 | Cuantía media de la prestación por cuidados familiares 183,58 / 212,04 / 292,99 € (España 172,90 / 275,03 / 381,50 €) | Misma estadística, tabla 8.1.a | Hoja de cálculo oficial | Verificado |
+
+## 02/12/2026 · Plazo estatal para resolver la prestación
+
+- Añadido que desde el 12/11/2026 la ley estatal da como máximo tres meses para resolver la prestación (antes, seis), en «Cuánto tarda» y en la pregunta frecuente. Fuente: Disposición final primera del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605, publicado el 11/11/2026, en vigor el 12/11/2026), que da nueva redacción a los apartados 2 y 3 de la disposición final primera de la Ley 39/2006 (BOE-A-2006-21990): plazo máximo de tres meses entre la solicitud y la resolución de reconocimiento de la prestación, y derecho de acceso desde la resolución o desde que pasen tres meses sin resolución expresa. Cotejado en el BOE el 02/12/2026 (texto original y versión consolidada).
+- El silencio negativo es un dato de la Orden 2/2012 ya verificado; no se ha tocado.

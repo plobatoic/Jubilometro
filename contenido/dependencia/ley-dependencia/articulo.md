@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "cuanto tarda ley de dependencia"
 intencion: informativa
 fase_plan: F1 (artículo n.º 62)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Ley de dependencia en 2026: guía para familias con las ayudas, las cuantías y los pasos para pedirla
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -109,7 +109,7 @@ Se concede cuando la persona dependiente lo prefiere, ya la cuida alguien de su 
 
 ### Qué se puede combinar
 
-Hasta el 22 de octubre de 2026, la ley estatal hacía las prestaciones económicas **incompatibles entre sí** y con los servicios, salvo la teleasistencia y la prevención y promoción de la autonomía. La [reforma](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) **suprime ese régimen estatal**: la teleasistencia es compatible con todo, y las comunidades tienen **hasta el 1 de enero de 2030** para permitir combinar todas las ayudas que se reciben en casa (ayuda a domicilio, centro de día, cuidados familiares). Mientras tanto siguen valiendo las incompatibilidades de tu comunidad: pregunta en tus servicios sociales qué puedes combinar.
+Hasta el 22 de octubre de 2026, la ley estatal hacía las prestaciones económicas **incompatibles entre sí** y con los servicios, salvo la teleasistencia y la prevención y promoción de la autonomía. La [reforma](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) **suprime ese régimen estatal**: la teleasistencia es compatible con todo, y las comunidades tienen **hasta el 1 de enero de 2030** para permitir combinar todas las ayudas que se reciben en casa (ayuda a domicilio, centro de día, cuidados familiares). Mientras tanto siguen valiendo las incompatibilidades de tu comunidad: pregunta en tus servicios sociales qué puedes combinar. Además, desde el 12 de noviembre de 2026, el [artículo 16 del Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#a16), con la redacción del [Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605), dice que los servicios y las prestaciones económicas pueden reconocerse de forma combinada en el programa individual de atención, según la voluntad de la persona y dentro de las intensidades y cuantías de su grado.
 
 ## Cuánto se paga: el copago
 
@@ -184,4 +184,4 @@ Sí. Si la situación empeora o mejora, o si hubo un error en la valoración, se
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución de tu comunidad autónoma, que es quien valora la dependencia y reconoce las prestaciones. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): teleasistencia, compatibilidades, cuidados familiares, plazos, copago, equivalencia con la discapacidad y nuevos servicios; preguntas frecuentes al día con la reforma. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, compatibilidad entre prestaciones según el artículo 16 del Real Decreto 1051/2013 (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): teleasistencia, compatibilidades, cuidados familiares, plazos, copago, equivalencia con la discapacidad y nuevos servicios; preguntas frecuentes al día con la reforma. 28 de septiembre de 2026, primera versión.*

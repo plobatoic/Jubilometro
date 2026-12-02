@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "ayudas dependencia navarra 2026"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-20
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -27,13 +27,13 @@ fuentes_legales:
 
 # Dependencia en Navarra: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 21 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de Navarra, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de Navarra, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En Navarra, la dependencia se pide con la solicitud oficial, un **informe de salud** y un anexo de **valoración económica**, por internet con **Cl@ve** o en tu **servicio social de base** (en Pamplona, la **unidad de barrio**). Hace falta estar **empadronado en un municipio navarro**. Un valorador va a tu casa un día laborable por la mañana y la **Agencia Navarra de Autonomía y Desarrollo de las Personas** reconoce el grado (teléfono 848 426 900).
 >
-> La ley foral da **tres meses** para el grado y **seis** para la prestación. Según el Imserso, la media real fue de **146 días** hasta el grado y **228** desde la solicitud hasta la prestación (293 en España).
+> La ley foral da **tres meses** para el grado y **seis** para la prestación, aunque desde el 12 de noviembre de 2026 la ley estatal da como máximo **tres** para la prestación. Según el Imserso, la media real fue de **146 días** hasta el grado y **228** desde la solicitud hasta la prestación (293 en España).
 
 ## Quién puede pedirla
 
@@ -117,7 +117,7 @@ La Agencia Navarra de Autonomía y Desarrollo de las Personas, un organismo del 
 
 ### ¿Cuánto tarda la dependencia en Navarra?
 
-La ley foral da tres meses para el grado y seis para la prestación. Según el Imserso, la media fue de 146 días hasta el grado y de 228 desde la solicitud hasta la prestación (datos a septiembre de 2026).
+La ley foral da tres meses para el grado y seis para la prestación, aunque desde el 12 de noviembre de 2026 la ley estatal da como máximo tres para la prestación. Según el Imserso, la media fue de 146 días hasta el grado y de 228 desde la solicitud hasta la prestación (datos a septiembre de 2026).
 
 ### ¿Qué documentos hacen falta?
 
@@ -149,4 +149,4 @@ La prestación por cuidados familiares, que supone el 40,88 % de las ayudas, seg
 
 *Este artículo es informativo y no sustituye la información del Gobierno de Navarra, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 21 de octubre de 2026, documentos, presentación por internet, dirección y teléfono de la ficha oficial del Gobierno de Navarra. 20 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, aclarado en el resumen y en las preguntas que la ley estatal da tres meses para la prestación desde el 12 de noviembre de 2026 (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 21 de octubre de 2026, documentos, presentación por internet, dirección y teléfono de la ficha oficial del Gobierno de Navarra. 20 de octubre de 2026, primera versión.*

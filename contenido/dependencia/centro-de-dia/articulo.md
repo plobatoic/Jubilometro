@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "cuanto cuesta centro de dia"
 intencion: informativa
 fase_plan: F3 (artículo n.º 75)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Centro de día para personas mayores: qué ofrece, cuánto cuesta y cómo conseguir plaza pública
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -94,7 +94,7 @@ La cantidad concreta se rebaja según tus ingresos, con un mínimo de 100, 150 y
 ## Con qué es compatible
 
 - **Siempre** con la [teleasistencia](/dependencia/teleasistencia/).
-- **Según tu comunidad**, con la [ayuda a domicilio](/dependencia/ayuda-a-domicilio/) (para levantarse o acostarse, por ejemplo) o con la [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/). En toda España, **15.915 personas** combinan centro de día con cuidados familiares. La [reforma de la ley de dependencia](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528), en vigor desde el 23 de octubre de 2026, suprime las incompatibilidades estatales y obliga a las comunidades a permitir combinar todas las ayudas en casa **antes del 1 de enero de 2030**.
+- **Según tu comunidad**, con la [ayuda a domicilio](/dependencia/ayuda-a-domicilio/) (para levantarse o acostarse, por ejemplo) o con la [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/). En toda España, **15.915 personas** combinan centro de día con cuidados familiares. La [reforma de la ley de dependencia](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528), en vigor desde el 23 de octubre de 2026, suprime las incompatibilidades estatales y obliga a las comunidades a permitir combinar todas las ayudas en casa **antes del 1 de enero de 2030**. Además, desde el 12 de noviembre de 2026, el [artículo 16 del Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#a16), con la redacción del [Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605), dice que los servicios y las prestaciones pueden reconocerse de forma combinada en el programa individual de atención, según la voluntad de la persona y dentro de las intensidades y cuantías de su grado. Pregunta en tus servicios sociales qué combinaciones aplica ya tu comunidad.
 - **No** con la residencia.
 
 ## ¿Centro de día o residencia?
@@ -144,4 +144,4 @@ Solo si tu comunidad permite combinarlos. Pregunta en los servicios sociales al 
 
 *Este artículo es informativo. La disponibilidad de plazas, los horarios y el copago los fija cada comunidad autónoma. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): compatibilidades, y datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, compatibilidad entre prestaciones según el artículo 16 del Real Decreto 1051/2013 (Real Decreto-ley 36/2026). 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): compatibilidades, y datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*

@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "qué es prestación económica para cuidados en el entorno familiar"
 intencion: informativa
 fase_plan: F2 (artículo n.º 68)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Prestación por cuidados en el entorno familiar en 2026: cuánto se cobra, requisitos del cuidador y cotización gratis
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -90,6 +90,8 @@ Hasta el 22 de octubre de 2026, la ley estatal la hacía **incompatible** con la
 
 La [reforma de 2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) **suprime las incompatibilidades estatales**. La teleasistencia es compatible con todo, y las comunidades tienen **hasta el 1 de enero de 2030** para permitir combinar todas las ayudas que se reciben en casa. Mientras tanto, siguen valiendo las reglas de tu comunidad.
 
+Desde el 12 de noviembre de 2026, el [artículo 16 del Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#a16), con la redacción del [Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605), dice que los servicios y las prestaciones económicas pueden reconocerse de forma combinada en el programa individual de atención, según la voluntad de la persona y dentro de las intensidades y cuantías de su grado. La reforma de la ley da a las comunidades hasta el 1 de enero de 2030 para adaptar sus normas, así que pregunta en tus servicios sociales qué combinaciones aplica ya la tuya.
+
 ## Cuándo se empieza a cobrar
 
 La Administración tiene **tres meses** desde la solicitud para resolver la prestación (seis hasta el 11 de noviembre de 2026). El derecho nace con la resolución o al acabar ese plazo sin respuesta ([disposición final primera de la Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990), en la redacción del [Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)).
@@ -148,4 +150,4 @@ Sí. Desde el 23 de octubre de 2026 la Ley 4/2026 elimina ese plazo suspensivo, 
 
 *Este artículo es informativo y no sustituye la resolución de tu comunidad autónoma, que es quien reconoce la prestación. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): fin del plazo suspensivo de dos años, ya no es excepcional, convivencia, compatibilidades, derechos de la cuidadora principal y pago en caso de fallecimiento; pregunta frecuente al día con la reforma. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, compatibilidad entre prestaciones según el artículo 16 del Real Decreto 1051/2013 (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): fin del plazo suspensivo de dos años, ya no es excepcional, convivencia, compatibilidades, derechos de la cuidadora principal y pago en caso de fallecimiento; pregunta frecuente al día con la reforma. 28 de septiembre de 2026, primera versión.*

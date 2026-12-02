@@ -11,3 +11,8 @@
 | 7 | Cuantía media de la prestación por cuidados familiares: 176,90 / 295,09 / 406,40 € (España 172,90 / 275,03 / 381,50 €) | Misma estadística, tabla 8.1.a | Documento oficial | Verificado |
 | 8 | Máximos: 180 / 315,90 / 455,40 € | RD 1051/2013, anexo IV | Texto del BOE | Verificado en BOE |
 | 9 | Plazo de seis meses desde el 30-04-2026 vencido a finales de octubre; sin datos públicos de la Generalitat sobre el pago a 1-11-2026 | Decreto-ley 4/2026 de Cataluña; búsqueda en govern.cat y prensa el 1-11-2026 | — | Verificado (sin novedades publicadas) |
+
+## 02/12/2026 · Plazo en que nace el derecho
+
+- Donde decía que el derecho nace «a los seis meses de la solicitud» ahora dice que la ley estatal da como máximo tres meses para resolver la prestación desde el 12/11/2026 (antes, seis) y que el derecho nace, como tarde, al cumplirse ese plazo. Fuente: Disposición final primera del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605, publicado el 11/11/2026, en vigor el 12/11/2026), que da nueva redacción a los apartados 2 y 3 de la disposición final primera de la Ley 39/2006 (BOE-A-2006-21990): plazo máximo de tres meses entre la solicitud y la resolución de reconocimiento de la prestación, y derecho de acceso desde la resolución o desde que pasen tres meses sin resolución expresa. Cotejado en el BOE el 02/12/2026 (texto original y versión consolidada).
+- Añadida la misma aclaración en la pregunta frecuente sobre cuánto tarda.

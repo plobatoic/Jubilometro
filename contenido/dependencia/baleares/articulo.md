@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "grados dependencia baleares"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Dependencia en las Illes Balears: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Govern de les Illes Balears, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Govern de les Illes Balears, Imserso y BOE*
 
 > **Respuesta rápida**
 >
@@ -68,7 +68,7 @@ Si no estás de acuerdo con la resolución, puedes presentar una **reclamación 
 | De la solicitud a la prestación | 188 días | 293 días |
 | Personas esperando seis meses o más | 2.455 | 128.336 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El grado llega en una media de 90 días, dentro del plazo de tres meses del Govern. Casi todas las personas que esperan seis meses o más (2.355 de las 2.455) ya tienen el grado y les falta la resolución de su PIA.
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El grado llega en una media de 90 días, dentro del plazo de tres meses del Govern. Casi todas las personas que esperan seis meses o más (2.355 de las 2.455) ya tienen el grado y les falta la resolución de su PIA. Además, desde el 12 de noviembre de 2026 la ley estatal da como máximo tres meses para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)).
 
 Si no te contestan, puedes reclamar. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y en [cómo reclamar la dependencia](/dependencia/reclamar-dependencia/).
 
@@ -103,7 +103,7 @@ El informe de salud en el modelo de la sede electrónica, de menos de seis meses
 
 ### ¿Cuánto tarda la dependencia en Baleares?
 
-El grado tiene un plazo de tres meses. Según el Imserso, la media fue de 90 días hasta el grado y de 188 desde la solicitud hasta la prestación (datos a septiembre de 2026).
+El grado tiene un plazo de tres meses. Según el Imserso, la media fue de 90 días hasta el grado y de 188 desde la solicitud hasta la prestación (datos a septiembre de 2026). Para la prestación, la ley estatal da como máximo tres meses desde el 12 de noviembre de 2026 (antes, seis).
 
 ### ¿Qué pasa si no me contestan?
 
@@ -130,4 +130,4 @@ La prestación por cuidados familiares, casi la mitad de las ayudas, seguida de 
 
 *Este artículo es informativo y no sustituye la información del Govern de les Illes Balears, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; descripción y cifra de espera aclaradas. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; descripción y cifra de espera aclaradas. 5 de octubre de 2026, primera versión.*

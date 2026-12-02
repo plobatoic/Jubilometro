@@ -13,3 +13,7 @@
 | 9 | Compatibilidades (teleasistencia siempre; ayuda a domicilio y cuidados familiares según la comunidad) | Ley 39/2006, art. 25 bis; RD 1051/2013, art. 16 | Texto del BOE | Verificado en BOE |
 | 10 | PIA con consulta a la persona y la familia | Ley 39/2006, art. 29.1 | Texto del BOE | Verificado en BOE |
 | 11 | Descripción de un día tipo y comparación con la residencia | — | Descripción general | Redacción propia |
+
+## 02/12/2026 · Compatibilidad entre prestaciones
+
+- Añadida una frase en «Con qué es compatible». Fuente: Artículo 16 del Real Decreto 1051/2013 (BOE-A-2013-13811), con la redacción de la disposición final segunda, apartado seis, del Real Decreto-ley 36/2026 (BOE-A-2026-23605): «Los servicios y prestaciones económicas del Sistema podrán reconocerse de forma combinada en el programa individual de atención, de acuerdo con la voluntad, deseos y preferencias de la persona en situación de dependencia, dentro de las intensidades y cuantías que correspondan a su grado de dependencia y en los términos de este artículo.» Cotejado en el BOE (versión consolidada, API de datos abiertos) el 02/12/2026. Plazo hasta el 1 de enero de 2030 para que las comunidades adapten sus regímenes de incompatibilidad: disposición adicional 21.ª de la Ley 39/2006 (versión consolidada, texto de la Ley 4/2026, BOE-A-2026-20528).

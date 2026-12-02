@@ -11,3 +11,8 @@
 | 7 | Cuantía media de la prestación por cuidados familiares: 180,95 / 313,13 / 446,02 € (la más alta de España en el grado III; España 172,90 / 275,03 / 381,50 €) | Misma estadística, tabla 8.1.a | Documento oficial | Verificado |
 | 8 | Máximos estatales 180 / 315,90 / 455,40 €; las comunidades pueden definir niveles de protección adicionales con cargo a sus presupuestos | RD 1051/2013, anexo IV; Ley 39/2006, art. 11.2 | Texto del BOE | Verificado en BOE |
 | 9 | Plazo máximo de tres meses desde la solicitud hasta la resolución de la prestación, desde el 12/11/2026 (antes, seis) | Real Decreto-ley 36/2026 (BOE-A-2026-23605), disposición final primera, que modifica la disposición final primera.2 y 3 de la Ley 39/2006; entrada en vigor, disposición final sexta | BOE del 11/11/2026 | Verificado en BOE (11/11/2026) |
+
+## 02/12/2026 · Comparación con el plazo estatal
+
+- Donde decía que el plazo valenciano (3 + 3 meses) estaba «dentro del máximo de seis de la ley estatal» ahora dice que son seis en total, el doble del máximo estatal de tres meses desde el 12/11/2026. Fuente: Disposición final primera del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605, publicado el 11/11/2026, en vigor el 12/11/2026), que da nueva redacción a los apartados 2 y 3 de la disposición final primera de la Ley 39/2006 (BOE-A-2006-21990): plazo máximo de tres meses entre la solicitud y la resolución de reconocimiento de la prestación, y derecho de acceso desde la resolución o desde que pasen tres meses sin resolución expresa. Cotejado en el BOE el 02/12/2026 (texto original y versión consolidada).
+- Los plazos de 3 + 3 meses y el silencio positivo a los seis meses son datos de la Generalitat ya verificados; no se han tocado.

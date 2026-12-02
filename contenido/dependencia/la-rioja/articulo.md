@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "ayudas dependencia la rioja"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,7 +26,7 @@ fuentes_legales:
 
 # Dependencia en La Rioja: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de La Rioja, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de La Rioja, Imserso y BOE*
 
 > **Respuesta rápida**
 >
@@ -64,7 +64,7 @@ El procedimiento lo regula la **Orden 2/2012**, de 3 de abril, de la Consejería
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). De todas las comunidades autónomas, La Rioja es donde antes llega el grado (71 días de media; solo la ciudad de Ceuta es más rápida) y, en el conjunto del proceso, uno de los cinco territorios más rápidos de España.
 
-Si la Administración no te notifica la resolución en plazo, se entiende **desestimada**: puedes recurrir. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y en [cómo reclamar la dependencia](/dependencia/reclamar-dependencia/).
+Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)). Si la Administración no te notifica la resolución en plazo, se entiende **desestimada**: puedes recurrir. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y en [cómo reclamar la dependencia](/dependencia/reclamar-dependencia/).
 
 ## Qué ayudas se dan en La Rioja
 
@@ -97,7 +97,7 @@ El informe del Sistema Público de Salud de La Rioja en el modelo oficial (anexo
 
 ### ¿Cuánto tarda la dependencia en La Rioja?
 
-Según el Imserso, la media fue de 71 días hasta el grado y de 130 desde la solicitud hasta la prestación (datos a septiembre de 2026), de las más rápidas de España.
+Según el Imserso, la media fue de 71 días hasta el grado y de 130 desde la solicitud hasta la prestación (datos a septiembre de 2026), de las más rápidas de España. Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis).
 
 ### ¿Qué pasa si no estoy en casa el día de la valoración?
 
@@ -124,4 +124,4 @@ La teleasistencia, seguida de la ayuda a domicilio y de la atención residencial
 
 *Este artículo es informativo y no sustituye la información del Gobierno de La Rioja, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 5 de octubre de 2026, primera versión.*

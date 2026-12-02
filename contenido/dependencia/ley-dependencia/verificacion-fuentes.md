@@ -21,3 +21,7 @@
 | 17 | Exención de IRPF de las prestaciones económicas de dependencia | Ley del IRPF, art. 7.x) | Texto del BOE | Verificado en BOE |
 | 18 | Ejemplos (Carmen, Antonio, Julia) | — | Aplicación de las reglas anteriores | Cálculo propio |
 | 19 | Plazo máximo de tres meses desde la solicitud hasta la resolución de la prestación, desde el 12/11/2026 (antes, seis) | Real Decreto-ley 36/2026 (BOE-A-2026-23605), disposición final primera, que modifica la disposición final primera.2 y 3 de la Ley 39/2006; entrada en vigor, disposición final sexta | BOE del 11/11/2026 | Verificado en BOE (11/11/2026) |
+
+## 02/12/2026 · Compatibilidad entre prestaciones
+
+- Añadida una frase en «Qué se puede combinar». Fuente: Artículo 16 del Real Decreto 1051/2013 (BOE-A-2013-13811), con la redacción de la disposición final segunda, apartado seis, del Real Decreto-ley 36/2026 (BOE-A-2026-23605): «Los servicios y prestaciones económicas del Sistema podrán reconocerse de forma combinada en el programa individual de atención, de acuerdo con la voluntad, deseos y preferencias de la persona en situación de dependencia, dentro de las intensidades y cuantías que correspondan a su grado de dependencia y en los términos de este artículo.» Cotejado en el BOE (versión consolidada, API de datos abiertos) el 02/12/2026. Plazo hasta el 1 de enero de 2030 para que las comunidades adapten sus regímenes de incompatibilidad: disposición adicional 21.ª de la Ley 39/2006 (versión consolidada, texto de la Ley 4/2026, BOE-A-2026-20528).

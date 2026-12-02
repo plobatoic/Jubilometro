@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "grados dependencia pais vasco"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,7 +26,7 @@ fuentes_legales:
 
 # Dependencia en el País Vasco: cómo se pide en Álava, Bizkaia y Gipuzkoa, cuánto tarda y qué ayudas hay
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: diputaciones forales, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: diputaciones forales, Imserso y BOE*
 
 > **Respuesta rápida**
 >
@@ -80,7 +80,7 @@ La solicitud se dirige al **Instituto Foral de Bienestar Social (IFBS)**, en la 
 | De la solicitud a la prestación | 130 días | 293 días |
 | Personas esperando seis meses o más | 9.051 | 128.336 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3), con los tres territorios juntos. Casi todas las personas que esperan más de seis meses (8.917) ya tienen el grado reconocido y lo que les falta es la resolución de su PIA, es decir, de sus servicios o ayudas.
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3), con los tres territorios juntos. Casi todas las personas que esperan más de seis meses (8.917) ya tienen el grado reconocido y lo que les falta es la resolución de su PIA, es decir, de sus servicios o ayudas. Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)).
 
 Si tu caso se retrasa, mira [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y [cómo reclamar](/dependencia/reclamar-dependencia/).
 
@@ -116,7 +116,7 @@ En los servicios sociales de tu ayuntamiento, que envían la solicitud a la dipu
 
 ### ¿Cuánto tarda la dependencia en el País Vasco?
 
-Según el Imserso, la media fue de 130 días desde la solicitud hasta la prestación (datos a septiembre de 2026), empatada con La Rioja como la tercera comunidad autónoma más rápida, tras Aragón y Castilla y León. En Gipuzkoa, la Diputación tiene tres meses para resolver la valoración.
+Según el Imserso, la media fue de 130 días desde la solicitud hasta la prestación (datos a septiembre de 2026), empatada con La Rioja como la tercera comunidad autónoma más rápida, tras Aragón y Castilla y León. En Gipuzkoa, la Diputación tiene tres meses para resolver la valoración. Para la prestación, la ley estatal da como máximo tres meses desde el 12 de noviembre de 2026 (antes, seis).
 
 ### ¿Qué documentos necesito en Gipuzkoa?
 
@@ -148,4 +148,4 @@ Sí. El grado de dependencia se reconoce en toda España. Al cambiar de comunida
 
 *Este artículo es informativo y no sustituye la información de las diputaciones forales de Álava, Bizkaia y Gipuzkoa, que son quienes reconocen la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 12 de octubre de 2026, corregido el puesto del País Vasco en los tiempos de la dependencia: es la tercera comunidad más rápida, no la primera. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 12 de octubre de 2026, corregido el puesto del País Vasco en los tiempos de la dependencia: es la tercera comunidad más rápida, no la primera. 5 de octubre de 2026, primera versión.*

@@ -12,3 +12,7 @@
 | 8 | Cuantía media de la prestación por cuidados familiares 106,94 / 233,78 / 298,12 € (España 174,91 / 278,78 / 386,36 €); grado I, la más baja de las 17 comunidades | Misma estadística, tabla 8.1.a | Hoja de cálculo oficial | Verificado |
 | 9 | Plazo máximo de tres meses del procedimiento desde el 23/10/2026 (art. 28.1 de la Ley 39/2006 reformada) | Ley 4/2026 (BOE-A-2026-20528) | Texto del BOE | Verificado |
 | 10 | Plazo máximo de tres meses desde la solicitud hasta la resolución de la prestación, desde el 12/11/2026 (antes, seis) | Real Decreto-ley 36/2026 (BOE-A-2026-23605), disposición final primera, que modifica la disposición final primera.2 y 3 de la Ley 39/2006; entrada en vigor, disposición final sexta | BOE del 11/11/2026 | Verificado en BOE (11/11/2026) |
+
+## 02/12/2026 · Plazo estatal para la prestación
+
+- Añadido en el resumen y en la pregunta frecuente que, aunque la ley foral da seis meses para la prestación (Ley Foral 1/2011, art. 18.2), desde el 12/11/2026 la ley estatal da como máximo tres. Fuente: Disposición final primera del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605, publicado el 11/11/2026, en vigor el 12/11/2026), que da nueva redacción a los apartados 2 y 3 de la disposición final primera de la Ley 39/2006 (BOE-A-2006-21990): plazo máximo de tres meses entre la solicitud y la resolución de reconocimiento de la prestación, y derecho de acceso desde la resolución o desde que pasen tres meses sin resolución expresa. Cotejado en el BOE el 02/12/2026 (texto original y versión consolidada).

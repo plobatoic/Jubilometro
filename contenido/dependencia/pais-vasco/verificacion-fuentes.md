@@ -14,3 +14,8 @@
 | 10 | El grado reconocido vale en toda España; al trasladarse, la comunidad de destino revisa el PIA | Ley 39/2006 y acuerdo del Consejo Territorial sobre traslados | Conocimiento general de la norma | Redacción prudente |
 
 **Pendiente para el revisor:** las fichas de la sede de Álava (egoitza.araba.eus) y del buscador de trámites de Bizkaia se cargan con JavaScript y no se pudieron leer; confirmar en ellas el plazo de resolución y el sentido del silencio antes de añadirlos al artículo.
+
+## 02/12/2026 · Plazo estatal para resolver la prestación
+
+- Añadido que desde el 12/11/2026 la ley estatal da como máximo tres meses para resolver la prestación (antes, seis), en «Cuánto tarda» y en la pregunta frecuente. Fuente: Disposición final primera del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605, publicado el 11/11/2026, en vigor el 12/11/2026), que da nueva redacción a los apartados 2 y 3 de la disposición final primera de la Ley 39/2006 (BOE-A-2006-21990): plazo máximo de tres meses entre la solicitud y la resolución de reconocimiento de la prestación, y derecho de acceso desde la resolución o desde que pasen tres meses sin resolución expresa. Cotejado en el BOE el 02/12/2026 (texto original y versión consolidada).
+- Los tres meses de la Diputación de Gipuzkoa son un dato de su ficha ya verificado; no se han tocado.

@@ -10,7 +10,7 @@ palabras_clave_secundarias:
   - "dependencia comunidad valenciana"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 66)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -22,7 +22,7 @@ fuentes_legales:
 
 # Dependencia en la Comunitat Valenciana: cómo se pide, plazos, silencio positivo y qué ayudas se dan en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Generalitat Valenciana, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Generalitat Valenciana, Imserso y BOE*
 
 > **Respuesta rápida**
 >
@@ -57,7 +57,7 @@ Según la [Generalitat Valenciana](https://serviciossociales.gva.es/es/web/depen
 | De la solicitud a la prestación | 297 días | 293 días |
 | Personas esperando seis meses o más | 16.945 | 128.336 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El plazo legal valenciano es de tres meses para el grado y otros tres para el PIA, dentro del máximo de seis de la ley estatal. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/).
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El plazo legal valenciano es de tres meses para el grado y otros tres para el PIA, seis en total: el doble del máximo de tres meses que fija la ley estatal desde el 12 de noviembre de 2026 (antes, seis). Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/).
 
 ## Qué ayudas se dan en la Comunitat Valenciana
 
@@ -83,7 +83,7 @@ En los servicios sociales de atención primaria de tu ayuntamiento (registro mun
 
 ### ¿Cuánto tarda la dependencia en la Comunitat Valenciana?
 
-El plazo legal es de tres meses para el grado y otros tres para el PIA. Según el Imserso, la media real fue de 297 días desde la solicitud hasta la prestación entre octubre de 2025 y septiembre de 2026.
+El plazo legal valenciano es de tres meses para el grado y otros tres para el PIA (la ley estatal da como máximo tres en total desde el 12 de noviembre de 2026). Según el Imserso, la media real fue de 297 días desde la solicitud hasta la prestación entre octubre de 2025 y septiembre de 2026.
 
 ### ¿Qué pasa si no contestan a tiempo?
 
@@ -114,4 +114,4 @@ La prestación por cuidados familiares (48,31 % de las prestaciones), seguida de
 
 *Este artículo es informativo y no sustituye la información de la Generalitat Valenciana, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, corregida la comparación con el plazo estatal, que desde el 12 de noviembre de 2026 es de tres meses y no de seis (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*

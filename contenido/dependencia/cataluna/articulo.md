@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "ayuda dependencia cataluña"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 65)
-fecha_actualizacion: 2026-11-01
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Dependencia en Cataluña: cómo se pide el grado, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 1 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Generalitat de Catalunya, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Generalitat de Catalunya, Imserso y BOE*
 
 > **Respuesta rápida**
 >
@@ -65,7 +65,7 @@ Se puede pedir en cualquier momento. Para **revisar el grado**, hay que esperar 
 | De la solicitud a la prestación | 261 días | 293 días |
 | Personas esperando seis meses o más | 40.624 | 128.336 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). La media catalana es mejor que la española, pero **el 9,3 % de las solicitudes** lleva seis meses o más esperando el grado o el PIA, muy por encima del conjunto de España (5,3 %). Tu derecho nace, como tarde, a los seis meses de la solicitud. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/).
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). La media catalana es mejor que la española, pero **el 9,3 % de las solicitudes** lleva seis meses o más esperando el grado o el PIA, muy por encima del conjunto de España (5,3 %). Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)). Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/).
 
 ## Mientras esperas: 100, 150 o 200 euros al mes
 
@@ -111,7 +111,7 @@ En línea con certificado digital o idCAT Mòbil, en una oficina de atención ci
 
 ### ¿Cuánto tarda la dependencia en Cataluña?
 
-La Generalitat indica unos tres meses para la resolución del grado. Según el Imserso, la media real fue de 198 días hasta el grado y 261 hasta la prestación entre octubre de 2025 y septiembre de 2026.
+La Generalitat indica unos tres meses para la resolución del grado. Según el Imserso, la media real fue de 198 días hasta el grado y 261 hasta la prestación entre octubre de 2025 y septiembre de 2026. Además, desde el 12 de noviembre de 2026 la ley estatal da como máximo tres meses para resolver la prestación (antes, seis).
 
 ### ¿Se cobra algo mientras se espera la ayuda de la dependencia en Cataluña?
 
@@ -147,4 +147,4 @@ Seis meses después de la última resolución, o antes si tu situación cambia d
 
 *Este artículo es informativo y no sustituye la información de la Generalitat de Catalunya, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de noviembre de 2026, el plazo de seis meses para empezar a pagar el importe mínimo mientras se espera el PIA ya ha vencido. 20 de octubre de 2026, importe mínimo de 100, 150 o 200 euros mientras se resuelve el PIA (Decreto-ley 4/2026 de Cataluña) y prioridad del grado III+, y datos del Imserso a 30 de septiembre de 2026; plazo aún abierto y comparación precisada. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, corregido el plazo en que nace el derecho (tres meses y no seis desde el 12 de noviembre de 2026, Real Decreto-ley 36/2026). 1 de noviembre de 2026, el plazo de seis meses para empezar a pagar el importe mínimo mientras se espera el PIA ya ha vencido. 20 de octubre de 2026, importe mínimo de 100, 150 o 200 euros mientras se resuelve el PIA (Decreto-ley 4/2026 de Cataluña) y prioridad del grado III+, y datos del Imserso a 30 de septiembre de 2026; plazo aún abierto y comparación precisada. 29 de septiembre de 2026, primera versión.*
