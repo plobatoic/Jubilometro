@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "jubilacion anticipada voluntaria requisitos 2026"
 intencion: informativa
 fase_plan: F1 (artículo n.º 2)
-fecha_actualizacion: 2026-11-17
+fecha_actualizacion: 2026-12-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -23,7 +23,7 @@ fuentes_legales:
 
 # Jubilación anticipada voluntaria: requisitos, coeficientes reductores y ejemplos con cifras
 
-*Actualizado el 17 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -43,7 +43,7 @@ fuentes_legales:
 
 Para los 35 años cuenta, como máximo, un año de servicio militar obligatorio, prestación social sustitutoria o servicio social femenino. Es de las pocas modalidades en las que la mili sí suma.
 
-El requisito de la cuantía mínima deja fuera a muchas personas con pensiones bajas: con el recorte, su pensión quedaría por debajo de la mínima y la Seguridad Social no puede completarla. En 2026, la pensión mínima de jubilación a los 65 años es de **17.592,40 euros al año con cónyuge a cargo** y de **13.106,80 euros al año si vives solo** (hogar unipersonal), repartidos en 14 pagas ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/subida-pensiones-2026.aspx)). Las cuantías de 2027 se conocerán con la revalorización de enero.
+El requisito de la cuantía mínima deja fuera a muchas personas con pensiones bajas: con el recorte, su pensión quedaría por debajo de la mínima y la Seguridad Social no puede completarla. En 2026, la pensión mínima de jubilación a los 65 años es de **17.592,40 euros al año con cónyuge a cargo** y de **13.106,80 euros al año si vives solo** (hogar unipersonal), repartidos en 14 pagas ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/subida-pensiones-2026.aspx)). Las cuantías de 2027 aún no están aprobadas: llegarán con la norma de revalorización, cuya fecha aún no se conoce.
 
 ## ¿Desde qué edad puedes jubilarte anticipadamente en 2027?
 
@@ -218,4 +218,4 @@ No en la práctica: la ley exige que tu pensión ya reducida supere la mínima q
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 17 de noviembre de 2026, se incorpora la guía «¿Compensa jubilarse antes?» (punto de equilibrio, tabla, calculadora, cuándo compensa y cuándo no), que ahora lleva aquí. 20 de octubre de 2026, porcentaje exacto según la tabla. 12 de octubre de 2026, la proposición de ley de los 40 años cotizados decae con la disolución de las Cortes. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, las cuantías mínimas de 2027 todavía no están aprobadas. 17 de noviembre de 2026, se incorpora la guía «¿Compensa jubilarse antes?» (punto de equilibrio, tabla, calculadora, cuándo compensa y cuándo no), que ahora lleva aquí. 20 de octubre de 2026, porcentaje exacto según la tabla. 12 de octubre de 2026, la proposición de ley de los 40 años cotizados decae con la disolución de las Cortes. 27 de septiembre de 2026, primera versión.*

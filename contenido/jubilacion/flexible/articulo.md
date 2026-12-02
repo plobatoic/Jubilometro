@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "jubilacion flexible agosto 2026"
 intencion: informativa
 fase_plan: F1 (artículo n.º 6)
-fecha_actualizacion: 2026-11-17
+fecha_actualizacion: 2026-12-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -23,7 +23,7 @@ fuentes_legales:
 
 # Jubilación flexible 2026: qué cambia con el Real Decreto 416/2026 y a quién le interesa
 
-*Actualizado el 17 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -96,7 +96,7 @@ Si el primer trabajo compatible empieza **al menos 6 meses después** de la fech
 
 Si hubiera vuelto al trabajo a los 3 meses de jubilarse, cobraría solo los 600 euros.
 
-> **Pendiente de confirmar con el INSS.** Las fuentes consultadas describen el incremento como un porcentaje «sobre el importe de la pensión anterior a la jubilación flexible», que es como lo hemos calculado. Antes de tomar una decisión, pide que te confirmen la cuantía con tus datos.
+> **Confirma tu cuantía con el INSS.** El real decreto dice que el incremento se calcula «sobre el importe de la pensión que se viniera percibiendo antes de acceder a la jubilación flexible», que es como lo hemos calculado. Antes de tomar una decisión, pide que te confirmen la cuantía con tus datos.
 
 ### Por cuenta propia (autónomos)
 
@@ -161,4 +161,4 @@ Si ya estás jubilado y todavía no has empezado a trabajar, la nueva regulació
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 17 de noviembre de 2026, se incorpora la comparativa entre flexible, activa y parcial (antes en una guía aparte, que ahora lleva aquí). 20 de octubre de 2026, tres frases corregidas. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, el aviso sobre el cálculo del incremento cita ya el texto del real decreto. 17 de noviembre de 2026, se incorpora la comparativa entre flexible, activa y parcial (antes en una guía aparte, que ahora lleva aquí). 20 de octubre de 2026, tres frases corregidas. 27 de septiembre de 2026, primera versión.*

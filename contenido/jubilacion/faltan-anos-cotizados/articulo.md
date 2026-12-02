@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "me puedo jubilar con 39 años cotizados"
 intencion: informativa
 fase_plan: F3 (artículo n.º 20)
-fecha_actualizacion: 2026-10-14
+fecha_actualizacion: 2026-12-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -23,7 +23,7 @@ fuentes_legales:
 
 # Me faltan años cotizados para jubilarme: opciones legales para completarlos
 
-*Actualizado el 14 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -65,7 +65,7 @@ Es la vía más habitual para llegar a los 38 años y 6 meses y jubilarse a los 
 
 ## Vía 3: recuperar prácticas y becas antiguas
 
-Si hiciste **prácticas universitarias, de formación profesional o becas de formación o de investigación** sin cotizar, puedes recuperar hasta **5 años (1.825 días)** mediante un convenio especial en el que pagas las cotizaciones de ese periodo ([Orden ISM/386/2024](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8713)).
+Si hiciste **prácticas universitarias, de formación profesional o becas de formación o de investigación** sin cotizar, puedes recuperar hasta **5 años (1.825 días)** mediante un convenio especial en el que pagas las cotizaciones de ese periodo ([Orden ISM/386/2024](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8713), modificada por la [Orden ISM/812/2024](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15859), que amplió el plazo).
 
 - **Plazo:** hasta el **31 de diciembre de 2028**.
 - **Documentación:** un certificado del centro, la universidad o la empresa con las fechas de las prácticas.
@@ -113,6 +113,7 @@ Todavía puedes cotizar el año que te falta (trabajando o con convenio especial
 
 - [Ley General de la Seguridad Social, artículos 205, 235 y 236](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724) (BOE).
 - [Orden ISM/386/2024, convenio especial por prácticas y becas](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8713) (BOE).
+- [Orden ISM/812/2024, que modifica la anterior y amplía el plazo hasta el 31 de diciembre de 2028](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15859) (BOE).
 - [Seguridad Social: alta en convenio especial por prácticas](https://portal.seg-social.gob.es/wps/portal/importass/importass/solicitudes/13CE_Practicas).
 - [Iberley: el Supremo equipara las cotizaciones por parto a las reales para la carencia](https://www.iberley.es/noticias/el-ts-reitera-que-las-cotizaciones-ficticias-parto-se-equiparan-las-reales-carencia-generica-pension-jubilacion-33204).
 
@@ -127,4 +128,4 @@ Todavía puedes cotizar el año que te falta (trabajando o con convenio especial
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 14 de octubre de 2026, enlace a la guía de las empleadas de hogar. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, se cita la Orden ISM/812/2024, que amplió el plazo del convenio de prácticas. 14 de octubre de 2026, enlace a la guía de las empleadas de hogar. 27 de septiembre de 2026, primera versión.*

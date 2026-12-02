@@ -17,3 +17,7 @@
 - Real Decreto 1539/2003 (BOE-A-2003-23401), leído en el BOE: art. 3 (coeficientes 0,25 y 0,50 sobre el tiempo efectivamente trabajado), art. 4 (se descuentan las faltas salvo bajas médicas, maternidad, adopción, acogimiento, riesgo en el embarazo y permisos retribuidos) y art. 5 (el periodo reducido cuenta como cotizado solo para el porcentaje).
 - Ejemplo de Luis: 32 + 5 = 37 años → 100 % en 2027 (escala de la guía «porcentaje según los años cotizados»: 37 años desde 2027).
 - Ejemplo de María: requisitos de la vía del 45 % (RD 1851/2009 con RD 370/2023: 5 años trabajados con la discapacidad) y párkinson incluido por el RD 632/2026 desde el 31/07/2026. Porcentaje: 50 % por 15 años más los meses siguientes.
+
+## 02/12/2026 · Fecha del Real Decreto 632/2026
+
+- Real Decreto 632/2026, «de 29 de julio», publicado en el BOE núm. 185 del 30/07/2026 y en vigor el 31/07/2026 (disposición final única), con 11 patologías nuevas en el anexo. Fuente: BOE-A-2026-16548, texto leído el 02/12/2026. La guía decía «aprobado el 28 de julio» (posible fecha del Consejo de Ministros, no la del real decreto).

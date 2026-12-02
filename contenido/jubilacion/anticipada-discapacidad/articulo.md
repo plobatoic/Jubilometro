@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "jubilacion anticipada por discapacidad superior al 65"
 intencion: informativa
 fase_plan: F3 (artículo n.º 11)
-fecha_actualizacion: 2026-11-25
+fecha_actualizacion: 2026-12-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Jubilación anticipada por discapacidad: grados y edades mínimas
 
-*Actualizado el 25 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -68,7 +68,7 @@ Regulada en el [Real Decreto 1851/2009](https://www.boe.es/buscar/act.php?id=BOE
 
 ### Las 11 patologías añadidas en 2026
 
-El [Real Decreto 632/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-16548), aprobado el 28 de julio y en vigor desde el 31 de julio de 2026, amplió la lista. El Ministerio de Inclusión calcula que beneficiará a unas **50.000 personas** ([nota del Ministerio](https://www.inclusion.gob.es/en/w/el-gobierno-amplia-el-acceso-a-la-jubilacion-anticipada-por-razon-de-discapacidad-a-los-afectados-por-11-nuevas-patologias)):
+El [Real Decreto 632/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-16548), de 29 de julio, publicado el 30 y en vigor desde el 31 de julio de 2026, amplió la lista. El Ministerio de Inclusión calcula que beneficiará a unas **50.000 personas** ([nota del Ministerio](https://www.inclusion.gob.es/en/w/el-gobierno-amplia-el-acceso-a-la-jubilacion-anticipada-por-razon-de-discapacidad-a-los-afectados-por-11-nuevas-patologias)):
 
 - Enfermedad de Parkinson.
 - Enfermedad de Huntington.
@@ -144,4 +144,4 @@ En la vía del 65 %, sí, pero solo para el porcentaje de la pensión: se suman 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 25 de noviembre de 2026, ejemplo del porcentaje con los años adelantados, qué cuenta como tiempo trabajado, ejemplo de la vía del 45 % y dos preguntas frecuentes. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, fecha oficial del Real Decreto 632/2026 (de 29 de julio, publicado el 30). 25 de noviembre de 2026, ejemplo del porcentaje con los años adelantados, qué cuenta como tiempo trabajado, ejemplo de la vía del 45 % y dos preguntas frecuentes. 27 de septiembre de 2026, primera versión.*

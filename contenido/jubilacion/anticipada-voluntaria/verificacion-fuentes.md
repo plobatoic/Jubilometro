@@ -19,3 +19,8 @@
 
 **Pendiente para el revisor:** añadir, si se desea, la tabla mensual completa del art. 208.2 (meses 1 a 24 por tramo) tras copiarla del BOE. No se ha incluido porque sus valores intermedios no se pudieron contrastar en dos fuentes.
 | 13 | ¿Compensa jubilarse antes?: fórmula del punto de equilibrio, edades de equilibrio (74a 6m, 73a 6m, 74a 9m, 78a 5m), esperanza de vida a los 65 del INE (19,87 y 23,64 años), balance de Luis (45.360 €, 5.320 €/año, unos −60.000 €), +0,19 % por mes desde 2027, demorada +4 %, tributación; pasados de /jubilacion/anticipada-voluntaria/#compensa-jubilarse-antes el 17/11/2026 con su calculadora | Arts. 207, 208 y 210 LGSS; INE tabla 1415; Ley 35/2006 | Ya verificados en esa guía (filas 1 a 9); calculadora probada en navegador | Verificado |
+
+## 02/12/2026 · Cuantías de 2027 pendientes
+
+- Las cuantías de 2027 (mínimas incluidas) no están aprobadas a 01/12/2026: llegarán por real decreto-ley o decreto, probablemente a finales de diciembre o más tarde, con el Gobierno en funciones. Fuente: datos de referencia verificados el 01/12/2026. Se sustituye «se conocerán con la revalorización de enero».
+- Recomprobado en el BOE-A-2015-11724, art. 208: coeficientes (3,26/3,11/2,96/2,81 % por 1 mes; 21/19/17/13 % por 24 meses) y requisitos sin cambios. Mínimas 2026 (17.592,40 y 13.106,80 €/año) comprobadas en el RD 241/2026 (BOE-A-2026-6977). Cuentas del punto de equilibrio y de los ejemplos rehechas con Python: coinciden.

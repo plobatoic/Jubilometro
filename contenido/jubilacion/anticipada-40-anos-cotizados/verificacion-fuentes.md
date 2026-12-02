@@ -25,3 +25,8 @@
 | 19 | Asjubi40 pide a la Diputación Permanente un decreto ley; el Gobierno no ha anunciado nada | elEconomista (10/2026) | Prensa | Atribuido |
 
 **Para revisar en cada novedad:** si se vuelve a registrar en la nueva legislatura (desde el 23/12/2026) o se aprueba por real decreto-ley, y qué dicen los programas electorales. Si hay un texto nuevo, rehacer las filas 2 a 6.
+
+## 02/12/2026 · Elecciones celebradas
+
+- Elecciones generales del 29/11/2026 celebradas: ganó el PP (132 diputados); nuevas Cortes el 23/12/2026 (RD 806/2026, art. 5); Gobierno en funciones. Fuente: datos de referencia verificados el 01/12/2026. Sustituye la frase «cuando los partidos publiquen sus programas» por el enlace a /elecciones/propuestas-pensiones-partidos/.
+- Resto de cifras (coeficientes del art. 208 LGSS: 3,11 % por 1 mes y 19 % por 24 meses en el tramo de 38a 6m a <41a 6m; 28 % por 48 meses en el art. 207) recomprobadas en el BOE-A-2015-11724 el 02/12/2026, sin cambios.

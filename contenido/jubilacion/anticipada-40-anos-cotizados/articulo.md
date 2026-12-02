@@ -10,7 +10,7 @@ palabras_clave_secundarias:
   - "jubilacion anticipada con mas de 40 años cotizados sin penalizacion"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -22,7 +22,7 @@ fuentes_legales:
 
 # Jubilación anticipada con 40 años cotizados sin penalización: qué proponía la ley y qué pasa ahora
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el Boletín de las Cortes y el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el Boletín de las Cortes y el BOE*
 
 > **Respuesta rápida**
 >
@@ -100,7 +100,7 @@ El 22 de septiembre de 2026 el Pleno del Congreso la tomó en consideración y e
 | Toma en consideración en el Pleno del Congreso | 22 de septiembre de 2026 | Aprobada: 178 votos a favor, 33 en contra y 136 abstenciones |
 | Enmiendas y debate en comisión | Desde el 22 de septiembre de 2026 | Interrumpido |
 | Disolución de las Cortes (Real Decreto 806/2026) | 6 de octubre de 2026 | La proposición caduca |
-| Elecciones generales | 29 de noviembre de 2026 | — |
+| Elecciones generales | 29 de noviembre de 2026 | Celebradas: ganó el PP, con 132 diputados |
 | Constitución de las nuevas Cortes | 23 de diciembre de 2026 | Desde ese día se puede volver a registrar |
 
 Salió adelante con el apoyo del PSOE y de Podemos, que la presentó; el PP se abstuvo y Vox votó en contra ([elDiario.es](https://www.eldiario.es/economia/congreso-aprueba-tramitar-jubilacion-anticipada-40-anos-cotizados-penalizaciones_1_13530745.html)).
@@ -109,7 +109,7 @@ Salió adelante con el apoyo del PSOE y de Podemos, que la presentó; el PP se a
 
 - **Volver a presentarla en la nueva legislatura.** Un grupo parlamentario tendría que registrarla otra vez cuando se constituyan las nuevas Cortes y repetir todos los pasos: toma en consideración, enmiendas, votación en el Congreso y paso por el Senado.
 - **Un real decreto-ley del Gobierno.** Con las Cortes disueltas, lo convalidaría la Diputación Permanente del Congreso. La asociación Asjubi40 lo ha pedido ([elEconomista](https://www.eleconomista.es/economia/noticias/14020008/10/26/los-jubilados-coinciden-y-solicitan-que-la-diputacion-permanente-apruebe-un-decreto-ley-para-prejubilarse-con-40-anos-cotizados-sin-penalizacion.html)), pero el Gobierno no ha anunciado nada.
-- **Los programas electorales.** Cuando los partidos publiquen los suyos, contaremos qué dice cada uno sobre esta medida en nuestra guía de [elecciones y pensiones](/cuanto-cobrare/elecciones-y-pensiones/).
+- **El resultado de las elecciones.** Las elecciones del 29 de noviembre ya se han celebrado: ganó el PP, con 132 diputados, y el Gobierno sigue en funciones hasta que se forme otro. Lo que propone el PP sobre las pensiones lo resumimos en [qué propone el PP sobre las pensiones](/elecciones/propuestas-pensiones-partidos/) y en [elecciones y pensiones](/cuanto-cobrare/elecciones-y-pensiones/).
 
 Hay dos motivos más para la prudencia:
 
@@ -185,4 +185,4 @@ No hay fecha. Con las elecciones, la proposición ha decaído y tendría que emp
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Recoge una proposición de ley que decayó con la disolución de las Cortes el 6 de octubre de 2026. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, la proposición ya decayó el 6 de octubre; corrección ortográfica. 14 de octubre de 2026, enlaces a las guías de bomberos y del Régimen del Mar. 10 de octubre de 2026, la proposición decae con la disolución de las Cortes (Real Decreto 806/2026): nuevo estado, qué tendría que pasar para retomarla y preguntas frecuentes. 2 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, las elecciones del 29 de noviembre ya se han celebrado (ganó el PP) y se quita la espera a los programas electorales. 20 de octubre de 2026, la proposición ya decayó el 6 de octubre; corrección ortográfica. 14 de octubre de 2026, enlaces a las guías de bomberos y del Régimen del Mar. 10 de octubre de 2026, la proposición decae con la disolución de las Cortes (Real Decreto 806/2026): nuevo estado, qué tendría que pasar para retomarla y preguntas frecuentes. 2 de octubre de 2026, primera versión.*
