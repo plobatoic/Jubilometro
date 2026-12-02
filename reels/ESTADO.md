@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 134 terminados · 15 pendientes.**
+**Total: 149 reels en 30 semanas · 139 terminados · 10 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -274,15 +274,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s27-tramites-online | Le daba miedo hacer trámites por internet… hasta que descubrió esto | ✅ |
 | 5 | s27-hipoteca-inversa | Tiene casa… ¿puede sacarle DINERO sin dejar de vivir en ella? | ✅ |
 
-## Semana 28 — 0/5 terminados
+## Semana 28 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s28-descuentos-transporte | 6 € al año: la tarjeta que te rebaja el TREN hasta un 40 % | 🎙️ |
-| 2 | s28-plazas-libres | No quedaban plazas del Imserso… pero SIEMPRE salen libres | 🎙️ |
-| 3 | s28-rescate-plan | Rescató su plan de pensiones de golpe… y le llegó la SORPRESA | 🎙️ |
-| 4 | s28-ingreso-minimo-vital | Le dijeron que con 65 ya no podía pedir el ingreso mínimo vital | 🎙️ |
-| 5 | s28-adaptar-vivienda | Sin ascensor y con escaleras imposibles: ayudas de hasta 18.000 € | 🎙️ |
+| 1 | s28-descuentos-transporte | 6 € al año: la tarjeta que te rebaja el TREN hasta un 40 % | ✅ |
+| 2 | s28-plazas-libres | No quedaban plazas del Imserso… pero SIEMPRE salen libres | ✅ |
+| 3 | s28-rescate-plan | Rescató su plan de pensiones de golpe… y le llegó la SORPRESA | ✅ |
+| 4 | s28-ingreso-minimo-vital | Le dijeron que con 65 ya no podía pedir el ingreso mínimo vital | ✅ |
+| 5 | s28-adaptar-vivienda | Sin ascensor y con escaleras imposibles: ayudas de hasta 18.000 € | ✅ |
 
 ## Semana 29 — 0/5 terminados
 
