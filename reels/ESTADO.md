@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 113 terminados · 36 pendientes.**
+**Total: 149 reels en 30 semanas · 115 terminados · 34 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -54,14 +54,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | 22-documentos | Fue con una carpeta llena de papeles… y solo necesitaba 3 | ✅ |
 | 5 | 23-parcial-activa-flexible | Parcial, activa o flexible: cuál te toca en 30 segundos | ✅ |
 
-## Semana 06 — 3/5 terminados
+## Semana 06 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | 24-becas | Hizo prácticas sin cotizar en los 90… y ahora recupera 5 años | ✅ |
-| 2 | 25-mito-37 | «Con 37 años cotizados me jubilo a los 65». FALSO | 🎙️ |
+| 2 | 25-mito-37 | «Con 37 años cotizados me jubilo a los 65». FALSO | ✅ |
 | 3 | 26-faltan-anos | ¿Te faltan años cotizados? 4 vías legales para llegar | ✅ |
-| 4 | 27-mili | ¿La mili cuenta para jubilarte antes? Sí, pero con truco | 🎙️ |
+| 4 | 27-mili | ¿La mili cuenta para jubilarte antes? Sí, pero con truco | ✅ |
 | 5 | 28-paro-60 | Paro a los 60: la sorpresa de lo que cobras el primer mes | ✅ |
 
 ## Semana 07 — 3/5 terminados
