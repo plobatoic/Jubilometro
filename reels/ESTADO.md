@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 39 terminados · 110 pendientes.**
+**Total: 149 reels en 30 semanas · 44 terminados · 105 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -84,15 +84,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s08-tiempos | Dependencia: de 75 días en Ceuta a 529 en Murcia | ✅ |
 | 5 | s08-reclamar | Reclamar la dependencia: qué hacer si no te contestan | ✅ |
 
-## Semana 09 — 0/5 terminados
+## Semana 09 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s09-teleasistencia | Teleasistencia: un botón que avisa 24 horas | 🎙️ |
-| 2 | s09-precio-residencias | Residencia pública: pagas de media 692 €, no 1.958 € | 🎙️ |
-| 3 | s09-ayuda-domicilio | Ayuda a domicilio: de 20 a 94 horas al mes | 🎙️ |
-| 4 | s09-centro-de-dia | Centro de día: duermes en casa y la familia descansa | 🎙️ |
-| 5 | s09-cuidadora-interna | Cuidadora interna en 2026: cuánto cuesta de verdad | 🎙️ |
+| 1 | s09-teleasistencia | Teleasistencia: un botón que avisa 24 horas | ✅ |
+| 2 | s09-precio-residencias | Residencia pública: pagas de media 692 €, no 1.958 € | ✅ |
+| 3 | s09-ayuda-domicilio | Ayuda a domicilio: de 20 a 94 horas al mes | ✅ |
+| 4 | s09-centro-de-dia | Centro de día: duermes en casa y la familia descansa | ✅ |
+| 5 | s09-cuidadora-interna | Cuidadora interna en 2026: cuánto cuesta de verdad | ✅ |
 
 ## Semana 10 — 0/5 terminados
 
