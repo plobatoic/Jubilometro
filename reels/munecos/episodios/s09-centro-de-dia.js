@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['cheer', 'hips'], ['happy', 'smug'], ['DE DÍA, AL CENTRO', 'DE NOCHE, A CASA'], null, 'verde'],
- ['empleo', 'carmen', 'point', 'happy', 'COMIDA · REHAB.', 'ACTIVIDADES Y MÁS', 'azul'],
- ['oficina', 'luis', 'point', 'neutral', '15 H/SEMANA', 'MÍNIMO EN GRADO I', 'azul'],
- ['escenario', 'luis', 'hold', 'happy', 'HASTA 445,30 €', 'GRADOS I Y II', 'verde', 'monedas'],
+ ['residencia', 'abuela', ['think', 'cheer'], ['sad', 'happy'], ['DÍA: AL CENTRO', 'NOCHE: A CASA'], 'Y LA FAMILIA DESCANSA', 'verde', 'con:nieto:cheer:happy+baston'],
+ ['balneario', 'abuela', 'point', 'happy', 'COMIDA · HIGIENE', 'REHABILITACIÓN', 'azul', 'papeles'],
+ ['empleo', 'abuela', 'point', 'happy', ['GRADO 1', '15 H/SEMANA'], 'PAGAS SEGÚN INGRESOS', 'azul', 'reloj'],
+ ['banco', 'abuela', ['idle', 'cheer'], ['neutral', 'happy'], 'HASTA 445,30 €', 'AL MES · GRADOS 1 Y 2', 'verde', 'monedas'],
  'CTA']);

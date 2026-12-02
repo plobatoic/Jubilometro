@@ -1,15 +1,6 @@
-window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, bigText: B, coinStack } = M; return [
- { scene: S.oficina, close: { x: 790, y: 880, z: 1.6 },
-   fg: (u, h, t, d, env) => C({ who: 'jefe', x: 300, y: 1560, s: .82, pose: 'point', holdR: M.PROPS.carta(), expr: 'angry', talk: h ? 0 : env(t) }, t) + C({ who: 'luis', x: 790, y: 1600, s: .86, pose: h ? 'shrug' : 'shock', expr: h ? 'happy' : 'shocked', look: -1 }, t),
-   hud: (u, h) => h ? B('¡TE COTIZAN!', 540, 500, 150, '#34c791', '#1f7f5a', u / .3, -4) : B('55 AÑOS', 540, 500, 170, '#ffc24b', '#b5801f', (u - .2) / .4, 4) },
- { scene: S.empleo, close: { x: 330, y: 880, z: 1.6 },
-   fg: (u, h, t) => C({ who: 'carmen', x: 770, y: 1330, s: .72, pose: 'point', expr: 'happy' }, t) + MOSTRADOR + C({ who: 'luis', x: 310, y: 1620, s: .84, pose: 'cheer', jump: h, expr: 'happy', look: 1 }, t),
-   hud: (u) => B('480 €/MES', 540, 500, 170, '#34c791', '#1f7f5a', (u - .2) / .4, -3) },
- { scene: S.escenario, close: { x: 700, y: 900, z: 1.3 },
-   fg: (u, h, t) => `<g transform="translate(260,1400) scale(1.5)">${coinStack(0, 0, 10, u / 1.2)}</g>` + C({ who: 'luis', x: 720, y: 1660, s: .84, pose: 'point', pose2: 'pointL', k: 1, expr: 'happy', look: -1 }, t),
-   hud: (u) => B('1.780 €', 540, 470, 210, '#5aa0ff', '#2a5fb0', (u - .3) / .4, -3) + B('BASE DE COTIZACIÓN', 540, 630, 80, '#fff', '#6b7790', (u - .7) / .4) },
- { scene: S.casa, close: { x: 560, y: 840, z: 1.4 },
-   fg: (u, h, t) => C({ who: 'luis', x: 560, y: 1580, s: .9, pose: 'stop', expr: 'worried' }, t),
-   hud: (u) => B('MÁX. 915 €', 540, 500, 170, '#ff6b6b', '#a8323a', (u - .2) / .4, 3) + B('DE RENTAS AL MES', 540, 650, 80, '#fff', '#6b7790', (u - .6) / .4) },
- CTA(M),
-]; });
+window.EPISODIO = hacerSimple([
+ ['casa', 'carmen', ['shock', 'cheer'], ['sad', 'happy'], ['EN PARO · 55', 'EL ESTADO COTIZA'], 'POR TI', 'amarillo', 'carta'],
+ ['banco', 'carmen', ['hold', 'cheer'], ['neutral', 'happy'], '480 €/MES', 'HASTA TU EDAD ORDINARIA', 'verde', 'monedas'],
+ ['escenario', 'carmen', 'point', 'happy', '1.780 €', 'COTIZA EL SEPE POR TI', 'azul', 'hucha'],
+ ['cocina', 'carmen', 'stop', 'worried', 'MÁX. 915 €/MES', 'TUS RENTAS PROPIAS', 'rojo', 'papeles'],
+ 'CTA']);

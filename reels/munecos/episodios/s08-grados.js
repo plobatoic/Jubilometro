@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'shock'], ['neutral', 'shocked'], ['¿GRADO DOS?', '¿Y ESO QUÉ ES?'], null, 'amarillo'],
- ['oficina', 'carmen', 'point', 'neutral', '0 A 100 PUNTOS', 'EL BAREMO OFICIAL', 'azul'],
- ['escenario', 'luis', 'point', 'neutral', '25-49 · 50-74', 'GRADO I · GRADO II', 'azul'],
- ['escenario', 'luis', 'hold', 'happy', ['75-100', '747,25 €/MES'], 'GRADO III', 'verde', 'monedas'],
+ ['hospital', 'abuela', ['shrug', 'shock'], ['worried', 'shocked'], ['GRADO 2', '¿QUÉ SIGNIFICA?'], null, 'amarillo', 'con:medica:point:neutral'],
+ ['aula', 'abuela', 'point', 'neutral', '0–100 PUNTOS', 'BAREMO OFICIAL', 'azul', 'papeles'],
+ ['escenario', 'abuela', 'think', 'neutral', ['25–49: GRADO 1', '50–74: GRADO 2'], 'MENOS DE 25: SIN GRADO', 'azul', 'movil:PUNTOS'],
+ ['banco', 'abuela', ['idle', 'cheer'], ['neutral', 'happy'], ['75–100: GRADO 3', '747,25 €'], 'MÁS GRADO, MÁS AYUDA', 'verde', 'monedas'],
  'CTA']);

@@ -23,7 +23,7 @@ Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels
 #jubilacion #pensiones #seguridadsocial #jubilometro
 
 ## 28-paro-60
-**Título:** Despedido a los 60: esto es lo que cobra de paro #shorts
-**Texto:** Le despidieron a los sesenta. ¿Cuánto cobra de paro? Esto. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Paro a los 60: la sorpresa de lo que cobras el primer mes #shorts
+**Texto:** Con sesenta años abrió su cuenta el primer mes de paro... y se llevó una sorpresa. ¿Cuánto cobra? Esto. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 

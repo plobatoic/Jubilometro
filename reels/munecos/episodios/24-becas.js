@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'cheer'], ['neutral', 'happy'], ['AÑOS 90', '+5 AÑOS'], null, 'verde', 'salta'],
- ['oficina', 'luis', 'point', 'happy', 'PRÁCTICAS Y BECAS', 'SIN COTIZAR', 'azul'],
- ['oficina', 'luis', 'hold', 'happy', 'CONVENIO ESPECIAL', 'PAGAS ESE PERIODO', 'amarillo'],
- ['casa', 'luis', ['stop', 'stop'], 'worried', 'HASTA 31/12/2028', 'PLAZO', 'rojo'],
+ ['aula', 'carmen', ['shrug', 'cheer'], ['sad', 'happy'], ['SIN COTIZAR', '+5 AÑOS'], 'PRÁCTICAS DE LOS 90', 'verde', 'calendario:AÑOS 90+salta'],
+ ['despacho', 'carmen', 'point', 'happy', 'RECUPÉRALAS', 'PRÁCTICAS Y BECAS', 'azul', 'papeles'],
+ ['banco', 'carmen', ['hold', 'cheer'], ['neutral', 'happy'], ['HASTA 5 AÑOS', 'CONVENIO ESPECIAL'], 'PAGAS LAS COTIZACIONES', 'amarillo', 'monedas'],
+ ['notaria', 'carmen', 'point', 'worried', '31 DIC 2028', 'PLAZO MÁXIMO', 'rojo', 'calendario:2028+reloj'],
  'CTA']);

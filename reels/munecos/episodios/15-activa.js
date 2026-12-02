@@ -1,15 +1,6 @@
-window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, bigText: B, coinStack } = M; return [
- { scene: S.oficina, close: { x: 560, y: 880, z: 1.5 },
-   fg: (u, h, t) => MESA + C({ who: 'luis', x: 560, y: 1640, s: .88, pose: h ? 'smug' in M ? 'hips' : 'hips' : 'hold', expr: h ? 'smug' : 'happy' }, t),
-   hud: (u, h) => h ? B('Y ES LEGAL', 540, 500, 160, '#34c791', '#1f7f5a', u / .3, -4) : B('100 % + SUELDO', 540, 500, 140, '#ffc24b', '#b5801f', (u - .2) / .4, 3) },
- { scene: S.camino, close: { x: 560, y: 1050, z: 1.12 },
-   fg: (u, h, t, d) => M.signpost(700, 1180, '+1', 'AÑO DE RETRASO', '#5aa0ff', (u - .3) / .5) + C({ who: 'luis', x: 140 + Math.min(u / d, 1) * 360, y: 1720, s: .8, pose: 'idle', walk: u < d * .85, expr: 'happy', look: 1 }, t),
-   hud: (u) => B('JUBILACIÓN ACTIVA', 540, 470, 100, '#ffc24b', '#b5801f', (u - .2) / .4, -2) },
- { scene: S.escenario, close: { x: 700, y: 900, z: 1.3 },
-   fg: (u, h, t) => `<g transform="translate(260,1400) scale(1.5)">${coinStack(0, 0, 10, u / 2)}</g>` + C({ who: 'luis', x: 720, y: 1660, s: .84, pose: h ? 'cheer' : 'point', jump: h, expr: 'happy', look: -1 }, t),
-   hud: (u) => B('45 % → 100 %', 540, 470, 160, '#34c791', '#1f7f5a', (u - .3) / .4, -3) },
- { scene: S.escenario, close: { x: 640, y: 900, z: 1.3 },
-   fg: (u, h, t) => C({ who: 'luis', x: 540, y: 1660, s: .84, pose: 'cheer', expr: 'happy' }, t),
-   hud: (u) => B('+5 PUNTOS', 540, 470, 190, '#5aa0ff', '#2a5fb0', (u - .3) / .4, -3) + B('CADA AÑO', 540, 630, 96, '#fff', '#6b7790', (u - .7) / .4) },
- CTA(M),
-]; });
+window.EPISODIO = hacerSimple([
+ ['supermercado', 'abuela', ['hold', 'cheer'], ['smug', 'happy'], ['100 %', '¡Y TRABAJA!'], 'TOTALMENTE LEGAL', 'verde', 'monedas+salta'],
+ ['aula', 'abuela', 'point', 'happy', 'DESDE ABRIL 2025', 'AL MENOS 1 AÑO', 'amarillo', 'calendario:2025'],
+ ['banco', 'abuela', ['idle', 'cheer'], ['neutral', 'happy'], ['45 %', '100 %'], 'DE 1 A 5 AÑOS', 'verde', 'monedas'],
+ ['parque', 'abuela', 'point', 'happy', '+5 PUNTOS', 'CADA AÑO SEGUIDO', 'verde', 'reloj'],
+ 'CTA']);

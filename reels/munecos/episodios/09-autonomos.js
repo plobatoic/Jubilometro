@@ -1,15 +1,6 @@
-window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, bigText: B, coinStack } = M; return [
- { scene: S.casa, close: { x: 300, y: 860, z: 1.6 },
-   fg: (u, h, t) => C({ who: 'luis', x: 300, y: 1620, s: .84, pose: h ? 'shrug' : 'idle', expr: h ? 'sad' : 'worried', look: 1 }, t) + C({ who: 'paco', x: 790, y: 1620, s: .84, pose: 'cheer', expr: 'happy', jump: true }, t),
-   hud: (u, h) => h ? B('¿POR QUÉ?', 540, 500, 170, '#ffc24b', '#b5801f', u / .3, -5) : B('−672 €', 540, 500, 190, '#ff6b6b', '#a8323a', (u - .3) / .4, 4) },
- { scene: S.escenario, close: { x: 540, y: 1050, z: 1.15 },
-   fg: (u, h, t) => `<g transform="translate(220,1420) scale(1.3)">${coinStack(0, 0, 6, u / .8)}</g><g transform="translate(860,1420) scale(1.3)">${coinStack(0, 0, 10, u / 1.2)}</g>` + C({ who: 'luis', x: 400, y: 1700, s: .66, pose: 'sad' in M ? 'idle' : 'idle', expr: 'sad', look: 1 }, t) + C({ who: 'paco', x: 680, y: 1700, s: .66, pose: 'hips', expr: 'smug', look: -1 }, t),
-   hud: (u) => B('1.062 €', 250, 520, 110, '#ffc24b', '#b5801f', (u - .2) / .4) + `<text x="250" y="600" text-anchor="middle" font-size="40" font-weight="900" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">AUTÓNOMOS</text>` + B('1.734 €', 830, 520, 110, '#34c791', '#1f7f5a', (u - .9) / .4) + `<text x="830" y="600" text-anchor="middle" font-size="40" font-weight="900" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">RÉGIMEN GENERAL</text>` },
- { scene: S.oficina, close: { x: 560, y: 880, z: 1.5 },
-   fg: (u, h, t) => C({ who: 'luis', x: 560, y: 1640, s: .88, pose: h ? 'think' : 'shrug', expr: h ? 'worried' : 'neutral' }, t),
-   hud: (u) => B('BASE MÍNIMA', 540, 500, 140, '#5aa0ff', '#2a5fb0', (u - .2) / .4, -3) },
- { scene: S.casa, close: { x: 560, y: 840, z: 1.4 },
-   fg: (u, h, t) => C({ who: 'luis', x: 560, y: 1580, s: .9, pose: h ? 'stop' : 'point', expr: h ? 'worried' : 'happy', look: -1 }, t),
-   hud: (u, h) => h ? B('AL CORRIENTE', 540, 500, 130, '#ff6b6b', '#a8323a', u / .3, 3) + B('DE PAGO', 540, 640, 90, '#fff', '#6b7790', (u - .2) / .4) : B('ÚLTIMOS 25 AÑOS', 540, 500, 110, '#34c791', '#1f7f5a', (u - .2) / .4, -3) },
- CTA(M),
-]; });
+window.EPISODIO = hacerSimple([
+ ['parque', 'luis', ['idle', 'shrug'], ['happy', 'sad'], ['40 AÑOS', '−672 €'], 'SU VECINO COBRA MÁS', 'rojo', 'con:paco:cheer:smug'],
+ ['banco', 'luis', 'hold', 'sad', ['1.062 €', '1.734 €'], 'AUTÓNOMOS · GENERAL', 'azul', 'monedas+con:paco:hips:smug'],
+ ['oficina', 'luis', 'shrug', 'worried', 'BASE MÍNIMA', 'CASI TODOS COTIZAN', 'azul', 'papeles'],
+ ['despacho', 'luis', ['point', 'stop'], ['happy', 'worried'], ['ÚLTIMOS 25 AÑOS', 'AL CORRIENTE'], 'DE PAGO', 'amarillo', 'calendario'],
+ 'CTA']);

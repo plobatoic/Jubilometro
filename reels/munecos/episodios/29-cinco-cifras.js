@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['escenario', 'luis', ['think', 'point'], ['neutral', 'smug'], ['5 NÚMEROS', 'QUE NADIE SE SABE'], null, 'amarillo'],
- ['camino', 'luis', 'idle', 'happy', '15 · 33', 'MÍNIMO · INVOLUNTARIA', 'azul', 'senal:15:AÑOS MÍNIMOS'],
- ['camino', 'luis', 'idle', 'happy', '35 · 37', 'VOLUNTARIA · 100 %', 'verde', 'senal:37:EL 100 %'],
- ['camino', 'luis', 'cheer', 'happy', '38½', 'A LOS 65 SIN RECORTE', 'amarillo', 'senal:38½:A LOS 65'],
+ ['aula', 'paco', ['point', 'shock'], ['smug', 'shocked'], ['5 NÚMEROS', 'NADIE LOS SABE'], 'DE TU JUBILACIÓN', 'amarillo', 'con:abuela:shock:shocked+salta'],
+ ['banco', 'paco', 'point', 'happy', ['15 AÑOS: PENSIÓN', '33: INVOLUNTARIA'], null, 'azul', 'calendario'],
+ ['escenario', 'paco', ['think', 'cheer'], ['neutral', 'happy'], ['35: VOLUNTARIA', '37: EL 100 %'], null, 'amarillo', 'monedas'],
+ ['camino', 'paco', 'idle', 'happy', '38 Y MEDIO', 'PARA LOS 65 SIN RECORTE', 'verde', 'senal:65:SIN RECORTE'],
  'CTA']);

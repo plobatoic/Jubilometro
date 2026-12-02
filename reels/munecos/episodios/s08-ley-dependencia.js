@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'carmen', ['shrug', 'point'], ['worried', 'happy'], ['¿HAY AYUDA?', 'SÍ: LEY 39/2006'], null, 'amarillo'],
- ['empleo', 'luis', 'point', 'neutral', 'GRADO I, II O III', 'VALORACIÓN EN CASA', 'azul'],
- ['escenario', 'luis', 'hold', 'happy', '747,25 €/MES', 'SI NO HAY PLAZA PÚBLICA', 'verde', 'monedas'],
- ['oficina', 'paco', 'stop', 'smug', '3 MESES', 'ANTES, 6', 'amarillo'],
+ ['casa', 'carmen', ['shock', 'think'], ['sad', 'worried'], ['NO PODÍA VESTIRSE', 'HAY UNA LEY'], 'NADIE LES DIJO', 'amarillo', 'con:abuela:shrug:sad'],
+ ['cocina', 'carmen', 'point', 'happy', 'GRADO 1 · 2 · 3', 'COMER, ASEARSE, VESTIRSE', 'azul', 'con:medica:point:neutral'],
+ ['banco', 'carmen', ['hold', 'cheer'], ['neutral', 'happy'], 'HASTA 747,25 €', 'AL MES SI NO HAY PLAZA', 'verde', 'monedas'],
+ ['despacho', 'carmen', ['stop', 'point'], ['worried', 'happy'], ['6 MESES', '3 MESES'], 'HASTA EL 11 NOV 2026', 'amarillo', 'calendario:11 NOV'],
  'CTA']);

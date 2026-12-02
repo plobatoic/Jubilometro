@@ -1,15 +1,6 @@
-window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, bigText: B, coinStack } = M; return [
- { scene: S.casa, close: { x: 560, y: 840, z: 1.6 },
-   fg: (u, h, t) => C({ who: 'luis', x: 560, y: 1580, s: .9, pose: h ? 'shock' : 'idle', expr: h ? 'shocked' : 'happy' }, t),
-   hud: (u, h) => h ? B('¿MÁS PENSIÓN?', 540, 500, 130, '#34c791', '#1f7f5a', u / .3, -4) : B('JUBILADO', 540, 500, 160, '#5aa0ff', '#2a5fb0', (u - .2) / .4, 3) },
- { scene: S.oficina, close: { x: 560, y: 880, z: 1.5 },
-   fg: (u, h, t) => MESA + C({ who: 'luis', x: 560, y: 1640, s: .88, pose: 'hold', hold: M.PROPS.contrato(), expr: 'happy' }, t),
-   hud: (u) => B('JUBILACIÓN FLEXIBLE', 540, 480, 92, '#ffc24b', '#b5801f', (u - .2) / .4, -2) },
- { scene: S.escenario, close: { x: 640, y: 900, z: 1.3 },
-   fg: (u, h, t) => C({ who: 'luis', x: 540, y: 1660, s: .84, pose: 'point', expr: 'happy' }, t),
-   hud: (u) => B('33 % → 80 %', 540, 470, 170, '#5aa0ff', '#2a5fb0', (u - .3) / .4, -3) + B('DE JORNADA', 540, 630, 96, '#fff', '#6b7790', (u - .7) / .4) },
- { scene: S.escenario, close: { x: 700, y: 900, z: 1.3 },
-   fg: (u, h, t) => `<g transform="translate(260,1400) scale(1.5)">${coinStack(0, 0, 10, u / 1.2)}</g>` + C({ who: 'luis', x: 720, y: 1660, s: .84, pose: 'cheer', jump: h, expr: 'happy', look: -1 }, t),
-   hud: (u, h) => B('+15 % / +25 %', 540, 470, 150, '#34c791', '#1f7f5a', (u - .3) / .4, -3) + (h ? B('6 MESES DESPUÉS', 540, 630, 86, '#fff', '#6b7790', u / .4) : '') },
- CTA(M),
-]; });
+window.EPISODIO = hacerSimple([
+ ['playa', 'abuela', ['idle', 'shock'], ['happy', 'shocked'], ['JUBILADA', '¿MÁS PENSIÓN?'], 'Y VOLVIÓ A TRABAJAR', 'verde', 'lluvia'],
+ ['oficina', 'abuela', 'hold', 'happy', 'SE LLAMA FLEXIBLE', 'A TIEMPO PARCIAL', 'amarillo', 'papeles'],
+ ['escenario', 'abuela', 'point', 'happy', '33 % → 80 %', 'DE JORNADA', 'azul', 'reloj'],
+ ['banco', 'abuela', ['idle', 'cheer'], ['happy', 'happy'], ['6 MESES', '+15 % / +25 %'], 'SEGÚN LA JORNADA', 'verde', 'calendario+monedas'],
+ 'CTA']);

@@ -23,7 +23,7 @@ Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels
 #jubilacion #pensiones #seguridadsocial #jubilometro
 
 ## 18-profesion
-**Título:** Bombero: se jubila antes… y sin perder ni un euro #shorts
-**Texto:** Es bombero. Se jubila antes que tú... y no pierde ni un euro de pensión. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Minero: se jubila antes… y sin perder ni un euro #shorts
+**Texto:** Baja a la mina cada día. Es minero, y se jubila antes que tú... sin perder ni un euro de pensión. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 

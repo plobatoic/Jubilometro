@@ -3,8 +3,8 @@
 Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-05`.
 
 ## 19-compensa
-**Título:** Se jubiló 2 años antes… y años después empezó a PERDER dinero #shorts
-**Texto:** Se jubiló dos años antes para disfrutar... y a partir de los setenta y tantos empezó a perder dinero. Cada año. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Dos amigos: uno se jubila 2 años antes y el otro espera… ¿quién cobra más? #shorts
+**Texto:** Dos amigos. Uno se jubila dos años antes. El otro espera. ¿Quién cobra más al final? 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 
 ## 20-discapacidad

@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['shrug', 'cheer'], ['worried', 'happy'], ['ME FALTAN AÑOS', '4 VÍAS'], null, 'verde', 'salta'],
- ['oficina', 'luis', 'hold', 'happy', '1 · TRABAJAR', '2 · CONVENIO ESPECIAL', 'azul'],
- ['oficina', 'luis', 'point', 'happy', '3 · BECAS', 'HASTA 5 AÑOS', 'amarillo'],
- ['empleo', 'luis', 'think', 'happy', '4 · VIDA LABORAL', 'PARTOS · EXTRANJERO', 'verde'],
+ ['parque', 'abuela', ['think', 'cheer'], ['worried', 'happy'], ['FALTAN AÑOS', '4 VÍAS LEGALES'], 'PARA JUBILARTE', 'amarillo', 'calendario+salta'],
+ ['oficina', 'abuela', ['point', 'pointL'], 'happy', ['1 · TRABAJAR', '2 · CONVENIO'], null, 'azul', 'papeles'],
+ ['aula', 'abuela', 'point', 'happy', '3 · HASTA 5 AÑOS', 'PRÁCTICAS Y BECAS', 'verde', 'hucha'],
+ ['despacho', 'abuela', 'think', 'happy', '4 · VIDA LABORAL', 'PARTOS · OTROS PAÍSES', 'amarillo', 'movil:REVISA'],
  'CTA']);

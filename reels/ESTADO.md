@@ -42,13 +42,13 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 2 | 14-subsidio-52 | En paro con 55… y el Estado le paga la cotización | 🎙️ |
 | 3 | 15-activa | Cobra el 100 % de la pensión… y sigue trabajando | 🎙️ |
 | 4 | 16-despido-60 | Despedido a los 60: el plan en 3 pasos hasta la jubilación | 🎙️ |
-| 5 | 18-profesion | Bombero: se jubila antes… y sin perder ni un euro | 🎙️ |
+| 5 | 18-profesion | Minero: se jubila antes… y sin perder ni un euro | 🎙️ |
 
 ## Semana 05 — 0/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 19-compensa | Se jubiló 2 años antes… y años después empezó a PERDER dinero | 🎙️ |
+| 1 | 19-compensa | Dos amigos: uno se jubila 2 años antes y el otro espera… ¿quién cobra más? | 🎙️ |
 | 2 | 20-discapacidad | Se jubiló a los 56… y sin recorte en la pensión | 🎙️ |
 | 3 | 21-edad-1960 | Nació en 1960 y creía que se jubilaba a los 66 y 8 meses. Error | 🎙️ |
 | 4 | 22-documentos | Fue con una carpeta llena de papeles… y solo necesitaba 3 | 🎙️ |
@@ -62,7 +62,7 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 2 | 25-mito-37 | «Con 37 años cotizados me jubilo a los 65». FALSO | 🎙️ |
 | 3 | 26-faltan-anos | ¿Te faltan años cotizados? 4 vías legales para llegar | 🎙️ |
 | 4 | 27-mili | ¿La mili cuenta para jubilarte antes? Sí, pero con truco | 🎙️ |
-| 5 | 28-paro-60 | Despedido a los 60: esto es lo que cobra de paro | 🎙️ |
+| 5 | 28-paro-60 | Paro a los 60: la sorpresa de lo que cobras el primer mes | 🎙️ |
 
 ## Semana 07 — 0/5 terminados
 
@@ -291,7 +291,7 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 1 | s29-reservar-imserso | Tienes la carta del Imserso… ¿y ahora cómo se RESERVA? | 🎙️ |
 | 2 | s29-vender-vivienda | Vendió su casa con más de 65 años… y la ganancia NO tributa | 🎙️ |
 | 3 | s29-pnc-invalidez | ¿Una pensión SIN haber cotizado? Existe, desde los 18 años | 🎙️ |
-| 4 | s29-pension-baja-comunidad | Cobra una pensión baja… y su comunidad se la COMPLETA | 🎙️ |
+| 4 | s29-pension-baja-comunidad | Pensión baja: en Navarra o el País Vasco, DÓNDE vives lo cambia todo | 🎙️ |
 | 5 | s29-seguro-salud | Firmó un seguro de salud… y pueden NO renovárselo | 🎙️ |
 
 ## Semana 30 — 0/5 terminados

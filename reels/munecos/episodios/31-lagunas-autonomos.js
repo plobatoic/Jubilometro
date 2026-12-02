@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'paco', ['idle', 'shock'], ['neutral', 'shocked'], ['AUTÓNOMO', '= 0 €'], null, 'rojo'],
- ['escenario', 'paco', 'think', 'neutral', 'LAGUNAS', 'MESES SIN COTIZAR', 'azul'],
- ['escenario', 'paco', 'shrug', 'sad', 'AUTÓNOMOS: CERO', 'BAJAN LA PENSIÓN', 'rojo', 'monedas-'],
- ['oficina', 'paco', 'point', 'happy', '6 MESES', 'TRAS UN CESE DE ACTIVIDAD', 'verde'],
+ ['noche', 'luis', ['think', 'shock'], ['worried', 'shocked'], ['SIN COTIZAR', 'CUENTA COMO 0'], 'AUTÓNOMO', 'rojo', 'calendario+monedas-'],
+ ['despacho', 'luis', 'point', 'neutral', 'LAGUNAS', 'MESES SIN COTIZAR', 'amarillo', 'papeles'],
+ ['banco', 'luis', ['hips', 'shrug'], ['smug', 'sad'], ['ASALARIADOS: SÍ', 'AUTÓNOMOS: NO'], 'SE RELLENAN LAS LAGUNAS', 'rojo', 'monedas-+con:paco:cheer:smug'],
+ ['juzgado', 'luis', ['stop', 'cheer'], ['worried', 'happy'], 'SOLO 6 MESES', 'TRAS EL FIN DEL CESE', 'verde', 'reloj'],
  'CTA']);
