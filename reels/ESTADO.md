@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 129 terminados · 20 pendientes.**
+**Total: 149 reels en 30 semanas · 134 terminados · 15 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -264,15 +264,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s26-bono-social | Pagaba la luz entera… y tenía derecho a un DESCUENTO | ✅ |
 | 5 | s26-universidad-mayores | Se jubiló SIN bachillerato… y puede estudiar en la universidad | ✅ |
 
-## Semana 27 — 0/5 terminados
+## Semana 27 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s27-viajes-imserso | 4 días de viaje por 132,91 €… con el Imserso | 🎙️ |
-| 2 | s27-declaracion-renta | Cobra solo la pensión… ¿tiene que hacer la RENTA? | 🎙️ |
-| 3 | s27-pension-no-contributiva | Nunca cotizó lo suficiente… y a los 65 puede cobrar pensión | 🎙️ |
-| 4 | s27-tramites-online | Le daba miedo hacer trámites por internet… hasta que descubrió esto | 🎙️ |
-| 5 | s27-hipoteca-inversa | Tiene casa… ¿puede sacarle DINERO sin dejar de vivir en ella? | 🎙️ |
+| 1 | s27-viajes-imserso | 4 días de viaje por 132,91 €… con el Imserso | ✅ |
+| 2 | s27-declaracion-renta | Cobra solo la pensión… ¿tiene que hacer la RENTA? | ✅ |
+| 3 | s27-pension-no-contributiva | Nunca cotizó lo suficiente… y a los 65 puede cobrar pensión | ✅ |
+| 4 | s27-tramites-online | Le daba miedo hacer trámites por internet… hasta que descubrió esto | ✅ |
+| 5 | s27-hipoteca-inversa | Tiene casa… ¿puede sacarle DINERO sin dejar de vivir en ella? | ✅ |
 
 ## Semana 28 — 0/5 terminados
 
