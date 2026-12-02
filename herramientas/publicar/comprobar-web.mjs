@@ -36,7 +36,8 @@ const meta = (html, atributo, nombre) => {
 
 let fallos = 0;
 const enlaces = new Map();
-for (const [url, { estado }] of Object.entries(entradas)) {
+// noindex: true = guía que se deja a propósito fuera de Google (p. ej. las de elecciones por tema desde el 26/11/2026)
+for (const [url, { estado, noindex }] of Object.entries(entradas)) {
   if (estado !== 'publish') continue;
   const d = articulos.get(url);
   const problemas = [];
@@ -46,9 +47,10 @@ for (const [url, { estado }] of Object.entries(entradas)) {
   const titulo = decodificar(html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '').trim();
   if (titulo !== d.titulo_seo) problemas.push(`title «${titulo}»`);
   if (meta(html, 'name', 'description') !== d.meta_descripcion) problemas.push('meta description distinta');
-  if (/<meta[^>]+name="robots"[^>]+noindex/i.test(html)) problemas.push('noindex');
+  const conNoindex = /<meta[^>]+name="robots"[^>]+noindex/i.test(html);
+  if (conNoindex !== Boolean(noindex)) problemas.push(noindex ? 'debería llevar noindex' : 'noindex');
   const canonical = html.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/)?.[1];
-  if (canonical !== `${WEB}${url}`) problemas.push(`canonical ${canonical}`);
+  if (!noindex && canonical !== `${WEB}${url}`) problemas.push(`canonical ${canonical}`);
   const h1 = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => decodificar(m[1].replace(/<[^>]+>/g, '')).trim());
   if (h1.length !== 1 || h1[0] !== d.h1) problemas.push(`H1: ${JSON.stringify(h1)}`);
   const jsonld = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];

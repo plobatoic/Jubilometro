@@ -581,27 +581,27 @@
   },
   "/elecciones/programa-erc-pensiones/": {
     "id": 1352,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/programa-frente-amplio-pensiones/": {
     "id": 1353,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/programa-pnv-pensiones/": {
     "id": 1354,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/programa-pp-pensiones/": {
     "id": 1355,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/programa-psoe-pensiones/": {
     "id": 1356,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/programa-vox-pensiones/": {
     "id": 1357,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/propuestas-pensiones-partidos/": {
     "id": 1358,
@@ -609,30 +609,36 @@
   },
   "/elecciones/programa-eh-bildu-pensiones/": {
     "id": 1401,
-    "estado": "publish"
+    "estado": "draft"
   },
   "/elecciones/dependencia-cuidados-partidos/": {
     "id": 1410,
-    "estado": "publish"
+    "estado": "publish",
+    "noindex": true
   },
   "/elecciones/personas-mayores-partidos/": {
     "id": 1411,
-    "estado": "publish"
+    "estado": "publish",
+    "noindex": true
   },
   "/elecciones/sanidad-partidos/": {
     "id": 1412,
-    "estado": "publish"
+    "estado": "publish",
+    "noindex": true
   },
   "/elecciones/impuestos-partidos/": {
     "id": 1413,
-    "estado": "publish"
+    "estado": "publish",
+    "noindex": true
   },
   "/elecciones/vivienda-partidos/": {
     "id": 1414,
-    "estado": "publish"
+    "estado": "publish",
+    "noindex": true
   },
   "/elecciones/empleo-bajas-discapacidad-partidos/": {
     "id": 1415,
-    "estado": "publish"
+    "estado": "publish",
+    "noindex": true
   }
 }
