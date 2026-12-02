@@ -1,9 +1,9 @@
 # Estado de los reels
 
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
-Leyenda: ✅ terminado (vídeo listo) · 🎙️ falta la voz (guion y escenas listos y probados) · 🗂️ formato antiguo de tarjetas
+Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 5 terminados · 144 esperan la voz.**
+**Total: 149 reels en 30 semanas · 9 terminados · 140 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -14,14 +14,14 @@ Leyenda: ✅ terminado (vídeo listo) · 🎙️ falta la voz (guion y escenas l
 | 3 | 03-activa | ¿Se puede cobrar la pensión y seguir trabajando? Sí, con la jubilación activa. | 🗂️ ✅ |
 | 4 | 04-involuntaria | ¿Te han despedido o estás en un ERE? Puede que te jubiles antes de lo que crees. | 🗂️ ✅ |
 
-## Semana 02 — 1/5 terminados
+## Semana 02 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 05-15-anos | Cotizó 15 años justos… y le dieron la MITAD | 🎙️ |
-| 2 | 06-convenio | Sin trabajo y sin paro: el truco para seguir sumando años | 🎙️ |
-| 3 | 07-cuanto-tarda | Pidió la jubilación y en una semana ya la tenía | 🎙️ |
-| 4 | 08-otro-pais | Su cuñado le dijo que sus años en Alemania no valían | 🎙️ |
+| 1 | 05-15-anos | Cotizó 15 años justos… y le dieron la MITAD | ✅ |
+| 2 | 06-convenio | Sin trabajo y sin paro: el truco para seguir sumando años | ✅ |
+| 3 | 07-cuanto-tarda | Pidió la jubilación y en una semana ya la tenía | ✅ |
+| 4 | 08-otro-pais | Su cuñado le dijo que sus años en Alemania no valían | ✅ |
 | 5 | 04-involuntaria | ¿Te han despedido o estás en un ERE? Puede que te jubiles antes de lo que crees. | ✅ |
 
 ## Semana 03 — 0/5 terminados
@@ -304,6 +304,3 @@ Leyenda: ✅ terminado (vídeo listo) · 🎙️ falta la voz (guion y escenas l
 | 4 | s30-pension-extranjero | Se fue a vivir al extranjero… ¿y su pensión? | 🎙️ |
 | 5 | s30-viajes-comunidades | Además del Imserso, tu comunidad también te manda de BALNEARIO | 🎙️ |
 
-## Siguiente paso
-
-Con la grabación del usuario: clonar la voz (`reels/munecos/voz/locutar.py`), probar un párrafo y, si se aprueba, locutar y renderizar semana a semana con `sh reels/munecos/hacer-semana.sh reels/semana-NN`.
