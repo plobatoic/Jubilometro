@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "ayuda dependencia canarias"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,13 +25,13 @@ fuentes_legales:
 
 # Dependencia en Canarias: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de Canarias, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de Canarias, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En Canarias, la dependencia se pide con la solicitud oficial, un **informe de salud en el modelo del anexo II** firmado por un médico del Servicio Canario de la Salud (o de tu mutualidad), el **certificado de empadronamiento** y los de residencia en España. Se presenta **por internet** en la sede electrónica del Gobierno de Canarias o **en persona** en cualquier registro. La resuelve la **Dirección General de Dependencia**.
 >
-> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, a diferencia de otras comunidades, si no contesta la solicitud se entiende **concedida** (silencio positivo). Según el Imserso, la media real fue de **214 días** desde la solicitud hasta la prestación, frente a 293 en España.
+> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, a diferencia de otras comunidades, si no contesta la solicitud se entiende **concedida** (silencio positivo). Según el Imserso, la media real fue de **184 días** desde la solicitud hasta la prestación, frente a 277 en España.
 
 ## Quién puede pedirla
 
@@ -53,13 +53,13 @@ El procedimiento lo regula el **Decreto 46/2025** del Gobierno de Canarias, junt
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en Canarias frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en Canarias frente a España (días, datos a 31 de octubre de 2026) -->
 | | Canarias | España |
 |---|---|---|
-| De la solicitud al grado | 138 días | 220 días |
-| Del grado a la prestación | 45 días | 50 días |
-| De la solicitud a la prestación | 214 días | 293 días |
-| Personas esperando seis meses o más | 209 | 128.336 |
+| De la solicitud al grado | 119 días | 212 días |
+| Del grado a la prestación | 38 días | 48 días |
+| De la solicitud a la prestación | 184 días | 277 días |
+| Personas esperando seis meses o más | 202 | 117.027 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3).
 
@@ -67,24 +67,24 @@ Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documenta
 
 ## Qué ayudas se dan en Canarias
 
-A 30 de septiembre de 2026, **79.828 personas** tenían resuelto su PIA en Canarias y **67.740** (el 84,86 %) recibían ya alguna prestación, el porcentaje más bajo de España (98,11 % de media). De las 12.088 que aún no la cobraban, el Imserso atribuye **11.352** a motivos ajenos a la Administración. Así se reparten las ayudas:
+A 31 de octubre de 2026, **81.197 personas** tenían resuelto su PIA en Canarias y **69.903** (el 86,09 %) recibían ya alguna prestación, el porcentaje más bajo de España (98,15 % de media). De las 11.294 que aún no la cobraban, el Imserso atribuye **10.578** a motivos ajenos a la Administración. Así se reparten las ayudas:
 
-<!-- tabla: Prestaciones de dependencia en Canarias (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en Canarias (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación por cuidados familiares | 35.533 | 35,33 % |
-| Prestación vinculada al servicio | 30.225 | 30,06 % |
-| Teleasistencia | 17.589 | 17,49 % |
-| Atención residencial | 6.478 | 6,44 % |
-| Centros de día y de noche | 5.985 | 5,95 % |
-| Prevención de la dependencia y promoción de la autonomía | 2.388 | 2,37 % |
-| Ayuda a domicilio | 1.670 | 1,66 % |
-| Prestación de asistencia personal | 697 | 0,69 % |
+| Prestación por cuidados familiares | 36.665 | 35,22 % |
+| Prestación vinculada al servicio | 31.071 | 29,85 % |
+| Teleasistencia | 18.732 | 18,00 % |
+| Atención residencial | 6.531 | 6,27 % |
+| Centros de día y de noche | 6.016 | 5,78 % |
+| Prevención de la dependencia y promoción de la autonomía | 2.400 | 2,31 % |
+| Ayuda a domicilio | 1.874 | 1,80 % |
+| Prestación de asistencia personal | 802 | 0,77 % |
 
-Cada persona recibe de media **1,26 prestaciones**, de las cifras más bajas de España (1,45 de media). Lo que distingue a Canarias:
+Cada persona recibe de media **1,28 prestaciones**, de las cifras más bajas de España (1,45 de media). Lo que distingue a Canarias:
 
-- La **prestación vinculada al servicio**, para pagar una residencia, un centro de día u otro servicio privado acreditado, llega al **30,06 %**, más del triple que en España (9,47 %).
-- La **ayuda a domicilio** casi no se usa: el 1,66 % frente al 16,23 % de media.
+- La **prestación vinculada al servicio**, para pagar una residencia, un centro de día u otro servicio privado acreditado, llega al **29,85 %**, más del triple que en España (9,45 %).
+- La **ayuda a domicilio** casi no se usa: el 1,80 % frente al 16,21 % de media.
 
 **Cuantía media de la prestación por cuidados familiares en Canarias**: 165,01 euros al mes con grado I, 284,94 con grado II y 430,26 con grado III, por encima de la media española en los grados II y III (174,91, 278,78 y 386,36). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
@@ -119,7 +119,7 @@ En Canarias el silencio es estimatorio: según la ficha oficial del trámite, si
 
 ### ¿Cuánto tarda la dependencia en Canarias?
 
-Según el Imserso, la media fue de 214 días desde la solicitud hasta la prestación (datos a septiembre de 2026). Por fases, la media fue de 138 días hasta el grado y de 45 del grado a la prestación (cada media sale de expedientes distintos, por eso no suman 214).
+Según el Imserso, la media fue de 184 días desde la solicitud hasta la prestación (datos a octubre de 2026). Por fases, la media fue de 119 días hasta el grado y de 38 del grado a la prestación (cada media sale de expedientes distintos, por eso no suman 184).
 
 ### ¿Cómo pido una revisión del grado?
 
@@ -129,7 +129,7 @@ Con el trámite de revisión del grado de dependencia de la misma sede electrón
 
 - [Gobierno de Canarias: reconocimiento de la situación de dependencia y del derecho a las prestaciones (trámite 2066)](https://sede.gobiernodecanarias.org/sede/tramites/2066).
 - [Gobierno de Canarias: revisión del grado de dependencia](https://sede.gobiernodecanarias.org/sede/movil/procedimientos_servicios/tramites/2141).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 - [Decreto-ley 3/2023 de Canarias, cuantías máximas de la vinculada y de los cuidados familiares](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12086) y [Decreto-ley 2/2026, asistencia personal y grado III+](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9043) (BOE).
@@ -144,4 +144,4 @@ Con el trámite de revisión del grado de dependencia de la misma sede electrón
 
 *Este artículo es informativo y no sustituye la información del Gobierno de Canarias, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026, cuantías máximas propias de Canarias (Decretos-leyes 3/2023 y 2/2026) y compatibilidad de la ayuda a domicilio; la excepción del grado I y medias por fases aclaradas. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026, cuantías máximas propias de Canarias (Decretos-leyes 3/2023 y 2/2026) y compatibilidad de la ayuda a domicilio; la excepción del grado I y medias por fases aclaradas. 5 de octubre de 2026, primera versión.*

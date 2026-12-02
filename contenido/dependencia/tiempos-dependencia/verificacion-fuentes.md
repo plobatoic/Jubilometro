@@ -10,3 +10,10 @@
 | 6 | Ocho territorios por debajo de 180 días: Ceuta (75), Aragón (109), Castilla y León (120), La Rioja (130), País Vasco (130), Castilla-La Mancha (166), Cantabria (169), Melilla (178) | Tabla 9 | Lectura de la tabla | Cálculo propio |
 | 7 | Plazo máximo de 3 meses para resolver el procedimiento (art. 28.1) y tramitación urgente en casos de especial vulnerabilidad (art. 28.7), desde el 23/10/2026 | Ley 4/2026, art. 2.27 | Texto del BOE | Verificado en BOE (20/10/2026) |
 | 8 | Plazo máximo de tres meses desde la solicitud hasta la resolución de la prestación, desde el 12/11/2026 (antes, seis) | Real Decreto-ley 36/2026 (BOE-A-2026-23605), disposición final primera, que modifica la disposición final primera.2 y 3 de la Ley 39/2006; entrada en vigor, disposición final sexta | BOE del 11/11/2026 | Verificado en BOE (11/11/2026) |
+
+
+## 02/12/2026 · Datos del Imserso a 31 de octubre de 2026
+
+- Fuente: Imserso, «Información estadística del SAAD. Situación a 31 de octubre de 2026» (estsisaad_20261031.xlsx, https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx), descargado el 2/12/2026.
+- Método: cada cifra de la guía que venía del informe a 30/09/2026 (estsisaad_20260930.xlsx) se localizó en su celda (hoja, fila de la comunidad o «Total Nacional», columna) y se sustituyó por la misma celda del informe de octubre. Hojas: 9TiempoEspera (tiempos), 10pend (personas esperando seis meses o más), 41benpresaad y 12BenefEfect (personas con PIA y prestaciones), 63cperfcuidadorCCAA (parentesco del cuidador), 7IntensidadCCAA (horas), 8Cuantía* (cuantías medias). Los tiempos se calculan sobre las resoluciones del 1/11/2025 al 31/10/2026.
+- Comparaciones revisadas con los datos nuevos (más rápidas: Ceuta 71, Aragón 107, Castilla y León 122, La Rioja 124, País Vasco 130; más lentas: Murcia 527, Asturias 407, Andalucía 396; ocho territorios por debajo de 180 días; media de España 277).

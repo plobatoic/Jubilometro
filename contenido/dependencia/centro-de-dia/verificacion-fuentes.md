@@ -17,3 +17,10 @@
 ## 02/12/2026 · Compatibilidad entre prestaciones
 
 - Añadida una frase en «Con qué es compatible». Fuente: Artículo 16 del Real Decreto 1051/2013 (BOE-A-2013-13811), con la redacción de la disposición final segunda, apartado seis, del Real Decreto-ley 36/2026 (BOE-A-2026-23605): «Los servicios y prestaciones económicas del Sistema podrán reconocerse de forma combinada en el programa individual de atención, de acuerdo con la voluntad, deseos y preferencias de la persona en situación de dependencia, dentro de las intensidades y cuantías que correspondan a su grado de dependencia y en los términos de este artículo.» Cotejado en el BOE (versión consolidada, API de datos abiertos) el 02/12/2026. Plazo hasta el 1 de enero de 2030 para que las comunidades adapten sus regímenes de incompatibilidad: disposición adicional 21.ª de la Ley 39/2006 (versión consolidada, texto de la Ley 4/2026, BOE-A-2026-20528).
+
+
+## 02/12/2026 · Datos del Imserso a 31 de octubre de 2026
+
+- Fuente: Imserso, «Información estadística del SAAD. Situación a 31 de octubre de 2026» (estsisaad_20261031.xlsx, https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx), descargado el 2/12/2026.
+- Método: cada cifra de la guía que venía del informe a 30/09/2026 (estsisaad_20260930.xlsx) se localizó en su celda (hoja, fila de la comunidad o «Total Nacional», columna) y se sustituyó por la misma celda del informe de octubre. Hojas: 9TiempoEspera (tiempos), 10pend (personas esperando seis meses o más), 41benpresaad y 12BenefEfect (personas con PIA y prestaciones), 63cperfcuidadorCCAA (parentesco del cuidador), 7IntensidadCCAA (horas), 8Cuantía* (cuantías medias). Los tiempos se calculan sobre las resoluciones del 1/11/2025 al 31/10/2026.
+- Comparaciones revisadas con los datos nuevos (más rápidas: Ceuta 71, Aragón 107, Castilla y León 122, La Rioja 124, País Vasco 130; más lentas: Murcia 527, Asturias 407, Andalucía 396; ocho territorios por debajo de 180 días; media de España 277).

@@ -32,7 +32,7 @@ fuentes_legales:
 >
 > En el País Vasco no hay un único trámite: la dependencia la valora y la resuelve la **diputación foral de tu territorio** (Álava, Bizkaia o Gipuzkoa). En los tres, el camino empieza en los **servicios sociales de base de tu ayuntamiento**, con cita con la trabajadora o el trabajador social, que prepara la solicitud y la envía a la diputación. Después, un equipo te hace la **valoración en tu domicilio**.
 >
-> Es de las comunidades más rápidas de España: según el Imserso, la media fue de **130 días** desde la solicitud hasta la prestación, frente a 293 en el conjunto del país. Solo Aragón (109) y Castilla y León (120) tardan menos, además de la ciudad de Ceuta. Y es donde más se usa la **prestación de asistencia personal**.
+> Es de las comunidades más rápidas de España: según el Imserso, la media fue de **130 días** desde la solicitud hasta la prestación, frente a 277 en el conjunto del país. Solo Aragón (109) y Castilla y León (120) tardan menos, además de la ciudad de Ceuta. Y es donde más se usa la **prestación de asistencia personal**.
 
 ## Quién puede pedirla
 
@@ -72,39 +72,39 @@ La solicitud se dirige al **Instituto Foral de Bienestar Social (IFBS)**, en la 
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en el País Vasco frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en el País Vasco frente a España (días, datos a 31 de octubre de 2026) -->
 | | País Vasco | España |
 |---|---|---|
-| De la solicitud al grado | 79 días | 220 días |
-| Del grado a la prestación | 48 días | 50 días |
-| De la solicitud a la prestación | 130 días | 293 días |
-| Personas esperando seis meses o más | 9.051 | 128.336 |
+| De la solicitud al grado | 80 días | 212 días |
+| Del grado a la prestación | 47 días | 48 días |
+| De la solicitud a la prestación | 130 días | 277 días |
+| Personas esperando seis meses o más | 9.095 | 117.027 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3), con los tres territorios juntos. Casi todas las personas que esperan más de seis meses (8.917) ya tienen el grado reconocido y lo que les falta es la resolución de su PIA, es decir, de sus servicios o ayudas. Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)).
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3), con los tres territorios juntos. Casi todas las personas que esperan más de seis meses (8.961) ya tienen el grado reconocido y lo que les falta es la resolución de su PIA, es decir, de sus servicios o ayudas. Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)).
 
 Si tu caso se retrasa, mira [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y [cómo reclamar](/dependencia/reclamar-dependencia/).
 
 ## Qué ayudas se dan en el País Vasco
 
-A 30 de septiembre de 2026, **75.257 personas** tenían resuelto su PIA en el País Vasco, y todas recibían ya alguna prestación. Así se reparten:
+A 31 de octubre de 2026, **75.591 personas** tenían resuelto su PIA en el País Vasco, y todas recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en el País Vasco (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en el País Vasco (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación por cuidados familiares | 40.783 | 37,34 % |
-| Teleasistencia | 29.294 | 26,82 % |
-| Atención residencial | 13.586 | 12,44 % |
-| Centros de día y de noche | 7.868 | 7,20 % |
-| Prestación de asistencia personal | 7.783 | 7,13 % |
-| Ayuda a domicilio | 7.428 | 6,80 % |
-| Prestación vinculada al servicio | 1.375 | 1,26 % |
-| Prevención de la dependencia y promoción de la autonomía | 1.118 | 1,02 % |
+| Prestación por cuidados familiares | 41.012 | 37,42 % |
+| Teleasistencia | 29.351 | 26,78 % |
+| Atención residencial | 13.626 | 12,43 % |
+| Centros de día y de noche | 7.910 | 7,22 % |
+| Prestación de asistencia personal | 7.733 | 7,06 % |
+| Ayuda a domicilio | 7.455 | 6,80 % |
+| Prestación vinculada al servicio | 1.406 | 1,28 % |
+| Prevención de la dependencia y promoción de la autonomía | 1.117 | 1,02 % |
 
 Cada persona recibe de media **1,45 prestaciones**, igual que en el conjunto de España. Lo que distingue a Euskadi:
 
-- La **prestación de asistencia personal**, que paga a un asistente contratado para ayudarte en tu día a día, llega al 7,13 % de las prestaciones, **más de trece veces** la media española (0,53 %). Más de la mitad de todas las de España se pagan aquí.
-- La **atención residencial** (12,44 %) y los **centros de día** (7,20 %) pesan más que en el resto del país (7,45 % y 4,37 %).
-- La **ayuda a domicilio** (6,80 %) pesa mucho menos que en España (16,23 %).
+- La **prestación de asistencia personal**, que paga a un asistente contratado para ayudarte en tu día a día, llega al 7,06 % de las prestaciones, **más de trece veces** la media española (0,53 %). Más de la mitad de todas las de España se pagan aquí.
+- La **atención residencial** (12,43 %) y los **centros de día** (7,22 %) pesan más que en el resto del país (7,37 % y 4,32 %).
+- La **ayuda a domicilio** (6,80 %) pesa mucho menos que en España (16,21 %).
 
 **Cuantía media de la prestación por cuidados familiares en el País Vasco**: 166,51 euros al mes con grado I, 285,73 con grado II y 385,50 con grado III (en España, 174,91, 278,78 y 386,36). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
@@ -116,7 +116,7 @@ En los servicios sociales de tu ayuntamiento, que envían la solicitud a la dipu
 
 ### ¿Cuánto tarda la dependencia en el País Vasco?
 
-Según el Imserso, la media fue de 130 días desde la solicitud hasta la prestación (datos a septiembre de 2026), empatada con La Rioja como la tercera comunidad autónoma más rápida, tras Aragón y Castilla y León. En Gipuzkoa, la Diputación tiene tres meses para resolver la valoración. Para la prestación, la ley estatal da como máximo tres meses desde el 12 de noviembre de 2026 (antes, seis).
+Según el Imserso, la media fue de 130 días desde la solicitud hasta la prestación (datos a octubre de 2026), la cuarta comunidad autónoma más rápida, tras Aragón, Castilla y León y La Rioja. En Gipuzkoa, la Diputación tiene tres meses para resolver la valoración. Para la prestación, la ley estatal da como máximo tres meses desde el 12 de noviembre de 2026 (antes, seis).
 
 ### ¿Qué documentos necesito en Gipuzkoa?
 
@@ -124,7 +124,7 @@ Tu DNI, la solicitud de valoración y un informe de salud básico. La Diputació
 
 ### ¿Qué es la prestación de asistencia personal?
 
-Una ayuda para pagar a un asistente que te acompaña en tu vida diaria, en casa, en el trabajo o en tus estudios. En el País Vasco la cobran 7.783 personas, más que en ninguna otra comunidad.
+Una ayuda para pagar a un asistente que te acompaña en tu vida diaria, en casa, en el trabajo o en tus estudios. En el País Vasco la cobran 7.733 personas, más que en ninguna otra comunidad.
 
 ### ¿Me sirve el grado si me mudo a otra comunidad?
 
@@ -135,7 +135,7 @@ Sí. El grado de dependencia se reconoce en toda España. Al cambiar de comunida
 - [Diputación Foral de Gipuzkoa: valoración de la dependencia (BVD)](https://egoitza.gipuzkoa.eus/es/listado-tramites/-/tramiteak/xehetasuna/6/843).
 - [Diputación Foral de Bizkaia: guía «Valoración de la dependencia» (4 de mayo de 2026)](https://www.bizkaia.eus/es/web/comunicacion/noticias/-/news/detailView/diputacion-foral-de-bizkaia-y-ayuntamiento-de-bilbao-presentan-la-guia-valoracion-de-la-dependencia-para-apoyar-a-personas-dependientes-y-sus-familias).
 - [Diputación Foral de Álava, IFBS: solicitud de reconocimiento de la situación de dependencia (impreso 001)](https://egoitza.araba.eus/documents/1525748/1525983/001CAST+RE.+22-205_form.pdf/5bc3a7da-b512-94d0-92ef-1030fe051bff?t=1656931612363).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 
 ## Siguiente paso
@@ -148,4 +148,4 @@ Sí. El grado de dependencia se reconoce en toda España. Al cambiar de comunida
 
 *Este artículo es informativo y no sustituye la información de las diputaciones forales de Álava, Bizkaia y Gipuzkoa, que son quienes reconocen la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 12 de octubre de 2026, corregido el puesto del País Vasco en los tiempos de la dependencia: es la tercera comunidad más rápida, no la primera. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias); plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 12 de octubre de 2026, corregido el puesto del País Vasco en los tiempos de la dependencia: es la tercera comunidad más rápida, no la primera. 5 de octubre de 2026, primera versión.*

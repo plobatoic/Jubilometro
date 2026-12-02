@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Dependencia en Castilla y León 2026: cómo se pide y ayudas"
 h1: "Dependencia en Castilla y León: cómo se pide, cuánto tarda y qué ayudas se dan en 2026"
-meta_descripcion: "En Castilla y León la dependencia se pide en el CEAS, en registros o por internet, con un informe de salud oficial. Tarda 120 días de media. Pasos y ayudas."
+meta_descripcion: "En Castilla y León la dependencia se pide en el CEAS, en registros o por internet, con un informe de salud oficial. Tarda 122 días de media. Pasos y ayudas."
 url: /dependencia/castilla-y-leon/
 categoria: Dependencia
 miga: Dependencia en Castilla y León
@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "dependencia castilla y leon sede electronica"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,13 +26,13 @@ fuentes_legales:
 
 # Dependencia en Castilla y León: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Castilla y León, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Castilla y León, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En Castilla y León, la dependencia se pide con el **modelo oficial de solicitud** y un **informe sobre condiciones de salud** también en modelo oficial. Puedes presentarla en tu **Centro de Acción Social (CEAS)**, en las gerencias territoriales de Servicios Sociales, en cualquier registro o **por internet**. La gestiona la **Gerencia de Servicios Sociales** de la Junta.
 >
-> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver, y la Junta solo **30 días** si se trata de un menor de tres años. Según el Imserso, la media real fue de **120 días** desde la solicitud hasta la prestación, frente a 293 en España: en Castilla y León el grado y las ayudas se resuelven casi siempre a la vez.
+> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver, y la Junta solo **30 días** si se trata de un menor de tres años. Según el Imserso, la media real fue de **122 días** desde la solicitud hasta la prestación, frente a 277 en España: en Castilla y León el grado y las ayudas se resuelven casi siempre a la vez.
 
 ## Quién puede pedirla
 
@@ -56,13 +56,13 @@ Para dudas, llama también al **012** (983 327 850 desde fuera de la comunidad).
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en Castilla y León frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en Castilla y León frente a España (días, datos a 31 de octubre de 2026) -->
 | | Castilla y León | España |
 |---|---|---|
-| De la solicitud al grado | 119 días | 220 días |
-| Del grado a la prestación | 0 días | 50 días |
-| De la solicitud a la prestación | 120 días | 293 días |
-| Personas esperando seis meses o más | 1 | 128.336 |
+| De la solicitud al grado | 121 días | 212 días |
+| Del grado a la prestación | 0 días | 48 días |
+| De la solicitud a la prestación | 122 días | 277 días |
+| Personas esperando seis meses o más | 1 | 117.027 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El Imserso explica que en Castilla y León la mayoría de las resoluciones de grado y de prestación se hacen **de forma conjunta**: por eso el segundo tramo es de cero días. Es una de las comunidades más rápidas, y solo **1 persona** llevaba más de seis meses esperando.
 
@@ -70,21 +70,21 @@ Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documenta
 
 ## Qué ayudas se dan en Castilla y León
 
-A 30 de septiembre de 2026, **129.593 personas** tenían resuelto su PIA en Castilla y León y **126.723** (el 97,79 %) recibían ya alguna prestación. Así se reparten:
+A 31 de octubre de 2026, **130.378 personas** tenían resuelto su PIA en Castilla y León y **127.561** (el 97,84 %) recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en Castilla y León (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en Castilla y León (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación vinculada al servicio | 46.078 | 25,14 % |
-| Prestación por cuidados familiares | 41.674 | 22,74 % |
-| Teleasistencia | 36.819 | 20,09 % |
-| Ayuda a domicilio | 23.808 | 12,99 % |
-| Prevención de la dependencia y promoción de la autonomía | 14.288 | 7,80 % |
-| Atención residencial | 9.062 | 4,94 % |
-| Centros de día y de noche | 8.083 | 4,41 % |
-| Prestación de asistencia personal | 3.459 | 1,89 % |
+| Prestación vinculada al servicio | 46.234 | 25,08 % |
+| Prestación por cuidados familiares | 41.870 | 22,72 % |
+| Teleasistencia | 37.289 | 20,23 % |
+| Ayuda a domicilio | 23.832 | 12,93 % |
+| Prevención de la dependencia y promoción de la autonomía | 14.343 | 7,78 % |
+| Atención residencial | 9.178 | 4,98 % |
+| Centros de día y de noche | 8.062 | 4,37 % |
+| Prestación de asistencia personal | 3.509 | 1,90 % |
 
-Cada persona recibe de media **1,41 prestaciones** (en España, 1,45). Lo que distingue a Castilla y León es la **prestación vinculada al servicio**, una ayuda para pagar un servicio privado acreditado (residencia, centro de día o ayuda a domicilio) cuando no hay plaza pública: es la más frecuente, con el **25,14 %**, frente al 9,47 % de media en España. Para cobrarla, junto con la resolución recibes un **documento con un código** que entregas a la residencia, al centro o a la empresa que te atiende; así pueden informar cada mes a la Gerencia de los servicios prestados. Si lo pierdes, se puede volver a pedir en el portal del ciudadano de la Junta. También destacan la **prevención y promoción de la autonomía** (7,80 % frente al 3,33 %) y la **asistencia personal** (1,89 % frente al 0,53 %).
+Cada persona recibe de media **1,41 prestaciones** (en España, 1,45). Lo que distingue a Castilla y León es la **prestación vinculada al servicio**, una ayuda para pagar un servicio privado acreditado (residencia, centro de día o ayuda a domicilio) cuando no hay plaza pública: es la más frecuente, con el **25,08 %**, frente al 9,45 % de media en España. Para cobrarla, junto con la resolución recibes un **documento con un código** que entregas a la residencia, al centro o a la empresa que te atiende; así pueden informar cada mes a la Gerencia de los servicios prestados. Si lo pierdes, se puede volver a pedir en el portal del ciudadano de la Junta. También destacan la **prevención y promoción de la autonomía** (7,78 % frente al 3,33 %) y la **asistencia personal** (1,90 % frente al 0,53 %).
 
 **Cuantía media de la prestación por cuidados familiares en Castilla y León**: 128,36 euros al mes con grado I, 216,22 con grado II y 300,92 con grado III (en España, 174,91, 278,78 y 386,36). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)); la cuantía final depende de tu capacidad económica. Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
@@ -100,7 +100,7 @@ El informe sobre condiciones de salud en el modelo oficial de la Junta, para la 
 
 ### ¿Cuánto tarda la dependencia en Castilla y León?
 
-Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver (antes, seis); 30 días para menores de tres años. Según el Imserso, la media fue de 120 días desde la solicitud hasta la prestación (datos a septiembre de 2026), una de las más rápidas de España.
+Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver (antes, seis); 30 días para menores de tres años. Según el Imserso, la media fue de 122 días desde la solicitud hasta la prestación (datos a octubre de 2026), una de las más rápidas de España.
 
 ### ¿Qué teléfono tiene la dependencia en Castilla y León?
 
@@ -118,7 +118,7 @@ Una ayuda mensual para pagar una residencia, un centro de día o una ayuda a dom
 
 - [Junta de Castilla y León: reconocimiento de situación de dependencia (IAPA 1454)](https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Tramite/1259395711876/Tramite).
 - [Servicios Sociales de Castilla y León: preguntas frecuentes sobre dependencia](https://serviciossociales.jcyl.es/web/es/dependencia-discapacidad/preguntas-respuestas-frecuentes.html).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 
@@ -132,4 +132,4 @@ Una ayuda mensual para pagar una residencia, un centro de día o una ayuda a dom
 
 *Este artículo es informativo y no sustituye la información de la Junta de Castilla y León, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; corrección gramatical. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; corrección gramatical. 5 de octubre de 2026, primera versión.*

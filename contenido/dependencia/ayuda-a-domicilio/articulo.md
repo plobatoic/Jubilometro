@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "como se solicita ayuda a domicilio"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Servicio de ayuda a domicilio para mayores: cuántas horas dan, cuánto cuesta y cómo pedirlo
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -52,13 +52,13 @@ La norma es clara: las **tareas del hogar solo se prestan junto con la atención
 El [anexo II del Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) fija las horas mensuales según el grado. Tu comunidad puede dar más, pero no menos:
 
 <!-- tabla: Horas de ayuda a domicilio según el grado de dependencia -->
-| Grado | Horas al mes | Aproximadamente | Media real en España (septiembre de 2026) |
+| Grado | Horas al mes | Aproximadamente | Media real en España (octubre de 2026) |
 |---|---|---|---|
-| Grado I | 20 a 37 | 1 a 2 horas cada día laborable | 21 horas |
-| Grado II | 38 a 64 | 2 a 3 horas cada día laborable | 44,9 horas |
-| Grado III | 65 a 94 | 3 a 4,3 horas cada día laborable | 67,8 horas |
+| Grado I | 20 a 37 | 1 a 2 horas cada día laborable | 21,1 horas |
+| Grado II | 38 a 64 | 2 a 3 horas cada día laborable | 45,1 horas |
+| Grado III | 65 a 94 | 3 a 4,3 horas cada día laborable | 68 horas |
 
-Las medias son de la [estadística del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) a 30 de septiembre de 2026, cuando había **419.171 personas** con ayuda a domicilio de la dependencia (el 16 % de todas las prestaciones). La cifra concreta de horas se fija en tu **Programa Individual de Atención (PIA)**, que debe separar las horas de atención personal de las de tareas domésticas.
+Las medias son de la [estadística del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) a 31 de octubre de 2026, cuando había **425.041 personas** con ayuda a domicilio de la dependencia (el 16 % de todas las prestaciones). La cifra concreta de horas se fija en tu **Programa Individual de Atención (PIA)**, que debe separar las horas de atención personal de las de tareas domésticas.
 
 **Ojo:** una hora de ayuda a domicilio es un **módulo de atención**, no siempre 60 minutos seguidos: puede repartirse en visitas más cortas (por la mañana para levantarse y asearse, y por la noche para acostarse, por ejemplo).
 
@@ -121,10 +121,10 @@ Si prefieres contratar a una persona directamente, lee lo que cuesta una [cuidad
 
 **Mercedes, 79 años, grado III, vive sola.** Su PIA le reconoce **80 horas al mes**, dentro del tramo de 65 a 94 horas del grado III. La cuenta:
 
-- 80 horas ÷ 21,7 días laborables al mes = **3,7 horas al día** de lunes a viernes.
+- 80 horas ÷ 22,1 días laborables al mes = **3,7 horas al día** de lunes a viernes.
 - Le faltan 94 − 80 = **14 horas** para el máximo de su grado.
 
-Si su comunidad no tuviera horas disponibles, podría recibir la ayuda vinculada: entre **200 y 747,25 euros al mes**. La media real que se cobra en el grado III es de 614,47 euros, es decir, **el 82 % del máximo** (614,47 ÷ 747,25 = 0,822). Lo que cobre de verdad depende de su capacidad económica y de su comunidad, pero nunca puede bajar de 200 euros.
+Si su comunidad no tuviera horas disponibles, podría recibir la ayuda vinculada: entre **200 y 747,25 euros al mes**. La media real que se cobra en el grado III es de 616,12 euros (Imserso, octubre de 2026), es decir, **el 82 % del máximo** (616,12 ÷ 747,25 = 0,825). Lo que cobre de verdad depende de su capacidad económica y de su comunidad, pero nunca puede bajar de 200 euros.
 
 ## Preguntas frecuentes
 
@@ -163,7 +163,7 @@ Sí, en los servicios sociales de tu ayuntamiento, que tienen su propio servicio
 - [Real Decreto 1051/2013, de prestaciones de dependencia, artículos 8, 13 y 16 y anexos II, IV y V](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 - [Real Decreto-ley 36/2026, de 10 de noviembre, que modifica los artículos 8, 13 y 16 del Real Decreto 1051/2013 (en vigor desde el 12 de noviembre de 2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2026-23605) (BOE).
 - [Real Decreto-ley 11/2025, de 21 de octubre, que crea el grado III+ de dependencia extrema](https://www.boe.es/buscar/act.php?id=BOE-A-2025-21205) (BOE).
-- [Imserso: estadística del Sistema para la Autonomía y Atención a la Dependencia a 30 de septiembre de 2026](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadística del Sistema para la Autonomía y Atención a la Dependencia a 31 de octubre de 2026](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 
 ## Siguiente paso
 
@@ -177,4 +177,4 @@ Sí, en los servicios sociales de tu ayuntamiento, que tienen su propio servicio
 
 *Este artículo es informativo. Las horas concretas y el copago los fijan tu comunidad autónoma o tu ayuntamiento. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, mínimo y máximo de la ayuda económica por grado, qué hacer si no hay horas disponibles, reglas del servicio compartido (Real Decreto-ley 36/2026), ejemplo con números y dos preguntas frecuentes nuevas. 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): compatibilidades y ayuda a domicilio compartida, y datos del Imserso a 30 de septiembre de 2026; fecha de la reforma. 14 de octubre de 2026, enlaces a la cuidadora interna o externa y a las ayudas para adaptar la vivienda. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 1 de diciembre de 2026, mínimo y máximo de la ayuda económica por grado, qué hacer si no hay horas disponibles, reglas del servicio compartido (Real Decreto-ley 36/2026), ejemplo con números y dos preguntas frecuentes nuevas. 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): compatibilidades y ayuda a domicilio compartida, y datos del Imserso a 30 de septiembre de 2026; fecha de la reforma. 14 de octubre de 2026, enlaces a la cuidadora interna o externa y a las ayudas para adaptar la vivienda. 29 de septiembre de 2026, primera versión.*

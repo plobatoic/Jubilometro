@@ -19,3 +19,10 @@
 
 - Añadido que desde el 12/11/2026 la ley estatal da como máximo tres meses para resolver la prestación (antes, seis), en «Cuánto tarda» y en la pregunta frecuente. Fuente: Disposición final primera del Real Decreto-ley 36/2026, de 10 de noviembre (BOE-A-2026-23605, publicado el 11/11/2026, en vigor el 12/11/2026), que da nueva redacción a los apartados 2 y 3 de la disposición final primera de la Ley 39/2006 (BOE-A-2006-21990): plazo máximo de tres meses entre la solicitud y la resolución de reconocimiento de la prestación, y derecho de acceso desde la resolución o desde que pasen tres meses sin resolución expresa. Cotejado en el BOE el 02/12/2026 (texto original y versión consolidada).
 - Los tres meses de la Diputación de Gipuzkoa son un dato de su ficha ya verificado; no se han tocado.
+
+
+## 02/12/2026 · Datos del Imserso a 31 de octubre de 2026
+
+- Fuente: Imserso, «Información estadística del SAAD. Situación a 31 de octubre de 2026» (estsisaad_20261031.xlsx, https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx), descargado el 2/12/2026.
+- Método: cada cifra de la guía que venía del informe a 30/09/2026 (estsisaad_20260930.xlsx) se localizó en su celda (hoja, fila de la comunidad o «Total Nacional», columna) y se sustituyó por la misma celda del informe de octubre. Hojas: 9TiempoEspera (tiempos), 10pend (personas esperando seis meses o más), 41benpresaad y 12BenefEfect (personas con PIA y prestaciones), 63cperfcuidadorCCAA (parentesco del cuidador), 7IntensidadCCAA (horas), 8Cuantía* (cuantías medias). Los tiempos se calculan sobre las resoluciones del 1/11/2025 al 31/10/2026.
+- Comparaciones revisadas con los datos nuevos (más rápidas: Ceuta 71, Aragón 107, Castilla y León 122, La Rioja 124, País Vasco 130; más lentas: Murcia 527, Asturias 407, Andalucía 396; ocho territorios por debajo de 180 días; media de España 277).

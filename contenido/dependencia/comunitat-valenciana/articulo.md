@@ -28,7 +28,7 @@ fuentes_legales:
 >
 > En la Comunitat Valenciana, la dependencia se pide en los **servicios sociales de atención primaria del ayuntamiento** donde estés empadronado (también en otros registros o por internet), con un **informe de salud** en el modelo oficial. La Generalitat tiene **tres meses** para resolver el grado y **otros tres** para el Programa Individual de Atención (PIA).
 >
-> Si pasa el plazo sin resolución (**seis meses** según la Generalitat; la ley estatal da como máximo **tres** desde el 12 de noviembre de 2026), la solicitud se entiende **estimada** y la prestación se abona con efectos retroactivos, según la Generalitat. En la práctica, según el Imserso, la media fue de **297 días** desde la solicitud hasta la prestación.
+> Si pasa el plazo sin resolución (**seis meses** según la Generalitat; la ley estatal da como máximo **tres** desde el 12 de noviembre de 2026), la solicitud se entiende **estimada** y la prestación se abona con efectos retroactivos, según la Generalitat. En la práctica, según el Imserso, la media fue de **300 días** desde la solicitud hasta la prestación.
 
 ## Cómo se pide, paso a paso
 
@@ -43,37 +43,37 @@ Según la [Generalitat Valenciana](https://serviciossociales.gva.es/es/web/depen
    - Los datos bancarios para el cobro.
 3. **Informe social y valoración**: los servicios sociales elaboran un **informe social de tu entorno** y te avisan del día y la hora de la valoración.
 4. **Resolución del grado**, con los servicios y prestaciones que te corresponden.
-5. **PIA**: si tus preferencias encajan con el informe social y tu grado, el PIA se aprueba **automáticamente** según lo que pediste. Si no, recibirás una propuesta con **15 días para alegar**.
+5. **PIA**: si tus preferencias encajan con el informe social y tu grado, el PIA se aprueba **automáticamente** según lo que pediste. Si no, recibirás una propuesta con **10 días para alegar**.
 
 **Si cobras el complemento de gran invalidez** de la Seguridad Social, la Generalitat te reconoce **en todo caso el grado III**, aportando la resolución con la solicitud. Contra las resoluciones cabe **recurso de alzada** en un mes. Para dudas: teléfono **012**.
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en la Comunitat Valenciana frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en la Comunitat Valenciana frente a España (días, datos a 31 de octubre de 2026) -->
 | | Comunitat Valenciana | España |
 |---|---|---|
-| De la solicitud al grado | 253 días | 220 días |
-| Del grado a la prestación | 42 días | 50 días |
-| De la solicitud a la prestación | 297 días | 293 días |
-| Personas esperando seis meses o más | 16.945 | 128.336 |
+| De la solicitud al grado | 253 días | 212 días |
+| Del grado a la prestación | 44 días | 48 días |
+| De la solicitud a la prestación | 300 días | 277 días |
+| Personas esperando seis meses o más | 15.377 | 117.027 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El plazo legal valenciano es de tres meses para el grado y otros tres para el PIA, seis en total: el doble del máximo de tres meses que fija la ley estatal desde el 12 de noviembre de 2026 (antes, seis). Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/).
 
 ## Qué ayudas se dan en la Comunitat Valenciana
 
-A 30 de septiembre de 2026, **185.965 personas** tenían resuelto su PIA y **183.720** (el 98,8 %) recibían ya alguna prestación. Las más frecuentes:
+A 31 de octubre de 2026, **189.053 personas** tenían resuelto su PIA y **186.621** (el 98,7 %) recibían ya alguna prestación. Las más frecuentes:
 
-<!-- tabla: Prestaciones de dependencia en la Comunitat Valenciana (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en la Comunitat Valenciana (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación por cuidados familiares | 134.676 | 48,31 % |
-| Teleasistencia | 81.998 | 29,41 % |
-| Prestación vinculada al servicio | 28.517 | 10,23 % |
-| Atención residencial | 12.982 | 4,66 % |
-| Centros de día y de noche | 10.169 | 3,65 % |
-| Ayuda a domicilio | 7.286 | 2,61 % |
+| Prestación por cuidados familiares | 137.221 | 48,73 % |
+| Teleasistencia | 81.611 | 28,98 % |
+| Prestación vinculada al servicio | 28.890 | 10,26 % |
+| Atención residencial | 13.006 | 4,62 % |
+| Centros de día y de noche | 10.217 | 3,63 % |
+| Ayuda a domicilio | 7.447 | 2,64 % |
 
-La **ayuda a domicilio** pública tiene aquí un peso muy bajo (2,61 %, frente al 16,23 % en España), y la **prestación por cuidados familiares**, muy alto. **Cuantía media**: 180,98 euros al mes con grado I, 313,14 con grado II y 446,42 con grado III, la más alta de España en el grado III (en España, 174,91, 278,78 y 386,36). Los máximos que fija el Estado son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)), y las comunidades pueden añadir protección con fondos propios ([artículo 11.2 de la Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a11)).
+La **ayuda a domicilio** pública tiene aquí un peso muy bajo (2,64 %, frente al 16,21 % en España), y la **prestación por cuidados familiares**, muy alto. **Cuantía media**: 181,12 euros al mes con grado I, 313,31 con grado II y 446,79 con grado III, la más alta de España en el grado III (en España, 174,91, 278,37 y 385,74). Los máximos que fija el Estado son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)), y las comunidades pueden añadir protección con fondos propios ([artículo 11.2 de la Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a11)).
 
 ## Preguntas frecuentes
 
@@ -83,7 +83,7 @@ En los servicios sociales de atención primaria de tu ayuntamiento (registro mun
 
 ### ¿Cuánto tarda la dependencia en la Comunitat Valenciana?
 
-El plazo legal valenciano es de tres meses para el grado y otros tres para el PIA (la ley estatal da como máximo tres en total desde el 12 de noviembre de 2026). Según el Imserso, la media real fue de 297 días desde la solicitud hasta la prestación entre octubre de 2025 y septiembre de 2026.
+El plazo legal valenciano es de tres meses para el grado y otros tres para el PIA (la ley estatal da como máximo tres en total desde el 12 de noviembre de 2026). Según el Imserso, la media real fue de 300 días desde la solicitud hasta la prestación entre noviembre de 2025 y octubre de 2026.
 
 ### ¿Qué pasa si no contestan a tiempo?
 
@@ -95,13 +95,13 @@ Sí, en el modelo normalizado y elaborado por la sanidad pública, salvo que ten
 
 ### ¿Qué ayuda es la más habitual en la Comunitat Valenciana?
 
-La prestación por cuidados familiares (48,31 % de las prestaciones), seguida de la teleasistencia (29,41 %).
+La prestación por cuidados familiares (48,73 % de las prestaciones), seguida de la teleasistencia (28,98 %).
 
 ## Fuentes oficiales
 
 - [Generalitat Valenciana: reconocimiento inicial de la dependencia](https://serviciossociales.gva.es/es/web/dependencia/reconeixement-inicial-de-la-dependencia).
 - [Generalitat Valenciana: ficha del procedimiento 3256 (solicitud de reconocimiento del grado de dependencia)](https://www.gva.es/pdf/PR3256_es_amp.pdf).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) y [Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 
 ## Siguiente paso
@@ -114,4 +114,4 @@ La prestación por cuidados familiares (48,31 % de las prestaciones), seguida de
 
 *Este artículo es informativo y no sustituye la información de la Generalitat Valenciana, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, corregida la comparación con el plazo estatal, que desde el 12 de noviembre de 2026 es de tres meses y no de seis (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias); corregida la comparación con el plazo estatal, que desde el 12 de noviembre de 2026 es de tres meses y no de seis (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*

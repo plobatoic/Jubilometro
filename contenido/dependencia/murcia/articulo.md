@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Dependencia en Murcia 2026: solicitud, tasa, plazos y ayudas"
 h1: "Dependencia en la Región de Murcia: cómo se pide, qué tasa se paga, cuánto tarda y qué ayudas hay en 2026"
-meta_descripcion: "En Murcia la dependencia se pide al IMAS (procedimiento 7402) con informe del centro de salud y una tasa, con exenciones. Es la más lenta: 529 días de media."
+meta_descripcion: "En Murcia la dependencia se pide al IMAS (procedimiento 7402) con informe del centro de salud y una tasa, con exenciones. Es la más lenta: 527 días de media."
 url: /dependencia/murcia/
 categoria: Dependencia
 miga: Dependencia en la Región de Murcia
@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "ley dependencia murcia"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,13 +26,13 @@ fuentes_legales:
 
 # Dependencia en la Región de Murcia: cómo se pide, qué tasa se paga, cuánto tarda y qué ayudas hay en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Comunidad Autónoma de la Región de Murcia, Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Comunidad Autónoma de la Región de Murcia, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En la Región de Murcia, la dependencia se pide al **Instituto Murciano de Acción Social (IMAS)** con el **procedimiento 7402**, en persona en un registro o por la **sede electrónica** de la CARM. Necesitas el **certificado histórico de empadronamiento**, el **informe de salud** en el modelo oficial de tu centro de salud y el justificante de pago de la **tasa T-172**, de la que están **exentas** las familias con ingresos bajos.
 >
-> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, si no contesta, la solicitud se entiende **denegada**. Según el Imserso, la media real fue de **529 días** desde la solicitud hasta la prestación, la más larga de España (293 de media).
+> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, si no contesta, la solicitud se entiende **denegada**. Según el Imserso, la media real fue de **527 días** desde la solicitud hasta la prestación, la más larga de España (277 de media).
 
 ## Quién puede pedirla
 
@@ -46,11 +46,11 @@ Los **emigrantes retornados** acreditan su situación con la baja en el consulad
 
 ## La tasa por pedir la dependencia
 
-Murcia es de las pocas comunidades que cobran por la **solicitud inicial** de dependencia: la **tasa T-172**. Las **revisiones de grado** y los certificados no la pagan. Según la [información oficial de la tasa](https://sede.carm.es/documentos/7402/Informaci%C3%B3n%20TASA%20172.pdf):
+Murcia es de las pocas comunidades que cobran por la **solicitud inicial** de dependencia: la **tasa T-170**. Las **revisiones de grado** y los certificados no la pagan. Según la [información oficial de la tasa](https://sede.carm.es/documentos/7402/Informaci%C3%B3n%20TASA%20172.pdf):
 
 - Si presentas la solicitud **por internet**, la carta de pago se genera y se paga desde el propio formulario.
 - Si la presentas **en persona**, te ayudan a sacar el impreso en las oficinas de atención al ciudadano (los registros de las consejerías y las antiguas ventanillas únicas de los ayuntamientos). Lo pagas en una entidad colaboradora o en la propia oficina y lo adjuntas a la solicitud.
-- **Están exentas** las familias cuyos ingresos mensuales no lleguen a estos porcentajes del IPREM: **100 %** si vives solo, **160 %** si sois dos, **225 %** con tres miembros, **260 %** con cuatro y **300 %** con cinco. Cuenta como familia quien convive contigo: cónyuge o pareja de hecho, padres e hijos. La exención la acreditan los **servicios sociales municipales** con un certificado.
+- **Están exentas** las familias cuyos ingresos mensuales no lleguen a estos porcentajes del IPREM: **100 %** si vives solo, **176 %** si sois dos, **215 %** con tres miembros, **260 %** con cuatro y **300 %** con cinco. Cuenta como familia quien convive contigo: cónyuge o pareja de hecho, padres e hijos. La exención la acreditan los **servicios sociales municipales** con un certificado.
 
 ## Cómo se pide, paso a paso
 
@@ -61,20 +61,20 @@ Murcia es de las pocas comunidades que cobran por la **solicitud inicial** de de
    - El **justificante de la tasa** o el certificado de exención.
    - Si es el caso, la representación, los ingresos que no figuren en la renta (por ejemplo, **pensiones del extranjero**) y el compromiso de la persona cuidadora.
 3. **Presenta la solicitud** en un registro de la CARM o en la **sede electrónica**, con certificado digital o DNI electrónico.
-4. **Si falta algo**, tendrás **10 días** para aportarlo.
+4. **Si falta algo**, tendrás **7 días** para aportarlo.
 5. **Valoración y resolución** del grado y de la prestación o el servicio. Puedes pedir información en el **968 362 000** o en el **012**.
 
 Contra la resolución se puede presentar una **reclamación previa** ante la dirección gerente del IMAS en **30 días hábiles**. Si te mudas a otra comunidad, el traslado del expediente se pide con el apartado **7402 C**.
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en la Región de Murcia frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en la Región de Murcia frente a España (días, datos a 31 de octubre de 2026) -->
 | | Región de Murcia | España |
 |---|---|---|
-| De la solicitud al grado | 284 días | 220 días |
-| Del grado a la prestación | 198 días | 50 días |
-| De la solicitud a la prestación | 529 días | 293 días |
-| Personas esperando seis meses o más | 9.570 | 128.336 |
+| De la solicitud al grado | 278 días | 212 días |
+| Del grado a la prestación | 200 días | 48 días |
+| De la solicitud a la prestación | 527 días | 277 días |
+| Personas esperando seis meses o más | 9.274 | 117.027 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). Murcia es la comunidad que **más tarda** de toda España, por delante de Asturias (413 días) y Andalucía (402). En su carta de servicios, la consejería se compromete a resolver el 90 % de las **valoraciones** en tres meses y todas en cuatro, sin contar los retrasos ajenos a la Administración, pero la espera hasta la **prestación** es mucho mayor.
 
@@ -82,21 +82,21 @@ Si pasa el plazo sin respuesta, la solicitud se entiende desestimada, pero puede
 
 ## Qué ayudas se dan en la Región de Murcia
 
-A 30 de septiembre de 2026, **52.764 personas** tenían resuelto su PIA en la Región de Murcia y **52.520** (el 99,54 %) recibían ya alguna prestación. Así se reparten:
+A 31 de octubre de 2026, **53.234 personas** tenían resuelto su PIA en la Región de Murcia y **52.829** (el 99,24 %) recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en la Región de Murcia (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en la Región de Murcia (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación por cuidados familiares | 34.099 | 48,85 % |
-| Teleasistencia | 17.500 | 25,07 % |
-| Atención residencial | 5.392 | 7,73 % |
-| Centros de día y de noche | 4.249 | 6,09 % |
-| Ayuda a domicilio | 4.112 | 5,89 % |
-| Prevención de la dependencia y promoción de la autonomía | 2.904 | 4,16 % |
-| Prestación vinculada al servicio | 1.535 | 2,20 % |
-| Prestación de asistencia personal | 6 | 0,01 % |
+| Prestación por cuidados familiares | 34.340 | 48,62 % |
+| Teleasistencia | 17.894 | 25,34 % |
+| Atención residencial | 5.395 | 7,64 % |
+| Centros de día y de noche | 4.253 | 6,02 % |
+| Ayuda a domicilio | 4.120 | 5,83 % |
+| Prevención de la dependencia y promoción de la autonomía | 2.894 | 4,10 % |
+| Prestación vinculada al servicio | 1.724 | 2,44 % |
+| Prestación de asistencia personal | 7 | 0,01 % |
 
-Cada persona recibe de media **1,32 prestaciones**, menos que en España (1,45). Casi la mitad de las ayudas (**48,85 %**) son **prestaciones por cuidados familiares**, frente al 31,36 % de media en España, mientras que la **ayuda a domicilio** pesa mucho menos (5,89 % frente al 16,23 %).
+Cada persona recibe de media **1,33 prestaciones**, menos que en España (1,45). Casi la mitad de las ayudas (**48,62 %**) son **prestaciones por cuidados familiares**, frente al 31,50 % de media en España, mientras que la **ayuda a domicilio** pesa mucho menos (5,83 % frente al 16,21 %).
 
 **Cuantía media de la prestación por cuidados familiares en la Región de Murcia**: 129,68 euros al mes con grado I, 237,48 con grado II y 328,17 con grado III (en España, 174,91, 278,78 y 386,36). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
@@ -116,7 +116,7 @@ El informe sobre las condiciones de salud en el modelo oficial, que hace un prof
 
 ### ¿Cuánto tarda la dependencia en Murcia?
 
-El plazo legal es de tres meses desde el 12 de noviembre de 2026 (antes, seis), pero según el Imserso la media real fue de 529 días desde la solicitud hasta la prestación (datos a septiembre de 2026), la más larga de España.
+El plazo legal es de tres meses desde el 12 de noviembre de 2026 (antes, seis), pero según el Imserso la media real fue de 527 días desde la solicitud hasta la prestación (datos a octubre de 2026), la más larga de España.
 
 ### ¿Cómo consigo el certificado de mi grado de dependencia?
 
@@ -125,8 +125,8 @@ Al momento, en persona en una oficina del IMAS o de atención al ciudadano de la
 ## Fuentes oficiales
 
 - [Región de Murcia: procedimiento 7402, reconocimiento de grado de dependencia y de las prestaciones](https://sede.carm.es/web/pagina?IDCONTENIDO=7402&IDTIPO=240&RASTRO=c%24m40288).
-- [Región de Murcia: información de la tasa T-172](https://sede.carm.es/documentos/7402/Informaci%C3%B3n%20TASA%20172.pdf).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Región de Murcia: información de la tasa T-170](https://sede.carm.es/documentos/7402/Informaci%C3%B3n%20TASA%20172.pdf).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 
@@ -140,4 +140,4 @@ Al momento, en persona en una oficina del IMAS o de atención al ciudadano de la
 
 *Este artículo es informativo y no sustituye la información de la Comunidad Autónoma de la Región de Murcia, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 5 de octubre de 2026, primera versión.*

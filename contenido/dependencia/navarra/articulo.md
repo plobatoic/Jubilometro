@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Dependencia en Navarra 2026: solicitud, plazos y ayudas"
 h1: "Dependencia en Navarra: cómo se pide, cuánto tarda y qué ayudas se dan en 2026"
-meta_descripcion: "En Navarra la dependencia se pide en los servicios sociales de base o en cualquier registro, y la valora la Agencia Navarra. Tarda 228 días de media."
+meta_descripcion: "En Navarra la dependencia se pide en los servicios sociales de base o en cualquier registro, y la valora la Agencia Navarra. Tarda 232 días de media."
 url: /dependencia/navarra/
 categoria: Dependencia
 miga: Dependencia en Navarra
@@ -33,7 +33,7 @@ fuentes_legales:
 >
 > En Navarra, la dependencia se pide con la solicitud oficial, un **informe de salud** y un anexo de **valoración económica**, por internet con **Cl@ve** o en tu **servicio social de base** (en Pamplona, la **unidad de barrio**). Hace falta estar **empadronado en un municipio navarro**. Un valorador va a tu casa un día laborable por la mañana y la **Agencia Navarra de Autonomía y Desarrollo de las Personas** reconoce el grado (teléfono 848 426 900).
 >
-> La ley foral da **tres meses** para el grado y **seis** para la prestación, aunque desde el 12 de noviembre de 2026 la ley estatal da como máximo **tres** para la prestación. Según el Imserso, la media real fue de **146 días** hasta el grado y **228** desde la solicitud hasta la prestación (293 en España).
+> La ley foral da **tres meses** para el grado y **seis** para la prestación, aunque desde el 12 de noviembre de 2026 la ley estatal da como máximo **tres** para la prestación. Según el Imserso, la media real fue de **148 días** hasta el grado y **232** desde la solicitud hasta la prestación (277 en España).
 
 ## Quién puede pedirla
 
@@ -63,35 +63,35 @@ El procedimiento lo regula la **Ley Foral 1/2011**, de 15 de febrero, y los paso
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en Navarra frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en Navarra frente a España (días, datos a 31 de octubre de 2026) -->
 | | Navarra | España |
 |---|---|---|
-| De la solicitud al grado | 146 días | 220 días |
-| Del grado a la prestación | 86 días | 50 días |
-| De la solicitud a la prestación | 228 días | 293 días |
-| Personas esperando seis meses o más | 419 | 128.336 |
+| De la solicitud al grado | 148 días | 212 días |
+| Del grado a la prestación | 89 días | 48 días |
+| De la solicitud a la prestación | 232 días | 277 días |
+| Personas esperando seis meses o más | 618 | 117.027 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). Cada media sale de expedientes distintos, por eso las dos fases no suman el total. Navarra está en mitad de la tabla de las comunidades, pero tiene pocas personas atascadas: el **1,7 %** de las solicitudes lleva seis meses o más esperando, frente al 5,3 % en España.
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). Cada media sale de expedientes distintos, por eso las dos fases no suman el total. Navarra está en mitad de la tabla de las comunidades, pero tiene pocas personas atascadas: el **2,5 %** de las solicitudes lleva seis meses o más esperando, frente al 4,8 % en España.
 
 La [Ley Foral 1/2011](https://www.lexnavarra.navarra.es/detalle.asp?r=9992) fija **tres meses** desde la solicitud hasta la resolución del grado (artículo 14.7) y **seis meses** para la resolución que reconoce la prestación o el servicio (artículo 18.2). Desde el **23 de octubre de 2026**, la [reforma de la ley estatal](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) fija además un plazo máximo de tres meses para resolver el procedimiento, y desde el **12 de noviembre de 2026** ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)) la ley estatal también da como máximo tres meses desde la solicitud hasta la resolución de la prestación. Contra la resolución cabe **recurso de alzada** (artículo 20). Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y en [cómo reclamar la dependencia](/dependencia/reclamar-dependencia/).
 
 ## Qué ayudas se dan en Navarra
 
-A 30 de septiembre de 2026, **17.304 personas** tenían resuelto su PIA en Navarra y todas recibían ya alguna prestación. Así se reparten:
+A 31 de octubre de 2026, **17.118 personas** tenían resuelto su PIA en Navarra y todas recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en Navarra (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en Navarra (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación por cuidados familiares | 10.273 | 40,88 % |
-| Teleasistencia | 4.333 | 17,24 % |
-| Prestación vinculada al servicio | 3.069 | 12,21 % |
-| Atención residencial | 2.755 | 10,96 % |
-| Prevención de la dependencia y promoción de la autonomía | 2.543 | 10,12 % |
-| Ayuda a domicilio | 1.272 | 5,06 % |
-| Centros de día y de noche | 847 | 3,37 % |
-| Prestación de asistencia personal | 39 | 0,16 % |
+| Prestación por cuidados familiares | 10.112 | 40,68 % |
+| Teleasistencia | 4.282 | 17,23 % |
+| Prestación vinculada al servicio | 3.057 | 12,30 % |
+| Atención residencial | 2.742 | 11,03 % |
+| Prevención de la dependencia y promoción de la autonomía | 2.526 | 10,16 % |
+| Ayuda a domicilio | 1.252 | 5,04 % |
+| Centros de día y de noche | 850 | 3,42 % |
+| Prestación de asistencia personal | 38 | 0,15 % |
 
-Cada persona recibe de media **1,45 prestaciones**, lo mismo que en España. La **prestación por cuidados familiares** es la ayuda más habitual: el 40,88 %, frente al 31,36 % de media. También pesan más que en España la **atención residencial** (10,96 %, frente al 7,45 %) y los servicios de **prevención y promoción de la autonomía** (10,12 %, frente al 3,33 %). En cambio, la **ayuda a domicilio** (5,06 %, frente al 16,23 %) y la **teleasistencia** (17,24 %, frente al 27,27 %) se usan bastante menos.
+Cada persona recibe de media **1,45 prestaciones**, lo mismo que en España. La **prestación por cuidados familiares** es la ayuda más habitual: el 40,68 %, frente al 31,50 % de media. También pesan más que en España la **atención residencial** (11,03 %, frente al 7,37 %) y los servicios de **prevención y promoción de la autonomía** (10,16 %, frente al 3,33 %). En cambio, la **ayuda a domicilio** (5,04 %, frente al 16,21 %) y la **teleasistencia** (17,23 %, frente al 27,30 %) se usan bastante menos.
 
 **Cuantía media de la prestación por cuidados familiares en Navarra**: 106,94 euros al mes con grado I, 233,78 con grado II y 298,12 con grado III, por debajo de la media española en los tres grados (174,91, 278,78 y 386,36). Con grado I, es la media más baja de todas las comunidades autónomas. Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
@@ -117,7 +117,7 @@ La Agencia Navarra de Autonomía y Desarrollo de las Personas, un organismo del 
 
 ### ¿Cuánto tarda la dependencia en Navarra?
 
-La ley foral da tres meses para el grado y seis para la prestación, aunque desde el 12 de noviembre de 2026 la ley estatal da como máximo tres para la prestación. Según el Imserso, la media fue de 146 días hasta el grado y de 228 desde la solicitud hasta la prestación (datos a septiembre de 2026).
+La ley foral da tres meses para el grado y seis para la prestación, aunque desde el 12 de noviembre de 2026 la ley estatal da como máximo tres para la prestación. Según el Imserso, la media fue de 148 días hasta el grado y de 232 desde la solicitud hasta la prestación (datos a octubre de 2026).
 
 ### ¿Qué documentos hacen falta?
 
@@ -129,14 +129,14 @@ Avisa a la Agencia (848 426 900) para que te den otra fecha. Si no se te puede v
 
 ### ¿Qué ayuda es la más habitual en Navarra?
 
-La prestación por cuidados familiares, que supone el 40,88 % de las ayudas, seguida de la teleasistencia y de la prestación vinculada al servicio.
+La prestación por cuidados familiares, que supone el 40,68 % de las ayudas, seguida de la teleasistencia y de la prestación vinculada al servicio.
 
 ## Fuentes oficiales
 
 - [Gobierno de Navarra: solicitar la valoración de la dependencia (ficha oficial, con los modelos)](https://www.navarra.es/es/tramites/on/-/line/Valoracion-de-la-situacion-de-dependencia).
 - [Ley Foral 1/2011, de 15 de febrero, por la que se establece el procedimiento para el reconocimiento de la situación de dependencia en Navarra (Lexnavarra, Gobierno de Navarra)](https://www.lexnavarra.navarra.es/detalle.asp?r=9992).
 - [Decreto Foral 60/2024, de 5 de junio, por el que se aprueban los estatutos de la Agencia Navarra de Autonomía y Desarrollo de las Personas (texto en La Administración al Día, INAP)](https://laadministracionaldia.inap.es/noticia.asp?id=1245346).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) y [Ley 4/2026, de reforma de la ley de dependencia](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) (BOE).
 
 ## Siguiente paso
@@ -149,4 +149,4 @@ La prestación por cuidados familiares, que supone el 40,88 % de las ayudas, seg
 
 *Este artículo es informativo y no sustituye la información del Gobierno de Navarra, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, aclarado en el resumen y en las preguntas que la ley estatal da tres meses para la prestación desde el 12 de noviembre de 2026 (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 21 de octubre de 2026, documentos, presentación por internet, dirección y teléfono de la ficha oficial del Gobierno de Navarra. 20 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias); aclarado en el resumen y en las preguntas que la ley estatal da tres meses para la prestación desde el 12 de noviembre de 2026 (Real Decreto-ley 36/2026). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 21 de octubre de 2026, documentos, presentación por internet, dirección y teléfono de la ficha oficial del Gobierno de Navarra. 20 de octubre de 2026, primera versión.*

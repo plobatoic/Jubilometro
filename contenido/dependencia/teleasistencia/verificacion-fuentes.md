@@ -22,3 +22,10 @@ Cotejo en el BOE (01/12/2026), versión consolidada vigente a través de la API 
 - Cuantías mínimas de la prestación económica vinculada (100 € grado I, 150 € grado II, 200 € grado III) y su no aplicación a la vinculada a teleasistencia: Real Decreto 1051/2013, anexo V (BOE-A-2013-13811, añadido por el RD 675/2023).
 - Corrección de la fila 3 de la tabla anterior: el artículo 25 bis de la Ley 39/2006 ya no regula incompatibilidades (ahora trata los productos de apoyo; la sección 4.ª quedó suprimida por el artículo 2.23 de la Ley 4/2026). La compatibilidad está en el artículo 16 del Real Decreto 1051/2013 (redacción del RDL 36/2026) y en la disposición adicional 21.ª de la Ley 39/2006.
 - Ejemplo de Carmen: cifras de Madrid capital ya verificadas en la fila 6 (72 y 144 € al año, gratis con más de 87 años en 2026 y más de 85 desde 2027, renta per cápita inferior a 614 €/mes). El 01/12/2026 la página del Ayuntamiento devolvió 403 a la consulta automática y no se pudo releer; se mantienen las cifras ya verificadas el 29/09/2026. Cuentas: 72 ÷ 12 = 6 €/mes; 144 ÷ 12 = 12 €/mes.
+
+
+## 02/12/2026 · Datos del Imserso a 31 de octubre de 2026
+
+- Fuente: Imserso, «Información estadística del SAAD. Situación a 31 de octubre de 2026» (estsisaad_20261031.xlsx, https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx), descargado el 2/12/2026.
+- Método: cada cifra de la guía que venía del informe a 30/09/2026 (estsisaad_20260930.xlsx) se localizó en su celda (hoja, fila de la comunidad o «Total Nacional», columna) y se sustituyó por la misma celda del informe de octubre. Hojas: 9TiempoEspera (tiempos), 10pend (personas esperando seis meses o más), 41benpresaad y 12BenefEfect (personas con PIA y prestaciones), 63cperfcuidadorCCAA (parentesco del cuidador), 7IntensidadCCAA (horas), 8Cuantía* (cuantías medias). Los tiempos se calculan sobre las resoluciones del 1/11/2025 al 31/10/2026.
+- Comparaciones revisadas con los datos nuevos (más rápidas: Ceuta 71, Aragón 107, Castilla y León 122, La Rioja 124, País Vasco 130; más lentas: Murcia 527, Asturias 407, Andalucía 396; ocho territorios por debajo de 180 días; media de España 277).

@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "dependencia asturias grados"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-11
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,13 +26,13 @@ fuentes_legales:
 
 # Dependencia en Asturias: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Principado de Asturias (BOPA), Imserso y BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Principado de Asturias (BOPA), Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En Asturias, la dependencia se pide a la **Consejería de Derechos Sociales y Bienestar** con el formulario oficial (trámite **PSPM0006T01**) y un **informe de salud de menos de seis meses** firmado por un profesional de la sanidad pública o de tu mutualidad. Se presenta en persona en una oficina de atención a la ciudadanía o un registro, o por la **sede electrónica** del Principado. Los **servicios sociales de tu concejo** te informan y te ayudan a rellenarla.
 >
-> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, si no lo hace, la solicitud se entiende **concedida** (silencio positivo). Aun así, según el Imserso, la media real fue de **413 días** desde la solicitud hasta la prestación, la segunda más larga de España.
+> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, si no lo hace, la solicitud se entiende **concedida** (silencio positivo). Aun así, según el Imserso, la media real fue de **407 días** desde la solicitud hasta la prestación, la segunda más larga de España.
 
 ## Quién puede pedirla
 
@@ -54,13 +54,13 @@ El procedimiento lo regula el **Decreto 4/2023**, publicado en el Boletín Ofici
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en Asturias frente a España (días, datos a 30 de septiembre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en Asturias frente a España (días, datos a 31 de octubre de 2026) -->
 | | Asturias | España |
 |---|---|---|
-| De la solicitud al grado | 296 días | 220 días |
-| Del grado a la prestación | 118 días | 50 días |
-| De la solicitud a la prestación | 413 días | 293 días |
-| Personas esperando seis meses o más | 3.774 | 128.336 |
+| De la solicitud al grado | 289 días | 212 días |
+| Del grado a la prestación | 114 días | 48 días |
+| De la solicitud a la prestación | 407 días | 277 días |
+| Personas esperando seis meses o más | 3.255 | 117.027 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). Asturias es la segunda comunidad que más tarda, solo por detrás de la Región de Murcia (529 días).
 
@@ -68,21 +68,21 @@ Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documenta
 
 ## Qué ayudas se dan en Asturias
 
-A 30 de septiembre de 2026, **37.440 personas** tenían resuelto su PIA en Asturias y **36.507** (el 97,51 %) recibían ya alguna prestación. Así se reparten:
+A 31 de octubre de 2026, **38.195 personas** tenían resuelto su PIA en Asturias y **37.251** (el 97,53 %) recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en Asturias (30 de septiembre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en Asturias (31 de octubre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Prestación por cuidados familiares | 15.266 | 27,94 % |
-| Teleasistencia | 12.024 | 22,00 % |
-| Ayuda a domicilio | 9.016 | 16,50 % |
-| Prevención de la dependencia y promoción de la autonomía | 6.339 | 11,60 % |
-| Prestación vinculada al servicio | 5.544 | 10,14 % |
-| Atención residencial | 4.157 | 7,61 % |
-| Centros de día y de noche | 2.270 | 4,15 % |
+| Prestación por cuidados familiares | 15.744 | 28,12 % |
+| Teleasistencia | 12.654 | 22,60 % |
+| Ayuda a domicilio | 9.208 | 16,44 % |
+| Prevención de la dependencia y promoción de la autonomía | 6.246 | 11,15 % |
+| Prestación vinculada al servicio | 5.643 | 10,08 % |
+| Atención residencial | 4.196 | 7,49 % |
+| Centros de día y de noche | 2.274 | 4,06 % |
 | Prestación de asistencia personal | 32 | 0,06 % |
 
-Cada persona recibe de media **1,46 prestaciones**, como en el conjunto de España (1,45). Destacan los **servicios de prevención y promoción de la autonomía**, con el **11,60 %** de las prestaciones frente al 3,33 % de media.
+Cada persona recibe de media **1,47 prestaciones**, como en el conjunto de España (1,45). Destacan los **servicios de prevención y promoción de la autonomía**, con el **11,15 %** de las prestaciones frente al 3,33 % de media.
 
 **Cuantía media de la prestación por cuidados familiares en Asturias**: 119,32 euros al mes con grado I, 204,07 con grado II y 286,85 con grado III, por debajo de la media española (174,91, 278,78 y 386,36). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
@@ -102,7 +102,7 @@ En Asturias el silencio es estimatorio: si el Principado no resuelve y notifica 
 
 ### ¿Cuánto tarda la dependencia en Asturias?
 
-Según el Imserso, la media fue de 413 días desde la solicitud hasta la prestación (datos a septiembre de 2026), la segunda más larga de España.
+Según el Imserso, la media fue de 407 días desde la solicitud hasta la prestación (datos a octubre de 2026), la segunda más larga de España.
 
 ### ¿Cómo pido una revisión del grado?
 
@@ -112,7 +112,7 @@ Con el mismo formulario oficial y un informe de salud que muestre que has mejora
 
 - [Principado de Asturias: reconocimiento de la situación de dependencia (PSPM0006T01)](https://miprincipado.asturias.es/-/dboid-6269000269979835407573).
 - [Decreto 4/2023, de 27 de enero, del procedimiento de reconocimiento de la situación de dependencia (BOPA n.º 25, de 7 de febrero de 2023)](https://socialasturias.asturias.es/-/normativa-dependencia-1).
-- [Imserso: estadísticas mensuales del SAAD, situación a 30 de septiembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 
@@ -126,4 +126,4 @@ Con el mismo formulario oficial y un informe de salud que muestre que has mejora
 
 *Este artículo es informativo y no sustituye la información del Principado de Asturias, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; plazo más claro. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; plazo más claro. 5 de octubre de 2026, primera versión.*
