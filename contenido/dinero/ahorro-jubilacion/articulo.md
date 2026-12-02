@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "cuanto dinero necesito para jubilarme a los 65 años"
 intencion: informativa
 fase_plan: F2 (artículo n.º 87)
-fecha_actualizacion: 2026-10-14
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Cuánto dinero necesitas ahorrado para jubilarte: cómo calcularlo con tu gasto, tu pensión y los años que vivirás
 
-*Actualizado el 14 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos oficiales del INE y del BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos oficiales del INE y del BOE*
 
 > **Respuesta rápida**
 >
@@ -91,6 +91,8 @@ Una ventaja: la pensión **sube cada año con el IPC** ([artículo 58 de la Ley 
 
 Límites de los [artículos 7, 51 y 52 y las disposiciones adicionales 3.ª y 26.ª de la Ley del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764). Los autónomos pueden aportar 4.250 euros más a sus planes de empleo específicos.
 
+**Novedad:** el [Real Decreto-ley 29/2026, de 6 de octubre](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823), (convalidado por el Congreso) crea la **Cuenta de Ahorro e Inversión Financia Europa**. Las ganancias no tributan hasta que retiras dinero, con un máximo de **150.000 euros** de aportaciones pendientes de recuperar. Si las aportaciones llevan más de cinco años, no se gravan los primeros **10.000 euros** de ganancia ni el **20 %** del resto. También crea un seguro de ahorro a largo plazo «Financia Europa», con primas de hasta **10.000 euros al año**. **Todavía no se pueden contratar**: antes tiene que publicarse una orden ministerial.
+
 **Tu casa también cuenta**: si tienes vivienda en propiedad, puedes convertirla en ingresos sin dejar de vivir en ella. Lo explicamos en [hipoteca inversa y nuda propiedad](/dinero/hipoteca-inversa/).
 
 ## Tres cosas que se suelen olvidar
@@ -125,7 +127,8 @@ Divide el capital que necesitas entre los meses que te quedan hasta jubilarte. E
 
 - [INE: Encuesta de Presupuestos Familiares 2025, gasto por edad del sustentador principal](https://www.ine.es/jaxiT3/Tabla.htm?t=73787), [por tipo de hogar](https://www.ine.es/jaxiT3/Tabla.htm?t=73793) y [por subgrupos de gasto](https://www.ine.es/jaxiT3/Tabla.htm?t=73782).
 - [INE: esperanza de vida a los 65 años por sexo](https://www.ine.es/jaxiT3/Tabla.htm?t=1415).
-- [Ley del IRPF: artículos 7, 51 y 52 y disposiciones adicionales 3.ª y 26.ª](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
+- [Ley del IRPF: artículos 7, 51, 52 y 95 ter y disposiciones adicionales 3.ª y 26.ª](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
+- [Real Decreto-ley 29/2026, de 6 de octubre: Cuenta de Ahorro e Inversión Financia Europa (artículo 6 y disposición final undécima)](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823) (BOE).
 - [Ley General de la Seguridad Social: artículo 58 (revalorización)](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724) (BOE).
 
 ## Siguiente paso
@@ -139,4 +142,4 @@ Divide el capital que necesitas entre los meses que te quedan hasta jubilarte. E
 
 *Este artículo es informativo y no sustituye el asesoramiento financiero profesional. Las rentabilidades son hipótesis de cálculo, no previsiones. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 14 de octubre de 2026, enlace al rescate de las aportaciones con más de 10 años. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, nueva cuenta de ahorro «Financia Europa» (Real Decreto-ley 29/2026). 14 de octubre de 2026, enlace al rescate de las aportaciones con más de 10 años. 29 de septiembre de 2026, primera versión.*

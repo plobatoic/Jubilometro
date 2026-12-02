@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "como solicitar pension no contributiva por jubilacion"
 intencion: informativa
 fase_plan: F1 (artículo n.º 55)
-fecha_actualizacion: 2026-11-24
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Pensión no contributiva de jubilación en 2026: requisitos, cuánto se cobra y cómo pedirla
 
-*Actualizado el 24 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el Imserso*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el Imserso*
 
 > **Respuesta rápida**
 >
@@ -62,7 +62,7 @@ Por cada persona más se suman 6.162,24 euros (el 70 % de la pensión) y, si con
 
 - **Cuentan, en bruto**: sueldos, rendimientos de actividades por cuenta propia (menos sus gastos), **cualquier otra pensión** (también las extranjeras y las de planes privados), alquileres, intereses, dividendos y ganancias patrimoniales ([artículo 12 del Real Decreto 357/1991](https://www.boe.es/buscar/act.php?id=BOE-A-1991-7270) y [Orden PRE/3113/2009](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18478)).
 - **Tu vivienda habitual no cuenta.** Otros inmuebles sin alquilar se valoran como en el IRPF.
-- **No cuentan**: las asignaciones por hijo a cargo y las **prestaciones de la ley de dependencia**.
+- **No cuentan**: las asignaciones por hijo a cargo, las **prestaciones de la ley de dependencia** y, desde el 23 de octubre de 2026, las **indemnizaciones por responsabilidad civil por daños personales** en la cuantía reconocida por la ley o por un juez. Sí cuentan los rendimientos que produzcan después esas cantidades y las que sustituyan sueldos o prestaciones ([artículo 363.1.d](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a363), Ley 4/2026).
 
 ## Cuánto se cobra en 2026
 
@@ -143,7 +143,9 @@ La PNC de jubilación **no se puede cobrar a la vez** que la PNC de invalidez, l
 
 ## Cuánto subirá en 2027
 
-La ley obliga a que las no contributivas suban **al menos lo mismo que las contributivas** y, además, a que se acerquen al 75 % del umbral de la pobreza de una persona. En 2026 subieron un 11,4 %. Lo contamos en [la revalorización de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/).
+La ley obliga a que las no contributivas suban **al menos lo mismo que las contributivas** y, además, a que se acerquen al 75 % del umbral de la pobreza de una persona. En 2026 subieron un 11,4 %.
+
+Para 2027, la Seguridad Social calcula (nota del 27 de noviembre de 2026) que las pensiones contributivas subirán un **3,5 %**, cifra provisional hasta el IPC definitivo de mediados de diciembre, y que las **mínimas y las no contributivas** subirán **entre un 8,8 % y un 14,2 %** según el tipo. Las cuantías de 2027 todavía **no están aprobadas**: llegarán por real decreto-ley o real decreto, probablemente a finales de diciembre o más tarde, porque el Gobierno está en funciones. Lo contamos en [la revalorización de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/).
 
 ## Preguntas frecuentes
 
@@ -200,4 +202,4 @@ Es una ayuda anual. En comunidades como Madrid hay que solicitarla cada año, en
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del organismo de tu comunidad autónoma, que es quien reconoce la pensión no contributiva. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 24 de noviembre de 2026, se suma la guía «Complemento de alquiler de la pensión no contributiva», con sus requisitos, cómo pedirlo y ejemplos. 12 de octubre de 2026, enlace a la pensión asistencial para emigrantes retornados. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, la subida de 2027 (provisional) de las pensiones no contributivas y las mínimas, y las indemnizaciones por daños personales, que ya no cuentan como ingreso. 24 de noviembre de 2026, se suma la guía «Complemento de alquiler de la pensión no contributiva», con sus requisitos, cómo pedirlo y ejemplos. 12 de octubre de 2026, enlace a la pensión asistencial para emigrantes retornados. 28 de septiembre de 2026, primera versión.*

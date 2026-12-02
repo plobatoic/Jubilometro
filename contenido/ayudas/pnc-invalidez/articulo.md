@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "pensión no contributiva de invalidez pnc"
 intencion: informativa
 fase_plan: F2 (artículo n.º 56)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Pensión no contributiva de invalidez en 2026: requisitos, cuánto se cobra y cómo compatibilizarla con un trabajo
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el Imserso*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el Imserso*
 
 > **Respuesta rápida**
 >
@@ -51,7 +51,7 @@ Los fija el [artículo 363 de la Ley General de la Seguridad Social](https://www
 
 Si tienes derecho al complemento de tercera persona, los límites son más altos: por ejemplo, **22.448,16 euros** para dos convivientes o **56.120,40** si uno es tu padre, tu madre o un hijo ([folleto de pensiones no contributivas de 2026 del Imserso](https://imserso.es/pnc-prestaciones-subvenciones/pnc-jubilacion)).
 
-Qué ingresos cuentan (en bruto), qué no cuenta (tu vivienda habitual, las prestaciones de dependencia) y cómo se forma la unidad de convivencia es igual que en la [pensión no contributiva de jubilación](/ayudas/pension-no-contributiva/).
+Qué ingresos cuentan (en bruto), qué no cuenta (tu vivienda habitual, las prestaciones de dependencia) y cómo se forma la unidad de convivencia es igual que en la [pensión no contributiva de jubilación](/ayudas/pension-no-contributiva/). Desde el 23 de octubre de 2026 tampoco cuentan las **indemnizaciones por responsabilidad civil por daños personales** en la cuantía reconocida por la ley o por un juez ([artículo 363.1.d](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a363), Ley 4/2026).
 
 ## Cuánto se cobra en 2026
 
@@ -120,4 +120,4 @@ Pasa a ser pensión no contributiva de jubilación, con las mismas condiciones y
 
 *Este artículo es informativo y no sustituye la resolución del organismo de tu comunidad autónoma, que es quien reconoce la pensión no contributiva. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, requisito de residencia más preciso en la respuesta rápida. 14 de octubre de 2026, enlace a la guía del grado de discapacidad. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, las indemnizaciones por daños personales ya no cuentan como ingreso (Ley 4/2026). 20 de octubre de 2026, requisito de residencia más preciso en la respuesta rápida. 14 de octubre de 2026, enlace a la guía del grado de discapacidad. 28 de septiembre de 2026, primera versión.*

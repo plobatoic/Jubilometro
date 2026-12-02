@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "los jubilados presentan declaración anual"
 intencion: informativa
 fase_plan: F1 (artículo n.º 78)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Declaración de la renta de los jubilados: cuándo estás obligado, qué pensiones tributan y cómo pagar menos
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -64,7 +64,7 @@ Si cobras varias pensiones de distintos pagadores que **en total no superan 22.0
 | Pensión de jubilación y de viudedad | Sí, como rendimiento del trabajo |
 | Incapacidad permanente total | Sí (pero te da un mínimo por discapacidad de 3.000 €) |
 | Incapacidad permanente absoluta y gran incapacidad | No, exentas |
-| Ayudas de dependencia (cuidados familiares, vinculada, asistencia personal) | No, exentas |
+| Ayudas de dependencia (cuidados familiares, vinculada, asistencia personal, cuidados y apoyos en viviendas) | No, exentas |
 | Rescate de un plan de pensiones | Sí, como rendimiento del trabajo |
 | Pensión de otro país | Sí, si vives en España, con las reglas del convenio con ese país |
 | Venta de tu vivienda habitual con más de 65 años | No, la ganancia está exenta |
@@ -135,4 +135,4 @@ Si vives en España, en general tributa aquí según el convenio con ese país. 
 
 *Este artículo es informativo y no sustituye el asesoramiento fiscal profesional ni la información de la Agencia Tributaria. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, edades del mínimo personal precisadas. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, la exención de las ayudas de dependencia incluye los cuidados y apoyos en viviendas (Ley 4/2026). 20 de octubre de 2026, edades del mínimo personal precisadas. 28 de septiembre de 2026, primera versión.*

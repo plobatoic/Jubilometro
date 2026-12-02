@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "seguros salud mayores de 60 años"
 intencion: informativa
 fase_plan: F2 (artículo n.º 86)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Seguros de salud para mayores de 65: lo que ya cubre la sanidad pública, lo que pagas en la farmacia y qué mirar en una póliza privada
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -99,6 +99,8 @@ Un seguro de salud privado es un complemento, no un sustituto. Estas son las cla
 | Cuadro médico | La aseguradora debe darte una relación de prestadores para que elijas, salvo que el contrato prevea uno solo (artículo 106 quáter) |
 | Copagos | Muchas pólizas cobran una cantidad por consulta o prueba: súmalos al coste |
 
+**Si tienes una discapacidad**, desde el 23 de octubre de 2026 la aseguradora no puede denegarte el contrato ni imponerte condiciones más gravosas o coberturas menos favorables por ese motivo, salvo que haya causas objetivas, justificadas, proporcionadas y documentadas de forma previa ([disposición adicional cuarta de la Ley de Contrato de Seguro](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501), con la redacción de la [Ley 4/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528)).
+
 **Antes de contratar**, pide por escrito la prima de este año, cómo evolucionará con la edad, las exclusiones, las carencias y la cláusula de renovación. Pregunta también si hay una edad máxima para contratar.
 
 ## Si no pagas una cuota o enfermas después de contratar
@@ -158,7 +160,8 @@ No. En los seguros de personas no tienes obligación de comunicar los cambios en
 - [Ley de garantías y uso racional de los medicamentos (Real Decreto Legislativo 1/2015): artículo 102](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343) (BOE).
 - [Real Decreto-ley 11/2026, aportación de los usuarios en la prestación farmacéutica (convalidado el 28 de mayo de 2026)](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-10324) (BOE).
 - [Ley 16/2003 de cohesión y calidad del Sistema Nacional de Salud: artículo 3](https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715) (BOE).
-- [Ley 50/1980 de Contrato de Seguro: artículos 10, 11, 15, 22, 105, 106 y 106 quáter](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) (BOE).
+- [Ley 50/1980 de Contrato de Seguro: artículos 10, 11, 15, 22, 105, 106 y 106 quáter y disposición adicional cuarta](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) (BOE).
+- [Ley 4/2026, de 1 de octubre, de derechos de las personas con discapacidad: disposición final segunda](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528) (BOE).
 - [Ley del IRPF: artículos 30 y 42](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
 
 ## Siguiente paso
@@ -171,4 +174,4 @@ No. En los seguros de personas no tienes obligación de comunicar los cambios en
 
 *Este artículo es informativo y no sustituye la lectura de tu póliza ni la información de tu servicio de salud. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, ejemplo con números de la farmacia y máximo anual, plazos de la ley si no pagas una cuota o enfermas después de contratar, y dos preguntas frecuentes nuevas. 20 de octubre de 2026, descripción más precisa. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, la ley prohíbe a las aseguradoras discriminar a las personas con discapacidad (Ley 4/2026). 1 de diciembre de 2026, ejemplo con números de la farmacia y máximo anual, plazos de la ley si no pagas una cuota o enfermas después de contratar, y dos preguntas frecuentes nuevas. 20 de octubre de 2026, descripción más precisa. 29 de septiembre de 2026, primera versión.*

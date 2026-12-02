@@ -23,3 +23,9 @@
 | 19 | Ejemplos: 6.000 × 80 % = 4.800 €; 60 × 12 = 720 €; 6.000 / 10 = 600 €; 9.000 / 10 = 900 €; 9.000 − 7.200 = 1.800 € | — | Cálculo propio | Cálculo propio |
 
 Fuente no accesible desde el entorno de trabajo (no se ha forzado el acceso): mivau.gob.es (403). El estado de las convocatorias del plan 2026-2030 en cada comunidad no se ha podido comprobar una a una; el artículo remite a la consejería de vivienda de cada comunidad.
+
+## 02/12/2026 · Ley de Propiedad Horizontal, artículo 10.1.b (Ley 4/2026)
+
+- Umbral de ayudas que hace obligatoria la obra sin límite de coste: **70 %** del importe de las obras (antes, 75 %). Fuente: Ley 4/2026, de 1 de octubre (BOE-A-2026-20528, BOE de 2/10/2026), disposición final primera, que da nueva redacción al artículo 10.1.b de la Ley 49/1960; texto consolidado de la Ley de Propiedad Horizontal (actualizado el 03/10/2026, BOE-A-1960-10906). Entra en vigor a los veinte días de su publicación: 23/10/2026 (disposición final vigesimoctava; «Fecha de entrada en vigor: 23/10/2026» en el BOE).
+- Personas que dan derecho a pedir la obra: quienes viven, trabajan o prestan servicios voluntarios en la vivienda o local del propietario que lo pide, personas con discapacidad o mayores de 70 años (misma redacción). El límite de 12 mensualidades ordinarias de gastos comunes, descontadas subvenciones, y el pago de la diferencia por quien la pide, sin cambios.
+- Comprobado sin cambios: artículo 24 de la Ley de Arrendamientos Urbanos (última redacción de 2013) y cuantías del Real Decreto 326/2026 (13.000 / 18.000 / 20.500 / 22.000 € por vivienda en edificios; 15.000 € dentro de la vivienda; BOE-A-2026-8872).

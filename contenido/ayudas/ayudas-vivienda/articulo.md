@@ -10,7 +10,7 @@ palabras_clave_secundarias:
   - "ayudas a domicilio para personas mayores"
 intencion: informativa
 fase_plan: F3 (artículo n.º 76)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -22,7 +22,7 @@ fuentes_legales:
 
 # Ayudas para adaptar la vivienda de una persona mayor en 2026: subvenciones, obras en la comunidad de vecinos y alquiler
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE, el Ministerio de Hacienda y la Generalitat de Catalunya*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE, el Ministerio de Hacienda y la Generalitat de Catalunya*
 
 > **Respuesta rápida**
 >
@@ -74,7 +74,7 @@ La ayuda llega al **80 % del coste**, con un máximo de **15.000 euros** si en l
 
 La [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) protege a los vecinos mayores:
 
-- **Obras obligatorias sin votación** (artículo 10.1.b): la comunidad debe hacer las obras de accesibilidad (**rampas, ascensores** u otros dispositivos) que pida un propietario en cuya vivienda viva una persona **mayor de 70 años** o con discapacidad, siempre que lo que se reparta a cada vecino en un año, **descontadas las subvenciones**, no supere **12 cuotas mensuales ordinarias** de comunidad. Si supera ese límite, **siguen siendo obligatorias** si quien las pide paga la diferencia. También lo son cuando las ayudas públicas cubren el **75 %** del coste.
+- **Obras obligatorias sin votación** (artículo 10.1.b): la comunidad debe hacer las obras de accesibilidad (**rampas, ascensores** u otros dispositivos) que pida un propietario en cuya vivienda o local vivan, trabajen o presten servicios voluntarios personas **mayores de 70 años** o con discapacidad, siempre que lo que se reparta a cada vecino en un año, **descontadas las subvenciones**, no supere **12 cuotas mensuales ordinarias** de comunidad. Si supera ese límite, **siguen siendo obligatorias** si quien las pide paga la diferencia. También lo son cuando las ayudas públicas cubren el **70 %** del coste (desde el 23 de octubre de 2026, con la [Ley 4/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528)).
 - **Por votación** (artículo 17.2): el resto de obras para suprimir barreras y la instalación de un **ascensor** se aprueban con la **mayoría** de los propietarios que representen la mayoría de las cuotas. Una vez aprobadas, todos pagan, aunque superen las 12 cuotas.
 
 **Ejemplo:** Manuel, de 75 años, es propietario de un piso en un edificio de 10 vecinos que pagan 60 euros al mes de comunidad, así que el límite es de 720 euros por vecino al año. Una rampa que cuesta 6.000 euros supone 600 euros por vecino: la comunidad **está obligada** a hacerla si Manuel la pide. Si costara 9.000 euros (900 por vecino), también lo estaría si Manuel pagara los 1.800 euros que exceden del límite.
@@ -132,6 +132,7 @@ El 10 %, si eres un particular, la vivienda tiene más de dos años y los materi
 
 - [Real Decreto 326/2026, Plan Estatal de Vivienda 2026-2030, artículos 95 a 112](https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872) (BOE).
 - [Ley 49/1960, de Propiedad Horizontal, artículos 10 y 17](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) (BOE).
+- [Ley 4/2026, de 1 de octubre, de derechos de las personas con discapacidad: disposición final primera (artículo 10.1.b de la Ley de Propiedad Horizontal)](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528) (BOE).
 - [Ley 29/1994, de Arrendamientos Urbanos, artículo 24](https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003#a24) (BOE).
 - [Ley 15/1995, sobre límites del dominio para eliminar barreras arquitectónicas](https://www.boe.es/buscar/act.php?id=BOE-A-1995-12914) (BOE).
 - [Ley 37/1992, del IVA, artículo 91](https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a91) (BOE).
@@ -148,4 +149,4 @@ El 10 %, si eres un particular, la vivienda tiene más de dos años y los materi
 
 *Este artículo es informativo y no sustituye las bases de cada convocatoria ni el asesoramiento de un técnico o un abogado. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, tres frases corregidas. 30 de septiembre de 2026, cerrado el plazo de la ayuda de Cataluña para arreglos interiores (terminó ese día a las 14:00). 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, obras de accesibilidad obligatorias en la comunidad de vecinos según la Ley 4/2026 (el 70 % de ayudas, y quien trabaja o presta servicios voluntarios en la vivienda). 20 de octubre de 2026, tres frases corregidas. 30 de septiembre de 2026, cerrado el plazo de la ayuda de Cataluña para arreglos interiores (terminó ese día a las 14:00). 29 de septiembre de 2026, primera versión.*

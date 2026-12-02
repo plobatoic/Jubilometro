@@ -13,3 +13,8 @@
 | 9 | Efectos desde el día 1 del mes siguiente; gestión autonómica (Imserso en Ceuta y Melilla); obligaciones | LGSS, arts. 365, 368 y 373; RD 357/1991, art. 16 | Texto del BOE | Verificado en BOE |
 | 10 | A los 65 años pasa a denominarse de jubilación | LGSS, art. 367.3 | Texto del BOE | Verificado en BOE |
 | 11 | Ejemplo de Daniel (17.803,20 − 16.003,20 = 1.800; 7.003,20 €/año; 500,23 €/mes) | — | Cálculo propio | Cálculo propio |
+
+## 02/12/2026 · Indemnizaciones por daños personales (Ley 4/2026)
+
+- Artículo 363.1.d de la Ley General de la Seguridad Social, párrafo nuevo: no se consideran rentas o ingresos computables las indemnizaciones por responsabilidad civil por daños personales en la cuantía legal o judicialmente reconocida; sí cuentan las cantidades de naturaleza salarial, prestacional, retributiva o de sustitución ordinaria de rentas y los rendimientos que produzcan las indemnizaciones una vez percibidas. Fuente: disposición final duodécima, apartado dos, de la Ley 4/2026, de 1 de octubre (BOE-A-2026-20528), en vigor desde el 23/10/2026; texto consolidado de la LGSS (actualizado el 25/11/2026, BOE-A-2015-11724).
+- Comprobado sin cambios en el texto consolidado: requisitos del artículo 363 (18 a 64 años; cinco años de residencia, dos inmediatamente anteriores; discapacidad del 65 %), compatibilidad con el trabajo del artículo 366 (pensión más IPREM anual de 12 pagas: 8.803,20 + 7.200 = 16.003,20 €) y cuantías del Real Decreto 241/2026. Ejemplo de Daniel rehecho con Python (7.003,20 €/año; 500,23 €/mes).

@@ -23,3 +23,8 @@
 - **Rescisión por inexactitud en el cuestionario**: Ley 50/1980, artículo 10, párrafo segundo: plazo de un mes desde que el asegurador conoce la reserva o inexactitud.
 - **Oposición a la prórroga**: art. 22.2 (tomador, al menos un mes; asegurador, dos meses).
 - Ejemplo de Fernando: vencimiento el 1 de marzo → suspensión desde el 1 de abril (un mes después del día del vencimiento); interpretación calendario propia de la expresión legal.
+
+## 02/12/2026 · No discriminación por discapacidad en los seguros (Ley 4/2026)
+
+- Disposición adicional cuarta de la Ley 50/1980 de Contrato de Seguro, con la redacción de la disposición final segunda de la Ley 4/2026, de 1 de octubre (BOE-A-2026-20528): se prohíbe denegar el acceso a la contratación, establecer procedimientos diferenciados o imponer condiciones más gravosas o coberturas menos favorables por razón de discapacidad, salvo causas objetivas, justificadas, proporcionadas y documentadas de forma previa. Entrada en vigor: 23/10/2026 (veinte días después de su publicación; «Fecha de entrada en vigor: 23/10/2026» en el BOE).
+- Comprobado sin cambios: artículo 102 del texto refundido de la Ley de garantías y uso racional de los medicamentos (texto consolidado de 31/07/2026): topes de 8,23 / 13,37 / 18,52 / 61,75 € al mes y exención del complemento a mínimos, de la no contributiva y del IMV. Ejemplo de Carmen y máximos anuales rehechos con Python (47,12 €; 21,08 €; 98,76 / 160,44 / 222,24 / 741,00 €).
