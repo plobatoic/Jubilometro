@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 74 terminados · 75 pendientes.**
+**Total: 149 reels en 30 semanas · 79 terminados · 70 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -154,15 +154,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s15-incapacidad-parcial | Incapacidad PARCIAL: 24 mensualidades de golpe y sigues trabajando | ✅ |
 | 5 | s15-incapacidad-temporal | BAJA de 365 y 545 días: qué pasa cuando se acaba | ✅ |
 
-## Semana 16 — 0/5 terminados
+## Semana 16 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s16-incapacidad-total | Incapacidad TOTAL 2026: 55 % de tu base… y hasta 75 % | 🎙️ |
-| 2 | s16-incapacidad-y-jubilacion | Incapacidad permanente y JUBILACIÓN: qué pasa a los 67 | 🎙️ |
-| 3 | s16-incapacidad-y-trabajo | ¿Se puede TRABAJAR con una incapacidad permanente? Depende del grado | 🎙️ |
-| 4 | s16-revision-grado | Tu grado de incapacidad NO es para siempre: te lo pueden revisar | 🎙️ |
-| 5 | s16-solicitar-incapacidad | Cómo SOLICITAR la incapacidad permanente: pasos y plazos | 🎙️ |
+| 1 | s16-incapacidad-total | Incapacidad TOTAL 2026: 55 % de tu base… y hasta 75 % | ✅ |
+| 2 | s16-incapacidad-y-jubilacion | Incapacidad permanente y JUBILACIÓN: qué pasa a los 67 | ✅ |
+| 3 | s16-incapacidad-y-trabajo | ¿Se puede TRABAJAR con una incapacidad permanente? Depende del grado | ✅ |
+| 4 | s16-revision-grado | Tu grado de incapacidad NO es para siempre: te lo pueden revisar | ✅ |
+| 5 | s16-solicitar-incapacidad | Cómo SOLICITAR la incapacidad permanente: pasos y plazos | ✅ |
 
 ## Semana 17 — 0/5 terminados
 
