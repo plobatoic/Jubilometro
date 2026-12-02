@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 109 terminados · 40 pendientes.**
+**Total: 149 reels en 30 semanas · 114 terminados · 35 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -224,15 +224,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s22-revalorizacion | Las pensiones SUBEN un 3,5 % en enero de 2027 | ✅ |
 | 5 | s22-agrarios | Jubilación en el campo: 3 reglas propias de los jornaleros | ✅ |
 
-## Semana 23 — 0/5 terminados
+## Semana 23 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s23-anticipada-40 | Jubilación anticipada con 40 años sin recorte: NO es ley | 🎙️ |
-| 2 | s23-bomberos | Bomberos: jubilación a los 59 o 60 años y SIN recorte | 🎙️ |
-| 3 | s23-cita-previa | Cita previa en la Seguridad Social: teléfono, web y sin certificado | 🎙️ |
-| 4 | s23-docentes | Docentes: se jubilan a los 65, pero pueden seguir hasta los 70 | 🎙️ |
-| 5 | s23-empleadas-hogar | Empleadas de hogar: así es su jubilación desde 2012 | 🎙️ |
+| 1 | s23-anticipada-40 | Jubilación anticipada con 40 años sin recorte: NO es ley | ✅ |
+| 2 | s23-bomberos | Bomberos: jubilación a los 59 o 60 años y SIN recorte | ✅ |
+| 3 | s23-cita-previa | Cita previa en la Seguridad Social: teléfono, web y sin certificado | ✅ |
+| 4 | s23-docentes | Docentes: se jubilan a los 65, pero pueden seguir hasta los 70 | ✅ |
+| 5 | s23-empleadas-hogar | Empleadas de hogar: así es su jubilación desde 2012 | ✅ |
 
 ## Semana 24 — 0/5 terminados
 
