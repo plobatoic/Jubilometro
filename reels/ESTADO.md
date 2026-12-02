@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 114 terminados · 35 pendientes.**
+**Total: 149 reels en 30 semanas · 119 terminados · 30 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -234,15 +234,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s23-docentes | Docentes: se jubilan a los 65, pero pueden seguir hasta los 70 | ✅ |
 | 5 | s23-empleadas-hogar | Empleadas de hogar: así es su jubilación desde 2012 | ✅ |
 
-## Semana 24 — 0/5 terminados
+## Semana 24 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s24-funcionarios | Funcionario: tu jubilación depende de si entraste antes de 2011 | 🎙️ |
-| 2 | s24-guardia-civil | Guardia Civil: reserva a los 58, retiro a los 65. No es lo mismo | 🎙️ |
-| 3 | s24-militares | Militares: la reserva NO es jubilación. El retiro, a los 65 | 🎙️ |
-| 4 | s24-nss | ¿No sabes tu número de la Seguridad Social? Así lo consigues | 🎙️ |
-| 5 | s24-sovi | Pensión SOVI 2026: 599,60 € al mes. ¿Quién la cobra? | 🎙️ |
+| 1 | s24-funcionarios | Funcionario: tu jubilación depende de si entraste antes de 2011 | ✅ |
+| 2 | s24-guardia-civil | Guardia Civil: reserva a los 58, retiro a los 65. No es lo mismo | ✅ |
+| 3 | s24-militares | Militares: la reserva NO es jubilación. El retiro, a los 65 | ✅ |
+| 4 | s24-nss | ¿No sabes tu número de la Seguridad Social? Así lo consigues | ✅ |
+| 5 | s24-sovi | Pensión SOVI 2026: 599,60 € al mes. ¿Quién la cobra? | ✅ |
 
 ## Semana 25 — 0/5 terminados
 
