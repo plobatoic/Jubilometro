@@ -28,6 +28,12 @@
     jefe:  { skin: '#ffffff', shirt: '#b8323a', shirtDark: '#8a2228', pants: '#2b2b33', hair: 'bald', tie: '#f2c14e', unibrow: true },
     paco:  { skin: '#ffffff', shirt: '#f2b630', shirtDark: '#c98f1c', pants: '#4a3b2b', hair: 'black' },
     carmen:{ skin: '#ffffff', shirt: '#2fae7d', shirtDark: '#1f8a61', pants: '#3b3b48', hair: 'bun', earrings: true },
+    abuela:{ skin: '#ffffff', shirt: '#8e5bc8', shirtDark: '#6a3f9e', pants: '#3b3b48', hair: 'bun', hairColor: '#e4e7ee', glasses: true, earrings: true },
+    medica:{ skin: '#ffffff', shirt: '#f4f6fa', shirtDark: '#cfd6e2', pants: '#4b7bd1', hair: 'bun', hairColor: '#2b1c14', acc: 'stetho' },
+    bombero:{ skin: '#ffffff', shirt: '#2b2f3a', shirtDark: '#1a1d24', pants: '#2b2f3a', hair: 'black', hat: 'fire', mustache: true },
+    policia:{ skin: '#ffffff', shirt: '#2a4a8a', shirtDark: '#1d3566', pants: '#1d2a44', hair: 'black', hat: 'police' },
+    marinero:{ skin: '#ffffff', shirt: '#f4f6fa', shirtDark: '#cfd6e2', pants: '#1d3566', hair: 'gray', hat: 'sailor', mustache: true },
+    nieto: { skin: '#ffffff', shirt: '#ff7a59', shirtDark: '#d65a3d', pants: '#3d6fd1', hair: 'black' },
   };
 
   function limb(x, y, a1, a2, L1, L2, w) {
@@ -114,6 +120,7 @@
     s += `<path d="M-92,${hipY - 40} L92,${hipY - 40} L84,${hipY + 18} L-84,${hipY + 18}Z" fill="${c.pants}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>`;
     s += `<path d="M-100,${shY + 10} Q-110,${hipY - 20} -92,${hipY - 30} L92,${hipY - 30} Q110,${hipY - 20} 100,${shY + 10} Q0,${shY - 30} -100,${shY + 10}Z" fill="${c.shirt}" stroke="#111" stroke-width="7" stroke-linejoin="round"/>`;
     s += `<path d="M30,${shY + 6} Q96,${shY + 20} 92,${hipY - 34} L60,${hipY - 34} Q64,${shY + 60} 30,${shY + 6}Z" fill="${c.shirtDark}" opacity=".55"/>`;
+    if (c.acc === 'stetho') s += `<path d="M-55,${shY + 4} Q-70,${shY + 170} 0,${shY + 190} Q70,${shY + 170} 55,${shY + 4}" fill="none" stroke="#333" stroke-width="9"/><circle cx="0" cy="${shY + 200}" r="20" fill="#9aa3b2" stroke="#111" stroke-width="5"/>`;
     if (c.tie) s += `<path d="M0,${shY - 4} l-16,30 l16,150 l16,-150Z" fill="${c.tie}" stroke="#111" stroke-width="5" stroke-linejoin="round"/>`;
     else s += `<path d="M-34,${shY - 6} L0,${shY + 40} L34,${shY - 6}" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/>`;
     if (a.who === 'luis') [0, 1, 2].forEach(i => s += `<circle cx="0" cy="${shY + 70 + i * 55}" r="7" fill="#f5d36b" stroke="#111" stroke-width="3"/>`);
@@ -135,7 +142,10 @@
     if (c.hair === 'gray') s += `<path d="M-150,-70 Q-180,-150 -110,-150 Q-150,-110 -120,-96Z M150,-70 Q180,-150 110,-150 Q150,-110 120,-96Z" fill="#b7bcc6" stroke="#111" stroke-width="5"/><path d="M-30,-158 q20,-40 50,-10 q10,-30 30,-4" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/>`;
     if (c.hair === 'black') s += `<path d="M-160,-50 Q-175,-175 0,-165 Q175,-175 160,-50 Q120,-130 40,-118 Q60,-150 0,-128 Q-90,-140 -160,-50Z" fill="#1d1d24" stroke="#111" stroke-width="6"/>`;
     if (c.hair === 'bald') s += `<path d="M-60,-140 Q0,-170 60,-140" stroke="#e8ebf1" stroke-width="16" fill="none" stroke-linecap="round"/>`;
-    if (c.hair === 'bun') s += `<path d="M-168,-20 Q-170,-170 0,-168 Q170,-170 168,-20 Q140,-120 0,-120 Q-140,-120 -168,-20Z" fill="#4a2c20" stroke="#111" stroke-width="6"/><circle cx="0" cy="-190" r="52" fill="#4a2c20" stroke="#111" stroke-width="6"/>`;
+    if (c.hair === 'bun') s += `<path d="M-168,-20 Q-170,-170 0,-168 Q170,-170 168,-20 Q140,-120 0,-120 Q-140,-120 -168,-20Z" fill="${c.hairColor || '#4a2c20'}" stroke="#111" stroke-width="6"/><circle cx="0" cy="-190" r="52" fill="${c.hairColor || '#4a2c20'}" stroke="#111" stroke-width="6"/>`;
+    if (c.hat === 'fire') s += `<path d="M-185,-60 Q-180,-230 0,-235 Q180,-230 185,-60 Z" fill="#d6332f" stroke="#111" stroke-width="7"/><path d="M-230,-55 L230,-55 L215,-20 L-215,-20Z" fill="#b3221f" stroke="#111" stroke-width="7"/><rect x="-40" y="-205" width="80" height="70" rx="10" fill="#f2c14e" stroke="#111" stroke-width="5"/>`;
+    if (c.hat === 'police') s += `<path d="M-175,-80 Q-180,-190 0,-200 Q180,-190 175,-80Z" fill="#1d3566" stroke="#111" stroke-width="7"/><path d="M-185,-85 L185,-85 L200,-45 L-200,-45Z" fill="#111"/><circle cx="0" cy="-130" r="24" fill="#f2c14e" stroke="#111" stroke-width="5"/>`;
+    if (c.hat === 'sailor') s += `<path d="M-170,-90 Q-170,-190 0,-195 Q170,-190 170,-90Z" fill="#f4f6fa" stroke="#111" stroke-width="7"/><path d="M-185,-95 L185,-95 L190,-60 L-190,-60Z" fill="#1d3566" stroke="#111" stroke-width="6"/><path d="M-70,-150 L70,-150" stroke="#f2c14e" stroke-width="10"/>`;
     s += face(c, a.expr || 'neutral', a.talk || 0, a.look || 0, a.blink);
     s += `</g></g>`;
     const sc = a.s || 1;
