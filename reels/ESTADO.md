@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 49 terminados · 100 pendientes.**
+**Total: 149 reels en 30 semanas · 54 terminados · 95 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -104,15 +104,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s10-grado-discapacidad | Discapacidad del 33 % y del 65 %: qué ventajas te da | ✅ |
 | 5 | s10-extremadura | Extremadura: pide la dependencia con UN solo papel | ✅ |
 
-## Semana 11 — 0/5 terminados
+## Semana 11 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s11-aragon | Dependencia en Aragón: 109 días, la 2.ª más rápida | 🎙️ |
-| 2 | s11-cantabria | Dependencia en Cantabria: se pide al ICASS, 169 días de media | 🎙️ |
-| 3 | s11-pais-vasco | Dependencia en el País Vasco: 130 días, de las más rápidas | 🎙️ |
-| 4 | s11-la-rioja | Dependencia en La Rioja: si no te notifican, es un NO | 🎙️ |
-| 5 | s11-castilla-y-leon | Castilla y León: dependencia en 120 días de media | 🎙️ |
+| 1 | s11-aragon | Dependencia en Aragón: 109 días, la 2.ª más rápida | ✅ |
+| 2 | s11-cantabria | Dependencia en Cantabria: se pide al ICASS, 169 días de media | ✅ |
+| 3 | s11-pais-vasco | Dependencia en el País Vasco: 130 días, de las más rápidas | ✅ |
+| 4 | s11-la-rioja | Dependencia en La Rioja: si no te notifican, es un NO | ✅ |
+| 5 | s11-castilla-y-leon | Castilla y León: dependencia en 120 días de media | ✅ |
 
 ## Semana 12 — 0/5 terminados
 
