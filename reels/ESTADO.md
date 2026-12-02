@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 94 terminados · 55 pendientes.**
+**Total: 149 reels en 30 semanas · 99 terminados · 50 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -194,15 +194,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s19-favor-de-familiares | Pensión en favor de FAMILIARES: quién la cobra y cuánto | ✅ |
 | 5 | s19-herencia-tramites | Fallece un pensionista: los PLAZOS de la herencia | ✅ |
 
-## Semana 20 — 0/5 terminados
+## Semana 20 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s20-calendario-pago | La pensión llega ANTES: entre el 22 y el 26 en la mayoría de bancos | 🎙️ |
-| 2 | s20-certificado | Descarga el certificado de tu pensión GRATIS y al momento | 🎙️ |
-| 3 | s20-como-se-calcula | Cómo se calcula tu pensión en 2026: 3 pasos y el sistema DUAL | 🎙️ |
-| 4 | s20-brecha-genero | Tuvo hijos y su pensión SUBE: 36,90 € al mes por cada uno | 🎙️ |
-| 5 | s20-elecciones | Tras las elecciones: ¿qué pasa con tu pensión y la subida de 2027? | 🎙️ |
+| 1 | s20-calendario-pago | La pensión llega ANTES: entre el 22 y el 26 en la mayoría de bancos | ✅ |
+| 2 | s20-certificado | Descarga el certificado de tu pensión GRATIS y al momento | ✅ |
+| 3 | s20-como-se-calcula | Cómo se calcula tu pensión en 2026: 3 pasos y el sistema DUAL | ✅ |
+| 4 | s20-brecha-genero | Tuvo hijos y su pensión SUBE: 36,90 € al mes por cada uno | ✅ |
+| 5 | s20-elecciones | Tras las elecciones: ¿qué pasa con tu pensión y la subida de 2027? | ✅ |
 
 ## Semana 21 — 0/5 terminados
 
