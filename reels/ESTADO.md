@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 89 terminados · 60 pendientes.**
+**Total: 149 reels en 30 semanas · 94 terminados · 55 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -184,15 +184,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s18-viudedad-nuevo-matrimonio | ¿Te vuelves a casar? Así NO pierdes la viudedad | ✅ |
 | 5 | s18-viudedad-divorciados | Divorciado y tu ex fallece: ¿tienes VIUDEDAD? | ✅ |
 
-## Semana 19 — 0/5 terminados
+## Semana 19 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s19-pareja-de-hecho | Pareja de hecho: ¿tienes derecho a VIUDEDAD? | 🎙️ |
-| 2 | s19-prestacion-temporal | Sin viudedad vitalicia, pero SÍ 2 años de prestación | 🎙️ |
-| 3 | s19-pension-orfandad | Pensión de orfandad 2026: mínimo de 286,50 € al mes | 🎙️ |
-| 4 | s19-favor-de-familiares | Pensión en favor de FAMILIARES: quién la cobra y cuánto | 🎙️ |
-| 5 | s19-herencia-tramites | Fallece un pensionista: los PLAZOS de la herencia | 🎙️ |
+| 1 | s19-pareja-de-hecho | Pareja de hecho: ¿tienes derecho a VIUDEDAD? | ✅ |
+| 2 | s19-prestacion-temporal | Sin viudedad vitalicia, pero SÍ 2 años de prestación | ✅ |
+| 3 | s19-pension-orfandad | Pensión de orfandad 2026: mínimo de 286,50 € al mes | ✅ |
+| 4 | s19-favor-de-familiares | Pensión en favor de FAMILIARES: quién la cobra y cuánto | ✅ |
+| 5 | s19-herencia-tramites | Fallece un pensionista: los PLAZOS de la herencia | ✅ |
 
 ## Semana 20 — 0/5 terminados
 
