@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 144 terminados · 5 pendientes.**
+**Total: 149 reels en 30 semanas · 149 terminados · 0 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -294,13 +294,13 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s29-pension-baja-comunidad | Pensión baja: en Navarra o el País Vasco, DÓNDE vives lo cambia todo | ✅ |
 | 5 | s29-seguro-salud | Firmó un seguro de salud… y pueden NO renovárselo | ✅ |
 
-## Semana 30 — 0/5 terminados
+## Semana 30 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s30-termalismo | 10 días de balneario con pensión completa… desde 322,45 € | 🎙️ |
-| 2 | s30-herencia-donacion | ¿Donar en vida o dejar en herencia? Puede salir MUCHO más caro | 🎙️ |
-| 3 | s30-emigrantes-retornados | Volvió a España tras trabajar fuera… y hay un SUBSIDIO esperándole | 🎙️ |
-| 4 | s30-pension-extranjero | Se fue a vivir al extranjero… ¿y su pensión? | 🎙️ |
-| 5 | s30-viajes-comunidades | Además del Imserso, tu comunidad también te manda de BALNEARIO | 🎙️ |
+| 1 | s30-termalismo | 10 días de balneario con pensión completa… desde 322,45 € | ✅ |
+| 2 | s30-herencia-donacion | ¿Donar en vida o dejar en herencia? Puede salir MUCHO más caro | ✅ |
+| 3 | s30-emigrantes-retornados | Volvió a España tras trabajar fuera… y hay un SUBSIDIO esperándole | ✅ |
+| 4 | s30-pension-extranjero | Se fue a vivir al extranjero… ¿y su pensión? | ✅ |
+| 5 | s30-viajes-comunidades | Además del Imserso, tu comunidad también te manda de BALNEARIO | ✅ |
 
