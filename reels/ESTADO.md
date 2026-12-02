@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 19 terminados · 130 pendientes.**
+**Total: 149 reels en 30 semanas · 24 terminados · 125 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -44,15 +44,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | 16-despido-60 | Despedido a los 60: el plan en 3 pasos hasta la jubilación | ✅ |
 | 5 | 18-profesion | Minero: se jubila antes… y sin perder ni un euro | ✅ |
 
-## Semana 05 — 0/5 terminados
+## Semana 05 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 19-compensa | Dos amigos: uno se jubila 2 años antes y el otro espera… ¿quién cobra más? | 🎙️ |
-| 2 | 20-discapacidad | Se jubiló a los 56… y sin recorte en la pensión | 🎙️ |
-| 3 | 21-edad-1960 | Nació en 1960 y creía que se jubilaba a los 66 y 8 meses. Error | 🎙️ |
-| 4 | 22-documentos | Fue con una carpeta llena de papeles… y solo necesitaba 3 | 🎙️ |
-| 5 | 23-parcial-activa-flexible | Parcial, activa o flexible: cuál te toca en 30 segundos | 🎙️ |
+| 1 | 19-compensa | Dos amigos: uno se jubila 2 años antes y el otro espera… ¿quién cobra más? | ✅ |
+| 2 | 20-discapacidad | Se jubiló a los 56… y sin recorte en la pensión | ✅ |
+| 3 | 21-edad-1960 | Nació en 1960 y creía que se jubilaba a los 66 y 8 meses. Error | ✅ |
+| 4 | 22-documentos | Fue con una carpeta llena de papeles… y solo necesitaba 3 | ✅ |
+| 5 | 23-parcial-activa-flexible | Parcial, activa o flexible: cuál te toca en 30 segundos | ✅ |
 
 ## Semana 06 — 0/5 terminados
 
