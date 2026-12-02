@@ -6,7 +6,7 @@
 | 2 | Persona sola de 65 años o más: 23.023,82 € al año | INE, EPF 2025, tabla 73793 | API del INE | Verificado |
 | 3 | Grupos de gasto de los hogares de 65 años o más: vivienda y suministros 12.600,17 €; alimentos 5.597,57 €; transporte 2.542,19 €; restaurantes y alojamiento 2.088,21 €; sanidad 1.476,03 € | INE, EPF 2025, tabla 73801 | API del INE | Verificado |
 | 4 | Alquiler imputado: 7.779,22 € por hogar en el gasto total (0 € en el gasto monetario), media de todos los hogares | INE, EPF 2025, tabla 73782 | API del INE | Verificado |
-| 5 | Esperanza de vida a los 65 años en 2024: 21,87 años (hombres 19,87; mujeres 23,64) | INE, Indicadores demográficos básicos, tabla 1415 | API del INE | Verificado |
+| 5 | Esperanza de vida a los 65 años en 2025: 21,86 años (hombres 19,88; mujeres 23,62) | INE, Indicadores demográficos básicos, tabla 1415 | API del INE | Verificado |
 | 6 | Revalorización anual de las pensiones con el IPC | LGSS, art. 58 (mismo dato que en «Revalorización de las pensiones») | Texto del BOE | Verificado en BOE |
 | 7 | Límite de aportaciones a planes de pensiones: 1.500 € (30 % de los rendimientos), +8.500 € por contribuciones empresariales o aportaciones del trabajador al mismo instrumento, +4.250 € para autónomos en planes sectoriales o de empleo simplificados | Ley del IRPF, art. 52.1 | Texto consolidado del BOE | Verificado en BOE |
 | 8 | Prestaciones de planes de pensiones: rendimientos del trabajo | Ley del IRPF, art. 17.2.a.3.ª | Texto del BOE | Verificado en BOE |
@@ -23,4 +23,8 @@
 - Seguro Individual de Ahorro a Largo Plazo Financia Europa: primas de hasta 10.000 € al año (disposición adicional 26.ª de la Ley del IRPF, apartado 1.c, redacción del RDL 29/2026). El SIALP clásico mantiene su límite de 5.000 € y la garantía del 85 %.
 - No se pueden contratar hasta que entren en vigor las órdenes ministeriales de información: disposición final 11.ª, apartado 3, del RDL 29/2026.
 - Recomprobado en el texto consolidado de la Ley del IRPF: reducción por planes de pensiones de 1.500 € (art. 52), incremento de 8.500 € por contribuciones empresariales y de 4.250 € para autónomos (art. 52.1.b), PIAS de 8.000 € al año y 240.000 € acumulados (disposición adicional 3.ª). Tablas de capital con rentabilidad del 2 % real rehechas con Python (cuota mensual con tipo equivalente; Rosa: 66.986 €; 228 €/mes).
-- Dudoso: la esperanza de vida a los 65 años (21,87; datos de 2024) puede haberse actualizado con datos de 2025 del INE; no se ha podido comprobar (el servidor del INE bloquea el acceso automático).
+
+## 02/12/2026 · Esperanza de vida a los 65 años (INE, datos de 2025)
+
+- El INE publicó el 18/11/2026 los datos de 2025 (Movimiento Natural de la Población / Indicadores Demográficos Básicos, https://www.ine.es/dyngs/Prensa/MNP2025.htm). Leído en la API oficial del INE, tabla 1415 (https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/1415?nult=3): esperanza de vida a los 65 años en 2025 = 21,86 (ambos sexos), 19,88 (hombres), 23,62 (mujeres); 2024 = 21,87, 19,87 y 23,64. La página del INE no se pudo abrir (error de certificado en el acceso automático).
+- Cambiado en la guía: 21,87/19,87/23,64 (2024) por 21,86/19,88/23,62 (2025) en el cuadro de referencia, en «¿Cuántos años?» y en las preguntas frecuentes. Ninguna cuenta de la guía depende de este dato (el cálculo usa 25 años, hasta los 90), así que no hay cifras que rehacer.

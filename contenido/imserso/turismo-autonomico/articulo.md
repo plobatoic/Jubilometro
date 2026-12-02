@@ -8,7 +8,7 @@ miga: Viajes de las comunidades
 palabra_clave_principal: viajes para mayores comunidades autónomas
 intencion: informativa (estacional)
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-04
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -19,7 +19,7 @@ fuentes_legales:
 
 # Viajes y balnearios para mayores de las comunidades autónomas: alternativas al Imserso en 2026
 
-*Actualizado el 4 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en las webs oficiales de cada comunidad*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en las webs oficiales de cada comunidad*
 
 > **Respuesta rápida**
 >
@@ -84,7 +84,7 @@ La Junta organiza cada año una campaña de viajes para los socios del **Club de
 - **Adjudicación por sorteo** en cada provincia (el orden de presentación no cuenta). Quienes no consiguen plaza quedan en **listas de reserva**, que se publican por temporadas (primavera, otoño y Navidad).
 - Hay viajes por España y al extranjero, programa navideño y **viajes para todos** (adaptados).
 
-La campaña de 2026 se anunció en el BOCyL en **junio de 2025**. Si la de 2027 sigue el mismo calendario, las solicitudes se abrirán en **enero de 2027**.
+La campaña de 2027 se convocó en el BOCyL el **22 de junio de 2026**, primero para las mayoristas y las agencias; los viajes empiezan el 17 de abril de 2027 (primavera), el 1 de septiembre (otoño) y el 23 de noviembre (Navidad) ([Servicios Sociales de Castilla y León](https://serviciossociales.jcyl.es/web/es/personas-mayores/convocatoria-campana-viajes-2027.html)). A 2 de diciembre de 2026, la Junta no ha publicado todavía el plazo de solicitudes de los socios; si sigue el calendario de 2026, las solicitudes se abrirán en **enero de 2027**.
 
 ## Comunitat Valenciana: Termalismo Valenciano
 
@@ -147,4 +147,4 @@ Sí. Son programas distintos, de administraciones distintas, y ninguno excluye a
 
 *Este artículo es informativo. Cada comunidad fija y puede cambiar sus requisitos, plazas y precios: confírmalos en su web oficial antes de solicitar. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 4 de noviembre de 2026, precio del termalismo del Imserso de 2027 y convocatoria abierta. 22 de octubre de 2026, situación de los programas a 22 de octubre y plazas gratuitas para cuidadores en Madrid. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, convocatoria de la campaña de 2027 del Club de los 60 (Castilla y León). 4 de noviembre de 2026, precio del termalismo del Imserso de 2027 y convocatoria abierta. 22 de octubre de 2026, situación de los programas a 22 de octubre y plazas gratuitas para cuidadores en Madrid. 29 de septiembre de 2026, primera versión.*

@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "jubilacion autonomos cuanto se cobra"
 intencion: informativa
 fase_plan: F2 (artículo n.º 10)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -22,7 +22,7 @@ fuentes_legales:
 
 # Jubilación de autónomos: requisitos, cuánto cobran y cómo mejorar su pensión
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -98,7 +98,7 @@ Muchos **abogados, arquitectos, procuradores y otros profesionales colegiados** 
 
 - **Transferir** a la Seguridad Social lo acumulado en la mutualidad y convertirlo en **periodos cotizados** en el RETA. La conversión toma la base mínima de autónomos de cada momento, con un coeficiente de entre 0,67 y 0,87.
 - Es **voluntaria e irreversible**: quien la pide queda en el RETA para esa actividad. No pueden pedirla quienes ya cobran una pensión de un régimen público o de la mutualidad, salvo la de viudedad. La transferencia **no tributa**.
-- El plazo para pedirla será de **un año desde que se apruebe el reglamento**, que la ley mandaba aprobar en tres meses. A 20 de octubre de 2026, los colegios profesionales seguían reclamándolo.
+- El plazo para pedirla será de **un año desde que se apruebe el reglamento**, que la ley mandaba aprobar en tres meses. A 2 de diciembre de 2026, los colegios profesionales seguían reclamándolo.
 - Además, a quien tenga **52 años o más a 31 de diciembre de 2026** y se jubile a la **edad ordinaria**, cada mes cotizado en la mutualidad alternativa le contará como un mes en el RETA, solo para calcular el porcentaje por años cotizados.
 - Quien dejó la mutualidad antes de que pasara a capitalización individual y no llega a **15 años** cotizados en la Seguridad Social podrá firmar, una sola vez, un **convenio especial** que le compute hasta cinco años anteriores.
 
@@ -122,7 +122,7 @@ Sí. Si has cotizado en varios regímenes, se suman los periodos. Si en más de 
 
 ### ¿Pueden los abogados con mutualidad pasarse al RETA?
 
-Sí, con la pasarela de la Ley 2/2026: podrán transferir lo acumulado en la mutualidad alternativa y convertirlo en años cotizados de autónomo. El plazo será de un año desde que se apruebe el reglamento, todavía pendiente a 20 de octubre de 2026.
+Sí, con la pasarela de la Ley 2/2026: podrán transferir lo acumulado en la mutualidad alternativa y convertirlo en años cotizados de autónomo. El plazo será de un año desde que se apruebe el reglamento, todavía pendiente a 2 de diciembre de 2026.
 
 ### ¿Cuánto cobra un autónomo con 30 años cotizados por la base mínima?
 
@@ -147,4 +147,4 @@ Depende de las bases de cada año, pero con 30 años cotizados el porcentaje ser
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 2 de noviembre de 2026, pensión media de octubre con la estadística oficial de la Seguridad Social y enlace a la tabla por régimen. 20 de octubre de 2026, pasarela al RETA para profesionales con mutualidad alternativa (Ley 2/2026); tres frases más claras. 6 de octubre de 2026, enlace a la guía de los trabajadores agrarios. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, fecha de comprobación del reglamento de la pasarela (sigue sin aprobarse). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 2 de noviembre de 2026, pensión media de octubre con la estadística oficial de la Seguridad Social y enlace a la tabla por régimen. 20 de octubre de 2026, pasarela al RETA para profesionales con mutualidad alternativa (Ley 2/2026); tres frases más claras. 6 de octubre de 2026, enlace a la guía de los trabajadores agrarios. 27 de septiembre de 2026, primera versión.*

@@ -31,7 +31,7 @@ fuentes_legales:
 >
 > El dinero que necesitas ahorrado para jubilarte es **lo que tu pensión no cubre de tus gastos**, multiplicado por los **años que vas a estar jubilado**. Por ejemplo, si tu pensión se queda **250 euros al mes** por debajo de lo que gastas, en 25 años de jubilación te hacen falta **75.000 euros**, o unos **59.000** si consigues que tus ahorros rindan un 2 % por encima de la inflación.
 >
-> Como referencia, según el INE, los hogares cuyo sustentador tiene 65 años o más gastaron **31.575,53 euros en 2025** (unos 2.631 euros al mes), y una persona de 65 años o más que vive sola, **23.023,82 euros** (unos 1.919 al mes). A los 65 años quedan de media **21,87 años** de vida: 19,87 los hombres y 23,64 las mujeres.
+> Como referencia, según el INE, los hogares cuyo sustentador tiene 65 años o más gastaron **31.575,53 euros en 2025** (unos 2.631 euros al mes), y una persona de 65 años o más que vive sola, **23.023,82 euros** (unos 1.919 al mes). A los 65 años quedan de media **21,86 años** de vida: 19,88 los hombres y 23,62 las mujeres.
 
 ## Paso 1: calcula cuánto gastarás
 
@@ -58,7 +58,7 @@ Una ventaja: la pensión **sube cada año con el IPC** ([artículo 58 de la Ley 
 
 **Capital necesario = (gasto mensual − pensión mensual) × 12 × años de jubilación.**
 
-- **¿Cuántos años?** A los 65 años, la esperanza de vida es de **21,87 años** según el INE (datos de 2024): **19,87** para los hombres y **23,64** para las mujeres ([INE](https://www.ine.es/jaxiT3/Tabla.htm?t=1415)). Es una media: mucha gente vive bastante más, así que es prudente calcular **hasta los 90 años** (25 años desde los 65).
+- **¿Cuántos años?** A los 65 años, la esperanza de vida es de **21,86 años** según el INE (datos de 2025): **19,88** para los hombres y **23,62** para las mujeres ([INE](https://www.ine.es/jaxiT3/Tabla.htm?t=1415)). Es una media: mucha gente vive bastante más, así que es prudente calcular **hasta los 90 años** (25 años desde los 65).
 - **¿Y la rentabilidad?** Si tus ahorros rinden algo por encima de la inflación mientras los vas gastando, necesitas menos. La tabla muestra las dos cuentas: sin rentabilidad y con un 2 % real anual, una hipótesis, no una garantía.
 
 <!-- tabla: Capital necesario según lo que la pensión no cubre cada mes (25 años de jubilación, en euros de hoy) -->
@@ -113,7 +113,7 @@ Según la Encuesta de Presupuestos Familiares del INE de 2025, un hogar cuyo sus
 
 ### ¿Cuántos años durará mi jubilación?
 
-A los 65 años, la esperanza de vida en España es de 21,87 años: 19,87 para los hombres y 23,64 para las mujeres (INE, 2024). Es prudente calcular hasta los 90 años.
+A los 65 años, la esperanza de vida en España es de 21,86 años: 19,88 para los hombres y 23,62 para las mujeres (INE, 2025). Es prudente calcular hasta los 90 años.
 
 ### ¿Es mejor un plan de pensiones u otro producto?
 
@@ -142,4 +142,4 @@ Divide el capital que necesitas entre los meses que te quedan hasta jubilarte. E
 
 *Este artículo es informativo y no sustituye el asesoramiento financiero profesional. Las rentabilidades son hipótesis de cálculo, no previsiones. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, nueva cuenta de ahorro «Financia Europa» (Real Decreto-ley 29/2026). 14 de octubre de 2026, enlace al rescate de las aportaciones con más de 10 años. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, nueva cuenta de ahorro «Financia Europa» (Real Decreto-ley 29/2026) y esperanza de vida a los 65 años con los datos de 2025 del INE. 14 de octubre de 2026, enlace al rescate de las aportaciones con más de 10 años. 29 de septiembre de 2026, primera versión.*

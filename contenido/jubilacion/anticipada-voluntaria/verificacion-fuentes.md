@@ -24,3 +24,8 @@
 
 - Las cuantías de 2027 (mínimas incluidas) no están aprobadas a 01/12/2026: llegarán por real decreto-ley o decreto, probablemente a finales de diciembre o más tarde, con el Gobierno en funciones. Fuente: datos de referencia verificados el 01/12/2026. Se sustituye «se conocerán con la revalorización de enero».
 - Recomprobado en el BOE-A-2015-11724, art. 208: coeficientes (3,26/3,11/2,96/2,81 % por 1 mes; 21/19/17/13 % por 24 meses) y requisitos sin cambios. Mínimas 2026 (17.592,40 y 13.106,80 €/año) comprobadas en el RD 241/2026 (BOE-A-2026-6977). Cuentas del punto de equilibrio y de los ejemplos rehechas con Python: coinciden.
+
+
+## 02/12/2026 · Esperanza de vida de 2025
+
+- INE, tabla 1415 (indicadores demográficos básicos), dato de 2025 publicado el 18/11/2026: a los 65 años, hombres 19,88 y mujeres 23,62 (2024: 19,87 y 23,64).

@@ -121,7 +121,7 @@ Jubilación anticipada voluntaria con el adelanto máximo, 24 meses. Si tu edad 
 
 Con 38 años y 6 meses cotizados o más tu edad ordinaria es 65, así que la anticipada te lleva a los 63; con menos, tu edad ordinaria es 67 y la anticipada te lleva a los 65. Por eso cada tramo tiene una sola columna posible.
 
-Para comparar: según el INE, a los 65 años un hombre vive de media **19,87 años más** y una mujer **23,64** ([esperanza de vida a los 65 años, 2024](https://www.ine.es/jaxiT3/Tabla.htm?t=1415)). Casi todos los puntos de equilibrio quedan muy por debajo de esas edades.
+Para comparar: según el INE, a los 65 años un hombre vive de media **19,88 años más** y una mujer **23,62** ([esperanza de vida a los 65 años, 2025](https://www.ine.es/jaxiT3/Tabla.htm?t=1415)). Casi todos los puntos de equilibrio quedan muy por debajo de esas edades.
 
 ### Calcula tu punto de equilibrio
 
@@ -218,4 +218,4 @@ No en la práctica: la ley exige que tu pensión ya reducida supere la mínima q
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, las cuantías mínimas de 2027 todavía no están aprobadas. 17 de noviembre de 2026, se incorpora la guía «¿Compensa jubilarse antes?» (punto de equilibrio, tabla, calculadora, cuándo compensa y cuándo no), que ahora lleva aquí. 20 de octubre de 2026, porcentaje exacto según la tabla. 12 de octubre de 2026, la proposición de ley de los 40 años cotizados decae con la disolución de las Cortes. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, esperanza de vida a los 65 de 2025 (INE); las cuantías mínimas de 2027 todavía no están aprobadas. 17 de noviembre de 2026, se incorpora la guía «¿Compensa jubilarse antes?» (punto de equilibrio, tabla, calculadora, cuándo compensa y cuándo no), que ahora lleva aquí. 20 de octubre de 2026, porcentaje exacto según la tabla. 12 de octubre de 2026, la proposición de ley de los 40 años cotizados decae con la disolución de las Cortes. 27 de septiembre de 2026, primera versión.*

@@ -10974,7 +10974,7 @@
 <aside class="respuesta-rapida" aria-label="Respuesta rápida">
 <p class="etiqueta">Respuesta rápida</p>
 <p>El dinero que necesitas ahorrado para jubilarte es <strong>lo que tu pensión no cubre de tus gastos</strong>, multiplicado por los <strong>años que vas a estar jubilado</strong>. Por ejemplo, si tu pensión se queda <strong>250 euros al mes</strong> por debajo de lo que gastas, en 25 años de jubilación te hacen falta <strong>75.000 euros</strong>, o unos <strong>59.000</strong> si consigues que tus ahorros rindan un 2 % por encima de la inflación.</p>
-<p>Como referencia, según el INE, los hogares cuyo sustentador tiene 65 años o más gastaron <strong>31.575,53 euros en 2025</strong> (unos 2.631 euros al mes), y una persona de 65 años o más que vive sola, <strong>23.023,82 euros</strong> (unos 1.919 al mes). A los 65 años quedan de media <strong>21,87 años</strong> de vida: 19,87 los hombres y 23,64 las mujeres.</p>
+<p>Como referencia, según el INE, los hogares cuyo sustentador tiene 65 años o más gastaron <strong>31.575,53 euros en 2025</strong> (unos 2.631 euros al mes), y una persona de 65 años o más que vive sola, <strong>23.023,82 euros</strong> (unos 1.919 al mes). A los 65 años quedan de media <strong>21,86 años</strong> de vida: 19,88 los hombres y 23,62 las mujeres.</p>
 </aside>
 <h2 id="paso-1-calcula-cuanto-gastaras">Paso 1: calcula cuánto gastarás</h2>
 <p>Lo mejor es partir de <strong>tus propios gastos</strong>: revisa los movimientos de tu cuenta de un año entero. Como referencia, esto gastan los hogares de mayores según la <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=73787" rel="noopener">Encuesta de Presupuestos Familiares del INE</a> de 2025:</p>
@@ -11012,7 +11012,7 @@
 <h2 id="paso-3-multiplica-el-hueco-por-los-anos-de-jubilacion">Paso 3: multiplica el hueco por los años de jubilación</h2>
 <p><strong>Capital necesario = (gasto mensual − pensión mensual) × 12 × años de jubilación.</strong></p>
 <ul>
-<li><strong>¿Cuántos años?</strong> A los 65 años, la esperanza de vida es de <strong>21,87 años</strong> según el INE (datos de 2024): <strong>19,87</strong> para los hombres y <strong>23,64</strong> para las mujeres (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=1415" rel="noopener">INE</a>). Es una media: mucha gente vive bastante más, así que es prudente calcular <strong>hasta los 90 años</strong> (25 años desde los 65).</li>
+<li><strong>¿Cuántos años?</strong> A los 65 años, la esperanza de vida es de <strong>21,86 años</strong> según el INE (datos de 2025): <strong>19,88</strong> para los hombres y <strong>23,62</strong> para las mujeres (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=1415" rel="noopener">INE</a>). Es una media: mucha gente vive bastante más, así que es prudente calcular <strong>hasta los 90 años</strong> (25 años desde los 65).</li>
 <li><strong>¿Y la rentabilidad?</strong> Si tus ahorros rinden algo por encima de la inflación mientras los vas gastando, necesitas menos. La tabla muestra las dos cuentas: sin rentabilidad y con un 2 % real anual, una hipótesis, no una garantía.</li>
 </ul>
 <div class="tabla-scroll" role="region" aria-labelledby="tabla-2" tabindex="0">
@@ -11111,7 +11111,7 @@
 <h3 id="cuanto-gasta-al-mes-un-jubilado-en-espana">¿Cuánto gasta al mes un jubilado en España?</h3>
 <p>Según la Encuesta de Presupuestos Familiares del INE de 2025, un hogar cuyo sustentador tiene 65 años o más gasta de media 31.575,53 euros al año, unos 2.631 euros al mes, y una persona de 65 años o más que vive sola, unos 1.919 euros al mes. Incluye el alquiler imputado de quien vive en casa propia.</p>
 <h3 id="cuantos-anos-durara-mi-jubilacion">¿Cuántos años durará mi jubilación?</h3>
-<p>A los 65 años, la esperanza de vida en España es de 21,87 años: 19,87 para los hombres y 23,64 para las mujeres (INE, 2024). Es prudente calcular hasta los 90 años.</p>
+<p>A los 65 años, la esperanza de vida en España es de 21,86 años: 19,88 para los hombres y 23,62 para las mujeres (INE, 2025). Es prudente calcular hasta los 90 años.</p>
 <h3 id="es-mejor-un-plan-de-pensiones-u-otro-producto">¿Es mejor un plan de pensiones u otro producto?</h3>
 <p>Depende de tu tipo de IRPF ahora y al jubilarte. El plan de pensiones te ahorra impuestos al aportar, pero tributa todo al rescatarlo. Los PIAS y los SIALP no desgravan, pero sus rendimientos pueden quedar exentos.</p>
 <h3 id="cuanto-tengo-que-ahorrar-al-mes">¿Cuánto tengo que ahorrar al mes?</h3>
@@ -11135,7 +11135,7 @@
 </nav>
 <footer class="descargo">
 <p>Este artículo es informativo y no sustituye el asesoramiento financiero profesional. Las rentabilidades son hipótesis de cálculo, no previsiones. Si detectas un error, escríbenos a <a href="mailto:plobatoic@gmail.com">plobatoic@gmail.com</a>.</p>
-<p>Historial de cambios: 2 de diciembre de 2026, nueva cuenta de ahorro «Financia Europa» (Real Decreto-ley 29/2026). 14 de octubre de 2026, enlace al rescate de las aportaciones con más de 10 años. 29 de septiembre de 2026, primera versión.</p>
+<p>Historial de cambios: 2 de diciembre de 2026, nueva cuenta de ahorro «Financia Europa» (Real Decreto-ley 29/2026) y esperanza de vida a los 65 años con los datos de 2025 del INE. 14 de octubre de 2026, enlace al rescate de las aportaciones con más de 10 años. 29 de septiembre de 2026, primera versión.</p>
 </footer>
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[¿Cuánto dinero necesito para jubilarme? Lo que tu pensión no cubre por los años que estarás jubilado. Datos del INE sobre el gasto de los mayores y ejemplos.]]></excerpt:encoded>
@@ -13599,7 +13599,7 @@
     <dc:creator><![CDATA[admin]]></dc:creator>
     <description></description>
     <content:encoded><![CDATA[<header>
-<p class="meta">Actualizado el <time datetime="2026-11-04">4 de noviembre de 2026</time> · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en las webs oficiales de cada comunidad</p>
+<p class="meta">Actualizado el <time datetime="2026-12-02">2 de diciembre de 2026</time> · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en las webs oficiales de cada comunidad</p>
 </header>
 <aside class="respuesta-rapida" aria-label="Respuesta rápida">
 <p class="etiqueta">Respuesta rápida</p>
@@ -13722,7 +13722,7 @@
 <li><strong>Adjudicación por sorteo</strong> en cada provincia (el orden de presentación no cuenta). Quienes no consiguen plaza quedan en <strong>listas de reserva</strong>, que se publican por temporadas (primavera, otoño y Navidad).</li>
 <li>Hay viajes por España y al extranjero, programa navideño y <strong>viajes para todos</strong> (adaptados).</li>
 </ul>
-<p>La campaña de 2026 se anunció en el BOCyL en <strong>junio de 2025</strong>. Si la de 2027 sigue el mismo calendario, las solicitudes se abrirán en <strong>enero de 2027</strong>.</p>
+<p>La campaña de 2027 se convocó en el BOCyL el <strong>22 de junio de 2026</strong>, primero para las mayoristas y las agencias; los viajes empiezan el 17 de abril de 2027 (primavera), el 1 de septiembre (otoño) y el 23 de noviembre (Navidad) (<a href="https://serviciossociales.jcyl.es/web/es/personas-mayores/convocatoria-campana-viajes-2027.html" rel="noopener">Servicios Sociales de Castilla y León</a>). A 2 de diciembre de 2026, la Junta no ha publicado todavía el plazo de solicitudes de los socios; si sigue el calendario de 2026, las solicitudes se abrirán en <strong>enero de 2027</strong>.</p>
 <h2 id="comunitat-valenciana-termalismo-valenciano">Comunitat Valenciana: Termalismo Valenciano</h2>
 <p>La Generalitat convoca plazas en balnearios de la Comunitat: <strong>7.088 plazas</strong> en 2026, para estancias de <strong>10 o 6 días</strong> con pensión completa, tratamientos y actividades, hasta el 31 de diciembre (<a href="https://sede.gva.es/es/detall-tramit?id_proc=G1177" rel="noopener">sede electrónica de la Generalitat</a>).</p>
 <ul>
@@ -13772,13 +13772,13 @@
 </nav>
 <footer class="descargo">
 <p>Este artículo es informativo. Cada comunidad fija y puede cambiar sus requisitos, plazas y precios: confírmalos en su web oficial antes de solicitar. Si detectas un error, escríbenos a <a href="mailto:plobatoic@gmail.com">plobatoic@gmail.com</a>.</p>
-<p>Historial de cambios: 4 de noviembre de 2026, precio del termalismo del Imserso de 2027 y convocatoria abierta. 22 de octubre de 2026, situación de los programas a 22 de octubre y plazas gratuitas para cuidadores en Madrid. 29 de septiembre de 2026, primera versión.</p>
+<p>Historial de cambios: 2 de diciembre de 2026, convocatoria de la campaña de 2027 del Club de los 60 (Castilla y León). 4 de noviembre de 2026, precio del termalismo del Imserso de 2027 y convocatoria abierta. 22 de octubre de 2026, situación de los programas a 22 de octubre y plazas gratuitas para cuidadores en Madrid. 29 de septiembre de 2026, primera versión.</p>
 </footer>
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[Viajes para mayores de las comunidades autónomas: Castilla-La Mancha, Madrid, Castilla y León, Valencia y Galicia tienen viajes o balnearios propios.]]></excerpt:encoded>
     <wp:post_id>9068</wp:post_id>
-    <wp:post_date><![CDATA[2026-11-04 09:00:00]]></wp:post_date>
-    <wp:post_date_gmt><![CDATA[2026-11-04 09:00:00]]></wp:post_date_gmt>
+    <wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-02 09:00:00]]></wp:post_date_gmt>
     <wp:comment_status><![CDATA[closed]]></wp:comment_status>
     <wp:ping_status><![CDATA[closed]]></wp:ping_status>
     <wp:post_name><![CDATA[turismo-autonomico]]></wp:post_name>
@@ -17899,7 +17899,7 @@
 </tbody></table>
 </div>
 <p>Con 38 años y 6 meses cotizados o más tu edad ordinaria es 65, así que la anticipada te lleva a los 63; con menos, tu edad ordinaria es 67 y la anticipada te lleva a los 65. Por eso cada tramo tiene una sola columna posible.</p>
-<p>Para comparar: según el INE, a los 65 años un hombre vive de media <strong>19,87 años más</strong> y una mujer <strong>23,64</strong> (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=1415" rel="noopener">esperanza de vida a los 65 años, 2024</a>). Casi todos los puntos de equilibrio quedan muy por debajo de esas edades.</p>
+<p>Para comparar: según el INE, a los 65 años un hombre vive de media <strong>19,88 años más</strong> y una mujer <strong>23,62</strong> (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=1415" rel="noopener">esperanza de vida a los 65 años, 2025</a>). Casi todos los puntos de equilibrio quedan muy por debajo de esas edades.</p>
 <h3 id="calcula-tu-punto-de-equilibrio">Calcula tu punto de equilibrio</h3>
 <p>Con un año de adelanto la fórmula es la misma, pero necesitas tu porcentaje exacto de 12 meses, que depende de tus años cotizados y está en la tabla del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a208" rel="noopener">artículo 208 de la Ley General de la Seguridad Social</a>. El simulador de Tu Seguridad Social te lo da con tus datos. Introdúcelo aquí:</p>
 <!-- wp:html -->
@@ -18034,7 +18034,7 @@
 </nav>
 <footer class="descargo">
 <p>Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a <a href="mailto:plobatoic@gmail.com">plobatoic@gmail.com</a>.</p>
-<p>Historial de cambios: 2 de diciembre de 2026, las cuantías mínimas de 2027 todavía no están aprobadas. 17 de noviembre de 2026, se incorpora la guía «¿Compensa jubilarse antes?» (punto de equilibrio, tabla, calculadora, cuándo compensa y cuándo no), que ahora lleva aquí. 20 de octubre de 2026, porcentaje exacto según la tabla. 12 de octubre de 2026, la proposición de ley de los 40 años cotizados decae con la disolución de las Cortes. 27 de septiembre de 2026, primera versión.</p>
+<p>Historial de cambios: 2 de diciembre de 2026, esperanza de vida a los 65 de 2025 (INE); las cuantías mínimas de 2027 todavía no están aprobadas. 17 de noviembre de 2026, se incorpora la guía «¿Compensa jubilarse antes?» (punto de equilibrio, tabla, calculadora, cuándo compensa y cuándo no), que ahora lleva aquí. 20 de octubre de 2026, porcentaje exacto según la tabla. 12 de octubre de 2026, la proposición de ley de los 40 años cotizados decae con la disolución de las Cortes. 27 de septiembre de 2026, primera versión.</p>
 </footer>
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[Jubilación anticipada voluntaria: hasta 2 años antes con 35 años cotizados, perdiendo entre un 2,81 % y un 21 % de pensión para siempre. Ejemplos.]]></excerpt:encoded>
@@ -18065,7 +18065,7 @@
     <dc:creator><![CDATA[admin]]></dc:creator>
     <description></description>
     <content:encoded><![CDATA[<header>
-<p class="meta">Actualizado el <time datetime="2026-12-01">1 de diciembre de 2026</time> · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE</p>
+<p class="meta">Actualizado el <time datetime="2026-12-02">2 de diciembre de 2026</time> · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE</p>
 </header>
 <aside class="respuesta-rapida" aria-label="Respuesta rápida">
 <p class="etiqueta">Respuesta rápida</p>
@@ -18172,7 +18172,7 @@
 <ul>
 <li><strong>Transferir</strong> a la Seguridad Social lo acumulado en la mutualidad y convertirlo en <strong>periodos cotizados</strong> en el RETA. La conversión toma la base mínima de autónomos de cada momento, con un coeficiente de entre 0,67 y 0,87.</li>
 <li>Es <strong>voluntaria e irreversible</strong>: quien la pide queda en el RETA para esa actividad. No pueden pedirla quienes ya cobran una pensión de un régimen público o de la mutualidad, salvo la de viudedad. La transferencia <strong>no tributa</strong>.</li>
-<li>El plazo para pedirla será de <strong>un año desde que se apruebe el reglamento</strong>, que la ley mandaba aprobar en tres meses. A 20 de octubre de 2026, los colegios profesionales seguían reclamándolo.</li>
+<li>El plazo para pedirla será de <strong>un año desde que se apruebe el reglamento</strong>, que la ley mandaba aprobar en tres meses. A 2 de diciembre de 2026, los colegios profesionales seguían reclamándolo.</li>
 <li>Además, a quien tenga <strong>52 años o más a 31 de diciembre de 2026</strong> y se jubile a la <strong>edad ordinaria</strong>, cada mes cotizado en la mutualidad alternativa le contará como un mes en el RETA, solo para calcular el porcentaje por años cotizados.</li>
 <li>Quien dejó la mutualidad antes de que pasara a capitalización individual y no llega a <strong>15 años</strong> cotizados en la Seguridad Social podrá firmar, una sola vez, un <strong>convenio especial</strong> que le compute hasta cinco años anteriores.</li>
 </ul>
@@ -18186,7 +18186,7 @@
 <h3 id="cuenta-el-tiempo-cotizado-como-asalariado">¿Cuenta el tiempo cotizado como asalariado?</h3>
 <p>Sí. Si has cotizado en varios regímenes, se suman los periodos. Si en más de uno tienes derecho a pensión, hay reglas específicas; consúltalo con la Seguridad Social.</p>
 <h3 id="pueden-los-abogados-con-mutualidad-pasarse-al-reta">¿Pueden los abogados con mutualidad pasarse al RETA?</h3>
-<p>Sí, con la pasarela de la Ley 2/2026: podrán transferir lo acumulado en la mutualidad alternativa y convertirlo en años cotizados de autónomo. El plazo será de un año desde que se apruebe el reglamento, todavía pendiente a 20 de octubre de 2026.</p>
+<p>Sí, con la pasarela de la Ley 2/2026: podrán transferir lo acumulado en la mutualidad alternativa y convertirlo en años cotizados de autónomo. El plazo será de un año desde que se apruebe el reglamento, todavía pendiente a 2 de diciembre de 2026.</p>
 <h3 id="cuanto-cobra-un-autonomo-con-30-anos-cotizados-por-la-base-m">¿Cuánto cobra un autónomo con 30 años cotizados por la base mínima?</h3>
 <p>Depende de las bases de cada año, pero con 30 años cotizados el porcentaje sería del 84,20 % de la base reguladora si te jubilas en 2027 o después. Con bases mínimas, la pensión resultante puede quedar cerca de la mínima y, si cumples el límite de ingresos, recibirías el complemento a mínimos.</p>
 <h2 id="fuentes">Fuentes</h2>
@@ -18208,13 +18208,13 @@
 </nav>
 <footer class="descargo">
 <p>Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a <a href="mailto:plobatoic@gmail.com">plobatoic@gmail.com</a>.</p>
-<p>Historial de cambios: 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 2 de noviembre de 2026, pensión media de octubre con la estadística oficial de la Seguridad Social y enlace a la tabla por régimen. 20 de octubre de 2026, pasarela al RETA para profesionales con mutualidad alternativa (Ley 2/2026); tres frases más claras. 6 de octubre de 2026, enlace a la guía de los trabajadores agrarios. 27 de septiembre de 2026, primera versión.</p>
+<p>Historial de cambios: 2 de diciembre de 2026, fecha de comprobación del reglamento de la pasarela (sigue sin aprobarse). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 2 de noviembre de 2026, pensión media de octubre con la estadística oficial de la Seguridad Social y enlace a la tabla por régimen. 20 de octubre de 2026, pasarela al RETA para profesionales con mutualidad alternativa (Ley 2/2026); tres frases más claras. 6 de octubre de 2026, enlace a la guía de los trabajadores agrarios. 27 de septiembre de 2026, primera versión.</p>
 </footer>
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[Jubilación de autónomos: la misma edad que los asalariados, al corriente de cuotas y 674 € menos de pensión media. Cómo mejorar la pensión de un autónomo.]]></excerpt:encoded>
     <wp:post_id>9093</wp:post_id>
-    <wp:post_date><![CDATA[2026-12-01 09:00:00]]></wp:post_date>
-    <wp:post_date_gmt><![CDATA[2026-12-01 09:00:00]]></wp:post_date_gmt>
+    <wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-02 09:00:00]]></wp:post_date_gmt>
     <wp:comment_status><![CDATA[closed]]></wp:comment_status>
     <wp:ping_status><![CDATA[closed]]></wp:ping_status>
     <wp:post_name><![CDATA[autonomos]]></wp:post_name>
