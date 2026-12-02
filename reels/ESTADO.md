@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 115 terminados · 34 pendientes.**
+**Total: 149 reels en 30 semanas · 117 terminados · 32 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -64,14 +64,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | 27-mili | ¿La mili cuenta para jubilarte antes? Sí, pero con truco | ✅ |
 | 5 | 28-paro-60 | Paro a los 60: la sorpresa de lo que cobras el primer mes | ✅ |
 
-## Semana 07 — 3/5 terminados
+## Semana 07 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 29-cinco-cifras | Los 5 números que deciden tu jubilación desde 2027 | 🎙️ |
+| 1 | 29-cinco-cifras | Los 5 números que deciden tu jubilación desde 2027 | ✅ |
 | 2 | 30-a-los-65 | Cómo jubilarte a los 65 SIN recorte en 2027 | ✅ |
 | 3 | 31-lagunas-autonomos | Autónomo: tus meses sin cotizar cuentan como CERO | ✅ |
-| 4 | 32-complemento-minimos | Su pensión era muy baja… y hay una ayuda que la sube | 🎙️ |
+| 4 | 32-complemento-minimos | Su pensión era muy baja… y hay una ayuda que la sube | ✅ |
 | 5 | 33-2027 | En 2027 se acaba el calendario de jubilación. Esto cambia | ✅ |
 
 ## Semana 08 — 2/5 terminados
