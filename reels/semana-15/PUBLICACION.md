@@ -19,7 +19,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s15-incapacidad-parcial
 **Título:** Incapacidad PARCIAL: 24 mensualidades de golpe y sigues trabajando #shorts
-**Texto:** Tras una baja, rendía menos en su trabajo. Y le pagaron veinticuatro mensualidades de golpe, sin dejar de trabajar. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Tras una baja, rendía menos en su trabajo. Y le pagaron veinticuatro mensualidades de golpe. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #incapacidadpermanente #bajamedica #pensiones #seguridadsocial #jubilometro
 
 ## s15-incapacidad-temporal
