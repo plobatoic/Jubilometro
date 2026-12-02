@@ -8,6 +8,6 @@ guardarla como `audio/<id>.mp3` y ejecutar `sh reels/munecos/hacer-semana.sh ree
 |---|---|
 | 05-15-anos | Cotizó 15 años justos… y le dieron la MITAD |
 | 06-convenio | Sin trabajo y sin paro: el truco para seguir sumando años |
-| 07-cuanto-tarda | Pidió la jubilación y en una semana ya la tenía |
+| 07-cuanto-tarda | Pidió la jubilación y en nueve días ya la tenía |
 | 08-otro-pais | Su cuñado le dijo que sus años en Alemania no valían |
 | piloto-munecos-04-involuntaria.mp4 | ¿Te han despedido o estás en un ERE? (ya renderizado) |

@@ -18,7 +18,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 #citaprevia #inss #jubilacion #pensiones #jubilometro
 
 ## s23-docentes
-**Título:** Docentes: se jubilan a los 65, pero pueden seguir hasta los 70 #shorts
+**Título:** Docentes no universitarios: se jubilan a los 65, pero pueden seguir hasta los 70 #shorts
 **Texto:** Era maestra, cumplió sesenta y cinco y creía que debía irse ya. Pues no. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #docentes #maestros #jubilacion #pensiones #jubilometro
 

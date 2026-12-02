@@ -4,7 +4,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s26-extra-comunidad
 **Título:** Cobra la pensión no contributiva… y su comunidad le ingresa un EXTRA #shorts
-**Texto:** Cobraba la pensión no contributiva... y le ingresaron un extra sin pedirlo. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Cobraba la pensión no contributiva... y su comunidad le ingresó un extra. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #pensionnocontributiva #ayudas #pensiones #jubilometro
 
 ## s26-requisitos-imserso

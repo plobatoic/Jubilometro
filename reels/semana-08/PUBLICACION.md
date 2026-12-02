@@ -3,7 +3,7 @@
 Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-08`.
 
 ## s08-ley-dependencia
-**Título:** Ley de dependencia 2026: hasta 747,25 € al mes #shorts
+**Título:** Ley de dependencia: hasta 747,25 € al mes en el grado III #shorts
 **Texto:** Su madre ya no podía vestirse sola. Y nadie les dijo que había una ley para eso. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #dependencia #leydependencia #mayores #cuidadores #jubilometro
 

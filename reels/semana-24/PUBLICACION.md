@@ -4,7 +4,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s24-funcionarios
 **Título:** Funcionario: tu jubilación depende de si entraste antes de 2011 #shorts
-**Texto:** Dos funcionarios de la misma oficina. Y se jubilan con reglas distintas. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Dos funcionarios del Estado de la misma oficina. Y se jubilan con reglas distintas. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #funcionarios #clasespasivas #jubilacion #pensiones #jubilometro
 
 ## s24-guardia-civil

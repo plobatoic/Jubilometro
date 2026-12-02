@@ -1,10 +1,10 @@
 window.EPISODIO = hacerEpisodio(M => { const { character: C, SCENES: S, PROPS: P, bigText: B } = M; return [
  { scene: S.casa, close: { x: 560, y: 840, z: 1.6 },
    fg: (u, h, t) => C({ who: 'luis', x: 560, y: 1580, s: .9, pose: h ? 'cheer' : 'hold', jump: h, hold: h ? '' : P.sobre('APROBADA'), expr: 'happy' }, t),
-   hud: (u, h) => h ? B('¿SUERTE?', 540, 520, 170, '#ffc24b', '#b5801f', u / .3, -5) : B('1 SEMANA', 540, 520, 160, '#34c791', '#1f7f5a', (u - .2) / .4, 4) },
+   hud: (u, h) => h ? B('¿SUERTE?', 540, 520, 170, '#ffc24b', '#b5801f', u / .3, -5) : B('9 DÍAS', 540, 520, 160, '#34c791', '#1f7f5a', (u - .2) / .4, 4) },
  { scene: S.escenario, close: { x: 700, y: 900, z: 1.3 },
    fg: (u, h, t) => C({ who: 'luis', x: 720, y: 1660, s: .84, pose: h ? 'shock' : 'idle', expr: h ? 'shocked' : 'neutral', look: -1 }, t),
-   hud: (u, h) => h ? B('7,5 DÍAS', 540, 470, 200, '#34c791', '#1f7f5a', u / .4, -3) + B('DE MEDIA', 540, 640, 96, '#fff', '#6b7790', (u - .3) / .4) : B('90 DÍAS', 540, 470, 210, '#5aa0ff', '#2a5fb0', (u - .2) / .4, 3) + B('MÁXIMO', 540, 640, 96, '#fff', '#6b7790', (u - .5) / .4) },
+   hud: (u, h) => h ? B('8,9 DÍAS', 540, 470, 200, '#34c791', '#1f7f5a', u / .4, -3) + B('DE MEDIA', 540, 640, 96, '#fff', '#6b7790', (u - .3) / .4) : B('90 DÍAS', 540, 470, 210, '#5aa0ff', '#2a5fb0', (u - .2) / .4, 3) + B('MÁXIMO', 540, 640, 96, '#fff', '#6b7790', (u - .5) / .4) },
  { scene: S.empleo, close: { x: 760, y: 900, z: 1.6 },
    fg: (u, h, t) => C({ who: 'carmen', x: 300, y: 1600, s: .8, pose: 'shrug', expr: 'neutral' }, t) + C({ who: 'luis', x: 780, y: 1620, s: .84, pose: h ? 'hips' : 'think', expr: h ? 'angry' : 'worried', look: -1 }, t),
    hud: (u, h) => h ? B('¡RECLAMA!', 540, 500, 170, '#ffc24b', '#b5801f', u / .3, -4) : B('DENEGADA', 540, 500, 160, '#ff6b6b', '#a8323a', (u - .3) / .4, 4) },

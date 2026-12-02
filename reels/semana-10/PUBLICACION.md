@@ -13,8 +13,8 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 #galicia #bonocuidado #dependencia #cuidadores #jubilometro
 
 ## s10-convenio-cuidador
-**Título:** Cuidador: cotiza para tu jubilación GRATIS #shorts
-**Texto:** Cuida a su madre todo el día. Y cotiza para su jubilación sin pagar nada. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Cuidador: cotiza para tu jubilación y paga el Imserso #shorts
+**Texto:** Cuida a su madre todo el día. Y cotiza para su jubilación con ayuda del Imserso. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #convenioespecial #cuidadores #dependencia #seguridadsocial #jubilometro
 
 ## s10-grado-discapacidad

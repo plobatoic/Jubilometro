@@ -8,7 +8,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 #teleasistencia #dependencia #mayores #vivirsolo #jubilometro
 
 ## s09-precio-residencias
-**Título:** Residencia pública: pagas de media 692 €, no 1.958 € #shorts
+**Título:** Residencia pública: pagas de media 692 €, no 1.958 € (datos 2024) #shorts
 **Texto:** Le dijeron que la residencia costaba un dineral. Pero no iba a pagarlo todo. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #residencias #dependencia #preciosresidencias #mayores #jubilometro
 

@@ -3,8 +3,8 @@
 Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-07`.
 
 ## 29-cinco-cifras
-**Título:** Los 5 números que deciden tu jubilación #shorts
-**Texto:** Hay cinco números que deciden tu jubilación. Y casi nadie se los sabe. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Los 5 números que deciden tu jubilación desde 2027 #shorts
+**Texto:** Hay cinco números que deciden tu jubilación a partir de dos mil veintisiete. Y casi nadie se los sabe. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 
 ## 30-a-los-65

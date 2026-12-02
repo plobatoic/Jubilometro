@@ -3,8 +3,8 @@
 Guiones y escenas listos y revisados. **Falta solo la voz.** Después: `sh reels/munecos/hacer-semana.sh reels/semana-04`.
 
 ## 13-demorada
-**Título:** Se jubiló TARDE a propósito… y le pagaron 13.500 € #shorts
-**Texto:** Se jubiló más tarde a propósito... y le dieron hasta trece mil quinientos euros. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Se jubiló TARDE a propósito… y cobró hasta 12.500 € por año #shorts
+**Texto:** Se jubiló más tarde a propósito... y le dieron hasta doce mil quinientos euros. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #jubilacion #pensiones #seguridadsocial #jubilometro
 
 ## 14-subsidio-52
