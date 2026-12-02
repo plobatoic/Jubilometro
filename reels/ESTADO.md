@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 64 terminados · 85 pendientes.**
+**Total: 149 reels en 30 semanas · 69 terminados · 80 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -134,15 +134,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s13-madrid | Dependencia en Madrid: 327 días de media hasta la prestación | ✅ |
 | 5 | s13-andalucia | Dependencia en Andalucía: 402 días de media, no un año | ✅ |
 
-## Semana 14 — 0/5 terminados
+## Semana 14 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s14-baja-menopausia | Baja por MENOPAUSIA: nueva baja desde el 1 de diciembre de 2026 | 🎙️ |
-| 2 | s14-cuanto-se-cobra-de-baja | Cuánto se cobra de BAJA: 60 % y 75 %, día a día | 🎙️ |
-| 3 | s14-incapacidad-denegada | Incapacidad DENEGADA: así se reclama paso a paso | 🎙️ |
-| 4 | s14-enfermedades-tribunal | No hay LISTA de enfermedades que den incapacidad permanente | 🎙️ |
-| 5 | s14-grados-incapacidad | Los 4 GRADOS de incapacidad permanente y cuánto cobras en cada uno | 🎙️ |
+| 1 | s14-baja-menopausia | Baja por MENOPAUSIA: nueva baja desde el 1 de diciembre de 2026 | ✅ |
+| 2 | s14-cuanto-se-cobra-de-baja | Cuánto se cobra de BAJA: 60 % y 75 %, día a día | ✅ |
+| 3 | s14-incapacidad-denegada | Incapacidad DENEGADA: así se reclama paso a paso | ✅ |
+| 4 | s14-enfermedades-tribunal | No hay LISTA de enfermedades que den incapacidad permanente | ✅ |
+| 5 | s14-grados-incapacidad | Los 4 GRADOS de incapacidad permanente y cuánto cobras en cada uno | ✅ |
 
 ## Semana 15 — 0/5 terminados
 
