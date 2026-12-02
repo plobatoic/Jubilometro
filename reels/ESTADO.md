@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 119 terminados · 30 pendientes.**
+**Total: 149 reels en 30 semanas · 124 terminados · 25 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -244,15 +244,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s24-nss | ¿No sabes tu número de la Seguridad Social? Así lo consigues | ✅ |
 | 5 | s24-sovi | Pensión SOVI 2026: 599,60 € al mes. ¿Quién la cobra? | ✅ |
 
-## Semana 25 — 0/5 terminados
+## Semana 25 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s25-policia-local | Policía local: jubilación a los 59 o 60 años y SIN recorte | 🎙️ |
-| 2 | s25-policia-nacional | Policía Nacional: la segunda actividad NO es jubilación | 🎙️ |
-| 3 | s25-policias-autonomicas | Mossos, Ertzaintza y Policía Foral: se jubilan ANTES, sin recorte | 🎙️ |
-| 4 | s25-prejubilacion | Prejubilación: la ley no la reconoce, pero hay convenio especial | 🎙️ |
-| 5 | s25-regimen-mar | Trabajadores del mar: jubilación hasta 10 años antes y SIN recorte | 🎙️ |
+| 1 | s25-policia-local | Policía local: jubilación a los 59 o 60 años y SIN recorte | ✅ |
+| 2 | s25-policia-nacional | Policía Nacional: la segunda actividad NO es jubilación | ✅ |
+| 3 | s25-policias-autonomicas | Mossos, Ertzaintza y Policía Foral: se jubilan ANTES, sin recorte | ✅ |
+| 4 | s25-prejubilacion | Prejubilación: la ley no la reconoce, pero hay convenio especial | ✅ |
+| 5 | s25-regimen-mar | Trabajadores del mar: jubilación hasta 10 años antes y SIN recorte | ✅ |
 
 ## Semana 26 — 0/5 terminados
 
