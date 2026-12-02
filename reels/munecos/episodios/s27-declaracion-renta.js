@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'shock'], ['worried', 'shocked'], ['¿DECLARAR?', '¿SÍ O NO?'], null, 'amarillo'],
- ['oficina', 'luis', 'point', 'happy', '< 22.000 € BRUTOS', 'UN SOLO PAGADOR', 'verde'],
- ['oficina', 'luis', 'stop', 'worried', '2 PAGADORES', 'LÍMITE: 15.876 €', 'rojo'],
- ['escenario', 'luis', 'hold', 'smug', 'LÍMITE BAJA', 'PENSIÓN EXTRANJERA', 'amarillo'],
+ ['despacho', 'luis', ['think', 'shock'], ['worried', 'shocked'], ['¿TE TOCA LA RENTA?', '¿OBLIGADO?'], null, 'amarillo', 'papeles+calendario'],
+ ['oficina', 'luis', 'point', 'happy', 'MENOS DE 22.000 €', 'UN SOLO PAGADOR', 'verde', 'monedas'],
+ ['banco', 'luis', 'stop', 'worried', '15.876 €', 'EL 2.º PASA DE 1.500 €', 'rojo', 'monedas-'],
+ ['ciudad', 'luis', 'point', 'neutral', 'PENSIÓN EXTRANJERA', 'O COMPENSATORIA', 'amarillo', 'maleta'],
  'CTA']);

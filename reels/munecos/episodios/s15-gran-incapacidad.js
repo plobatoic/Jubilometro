@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'carmen', ['sad', 'cheer'], ['worried', 'happy'], ['NECESITA AYUDA', '+ COMPLEMENTO'], null, 'verde'],
- ['oficina', 'carmen', 'point', 'neutral', 'AYUDA DE ALGUIEN', 'VESTIRTE, MOVERTE, COMER', 'azul'],
- ['escenario', 'carmen', 'hold', 'happy', '100 % + EXTRA', 'PARA QUIEN TE CUIDA', 'verde', 'monedas'],
- ['empleo', 'carmen', 'stop', 'worried', 'DEPENDENCIA', 'SE DESCUENTA', 'amarillo'],
+ ['casa', 'abuela', ['hold', 'cheer'], ['sad', 'happy'], ['NECESITA AYUDA', '¡Y COBRA MÁS!'], null, 'amarillo', 'con:carmen:point:happy+monedas'],
+ ['cocina', 'abuela', 'hold', 'worried', 'GRADO MÁS ALTO', 'AYUDA DE OTRA PERSONA', 'azul', 'con:carmen:point:neutral'],
+ ['banco', 'paco', 'cheer', 'happy', ['100 %', '+ COMPLEMENTO'], 'PARA QUIEN TE CUIDA', 'verde', 'lluvia'],
+ ['despacho', 'carmen', 'point', 'worried', 'SE DESCUENTA', 'DE LA DEPENDENCIA', 'rojo', 'monedas-'],
  'CTA']);

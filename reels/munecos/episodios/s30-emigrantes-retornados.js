@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['camino', 'luis', ['idle', 'cheer'], ['neutral', 'happy'], ['¡DE VUELTA!', '¿Y EL SUBSIDIO?'], null, 'verde', 'senal:18:MESES DE SUBSIDIO'],
- ['empleo', 'luis', 'point', 'happy', '570 → 540 → 480 €', '18 MESES EN TOTAL', 'verde', 'monedas'],
- ['oficina', 'luis', 'hold', 'happy', '12 MESES EN 6 AÑOS', 'FUERA DEL EEE', 'azul'],
- ['empleo', 'luis', 'stop', 'smug', '< 915,75 €/MES', 'CON CERTIFICADO', 'amarillo'],
+ ['puerto', 'paco', ['shrug', 'cheer'], ['worried', 'happy'], ['¿VOLVISTE?', '¡HAY SUBSIDIO!'], null, 'verde', 'maleta+salta'],
+ ['escenario', 'paco', 'point', 'happy', '570 · 540 · 480 €', 'HASTA 18 MESES', 'azul', 'monedas'],
+ ['ciudad', 'paco', 'hold', 'neutral', '12 MESES FUERA', 'EN SEIS AÑOS, FUERA DEL EEE', 'azul', 'calendario:12'],
+ ['empleo', 'paco', 'stop', 'smug', 'MENOS DE 915,75 €', 'CERTIFICADO RETORNADO', 'amarillo', 'papeles'],
  'CTA']);

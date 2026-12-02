@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'paco', ['think', 'shock'], ['neutral', 'shocked'], ['SEGUNDA ACTIVIDAD', '¿JUBILADO? NO'], null, 'amarillo'],
- ['oficina', 'paco', 'point', 'neutral', 'FORZOSA A LOS 65', '80 % DE COMPLEMENTARIAS', 'azul'],
- ['camino', 'paco', 'idle', 'happy', 'DESDE LOS 58', 'O 55 (YA EN 2001)', 'amarillo', 'senal:58:ESCALA BÁSICA'],
- ['escenario', 'paco', 'cheer', 'happy', '2.275 €/MES', '35 AÑOS, ANTES DE 2011', 'verde', 'monedas'],
+ ['oficina', 'policia', ['cheer', 'shrug'], ['happy', 'worried'], ['SEGUNDA ACTIVIDAD', '¿JUBILADO? NO'], null, 'amarillo', 'papeles+salta'],
+ ['empleo', 'policia', 'stop', 'neutral', 'FORZOSA: 65 AÑOS', 'SIGUES SIENDO POLICÍA', 'rojo', 'calendario:65'],
+ ['casa', 'policia', 'point', 'neutral', 'DESDE LOS 58', 'O 55 SI YA ERAS EN 2001', 'azul', 'reloj'],
+ ['escenario', 'policia', 'cheer', 'happy', '2.275 €/MES', '35 AÑOS DE SERVICIO', 'verde', 'monedas'],
  'CTA']);

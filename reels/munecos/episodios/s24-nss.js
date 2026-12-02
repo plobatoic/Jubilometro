@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'cheer'], ['worried', 'happy'], ['¿TU NÚMERO?', 'LO SACAS GRATIS'], null, 'verde', 'salta'],
- ['oficina', 'luis', 'point', 'neutral', 'Nº DE AFILIACIÓN', 'ÚNICO, PARA TODA LA VIDA', 'azul'],
- ['oficina', 'luis', 'hold', 'happy', 'PARA PEDIR PENSIÓN', 'Y LA TARJETA SANITARIA', 'verde'],
- ['escenario', 'luis', 'point', 'smug', 'SIN CERTIFICADO', 'SELFI + FOTO DEL DNI', 'verde'],
+ ['casa', 'carmen', ['think', 'cheer'], ['worried', 'happy'], ['¿TU Nº DE SS?', 'SE ARREGLA'], null, 'amarillo', 'movil:Nº SS+salta'],
+ ['empleo', 'carmen', 'point', 'neutral', 'ÚNICO, DE POR VIDA', 'LO ASIGNA LA TESORERÍA', 'azul'],
+ ['oficina', 'carmen', 'hold', 'happy', 'EN TU NÓMINA', 'O EN TU VIDA LABORAL', 'verde', 'papeles'],
+ ['despacho', 'carmen', 'cheer', 'happy', 'SELFI + DNI', 'GRATIS, SIN CERTIFICADO', 'verde', 'movil:SELFI'],
  'CTA']);

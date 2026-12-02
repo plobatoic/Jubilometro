@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'paco', ['shrug', 'point'], ['neutral', 'happy'], ['AL CENTRO DE SALUD', 'POR LOS IMPRESOS'], null, 'azul'],
- ['empleo', 'carmen', 'point', 'neutral', 'ICASS', 'SOLICITUD + DNI + PADRÓN', 'azul'],
- ['oficina', 'paco', 'hold', 'happy', 'INFORME DE SALUD', 'DE UN MÉDICO PÚBLICO', 'verde'],
- ['escenario', 'luis', 'point', 'smug', '169 DÍAS', 'MEDIA REAL · ESPAÑA: 293', 'verde'],
+ ['hospital', 'luis', ['point', 'shock'], ['neutral', 'shocked'], ['A POR LOS IMPRESOS', 'Y AHÍ EMPEZÓ TODO'], null, 'amarillo', 'papeles+con:medica:point:neutral'],
+ ['empleo', 'paco', 'point', 'neutral', 'ICASS', 'SOLICITUD, DNI, PADRÓN', 'azul', 'papeles'],
+ ['oficina', 'medica', 'point', 'neutral', 'INFORME DE SALUD', 'FIRMA UN MÉDICO PÚBLICO', 'amarillo', 'movil:MODELO'],
+ ['juzgado', 'carmen', 'point', ['neutral', 'worried'], ['LEY: 3 MESES', 'REAL: 169 DÍAS'], 'DESDE EL 12-NOV-2026', 'rojo', 'calendario'],
  'CTA']);

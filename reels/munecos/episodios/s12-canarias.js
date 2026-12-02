@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['oficina', 'luis', ['shrug', 'cheer'], ['worried', 'happy'], ['¿SIN RESPUESTA?', 'CONCEDIDA'], null, 'amarillo', 'salta'],
- ['empleo', 'carmen', 'point', 'happy', 'SILENCIO POSITIVO', 'SI NO CONTESTA: SÍ', 'verde'],
- ['oficina', 'carmen', 'point', 'neutral', 'SOLICITUD + ANEXO II', '+ PADRÓN Y RESIDENCIA', 'azul'],
- ['escenario', 'luis', 'shrug', 'neutral', ['3 MESES', '214 DÍAS'], 'LEY · REALIDAD', 'amarillo'],
+ ['puerto', 'marinero', ['shrug', 'cheer'], ['worried', 'happy'], ['¿TE LA NIEGAN?', '¡CONCEDIDA!'], null, 'verde', 'salta+sevende:SÍ'],
+ ['juzgado', 'carmen', 'point', 'smug', 'SILENCIO POSITIVO', 'MÁXIMO 3 MESES', 'verde', 'calendario:2026'],
+ ['cocina', 'luis', 'hold', 'neutral', 'INFORME ANEXO 2', 'PADRÓN Y RESIDENCIA', 'azul', 'papeles'],
+ ['autobus', 'abuela', 'shrug', 'neutral', '214 DÍAS', 'MEDIA REAL', 'amarillo', 'movil:WEB+reloj'],
  'CTA']);

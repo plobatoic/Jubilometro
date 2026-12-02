@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['shrug', 'point'], ['neutral', 'happy'], ['¿UN TRÁMITE?', 'TU DIPUTACIÓN'], null, 'azul'],
- ['oficina', 'carmen', 'point', 'neutral', 'ÁLAVA · BIZKAIA', 'GIPUZKOA', 'azul'],
- ['empleo', 'carmen', 'hold', 'happy', 'CITA EN TU', 'AYUNTAMIENTO', 'verde'],
- ['escenario', 'luis', 'hold', 'smug', '130 DÍAS', 'MEDIA · ESPAÑA: 293', 'verde', 'monedas'],
+ ['aula', 'luis', ['point', 'shrug'], ['neutral', 'worried'], ['¿UN SOLO TRÁMITE?', 'NO: DEPENDE'], null, 'amarillo', 'papeles'],
+ ['puerto', 'marinero', 'point', 'neutral', 'DIPUTACIÓN FORAL', 'ÁLAVA·BIZKAIA·GIPUZKOA', 'azul', 'con:paco:hold:neutral'],
+ ['despacho', 'carmen', 'hold', 'happy', 'SERVICIOS SOCIALES', 'CITA EN TU AYUNTAMIENTO', 'verde', 'movil:CITA'],
+ ['tren', 'paco', 'cheer', 'happy', '130 DÍAS', 'DE LAS MÁS RÁPIDAS', 'verde', 'camina+reloj'],
  'CTA']);

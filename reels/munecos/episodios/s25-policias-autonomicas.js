@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'paco', ['think', 'cheer'], ['neutral', 'happy'], ['¿JUBILARSE ANTES?', 'SÍ, CON 0,20'], null, 'azul'],
- ['oficina', 'paco', 'point', 'neutral', 'COEFICIENTE 0,20', 'UNOS 2 MESES Y MEDIO', 'azul'],
- ['oficina', 'paco', 'hold', 'neutral', 'MOSSOS · ERTZAINA', 'Y POLICÍA FORAL', 'azul'],
- ['camino', 'paco', 'idle', 'happy', 'NUNCA ANTES DE 60', 'O 59 CON 35 AÑOS', 'amarillo', 'senal:60:EDAD MÍNIMA'],
+ ['camino', 'policia', ['point', 'cheer'], ['neutral', 'happy'], ['¿CUÁNTO ANTES?', '¡SIN RECORTE!'], null, 'verde', 'senal:0,20:POR AÑO'],
+ ['juzgado', 'policia', 'point', 'neutral', '0,20 POR AÑO', 'UNOS 2 MESES Y MEDIO', 'azul', 'calendario'],
+ ['parque', 'policia', 'hold', 'neutral', 'LEY GENERAL DE LA SS', 'MOSSOS · ERTZAINTZA · FORAL', 'azul', 'papeles'],
+ ['playa', 'policia', 'stop', 'smug', 'NUNCA ANTES DE 60', 'O 59 CON 35 AÑOS', 'amarillo', 'monedas'],
  'CTA']);

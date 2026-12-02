@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'carmen', ['shrug', 'point'], ['sad', 'happy'], ['MENOPAUSIA', 'BAJA PROPIA'], 'DESDE EL 1 DIC 2026', 'verde'],
- ['empleo', 'carmen', 'point', 'neutral', 'CÓDIGO PROPIO', 'TRASTORNO MENOPÁUSICO', 'azul'],
- ['escenario', 'carmen', 'hold', 'happy', 'SIN COTIZAR', 'COBRAS DESDE EL DÍA 1', 'verde', 'monedas'],
- ['oficina', 'carmen', 'stop', 'worried', '60 % → 75 %', 'DÍA 20 → DÍA 21', 'amarillo'],
+ ['hospital', 'carmen', ['hold', 'cheer'], ['worried', 'happy'], ['NUEVA BAJA', 'DESDE 1-DIC-2026'], null, 'verde', 'con:medica:point:happy+calendario:1 DIC'],
+ ['oficina', 'carmen', 'hold', 'sad', 'CÓDIGO PROPIO', 'SI TE IMPIDE TRABAJAR', 'amarillo', 'papeles'],
+ ['banco', 'abuela', 'cheer', 'happy', 'SIN COTIZAR ANTES', 'DESDE EL DÍA SIGUIENTE', 'verde', 'calendario'],
+ ['escenario', 'carmen', 'point', 'neutral', '60 % Y 75 %', 'MISMA CUANTÍA', 'azul', 'monedas'],
  'CTA']);

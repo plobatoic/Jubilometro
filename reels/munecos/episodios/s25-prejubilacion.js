@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'shock'], ['neutral', 'shocked'], ['¿PREJUBILACIÓN?', 'NO EXISTE'], null, 'amarillo'],
- ['empleo', 'luis', 'point', 'neutral', 'PARO + SUBSIDIO', 'Y A VECES, PLUS EMPRESA', 'azul'],
- ['oficina', 'luis', 'stop', 'happy', '55 AÑOS O MÁS', 'LA EMPRESA LO PAGA', 'verde'],
- ['camino', 'luis', 'idle', 'worried', 'HASTA LOS 63', 'O 61 SI ES ECONÓMICO', 'amarillo', 'senal:63:O 61 ECONÓMICO'],
+ ['casa', 'luis', ['shock', 'think'], ['shocked', 'worried'], ['¿PREJUBILACIÓN?', 'LA LEY NO LA RECONOCE'], null, 'rojo', 'carta+con:jefe:point:smug'],
+ ['despacho', 'luis', 'point', 'neutral', 'PARO + SUBSIDIO', 'A VECES, UN PLUS', 'azul', 'papeles'],
+ ['oficina', 'luis', 'hold', 'happy', '55 AÑOS O MÁS', 'CONVENIO ESPECIAL', 'verde', 'monedas'],
+ ['banco', 'luis', 'stop', 'worried', 'HASTA LOS 63', 'O 61 SI ES ECONÓMICA', 'amarillo', 'calendario:63'],
  'CTA']);

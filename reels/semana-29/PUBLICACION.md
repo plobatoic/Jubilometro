@@ -18,8 +18,8 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 #pensionnocontributiva #discapacidad #ayudas #jubilometro
 
 ## s29-pension-baja-comunidad
-**Título:** Cobra una pensión baja… y su comunidad se la COMPLETA #shorts
-**Texto:** Cobra una pensión baja... y su comunidad se la completa. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Título:** Pensión baja: en Navarra o el País Vasco, DÓNDE vives lo cambia todo #shorts
+**Texto:** Su pensión era baja. Pero vivía en Navarra, y dónde vives lo cambia todo. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #pensionesbajas #navarra #paisvasco #jubilometro
 
 ## s29-seguro-salud

@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'shock'], ['neutral', 'shocked'], ['MISMA ENFERMEDAD', '¿POR QUÉ?'], null, 'azul'],
- ['oficina', 'luis', 'point', 'neutral', 'NO HAY LISTA', 'VALEN LAS LIMITACIONES', 'azul'],
- ['empleo', 'luis', 'hold', 'neutral', 'TRIBUNAL MÉDICO', 'GRAVES Y DEFINITIVAS', 'azul'],
- ['escenario', 'luis', 'point', 'happy', 'LISTA OFICIAL', 'SIN COTIZACIÓN MÍNIMA', 'verde', 'monedas'],
+ ['parque', 'carmen', ['point', 'shrug'], ['neutral', 'shocked'], ['IGUAL ENFERMEDAD', '¿POR QUÉ?'], null, 'amarillo', 'con:luis:idle:sad+papeles'],
+ ['aula', 'medica', 'point', 'smug', 'NO HAY LISTA', 'CUENTAN LAS LIMITACIONES', 'azul'],
+ ['hospital', 'luis', 'hips', 'neutral', 'GRAVES Y OBJETIVAS', 'SEGÚN TU PROFESIÓN', 'azul', 'con:medica:hold:neutral'],
+ ['bomberos', 'bombero', 'point', 'happy', 'LISTA OFICIAL', 'SOLO PROFESIONALES', 'verde', 'papeles'],
  'CTA']);

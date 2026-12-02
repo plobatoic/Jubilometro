@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['empleo', 'luis', ['shrug', 'point'], ['sad', 'angry'], ['DENEGADA', '¡RECLAMA!'], null, 'rojo'],
- ['oficina', 'luis', 'point', 'neutral', '30 DÍAS', 'RECLAMACIÓN PREVIA', 'azul'],
- ['escenario', 'luis', 'hold', 'neutral', '45 + 30 DÍAS', 'JUZGADO DE LO SOCIAL', 'verde'],
- ['oficina', 'luis', 'stop', 'worried', 'TODOS TUS INFORMES', 'EN LA RECLAMACIÓN', 'amarillo'],
+ ['empleo', 'luis', ['hold', 'point'], ['sad', 'happy'], ['DENEGADA', 'AÚN SE PUEDE'], null, 'rojo', 'carta+salta'],
+ ['despacho', 'paco', 'point', 'worried', '30 DÍAS', 'RECLAMACIÓN PREVIA', 'amarillo', 'calendario:30'],
+ ['juzgado', 'carmen', 'hold', 'happy', '45 + 30 DÍAS', 'ASISTENCIA GRATUITA', 'azul', 'reloj'],
+ ['hospital', 'medica', 'hold', 'neutral', 'TUS INFORMES YA', 'EN LA RECLAMACIÓN PREVIA', 'amarillo', 'papeles'],
  'CTA']);

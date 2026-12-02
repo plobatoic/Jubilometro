@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['think', 'cheer'], ['neutral', 'happy'], ['¿SIN BACHILLER?', '¡A LA UNI!'], null, 'verde', 'salta'],
- ['oficina', 'luis', 'point', 'happy', 'DESDE 50-55 AÑOS', 'SIN EXÁMENES', 'verde'],
- ['oficina', 'luis', 'hold', 'happy', 'PRUEBA 25 / 45', 'O EXPERIENCIA DESDE 40', 'azul'],
- ['empleo', 'luis', 'shrug', 'smug', 'DIPLOMA', 'NO ES TÍTULO OFICIAL', 'amarillo'],
+ ['aula', 'luis', ['shock', 'cheer'], ['worried', 'happy'], ['¿SIN BACHILLER?', '¡A LA UNIVERSIDAD!'], null, 'verde', 'salta+papeles'],
+ ['ciudad', 'luis', 'point', 'happy', 'DESDE LOS 50 O 55', 'SIN EXÁMENES', 'azul', 'calendario:50'],
+ ['oficina', 'luis', 'hold', 'neutral', 'MAYORES DE 25 O 45', 'O EXPERIENCIA DESDE 40', 'verde', 'papeles'],
+ ['parque', 'luis', 'stop', 'smug', 'SIN TÍTULO OFICIAL', 'PERO CON DIPLOMA', 'amarillo', 'baston'],
  'CTA']);

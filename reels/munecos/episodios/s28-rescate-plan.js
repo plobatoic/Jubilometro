@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['shock', 'hips'], ['happy', 'shocked'], ['¡TODO DE GOLPE!', '¿Y LA RENTA?'], null, 'rojo', 'monedas-'],
- ['oficina', 'luis', 'point', 'happy', 'SIN PLAZO', 'CAPITAL · RENTA · MIXTO', 'azul'],
- ['escenario', 'luis', 'stop', 'worried', 'COMO UN SUELDO', 'MUCHO EN UN AÑO', 'rojo', 'monedas-'],
- ['escenario', 'luis', 'cheer', 'smug', 'ANTES DE 2007', '−40 % EN CAPITAL', 'verde', 'monedas'],
+ ['banco', 'abuela', ['cheer', 'shock'], ['happy', 'shocked'], ['¡RESCATE!', '¡LA RENTA!'], null, 'rojo', 'lluvia'],
+ ['oficina', 'abuela', 'point', 'neutral', 'SIN PLAZO', 'DE GOLPE O POR PAGOS', 'azul', 'calendario'],
+ ['despacho', 'abuela', 'stop', 'worried', 'COMO UN SUELDO', 'SUMADO A TU PENSIÓN', 'rojo', 'papeles'],
+ ['escenario', 'abuela', 'cheer', 'happy', '−40 % EN CAPITAL', 'APORTADO ANTES DE 2007', 'verde', 'monedas'],
  'CTA']);

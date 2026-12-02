@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['shrug', 'cheer'], ['worried', 'happy'], ['¿PASÓ EL PLAZO?', 'ESTIMADA'], null, 'verde', 'salta'],
- ['oficina', 'carmen', 'point', 'neutral', 'TU AYUNTAMIENTO', 'SERVICIOS SOCIALES', 'azul'],
- ['empleo', 'carmen', 'point', 'neutral', '3 + 3 MESES', 'GRADO Y PIA', 'azul'],
- ['escenario', 'luis', 'hold', 'worried', '297 DÍAS', 'MEDIA EN LA PRÁCTICA', 'amarillo', 'monedas'],
+ ['playa', 'paco', ['shrug', 'cheer'], ['worried', 'happy'], ['SIN RESPUESTA', '¡A TU FAVOR!'], null, 'verde', 'salta+movil:0 AVISOS'],
+ ['oficina', 'luis', 'point', 'neutral', 'TU AYUNTAMIENTO', 'SERVICIOS SOCIALES', 'azul', 'papeles'],
+ ['aula', 'carmen', 'point', 'neutral', '3 + 3 MESES', 'GRADO Y PROGRAMA (PIA)', 'azul', 'calendario'],
+ ['banco', 'luis', 'cheer', ['happy', 'worried'], ['ESTIMADA', 'REAL: 297 DÍAS'], 'CON EFECTOS RETROACTIVOS', 'verde', 'lluvia+reloj'],
  'CTA']);

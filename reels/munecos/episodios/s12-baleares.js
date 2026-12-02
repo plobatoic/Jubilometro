@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['point', 'cheer'], ['neutral', 'happy'], ['DOS TRÁMITES', 'EN UNA SOLICITUD'], null, 'verde', 'salta'],
- ['empleo', 'carmen', 'point', 'happy', 'INTERNET, REGISTRO', 'O CORREO', 'azul'],
- ['oficina', 'carmen', 'hold', 'happy', 'SIN INFORME', 'SALUD AL DÍA EN IB-SALUT', 'verde'],
- ['escenario', 'luis', 'shrug', 'worried', '188 DÍAS', 'ESPAÑA: 293', 'amarillo'],
+ ['playa', 'carmen', ['hold', 'cheer'], ['neutral', 'happy'], ['DISCAPACIDAD', '+ DEPENDENCIA'], null, 'amarillo', 'papeles+salta'],
+ ['despacho', 'luis', 'point', 'happy', 'MISMA SOLICITUD', 'WEB, REGISTRO O CORREO', 'azul', 'movil:CLAVE'],
+ ['hospital', 'abuela', 'stop', 'happy', 'SIN INFORME', 'SI TU SALUD ESTÁ AL DÍA', 'verde', 'con:medica:point:happy'],
+ ['puerto', 'paco', 'shrug', ['neutral', 'worried'], ['GRADO: 3 MESES', 'REAL: 188 DÍAS'], 'SIN RESPUESTA: DENEGADO', 'rojo', 'calendario'],
  'CTA']);

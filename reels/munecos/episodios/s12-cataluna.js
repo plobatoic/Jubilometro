@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['oficina', 'luis', ['shock', 'point'], ['shocked', 'smug'], ['40.624 PERSONAS', 'Y HAY UN PARCHE'], null, 'rojo'],
- ['empleo', 'carmen', 'point', 'neutral', 'EN LÍNEA O CON CITA', 'O POR VIDEOATENCIÓN', 'azul'],
- ['escenario', 'luis', 'shrug', 'worried', ['UNOS 3 MESES', '198 DÍAS'], 'EL GRADO, EN LA REALIDAD', 'amarillo'],
- ['escenario', 'luis', 'hold', 'happy', '100 · 150 · 200 €', 'AL MES, DE OFICIO', 'verde', 'monedas'],
+ ['ciudad', 'paco', ['shock', 'think'], ['shocked', 'smug'], ['40.624 ESPERAN', 'HAY UN PARCHE'], null, 'rojo', 'reloj+con:luis:idle:sad'],
+ ['casa', 'medica', 'point', 'happy', 'VISITA EN CASA', 'EN LÍNEA, CITA O VIDEO', 'azul', 'con:abuela:idle:happy'],
+ ['aula', 'jefe', 'hips', ['smug', 'neutral'], ['DICEN 3 MESES', 'REAL: 198 DÍAS'], 'HASTA EL GRADO', 'amarillo', 'calendario'],
+ ['banco', 'abuela', 'cheer', 'happy', '100 · 150 · 200 €', 'DE OFICIO, SEGÚN EL GRADO', 'verde', 'lluvia'],
  'CTA']);

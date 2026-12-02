@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['shock', 'cheer'], ['sad', 'happy'], ['¿SIN PLAZAS?', 'NO: SALEN LIBRES'], null, 'verde', 'salta'],
- ['empleo', 'luis', 'point', 'happy', 'CANCELACIONES', 'VUELVEN A LA VENTA', 'azul'],
- ['escenario', 'luis', 'hold', 'smug', '45 DÍAS ANTES', 'DE CADA SALIDA', 'verde'],
- ['empleo', 'luis', 'point', 'happy', 'OTRAS PROVINCIAS', 'LISTA DE ESPERA', 'amarillo'],
+ ['despacho', 'luis', ['shock', 'cheer'], ['shocked', 'happy'], ['¿SIN PLAZAS?', '¡SIEMPRE SALEN!'], null, 'amarillo', 'movil:AGOTADO+salta'],
+ ['playa', 'luis', 'point', 'neutral', '45 DÍAS ANTES', 'DE CADA SALIDA', 'azul', 'calendario:45'],
+ ['oficina', 'luis', 'hold', 'happy', 'MIRA LAS WEBS', 'CON DNI Y CLAVE', 'verde', 'movil:DNI'],
+ ['tren', 'luis', 'cheer', 'happy', 'SÉ FLEXIBLE', 'LISTA DE ESPERA', 'amarillo', 'maleta+reloj'],
  'CTA']);

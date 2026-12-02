@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['oficina', 'paco', ['shrug', 'cheer'], ['worried', 'happy'], ['24 MENSUALIDADES', 'DE GOLPE'], null, 'verde', 'salta'],
- ['empleo', 'paco', 'point', 'neutral', '−33 % RENDIMIENTO', 'GRADO MÁS LEVE', 'azul'],
- ['escenario', 'paco', 'hold', 'happy', 'PAGO ÚNICO', '24 MENSUALIDADES', 'verde', 'monedas'],
- ['oficina', 'paco', 'stop', 'worried', 'COMO MUCHO −25 %', 'TE MANTIENEN PUESTO', 'amarillo'],
+ ['campo', 'paco', ['hold', 'cheer'], ['worried', 'happy'], ['24 MENSUALIDADES', '¡DE GOLPE!'], null, 'verde', 'lluvia+salta'],
+ ['bomberos', 'bombero', 'hold', 'happy', '33 % MENOS', 'SIGUES CON TUS TAREAS', 'amarillo', 'camina'],
+ ['banco', 'carmen', 'cheer', 'happy', '24 MENSUALIDADES', 'UNA SOLA VEZ', 'verde', 'monedas'],
+ ['oficina', 'jefe', 'hips', 'neutral', 'MÁXIMO −25 %', 'TU PUESTO SE MANTIENE', 'amarillo', 'papeles'],
  'CTA']);

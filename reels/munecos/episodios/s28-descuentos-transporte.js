@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['camino', 'luis', ['idle', 'cheer'], ['neutral', 'happy'], ['6 €/AÑO', '¡TREN −40 %!'], null, 'verde', 'senal:60:DESDE LOS 60'],
- ['empleo', 'luis', 'point', 'happy', '−40 % / −25 %', 'CERCANÍAS · AVE', 'azul'],
- ['camino', 'luis', 'idle', 'happy', 'MADRID: GRATIS', 'GALICIA: BUS GRATIS', 'verde', 'senal:65:DESDE LOS 65'],
- ['empleo', 'luis', 'shrug', 'smug', 'ANDALUCÍA −50 %', 'BUS INTERURBANO', 'amarillo'],
+ ['tren', 'carmen', ['shock', 'cheer'], ['shocked', 'happy'], ['6 € AL AÑO', '−40 % EN TREN'], null, 'verde', 'maleta+salta'],
+ ['escenario', 'carmen', 'point', 'happy', '−40 % · −25 %', 'DESDE LOS 60 AÑOS', 'azul', 'calendario:60'],
+ ['autobus', 'carmen', 'cheer', 'happy', 'GRATIS DESDE 65', 'MADRID Y GALICIA', 'verde', 'monedas'],
+ ['ciudad', 'carmen', 'stop', 'smug', 'ANDALUCÍA: −50 %', 'AUTOBÚS INTERURBANO', 'amarillo', 'camina'],
  'CTA']);

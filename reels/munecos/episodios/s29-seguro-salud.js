@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'luis', ['shock', 'point'], ['worried', 'shocked'], ['¿RENOVACIÓN?', '¡MIRA ANTES!'], null, 'rojo'],
- ['oficina', 'luis', 'point', 'happy', '10 % MEDICINAS', 'TOPE 8,23 €/MES', 'azul'],
- ['escenario', 'luis', 'cheer', 'happy', 'DESDE MAYO 2026', '¡GRATIS CON PNC O IMV!', 'verde', 'monedas'],
- ['escenario', 'luis', 'stop', 'worried', 'AVISO: 2 MESES', 'NO RENOVAR O SUBIR', 'rojo'],
+ ['hospital', 'luis', ['shrug', 'shock'], ['smug', 'shocked'], ['FIRMÓ SIN MIRAR', '¿NO RENUEVAN?'], null, 'rojo', 'papeles+con:medica:shrug:neutral'],
+ ['cocina', 'luis', 'hold', 'neutral', 'PAGAS EL 10 %', 'TOPE 8,23 €/MES', 'azul', 'monedas'],
+ ['empleo', 'luis', 'cheer', 'happy', '0 € EN MEDICINAS', 'DESDE MAYO DE 2026', 'verde', 'salta'],
+ ['oficina', 'luis', 'stop', 'worried', 'PUEDEN NO RENOVAR', 'AVISO: DOS MESES ANTES', 'rojo', 'calendario'],
  'CTA']);

@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'paco', ['point', 'hips'], ['neutral', 'happy'], ['LLAMA A TU PUERTA', 'EL VALORADOR'], null, 'azul'],
- ['empleo', 'carmen', 'point', 'neutral', 'CLAVE O SERVICIO', 'SOCIAL DE BASE', 'azul'],
- ['oficina', 'carmen', 'hold', 'happy', 'EMPADRONADO', 'EN UN MUNICIPIO NAVARRO', 'azul'],
- ['escenario', 'luis', 'point', 'smug', '146 / 228 DÍAS', 'GRADO / PRESTACIÓN', 'verde'],
+ ['casa', 'abuela', ['think', 'shock'], ['neutral', 'shocked'], ['TOC TOC', 'UN VALORADOR'], null, 'amarillo', 'con:paco:point:happy+reloj'],
+ ['despacho', 'carmen', 'point', 'happy', 'SOLICITUD + ANEXO', 'CLAVE O SERVICIO SOCIAL', 'azul', 'papeles'],
+ ['empleo', 'paco', 'hips', 'neutral', 'EMPADRONADO', 'EN UN MUNICIPIO NAVARRO', 'amarillo', 'camina'],
+ ['escenario', 'luis', 'hold', ['neutral', 'worried'], ['146 DÍAS', '228 DÍAS'], 'GRADO · PRESTACIÓN', 'azul', 'calendario'],
  'CTA']);

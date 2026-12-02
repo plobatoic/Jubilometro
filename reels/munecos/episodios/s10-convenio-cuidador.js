@@ -1,6 +1,6 @@
 window.EPISODIO = hacerSimple([
- ['casa', 'carmen', ['hold', 'cheer'], ['neutral', 'happy'], ['CUIDAS Y COTIZAS', 'SIN PAGAR NADA'], null, 'verde'],
- ['oficina', 'carmen', 'point', 'neutral', 'CONVENIO ESPECIAL', 'CON LA SEGURIDAD SOCIAL', 'azul'],
- ['escenario', 'luis', 'hold', 'happy', 'LO PAGA EL IMSERSO', 'TÚ NO PONES NADA', 'verde', 'monedas'],
- ['empleo', 'carmen', 'point', 'smug', '90 DÍAS', 'CUENTA DESDE ESE DÍA', 'amarillo'],
+ ['noche', 'paco', ['hold', 'cheer'], ['worried', 'happy'], ['CUIDA TODO EL DÍA', 'COTIZA GRATIS'], null, 'verde', 'con:abuela:idle:sad+salta'],
+ ['empleo', 'luis', 'point', 'neutral', 'CONVENIO ESPECIAL', 'CON LA SEGURIDAD SOCIAL', 'azul', 'papeles'],
+ ['escenario', 'abuela', 'hold', 'happy', '1.424,40 €', 'BASE MÍNIMA · GRADO 3', 'verde', 'monedas'],
+ ['oficina', 'carmen', 'point', 'smug', '90 DÍAS', 'PÍDELO EN LA TESORERÍA', 'amarillo', 'calendario:90'],
  'CTA']);
