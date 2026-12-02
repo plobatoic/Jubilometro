@@ -6,7 +6,7 @@
 
 Referencia de estilo: personajes 2D de palito (cabeza blanca grande, brazos y piernas finos, caras muy expresivas) en escenarios con volumen, contados por un narrador, con cortes de cámara cada 1-2 s, subtítulos blancos en mayúsculas con borde negro (palabra activa en amarillo), cifras grandes en 3D que «saltan» y efectos de sonido. Los personajes son propios de Jubilómetro: no se copian los de otras cuentas.
 
-- **Voz:** «Chris», `iP95p4xoKVk53GoZ742B` (ElevenLabs multilingual v2; también disponible en vidIQ).
+- **Voz:** voz propia generada en local y gratis con Kokoro (Apache 2.0), voz `em_santa`, pronunciación castellana. Locución: `python reels/munecos/voz/locutar.py reels/semana-NN` (revisa cada párrafo con Whisper).
 - **Reparto** (`reels/munecos/motor.js`): Luis (el jubilado: gafas, bigote, chaleco azul), el jefe (traje rojo, corbata), Carmen (funcionaria, moño). Se pueden añadir más en `CAST`.
 - **Escenarios:** oficina, casa, oficina de empleo, camino, escenario (cifras).
 - **Un episodio = un archivo** en `reels/munecos/episodios/<id>.js`: un plano por párrafo de la locución, con un corte a primer plano a mitad.

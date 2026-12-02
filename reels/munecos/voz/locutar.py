@@ -1,86 +1,66 @@
-"""Locución con la voz propia de Jubilómetro (Chatterbox Multilingual, MIT; revisión con Whisper, MIT).
-Frase a frase, varias tomas por frase; Whisper elige la que mejor dice el texto.
+"""Locución con la voz oficial de Jubilómetro: Kokoro (Apache 2.0), voz «em_santa», pronunciación castellana.
+Local y gratis. Se genera párrafo a párrafo; Whisper (MIT) comprueba cada párrafo y, si falla,
+se repite con otra velocidad.
 Uso: python locutar.py <semana-dir> [id ...]   -> <semana>/audio/<id>.mp3
      python locutar.py --texto "..." salida.mp3
 """
 import sys, os, re, json, difflib, subprocess, tempfile
-import torch, torchaudio
-from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+import numpy as np, soundfile as sf
+from kokoro import KPipeline
 from faster_whisper import WhisperModel
 from num2words import num2words
 
-AQUI = os.path.dirname(os.path.abspath(__file__))
-REF = os.path.join(AQUI, "voz-jubilometro.wav")
-TOMAS, PARAMS = 3, dict(exaggeration=0.55, cfg_weight=0.4, temperature=0.7, repetition_penalty=1.8, min_p=0.05)
-PAUSA_FRASE, PAUSA_PARRAFO = 0.22, 0.55   # el render corta de plano en pausas >= 0.35 s
-CADENA = "highpass=f=70,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1:g=2,deesser=i=0.3,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=8"
+VOZ, SR = "em_santa", 24000
+VELOCIDADES = (1.0, 0.96, 1.04)          # tomas alternativas si un párrafo sale mal
+PAUSA_PARRAFO = 0.6                       # el render corta de plano en las pausas largas
+CADENA = "highpass=f=70,equalizer=f=3500:t=q:w=1:g=1.5,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=8"
 
-tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+tts = KPipeline(lang_code="e")
 asr = WhisperModel("small", device="cpu", compute_type="int8")
-SR = tts.sr
 
 def norm(s):
-    s = re.sub(r"(\d)\.(\d{3})", r"\1\2", s)                      # 1.780 -> 1780
-    s = re.sub(r"(\d+),(\d+)", r"\1 coma \2", s)                   # 7,5 -> 7 coma 5
+    s = re.sub(r"(\d)\.(\d{3})", r"\1\2", s)
+    s = re.sub(r"(\d+),(\d+)", r"\1 coma \2", s)
     s = re.sub(r"\d+", lambda m: " " + num2words(int(m.group()), lang="es") + " ", s)
     s = s.lower().replace("%", " por ciento ").replace("€", " euros ")
     s = re.sub(r"[^a-záéíóúüñ ]", " ", s)
     return " ".join(s.split())
 
-def recorta(w):
-    # quita silencio inicial y final de una toma
-    e = w.abs().squeeze()
-    idx = (e > 0.01).nonzero()
-    if len(idx) == 0: return w
-    a, b = max(0, idx[0].item() - int(.03 * SR)), min(len(e), idx[-1].item() + int(.08 * SR))
-    return w[:, a:b]
+def recorta(a):
+    idx = np.nonzero(np.abs(a) > 0.01)[0]
+    if len(idx) == 0: return a
+    return a[max(0, idx[0] - int(.03 * SR)): idx[-1] + int(.1 * SR)]
 
-def mejor_toma(frase):
+def parrafo(texto):
     best = None
-    for k in range(TOMAS):
-        torch.manual_seed(1000 + k)
-        w = recorta(tts.generate(frase, language_id="es", audio_prompt_path=REF, **PARAMS))
+    for v in VELOCIDADES:
+        a = recorta(np.concatenate([x.numpy() for _, _, x in tts(texto, voice=VOZ, speed=v)]))
         with tempfile.NamedTemporaryFile(suffix=".wav") as f:
-            torchaudio.save(f.name, w, SR)
-            segs, _ = asr.transcribe(f.name, language="es", beam_size=5)
-            oido = " ".join(s.text for s in segs)
-        score = difflib.SequenceMatcher(None, norm(frase), norm(oido)).ratio()
-        dur = w.shape[1] / SR
-        cps = len(frase) / max(dur, .1)          # caracteres por segundo
-        if cps < 9 or cps > 19: score -= .15      # demasiado lenta o atropellada
-        if best is None or score > best[0]: best = (score, w, oido)
+            sf.write(f.name, a, SR)
+            oido = " ".join(s.text for s in asr.transcribe(f.name, language="es", beam_size=5)[0])
+        score = difflib.SequenceMatcher(None, norm(texto), norm(oido)).ratio()
+        if best is None or score > best[0]: best = (score, a, oido)
         if score > .97: break
     return best
 
 def locuta(texto, salida):
     trozos, informe = [], []
-    for i, par in enumerate(texto.split("\n\n")):
-        frases = []
-        for f in [f for f in re.split(r"(?<=[.?!])\s+", par.strip()) if f]:
-            if frases and (len(frases[-1]) < 40 or len(f) < 20):
-                frases[-1] += " " + f      # junta frases cortas: mejor entonación y evita fallos
-            else:
-                frases.append(f)
-        for j, fr in enumerate(frases):
-            s, w, oido = mejor_toma(fr)
-            informe.append((round(s, 3), fr, oido))
-            trozos.append(w)
-            pausa = PAUSA_PARRAFO if j == len(frases) - 1 else PAUSA_FRASE
-            trozos.append(torch.zeros(1, int(pausa * SR)))
-    wav = torch.cat(trozos[:-1], dim=1)
+    for par in [p.strip() for p in texto.split("\n\n") if p.strip()]:
+        s, a, oido = parrafo(par)
+        informe.append((s, par, oido))
+        trozos += [a, np.zeros(int(PAUSA_PARRAFO * SR), dtype=np.float32)]
     with tempfile.NamedTemporaryFile(suffix=".wav") as f:
-        torchaudio.save(f.name, wav, SR)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f.name, "-af", CADENA, "-ar", "44100", "-b:a", "192k", salida], check=True)
-    peor = min(x[0] for x in informe)
-    print(f"ok {salida} · peor frase {peor:.2f}")
-    for s, fr, oido in informe:
-        if s < .9: print(f"   REVISAR {s:.2f}: «{fr}» → oído: «{oido.strip()}»")
-    return informe
+        sf.write(f.name, np.concatenate(trozos[:-1]), SR)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f.name, "-af", CADENA,
+                        "-ar", "44100", "-b:a", "192k", salida], check=True)
+    print(f"ok {salida} · peor párrafo {min(x[0] for x in informe):.2f}")
+    for s, par, oido in informe:
+        if s < .9: print(f"   REVISAR {s:.2f}: «{par}» → oído: «{oido.strip()}»")
 
 if __name__ == "__main__":
     if sys.argv[1] == "--texto":
         locuta(sys.argv[2], sys.argv[3]); sys.exit()
-    sem = sys.argv[1]; ids = set(sys.argv[2:])
+    sem, ids = sys.argv[1], set(sys.argv[2:])
     os.makedirs(f"{sem}/audio", exist_ok=True)
     for g in json.load(open(f"{sem}/guiones.json")):
         out = f"{sem}/audio/{g['id']}.mp3"
