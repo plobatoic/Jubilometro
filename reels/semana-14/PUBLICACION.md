@@ -14,7 +14,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s14-incapacidad-denegada
 **Título:** Incapacidad DENEGADA: así se reclama paso a paso #shorts
-**Texto:** Le denegaron la incapacidad permanente. Y se rindió. Un error: aún podía reclamar. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Le denegaron la incapacidad permanente. Y se rindió. Aún podía reclamar. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #incapacidadpermanente #bajamedica #pensiones #seguridadsocial #jubilometro
 
 ## s14-enfermedades-tribunal
@@ -24,5 +24,5 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s14-grados-incapacidad
 **Título:** Los 4 GRADOS de incapacidad permanente y cuánto cobras en cada uno #shorts
-**Texto:** Le reconocieron una incapacidad permanente. Pero hay cuatro grados, y cada uno paga distinto. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Le reconocieron una incapacidad permanente. Pero hay cuatro grados. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #incapacidadpermanente #bajamedica #pensiones #seguridadsocial #jubilometro

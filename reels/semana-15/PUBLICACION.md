@@ -4,12 +4,12 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s15-gran-incapacidad
 **Título:** GRAN INCAPACIDAD 2026: 100 % más un complemento para quien te cuida #shorts
-**Texto:** Necesitaba ayuda hasta para vestirse. Y la Seguridad Social le reconoció algo más que una pensión. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Necesitaba ayuda hasta para vestirse. Y le reconocieron algo más que una pensión. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #incapacidadpermanente #bajamedica #pensiones #seguridadsocial #jubilometro
 
 ## s15-gran-incapacidad-complemento
 **Título:** ¿Cuánto es el COMPLEMENTO de gran incapacidad en 2026? #shorts
-**Texto:** ¿Cuánto vale el complemento de la gran incapacidad? Tiene fórmula, y casi nadie la conoce. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** ¿Cuánto vale el complemento de la gran incapacidad? Tiene fórmula. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #incapacidadpermanente #bajamedica #pensiones #seguridadsocial #jubilometro
 
 ## s15-incapacidad-absoluta
