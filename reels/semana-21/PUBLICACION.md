@@ -8,7 +8,7 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 #vidalaboral #tgss #jubilacion #pensiones #jubilometro
 
 ## s21-lagunas
-**Título:** Meses sin cotizar: no cuentan como CERO, se rellenan #shorts
+**Título:** Asalariado: tus meses sin cotizar NO cuentan como cero #shorts
 **Texto:** Estuvo meses sin cotizar y temía que le contaran como cero. No es así. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #lagunasdecotizacion #basereguladora #jubilacion #pensiones #jubilometro
 

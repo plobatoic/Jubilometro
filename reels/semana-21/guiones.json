@@ -1,7 +1,27 @@
 [
- {"id":"s21-vida-laboral","titulo":"Revisa tu vida laboral: un error puede REBAJAR tu pensión","voz":"Miró su vida laboral años antes de jubilarse. Y vio algo que no cuadraba.\n\nEl informe recoge todas tus altas y bajas en la Seguridad Social y los días que has estado de alta.\n\nEs gratis: lo pides a la Tesorería con Clave, certificado digital o un mensaje al móvil, o te lo envían a casa.\n\nPero ojo: un periodo trabajado que no aparece te quita años cotizados y rebaja tu base reguladora. Puedes pedir la rectificación.\n\nGuárdatelo, y revísalo con tiempo."},
- {"id":"s21-lagunas","titulo":"Meses sin cotizar: no cuentan como CERO, se rellenan","voz":"Estuvo meses sin cotizar y temía que le contaran como cero. No es así.\n\nUna laguna es un mes sin obligación de cotizar dentro del periodo que se usa para calcular tu base reguladora.\n\nSe rellenan: los primeros cuarenta y ocho meses con la base mínima, y el resto con el cincuenta por ciento de esa base.\n\nDesde dos mil veintiséis, las trabajadoras por cuenta ajena rellenan del mes cuarenta y nueve al sesenta con el cien por cien. Pero ojo: no suman años cotizados.\n\nGuárdatelo, y compártelo."},
- {"id":"s21-mei","titulo":"MEI: la cotización extra que pagas y NO te da más pensión","voz":"Pagas una cotización extra desde dos mil veintitrés. Y no te da ni un euro más de pensión.\n\nEs el Mecanismo de Equidad Intergeneracional: en dos mil veintiséis, el cero coma noventa por ciento de tu base. La empresa paga cero coma setenta y cinco, y tú cero coma quince.\n\nCon una base de dos mil euros, tres euros al mes. Y sube cada año, hasta el uno coma dos por ciento en dos mil veintinueve.\n\nPero ojo: la cuota de solidaridad solo la pagan quienes cobran más de la base máxima.\n\nGuárdatelo, y mira tu nómina."},
- {"id":"s21-bruta-neta","titulo":"Pensión bruta y neta: cuánto te retienen de IRPF en 2026","voz":"Le dijeron que su pensión era de mil quinientos euros. Y al banco llegó menos.\n\nLa pensión que te reconocen es bruta. Cada mes se descuenta una retención del impuesto sobre la renta, y lo que llega es la neta.\n\nSin hijos a cargo y hasta dieciséis mil cuatrocientos setenta y seis euros brutos al año, no tienes retención.\n\nPero ojo: por encima sube poco a poco. Con mil quinientos al mes, en torno al nueve por ciento; con dos mil, cerca del diecisiete.\n\nGuárdatelo, y compártelo con quien cobre pensión."},
- {"id":"s21-pension-maxima","titulo":"Pensión máxima 2026: 3.359,60 € al mes. ¿Quién llega?","voz":"Cobra dos pensiones. Y hay un tope que su suma no puede pasar.\n\nEn dos mil veintiséis, la pensión máxima son tres mil trescientos cincuenta y nueve euros con sesenta céntimos brutos al mes, en catorce pagas.\n\nEs el tope para cualquier pensión pública y también para la suma de varias de una misma persona, como jubilación y viudedad.\n\nPero ojo: hace falta el cien por cien por años cotizados y haber cotizado de media unos tres mil novecientos veinte euros al mes.\n\nGuárdatelo, y compártelo."}
+ {
+  "id": "s21-vida-laboral",
+  "titulo": "Revisa tu vida laboral: un error puede REBAJAR tu pensión",
+  "voz": "Miró su vida laboral años antes de jubilarse. Y vio algo que no cuadraba.\n\nEl informe recoge todas tus altas y bajas en la Seguridad Social y los días que has estado de alta.\n\nEs gratis: lo pides a la Tesorería con Clave, certificado digital o un mensaje al móvil, o te lo envían a casa.\n\nPero ojo: un periodo trabajado que no aparece te quita años cotizados y rebaja tu base reguladora. Puedes pedir la rectificación.\n\nGuárdatelo, y revísalo con tiempo."
+ },
+ {
+  "id": "s21-lagunas",
+  "titulo": "Asalariado: tus meses sin cotizar NO cuentan como cero",
+  "voz": "Trabaja por cuenta ajena, estuvo meses sin cotizar y temía que le contaran como cero. No es así.\n\nUna laguna es un mes sin obligación de cotizar dentro del periodo que se usa para calcular tu base reguladora.\n\nSe rellenan: los primeros cuarenta y ocho meses con la base mínima, y el resto con el cincuenta por ciento de esa base.\n\nDesde dos mil veintiséis, las trabajadoras por cuenta ajena rellenan del mes cuarenta y nueve al sesenta con el cien por cien. Ojo: no suman años cotizados, y a los autónomos no se les rellenan.\n\nGuárdatelo, y compártelo."
+ },
+ {
+  "id": "s21-mei",
+  "titulo": "MEI: la cotización extra que pagas y NO te da más pensión",
+  "voz": "Pagas una cotización extra desde dos mil veintitrés. Y no te da ni un euro más de pensión.\n\nEs el Mecanismo de Equidad Intergeneracional: en dos mil veintiséis, el cero coma noventa por ciento de tu base. La empresa paga cero coma setenta y cinco, y tú cero coma quince.\n\nCon una base de dos mil euros, tres euros al mes. Y sube cada año, hasta el uno coma dos por ciento en dos mil veintinueve.\n\nPero ojo: la cuota de solidaridad solo la pagan quienes cobran más de la base máxima.\n\nGuárdatelo, y mira tu nómina."
+ },
+ {
+  "id": "s21-bruta-neta",
+  "titulo": "Pensión bruta y neta: cuánto te retienen de IRPF en 2026",
+  "voz": "Le dijeron que su pensión era de mil quinientos euros. Y al banco llegó menos.\n\nLa pensión que te reconocen es bruta. Cada mes se descuenta una retención del impuesto sobre la renta, y lo que llega es la neta.\n\nSin hijos a cargo y hasta dieciséis mil cuatrocientos setenta y seis euros brutos al año, no tienes retención.\n\nPero ojo: por encima sube poco a poco. Con mil quinientos al mes, en torno al nueve por ciento; con dos mil, cerca del diecisiete.\n\nGuárdatelo, y compártelo con quien cobre pensión."
+ },
+ {
+  "id": "s21-pension-maxima",
+  "titulo": "Pensión máxima 2026: 3.359,60 € al mes. ¿Quién llega?",
+  "voz": "Cobra dos pensiones. Y hay un tope que su suma no puede pasar.\n\nEn dos mil veintiséis, la pensión máxima son tres mil trescientos cincuenta y nueve euros con sesenta céntimos brutos al mes, en catorce pagas.\n\nEs el tope para cualquier pensión pública y también para la suma de varias de una misma persona, como jubilación y viudedad.\n\nPero ojo: hace falta el cien por cien por años cotizados y haber cotizado de media unos tres mil novecientos veinte euros al mes.\n\nGuárdatelo, y compártelo."
+ }
 ]
