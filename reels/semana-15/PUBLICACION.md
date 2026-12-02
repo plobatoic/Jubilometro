@@ -24,5 +24,5 @@ Guiones y escenas listos. **Falta solo la voz.** Después: `sh reels/munecos/hac
 
 ## s15-incapacidad-temporal
 **Título:** BAJA de 365 y 545 días: qué pasa cuando se acaba #shorts
-**Texto:** Llevaba trescientos sesenta y cinco días de baja. Y a partir de ahí, ya solo decidía una institución. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
+**Texto:** Llevaba trescientos sesenta y cinco días de baja. Y desde ahí, ya solo decidía una institución. 👇 Guárdatelo y compártelo. Calcula tu caso en jubilometro.com
 #incapacidadpermanente #bajamedica #pensiones #seguridadsocial #jubilometro
