@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 9 terminados · 140 pendientes.**
+**Total: 149 reels en 30 semanas · 14 terminados · 135 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -24,15 +24,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | 08-otro-pais | Su cuñado le dijo que sus años en Alemania no valían | ✅ |
 | 5 | 04-involuntaria | ¿Te han despedido o estás en un ERE? Puede que te jubiles antes de lo que crees. | ✅ |
 
-## Semana 03 — 0/5 terminados
+## Semana 03 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 09-autonomos | Autónomo 40 años… y cobra casi 700 € menos que su vecino | 🎙️ |
-| 2 | 10-parcial | Trabaja media jornada y cobra media pensión… con 64 años | 🎙️ |
-| 3 | 11-flexible | Jubilado, volvió a trabajar… y le SUBEN la pensión | 🎙️ |
-| 4 | 12-anticipada-voluntaria | Se jubiló 2 años antes… y perdió un 21 % para siempre | 🎙️ |
-| 5 | 17-pedir-por-internet | Pidió la jubilación desde el sofá, sin cita y sin certificado | 🎙️ |
+| 1 | 09-autonomos | Autónomo 40 años… y cobra casi 700 € menos que su vecino | ✅ |
+| 2 | 10-parcial | Trabaja media jornada y cobra media pensión… con 64 años | ✅ |
+| 3 | 11-flexible | Jubilado, volvió a trabajar… y le SUBEN la pensión | ✅ |
+| 4 | 12-anticipada-voluntaria | Se jubiló 2 años antes… y perdió un 21 % para siempre | ✅ |
+| 5 | 17-pedir-por-internet | Pidió la jubilación desde el sofá, sin cita y sin certificado | ✅ |
 
 ## Semana 04 — 0/5 terminados
 
