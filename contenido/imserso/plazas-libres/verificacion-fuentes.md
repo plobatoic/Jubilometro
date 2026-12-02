@@ -14,3 +14,9 @@
 | 10 | Plazas a 50 € solo si la carta de acreditación lo establece | Condiciones generales de Turismo Social («Precio y forma de pago»); BOE-A-2026-12865, art. 2 | Texto de los documentos | Verificado |
 | 11 | Depósito de agencia de 15 € por persona | Condiciones generales y FAQ de Turismo Social | Texto de los documentos | Verificado |
 | 12 | Ejemplo de Luis y Carmen | — | Aplicación de las reglas anteriores | Cálculo propio |
+
+## 02/12/2026 · Ejemplo con fechas vigentes
+
+| Dato cambiado | Fuente | Comprobación |
+|---|---|---|
+| El ejemplo de Luis y Carmen pasa de salidas de noviembre (revisión de mediados de septiembre a mediados de octubre, ya pasada) a salidas de febrero (revisión de mediados de diciembre a mediados de enero). Regla de los 45 días sin cambios | BOE-A-2026-12865, art. 9 (pago del resto 45 días antes) | Cálculo; sin cifras nuevas |

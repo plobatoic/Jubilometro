@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "plazas libres imserso mundicolor 2026"
 intencion: informativa (estacional)
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Plazas libres del Imserso: cómo encontrar viaje cuando tus destinos se han agotado
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y en las condiciones de las empresas comercializadoras*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y en las condiciones de las empresas comercializadoras*
 
 > **Respuesta rápida**
 >
@@ -75,12 +75,12 @@ Una vez pasados los primeros días de ventas en tu comunidad, puedes reservar **
 
 ## Ejemplo
 
-Luis y Carmen, de Zaragoza, tenían fecha de reserva el 14 de septiembre, pero las salidas de Zaragoza a Benidorm de noviembre se agotaron en unas horas. Lo que pueden hacer:
+Luis y Carmen, de Zaragoza, tenían fecha de reserva el 14 de septiembre, pero las salidas de Zaragoza a Benidorm de febrero se agotaron en unas horas. Lo que pueden hacer:
 
 - **Desde el 19 de septiembre**, buscar salidas a Benidorm desde **Huesca, Teruel o Navarra**.
 - Probar el viaje **sin transporte** a Benidorm, e ir en tren por su cuenta.
 - Cambiar a otro destino de la Comunitat Valenciana o de Cataluña con plazas.
-- Apuntarse en **lista de espera** para la fecha que querían y volver a mirar las salidas de noviembre **unos 45 días antes** (entre mediados de septiembre y mediados de octubre), cuando vence el pago final de los que reservaron.
+- Apuntarse en **lista de espera** para la fecha que querían y volver a mirar las salidas de febrero **unos 45 días antes** (entre mediados de diciembre y mediados de enero), cuando vence el pago final de los que reservaron.
 
 ## Preguntas frecuentes
 
@@ -120,4 +120,4 @@ Por correo electrónico, si reservaste en la web. Después tienes que reconfirma
 
 *Este artículo es informativo. La disponibilidad de plazas la muestran en cada momento las webs de las empresas que comercializan los viajes. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, fechas de las plazas por impago y pago en octubre y noviembre. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, el ejemplo pasa a salidas de febrero, con fechas de revisión vigentes. 20 de octubre de 2026, fechas de las plazas por impago y pago en octubre y noviembre. 29 de septiembre de 2026, primera versión.*

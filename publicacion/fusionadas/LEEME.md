@@ -23,3 +23,16 @@ Guías que se juntaron con otra más completa (propuesta en `publicacion/seo/pro
 | /imserso/tarjeta-mayores/ | /ayudas/descuentos-transporte/ | 24/11/2026 |
 | /dinero/seguro-decesos/ | /viudedad/auxilio-por-defuncion/ | 25/11/2026 |
 | /dinero/domiciliar-pension/ | /cuanto-cobrare/calendario-pago-pensiones/ | 25/11/2026 |
+| /elecciones/dependencia-cuidados-partidos/ | /elecciones/propuestas-pensiones-partidos/ (sección de elecciones cerrada tras el 29N; ya tenía noindex) | 02/12/2026 |
+| /elecciones/personas-mayores-partidos/ | /elecciones/propuestas-pensiones-partidos/ (sección de elecciones cerrada tras el 29N; ya tenía noindex) | 02/12/2026 |
+| /elecciones/sanidad-partidos/ | /elecciones/propuestas-pensiones-partidos/ (sección de elecciones cerrada tras el 29N; ya tenía noindex) | 02/12/2026 |
+| /elecciones/impuestos-partidos/ | /elecciones/propuestas-pensiones-partidos/ (sección de elecciones cerrada tras el 29N; ya tenía noindex) | 02/12/2026 |
+| /elecciones/vivienda-partidos/ | /elecciones/propuestas-pensiones-partidos/ (sección de elecciones cerrada tras el 29N; ya tenía noindex) | 02/12/2026 |
+| /elecciones/empleo-bajas-discapacidad-partidos/ | /elecciones/propuestas-pensiones-partidos/ (sección de elecciones cerrada tras el 29N; ya tenía noindex) | 02/12/2026 |
+| /elecciones/programa-pp-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |
+| /elecciones/programa-psoe-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |
+| /elecciones/programa-vox-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |
+| /elecciones/programa-frente-amplio-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |
+| /elecciones/programa-erc-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |
+| /elecciones/programa-eh-bildu-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |
+| /elecciones/programa-pnv-pensiones/ | /elecciones/propuestas-pensiones-partidos/ (borrador y 301 desde el 26/11, hecho por el titular en .htaccess) | 26/11/2026 |

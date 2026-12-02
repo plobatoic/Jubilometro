@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "requisitos edad viajes imserso"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-11-01
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -24,7 +24,7 @@ fuentes_legales:
 
 # Requisitos para los viajes del Imserso: quién puede ir, con quién y cómo acreditarse
 
-*Actualizado el 1 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -107,7 +107,7 @@ Cumplir los requisitos no basta: necesitas la **acreditación**, la resolución 
 Para esta temporada ya no puedes acreditarte: la próxima convocatoria se publica en el BOE en el **primer semestre de 2027**, según la [Orden SCB/926/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12399). Mientras tanto:
 
 - Puedes viajar como **acompañante** de tu pareja si ella está acreditada.
-- Puedes pedir plaza en el [termalismo del Imserso](/imserso/termalismo/) cuando salga la convocatoria de 2027: el plazo de 2026, con la lista de espera de septiembre a diciembre, terminó el 31 de octubre de 2026.
+- Puedes pedir plaza ya en el [termalismo del Imserso](/imserso/termalismo/): la convocatoria de 2027 está abierta. Para los turnos de febrero a agosto, el plazo con prioridad acaba el 4 de diciembre de 2026 (el del termalismo de 2026 terminó el 31 de octubre).
 - Consulta los [programas de viajes de tu comunidad autónoma](/imserso/turismo-autonomico/).
 
 ## Preguntas frecuentes
@@ -149,4 +149,4 @@ La convocatoria exige valerse por uno mismo para las actividades básicas de la 
 
 *Este artículo es informativo y no sustituye la información oficial del Imserso, que es quien reconoce la condición de persona beneficiaria. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de noviembre de 2026, el plazo del termalismo de 2026 ya ha terminado. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, termalismo: la convocatoria de 2027 ya está abierta. 1 de noviembre de 2026, el plazo del termalismo de 2026 ya ha terminado. 29 de septiembre de 2026, primera versión.*

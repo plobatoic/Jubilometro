@@ -28,3 +28,9 @@
 - **Mínima de jubilación procedente de gran incapacidad**: anexo I del Real Decreto 241/2026, fila «Jubilación. Titular con sesenta y cinco años procedente de gran incapacidad»: 26.385,80 / 19.660,20 / 18.662,00 €/año, iguales que las de gran incapacidad.
 - **Paso a jubilación**: LGSS, artículo 200.4: «Las pensiones de incapacidad permanente, cuando sus beneficiarios cumplan la edad de sesenta y siete años, pasarán a denominarse pensiones de jubilación. La nueva denominación no implicará modificación alguna, respecto de las condiciones de la prestación que se viniese percibiendo.» (mismo dato que en «Incapacidad permanente y jubilación»).
 - **Cuenta del ejemplo de Pedro**: 1.350,00 + 980,00 = 2.330,00 € a 31/12/2025. 1.350,00 × 1,027 = 1.386,45 €; 980,00 × 1,027 = 1.006,46 € (exacto, sin redondeo); suma 2.392,91 € = 2.330,00 × 1,027. 2.392,91 > 1.404,30 € → sin complemento a mínimos. Las cifras de pensión y complemento de Pedro son ilustrativas.
+
+## 02/12/2026 · Excepción del grado III+ en el descuento del complemento
+
+- **Descuento del complemento de gran incapacidad en la dependencia**: Ley 39/2006, artículo 31 (BOE-A-2006-21990), texto consolidado: el apartado 1 mantiene el descuento (cita ya el complemento del artículo 196.4 de la LGSS) y el apartado 2, añadido por la Ley 4/2026, de 1 de octubre (BOE-A-2026-20528, art. 2.30), dice: «Lo dispuesto en el apartado anterior no será de aplicación a las personas que tengan reconocida la situación de Grado III+ de dependencia extrema.»
+- **Real Decreto-ley 36/2026, de 10 de noviembre** (BOE-A-2026-23605, BOE de 11/11/2026, en vigor el día siguiente), disposición final segunda, apartado cinco: nuevo artículo 14 del Real Decreto 1051/2013, que deduce las prestaciones del artículo 31 de la Ley 39/2006 y excluye de esa deducción a quien tenga el grado III+.
+- Se añade la excepción en la respuesta rápida, en el apartado «Gran incapacidad y dependencia» y en la pregunta frecuente sobre dependencia.

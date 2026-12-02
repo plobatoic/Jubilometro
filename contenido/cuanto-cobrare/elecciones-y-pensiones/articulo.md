@@ -8,7 +8,7 @@ miga: Elecciones y pensiones
 palabra_clave_principal: elecciones pensiones subida 2027
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-10-10
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -20,7 +20,7 @@ fuentes_legales:
 
 # Elecciones generales del 29 de noviembre de 2026: qué pasa con tu pensión y con la subida de 2027
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -55,15 +55,15 @@ PP, Vox y UPN suman 186 diputados. El [Real Decreto 806/2026](https://www.boe.es
 
 **Qué cambia ya para tu pensión: nada.** La subida de 2027 no depende de quién gobierne, la paga de diciembre llega como siempre y las reglas de jubilación siguen siendo las mismas. Cualquier cambio necesitaría una ley o un real decreto-ley nuevos, aprobados por el próximo Gobierno o por las nuevas Cortes.
 
-**Qué decían los programas del PP y de Vox** sobre las pensiones, con la cita y el número de medida. Es lo que prometieron, no lo que vaya a aprobarse: eso dependerá del acuerdo de gobierno y de lo que salga del Congreso.
+**Qué propone el PP**, el partido que ganó, sobre las pensiones, con la cita y el número de medida de su programa. Es lo que prometió, no lo que vaya a aprobarse: eso dependerá del nuevo Gobierno y de lo que salga del Congreso.
 
-- **Subida con el IPC.** PP: «Aseguraremos que mantengan su poder adquisitivo y suban cada año con el IPC» (medida 108). Vox no habla de la subida.
-- **Edad de jubilación y pensiones mínimas:** ninguno de los dos propone cambiarlas.
-- **Cómo pagar las pensiones.** PP: reconstruir el Pacto de Toledo y una ley que asegure la caja única de la Seguridad Social (medidas 108 y 18). Vox: más empleo, salarios, crecimiento y natalidad (medida 7).
-- **Impuestos.** PP: deducciones en el IRPF para la jubilación activa (trabajar y cobrar la pensión a la vez) y actualizar la tarifa del IRPF con la inflación (medidas 108 y 177). Vox: bajar el IRPF en general, sin una medida propia para pensionistas.
-- **Dependencia.** PP: un Pacto de Estado por la Dependencia, que el Estado pague el 50 % del gasto público y una deducción del 40 % de lo que paguen las familias por cuidados profesionales (medida 114). Vox: más presupuesto para dependencia y residencias (medidas 95 y 96).
+- **Subida con el IPC:** «Aseguraremos que mantengan su poder adquisitivo y suban cada año con el IPC» (medida 108).
+- **Edad de jubilación y pensiones mínimas:** no propone cambiarlas.
+- **Cómo pagar las pensiones:** reconstruir el Pacto de Toledo y una ley que asegure la caja única de la Seguridad Social (medidas 108 y 18).
+- **Impuestos:** deducciones en el IRPF para la jubilación activa (trabajar y cobrar la pensión a la vez) y actualizar la tarifa del IRPF con la inflación (medidas 108 y 177).
+- **Dependencia:** un Pacto de Estado por la Dependencia, que el Estado pague el 50 % del gasto público y una deducción del 40 % de lo que paguen las familias por cuidados profesionales (medida 114).
 
-El detalle de todos los partidos, con la página de cada programa, está en [qué proponían los partidos sobre las pensiones](/elecciones/propuestas-pensiones-partidos/).
+El detalle, con la página del programa, está en [qué propone el PP sobre las pensiones](/elecciones/propuestas-pensiones-partidos/).
 
 ## Las fechas que te afectan
 
@@ -125,11 +125,6 @@ Al disolverse el Congreso caducan todos los asuntos que tenía pendientes, salvo
 
 Lo que ya está publicado en el BOE **sigue en vigor**: por ejemplo, las reglas nuevas de la [jubilación flexible](/jubilacion/flexible/) o la subida de las pensiones de 2026.
 
-## Qué proponían los partidos sobre las pensiones
-
-Antes de las elecciones leímos lo que decían PP, PSOE, Vox, Frente Amplio, ERC, EH Bildu y PNV en sus programas sobre la subida de las pensiones, la edad de jubilación, las pensiones mínimas, la jubilación anticipada, la financiación, el IRPF, la viudedad y la dependencia, con la cita y la página del PDF y sin valoraciones. Junts no publicó programa en su web.
-
-Lo tienes todo, en una tabla y punto por punto, en [qué proponían los partidos sobre las pensiones](/elecciones/propuestas-pensiones-partidos/).
 
 ## Preguntas frecuentes
 
@@ -171,7 +166,7 @@ La proposición de ley decae con la disolución de las Cortes. Para que salga ad
 
 ## Siguiente paso
 
-- ¿Qué propone cada partido sobre las pensiones? Lo comparamos en [qué proponen los partidos sobre las pensiones](/elecciones/propuestas-pensiones-partidos/).
+- ¿Qué propone el PP, el partido que ganó, sobre las pensiones? Lo tienes en [qué propone el PP sobre las pensiones](/elecciones/propuestas-pensiones-partidos/).
 - ¿Cuánto subirá tu pensión en enero? Calcúlalo con la [calculadora de la subida de las pensiones](/calculadoras/subida-pensiones/).
 - ¿Pensabas jubilarte con 40 años cotizados? Mira qué pasa ahora en [jubilación anticipada con 40 años cotizados](/jubilacion/anticipada-40-anos-cotizados/).
 - ¿Cuándo llega la paga extra? Lo explicamos en [pagas extra de los pensionistas](/cuanto-cobrare/calendario-pago-pensiones/#las-pagas-extra-junio-y-noviembre).
@@ -180,4 +175,4 @@ La proposición de ley decae con la disolución de las Cortes. Para que salga ad
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). No recoge opiniones políticas: solo lo que dicen las normas y los organismos oficiales. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, resultado del 29N (resultados provisionales del Ministerio del Interior), qué cambia para tu pensión y qué proponían PP y Vox; quitado lo del voto por correo, que ya no sirve; subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20); cerrado el plazo para pedir el voto por correo. 19 de noviembre de 2026, programa de EH Bildu. 17 de noviembre de 2026, los partidos ya han publicado sus programas: enlace a la comparativa y a la guía de cada uno. 13 de noviembre de 2026, estimación de la subida con el IPC definitivo de octubre (3,4 % a 3,6 %; antes 3,3 % a 3,7 %). 24 de octubre de 2026, situación de los programas electorales revisada en las webs oficiales de los partidos. 22 de octubre de 2026, situación de los programas a 22 de octubre y criterios de la comparativa. 21 de octubre de 2026, ejemplo del Real Decreto-ley 31/2026, aprobado con las Cortes disueltas. 10 de octubre de 2026, primera versión.*
+*Historial de cambios: 2 de diciembre de 2026, solo lo que propone el PP, el partido ganador. 1 de diciembre de 2026, resultado del 29N (resultados provisionales del Ministerio del Interior), qué cambia para tu pensión y qué propone el PP; quitado lo del voto por correo, que ya no sirve; subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20); cerrado el plazo para pedir el voto por correo. 19 de noviembre de 2026, programa de EH Bildu. 17 de noviembre de 2026, los partidos ya han publicado sus programas: enlace a la comparativa y a la guía de cada uno. 13 de noviembre de 2026, estimación de la subida con el IPC definitivo de octubre (3,4 % a 3,6 %; antes 3,3 % a 3,7 %). 24 de octubre de 2026, situación de los programas electorales revisada en las webs oficiales de los partidos. 22 de octubre de 2026, situación de los programas a 22 de octubre y criterios de la comparativa. 21 de octubre de 2026, ejemplo del Real Decreto-ley 31/2026, aprobado con las Cortes disueltas. 10 de octubre de 2026, primera versión.*

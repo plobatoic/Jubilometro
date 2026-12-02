@@ -20,3 +20,9 @@
 | 16 | Lista de espera del termalismo hasta el 31-10-2026 | BOE-A-2025-22236, art. 5.3 | Texto del BOE | Verificado en BOE |
 | 17 | Casos prácticos | — | Aplicación de los requisitos anteriores | Cálculo propio |
 | 18 | Termalismo: plazo de 2026 terminado el 31-10-2026 y convocatoria de 2027 pendiente | BOE-A-2025-22236, art. 5.3; sumarios del BOE hasta el 31-10-2026 | — | Verificado en BOE |
+
+## 02/12/2026 · Termalismo de 2027 ya abierto
+
+| Dato cambiado | Fuente | Comprobación |
+|---|---|---|
+| Se quita «cuando salga la convocatoria de 2027»: ya está publicada (BOE 4-11-2026) y el plazo con prioridad para febrero-agosto de 2027 acaba el 4-12-2026 | Resolución de 30-10-2026 del Imserso (BOE-A-2026-23163), art. 5 y anexo II | Texto del BOE leído el 02/12/2026 |

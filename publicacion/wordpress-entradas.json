@@ -613,32 +613,26 @@
   },
   "/elecciones/dependencia-cuidados-partidos/": {
     "id": 1410,
-    "estado": "publish",
-    "noindex": true
+    "estado": "draft"
   },
   "/elecciones/personas-mayores-partidos/": {
     "id": 1411,
-    "estado": "publish",
-    "noindex": true
+    "estado": "draft"
   },
   "/elecciones/sanidad-partidos/": {
     "id": 1412,
-    "estado": "publish",
-    "noindex": true
+    "estado": "draft"
   },
   "/elecciones/impuestos-partidos/": {
     "id": 1413,
-    "estado": "publish",
-    "noindex": true
+    "estado": "draft"
   },
   "/elecciones/vivienda-partidos/": {
     "id": 1414,
-    "estado": "publish",
-    "noindex": true
+    "estado": "draft"
   },
   "/elecciones/empleo-bajas-discapacidad-partidos/": {
     "id": 1415,
-    "estado": "publish",
-    "noindex": true
+    "estado": "draft"
   }
 }

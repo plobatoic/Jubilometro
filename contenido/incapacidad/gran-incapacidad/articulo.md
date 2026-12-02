@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "gran incapacidad y gran invalidez es lo mismo"
 intencion: informativa
 fase_plan: F3 (artículo extra de incapacidad)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-02
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,13 +26,13 @@ fuentes_legales:
 
 # Gran incapacidad en 2026: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
 > La gran incapacidad es el grado más alto de incapacidad permanente: te corresponde cuando, además de no poder trabajar, **necesitas la ayuda de otra persona** para vestirte, moverte, comer o actos parecidos. Cobras el **100 % de tu base reguladora** más un **complemento para pagar a quien te cuida**: el 45 % de la base mínima de cotización (**640,98 euros** en 2026) más el 30 % de tu última base de cotización, y nunca menos del 45 % de tu pensión ([artículo 196.4 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a196)).
 >
-> La pensión mínima en 2026 es de **1.404,30 euros al mes** si vives solo (1.884,70 con cónyuge a cargo), está **exenta de IRPF** y el complemento **no cuenta para el tope de pensión máxima**. Si también tienes la dependencia reconocida, el complemento se descuenta de sus ayudas económicas.
+> La pensión mínima en 2026 es de **1.404,30 euros al mes** si vives solo (1.884,70 con cónyuge a cargo), está **exenta de IRPF** y el complemento **no cuenta para el tope de pensión máxima**. Si también tienes la dependencia reconocida, el complemento se descuenta de sus ayudas económicas, salvo en el grado III+ (dependencia extrema).
 
 ## Qué es la gran incapacidad
 
@@ -100,7 +100,7 @@ Supera la mínima (1.404,30 euros), así que no necesita complemento a mínimos.
 
 ## Gran incapacidad y dependencia
 
-Son dos cosas distintas y puedes tener las dos: la gran incapacidad la reconoce el INSS y la [dependencia](/dependencia/ley-dependencia/), tu comunidad autónoma. Pero **de las prestaciones económicas de la dependencia se descuenta el complemento de gran incapacidad**, porque tienen la misma finalidad ([artículo 31 de la Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990)).
+Son dos cosas distintas y puedes tener las dos: la gran incapacidad la reconoce el INSS y la [dependencia](/dependencia/ley-dependencia/), tu comunidad autónoma. Pero **de las prestaciones económicas de la dependencia se descuenta el complemento de gran incapacidad**, porque tienen la misma finalidad ([artículo 31 de la Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990)). **Excepción**: el descuento no se aplica a quien tenga reconocido el **grado III+ de dependencia extrema** (artículo 31.2, en la redacción de la Ley 4/2026, de 1 de octubre; el Real Decreto-ley 36/2026 lo recoge también en el artículo 14 del Real Decreto 1051/2013).
 
 En la práctica, como el complemento (más de 640 euros al mes) suele superar la [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/) (455,40 euros como máximo en el grado III), esa ayuda económica suele reducirse mucho o quedar en nada. El descuento se refiere a las prestaciones económicas; los servicios del sistema de dependencia se rigen por sus propias reglas.
 
@@ -128,7 +128,7 @@ No. Las prestaciones de la Seguridad Social por gran incapacidad están exentas.
 
 ### ¿Puedo cobrar la gran incapacidad y la dependencia?
 
-Puedes tener reconocidas las dos, pero el complemento de gran incapacidad se descuenta de las prestaciones económicas de la dependencia, así que la ayuda económica de la dependencia suele reducirse mucho o desaparecer.
+Puedes tener reconocidas las dos, pero el complemento de gran incapacidad se descuenta de las prestaciones económicas de la dependencia, así que la ayuda económica de la dependencia suele reducirse mucho o desaparecer. La excepción es el grado III+ (dependencia extrema), al que no se aplica el descuento.
 
 ### ¿Se puede superar la pensión máxima con la gran incapacidad?
 
@@ -149,6 +149,7 @@ La pensión pasa a llamarse pensión de jubilación, pero no cambia ni la cuant�
 - [Real Decreto 241/2026, revalorización de pensiones: artículos 3, 6, 7 y 9 y anexo I](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (BOE).
 - [Orden PJC/297/2026, de cotización: base mínima de 2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296) (BOE).
 - [Ley 39/2006, de dependencia: artículo 31](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
+- [Ley 4/2026, de 1 de octubre, que añade el apartado 2 al artículo 31 de la Ley 39/2006](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) (BOE).
 - [Ley del IRPF: artículo 7.f](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
 
 ## Siguiente paso
@@ -161,4 +162,4 @@ La pensión pasa a llamarse pensión de jubilación, pero no cambia ni la cuant�
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, apartado sobre cómo cambia la pensión con los años (hecho causante, revalorización por separado y paso a jubilación), ejemplo con la subida del 2,7 % y dos preguntas frecuentes nuevas. 29 de septiembre de 2026, primera versión; ese mismo día, suspensión de la pensión si se trabaja con alta (artículo 198.2).*
+*Historial de cambios: 2 de diciembre de 2026, el complemento de gran incapacidad ya no se descuenta de las prestaciones de dependencia en el grado III+ (Ley 4/2026). 1 de diciembre de 2026, apartado sobre cómo cambia la pensión con los años (hecho causante, revalorización por separado y paso a jubilación), ejemplo con la subida del 2,7 % y dos preguntas frecuentes nuevas. 29 de septiembre de 2026, primera versión; ese mismo día, suspensión de la pensión si se trabaja con alta (artículo 198.2).*

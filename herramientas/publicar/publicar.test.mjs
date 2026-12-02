@@ -121,9 +121,9 @@ test('la calculadora de edad enlaza a la página de la web y el PDF a la bibliot
 });
 
 test('«Siguiente paso» da una tarjeta por cada enlace, también si un punto tiene varios', () => {
-  const html = cuerpoWeb(porUrl('/elecciones/programa-pp-pensiones/'), existeEnLaWeb, medios);
+  const html = cuerpoWeb(porUrl('/ayudas/ayudas-autonomicas/'), existeEnLaWeb, medios);
   const nav = html.match(/<nav aria-label="Siguiente paso"[\s\S]*?<\/nav>/)[0];
-  for (const u of ['/elecciones/programa-psoe-pensiones/', '/elecciones/programa-vox-pensiones/', '/elecciones/programa-pnv-pensiones/']) assert.match(nav, new RegExp(`class="jm-next" href="${u}"`), u);
+  for (const u of ['/cuanto-cobrare/complemento-a-minimos/', '/ayudas/ingreso-minimo-vital-mayores/']) assert.match(nav, new RegExp(`class="jm-next" href="${u}"`), u);
 });
 
 test('los enlaces cortos llevan a páginas que existen y no tapan ninguna dirección de la web', () => {
