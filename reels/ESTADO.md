@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 44 terminados · 105 pendientes.**
+**Total: 149 reels en 30 semanas · 49 terminados · 100 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -94,15 +94,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s09-centro-de-dia | Centro de día: duermes en casa y la familia descansa | ✅ |
 | 5 | s09-cuidadora-interna | Cuidadora interna en 2026: cuánto cuesta de verdad | ✅ |
 
-## Semana 10 — 0/5 terminados
+## Semana 10 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s10-cuidados-familiares | Cuidas a un familiar: hasta 455,40 € al mes de ayuda | 🎙️ |
-| 2 | s10-galicia | Galicia: Bono Cuidado en el Hogar de 5.000 € al año | 🎙️ |
-| 3 | s10-convenio-cuidador | Cuidador: cotiza para tu jubilación GRATIS | 🎙️ |
-| 4 | s10-grado-discapacidad | Discapacidad del 33 % y del 65 %: qué ventajas te da | 🎙️ |
-| 5 | s10-extremadura | Extremadura: pide la dependencia con UN solo papel | 🎙️ |
+| 1 | s10-cuidados-familiares | Cuidas a un familiar: hasta 455,40 € al mes de ayuda | ✅ |
+| 2 | s10-galicia | Galicia: Bono Cuidado en el Hogar de 5.000 € al año | ✅ |
+| 3 | s10-convenio-cuidador | Cuidador: cotiza para tu jubilación GRATIS | ✅ |
+| 4 | s10-grado-discapacidad | Discapacidad del 33 % y del 65 %: qué ventajas te da | ✅ |
+| 5 | s10-extremadura | Extremadura: pide la dependencia con UN solo papel | ✅ |
 
 ## Semana 11 — 0/5 terminados
 
