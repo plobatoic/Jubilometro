@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 59 terminados · 90 pendientes.**
+**Total: 149 reels en 30 semanas · 64 terminados · 85 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -124,15 +124,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s12-navarra | Dependencia en Navarra: 146 días hasta el grado | ✅ |
 | 5 | s12-castilla-la-mancha | Castilla-La Mancha: dependencia en 166 días de media | ✅ |
 
-## Semana 13 — 0/5 terminados
+## Semana 13 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s13-murcia | Dependencia en Murcia: 529 días, la espera más larga de España | 🎙️ |
-| 2 | s13-valenciana | Comunitat Valenciana: si pasa el plazo, se entiende ESTIMADA | 🎙️ |
-| 3 | s13-asturias | Dependencia en Asturias: silencio positivo, pero 413 días | 🎙️ |
-| 4 | s13-madrid | Dependencia en Madrid: 327 días de media hasta la prestación | 🎙️ |
-| 5 | s13-andalucia | Dependencia en Andalucía: 402 días de media, no un año | 🎙️ |
+| 1 | s13-murcia | Dependencia en Murcia: 529 días, la espera más larga de España | ✅ |
+| 2 | s13-valenciana | Comunitat Valenciana: si pasa el plazo, se entiende ESTIMADA | ✅ |
+| 3 | s13-asturias | Dependencia en Asturias: silencio positivo, pero 413 días | ✅ |
+| 4 | s13-madrid | Dependencia en Madrid: 327 días de media hasta la prestación | ✅ |
+| 5 | s13-andalucia | Dependencia en Andalucía: 402 días de media, no un año | ✅ |
 
 ## Semana 14 — 0/5 terminados
 
