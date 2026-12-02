@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 106 terminados · 43 pendientes.**
+**Total: 149 reels en 30 semanas · 110 terminados · 39 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -34,15 +34,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | 12-anticipada-voluntaria | Se jubiló 2 años antes… y perdió un 21 % para siempre | ✅ |
 | 5 | 17-pedir-por-internet | Pidió la jubilación desde el sofá, sin cita y sin certificado | ✅ |
 
-## Semana 04 — 1/5 terminados
+## Semana 04 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | 13-demorada | Se jubiló TARDE a propósito… y cobró hasta 12.500 € por año | 🎙️ |
-| 2 | 14-subsidio-52 | En paro con 55… y el Estado le paga la cotización | 🎙️ |
+| 1 | 13-demorada | Se jubiló TARDE a propósito… y cobró hasta 12.500 € por año | ✅ |
+| 2 | 14-subsidio-52 | En paro con 55… y el Estado le paga la cotización | ✅ |
 | 3 | 15-activa | Cobra el 100 % de la pensión… y sigue trabajando | ✅ |
-| 4 | 16-despido-60 | Despedido a los 60: el plan en 3 pasos hasta la jubilación | 🎙️ |
-| 5 | 18-profesion | Minero: se jubila antes… y sin perder ni un euro | 🎙️ |
+| 4 | 16-despido-60 | Despedido a los 60: el plan en 3 pasos hasta la jubilación | ✅ |
+| 5 | 18-profesion | Minero: se jubila antes… y sin perder ni un euro | ✅ |
 
 ## Semana 05 — 2/5 terminados
 
