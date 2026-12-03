@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 142 terminados · 7 pendientes.**
+**Total: 149 reels en 30 semanas · 144 terminados · 5 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -284,14 +284,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s28-ingreso-minimo-vital | Le dijeron que con 65 ya no podía pedir el ingreso mínimo vital | ✅ |
 | 5 | s28-adaptar-vivienda | Sin ascensor y con escaleras imposibles: ayudas de hasta 18.000 € | ✅ |
 
-## Semana 29 — 3/5 terminados
+## Semana 29 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s29-reservar-imserso | Tienes la carta del Imserso… ¿y ahora cómo se RESERVA? | 🎙️ |
+| 1 | s29-reservar-imserso | Tienes la carta del Imserso… ¿y ahora cómo se RESERVA? | ✅ |
 | 2 | s29-vender-vivienda | Vendió su casa con más de 65 años… y la ganancia NO tributa | ✅ |
 | 3 | s29-pnc-invalidez | ¿Una pensión SIN haber cotizado? Existe, desde los 18 años | ✅ |
-| 4 | s29-pension-baja-comunidad | Pensión baja: en Navarra o el País Vasco, DÓNDE vives lo cambia todo | 🎙️ |
+| 4 | s29-pension-baja-comunidad | Pensión baja: en Navarra o el País Vasco, DÓNDE vives lo cambia todo | ✅ |
 | 5 | s29-seguro-salud | Firmó un seguro de salud… y pueden NO renovárselo | ✅ |
 
 ## Semana 30 — 2/5 terminados
