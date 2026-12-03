@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 124 terminados · 25 pendientes.**
+**Total: 149 reels en 30 semanas · 125 terminados · 24 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -114,12 +114,12 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s11-la-rioja | Dependencia en La Rioja: si no te notifican, es un NO | ✅ |
 | 5 | s11-castilla-y-leon | Castilla y León: dependencia en 120 días de media | ✅ |
 
-## Semana 12 — 4/5 terminados
+## Semana 12 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s12-baleares | Baleares: la dependencia y la discapacidad, en UNA solicitud | ✅ |
-| 2 | s12-cataluna | Cataluña: 40.624 esperan 6 meses o más… y hay una ayuda | 🎙️ |
+| 2 | s12-cataluna | Cataluña: 40.624 esperan 6 meses o más… y hay una ayuda | ✅ |
 | 3 | s12-canarias | Canarias: si no te contestan, la dependencia se da por CONCEDIDA | ✅ |
 | 4 | s12-navarra | Dependencia en Navarra: 146 días hasta el grado | ✅ |
 | 5 | s12-castilla-la-mancha | Castilla-La Mancha: dependencia en 166 días de media | ✅ |
