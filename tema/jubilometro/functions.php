@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.53' );
+define( 'JM_THEME_VER', '2.11.54' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -747,15 +747,27 @@ add_action( 'wp_head', function () {
 
 /*
  * Etiqueta de Google (contenedor de Google Tag Manager GTM-MM672WNR), pedida por el titular el 3/12/2026.
- * Va justo después de <head>, en todas las páginas, una sola vez. Antes, el modo de consentimiento
- * de Google empieza en «denegado»: las etiquetas de Google leen después la elección del aviso de
- * privacidad (TCF) y solo miden con permiso. No se carga para los editores conectados.
+ * Va justo después de <head>, en todas las páginas, una sola vez. No se carga para los editores conectados.
+ * Permiso de medición (modo de consentimiento, solo analytics_storage; los permisos de anuncios no se
+ * tocan, para no cambiar cómo funciona AdSense):
+ * - En el EEE, Reino Unido y Suiza empieza en «denegado» y pasa a «concedido» cuando el aviso de
+ *   privacidad de Google (TCF) da permiso: finalidades 1 y 8 y el proveedor Google (755).
+ * - Fuera de esa zona empieza en «concedido» (corregido el 3/12 tras el aviso «tasa de consentimiento
+ *   del 0 %» de Tag Manager: allí no sale el aviso y nadie podía dar permiso).
  * Si algún día se activa jm_ga4_id, no hay que hacerlo: serían dos etiquetas de Google en la misma página.
  */
 define( 'JM_GTM_ID', 'GTM-MM672WNR' );
 add_action( 'wp_head', function () {
 	if ( current_user_can( 'edit_posts' ) || is_admin() ) { return; }
-	echo "<script data-no-optimize=\"1\">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});</script>\n"; // phpcs:ignore
+	$eee = "['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']";
+	echo "<script data-no-optimize=\"1\">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+		. "gtag('consent','default',{analytics_storage:'granted'});"
+		. "gtag('consent','default',{analytics_storage:'denied',region:" . $eee . ",wait_for_update:500});"
+		. "(function(n){function l(){if(typeof window.__tcfapi!=='function'){if(n++<40)setTimeout(l,250);return;}"
+		. "window.__tcfapi('addEventListener',2,function(tc,ok){if(!ok||!tc||(tc.eventStatus!=='tcloaded'&&tc.eventStatus!=='useractioncomplete'))return;"
+		. "var p=tc.purpose&&tc.purpose.consents||{},v=tc.vendor&&tc.vendor.consents||{};"
+		. "var si=tc.gdprApplies===false||(!!p[1]&&!!p[8]&&!!v[755]);"
+		. "gtag('consent','update',{analytics_storage:si?'granted':'denied'});});}l();})(0);</script>\n"; // phpcs:ignore
 	echo '<script async data-no-optimize="1" src="https://www.googletagmanager.com/gtm.js?id=' . esc_attr( JM_GTM_ID ) . '"></script>' . "\n"; // phpcs:ignore
 	echo "<script data-no-optimize=\"1\">gtag('js', new Date());</script>\n"; // phpcs:ignore
 }, 0 );
