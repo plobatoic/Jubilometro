@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0d1b33;--navy2:#13274a;--card:#ffffff;--ink:#14213d;--muted:#5b6b85;--yellow:#ffc24b;--green:#1fae7a;--blue:#3d7ee0;--red:#e5484d}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,"Helvetica Neue",Arial,sans-serif;background:var(--navy)}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 85% 0%,#1d3a6e 0%,transparent 60%),radial-gradient(900px 900px at 0% 100%,#103a33 0%,transparent 60%),var(--navy)}
+#lienzo{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 900px}
+header{position:absolute;top:70px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center}
+.marca{color:#fff;font-weight:900;font-size:36px;letter-spacing:1px}
+.marca b{color:var(--yellow)}
+.pill{background:var(--yellow);color:var(--navy);font-weight:900;font-size:26px;padding:10px 22px;border-radius:40px}
+h1{position:absolute;top:150px;left:60px;right:60px;color:#fff;font-size:76px;line-height:1.02;font-weight:900;letter-spacing:-1px}
+h1 span{color:var(--yellow)}
+.sub{position:absolute;top:330px;left:60px;right:60px;color:#c9d6ee;font-size:32px;font-weight:600}
+.bloque{position:absolute;left:50px;right:50px;background:var(--card);border-radius:34px;padding:30px 36px;box-shadow:0 18px 40px rgba(0,0,0,.35);transition:none}
+.num{display:inline-flex;width:58px;height:58px;border-radius:50%;background:var(--navy);color:var(--yellow);font-weight:900;font-size:32px;align-items:center;justify-content:center;margin-right:16px;vertical-align:middle}
+.tit{font-size:40px;font-weight:900;color:var(--ink);vertical-align:middle}
+.fila{display:flex;align-items:center;gap:18px;margin-top:18px}
+.barra{height:52px;border-radius:14px;display:flex;align-items:center;padding:0 18px;color:#fff;font-weight:900;font-size:28px;white-space:nowrap}
+.et{font-size:30px;font-weight:800;color:var(--ink);width:150px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:30px}
+th{color:var(--muted);font-weight:800;font-size:24px;text-align:right;padding:6px 8px}
+th:first-child{text-align:left}
+td{padding:10px 8px;border-top:2px solid #e6ebf3;font-weight:900;color:var(--ink);text-align:right}
+td:first-child{text-align:left}
+td.g{color:var(--green)}
+.dos{display:flex;gap:18px;margin-top:16px}
+.mini{flex:1;border-radius:22px;padding:16px 18px;background:#f1f5fb}
+.mini .big{font-size:46px;font-weight:900;color:var(--blue);line-height:1}
+.mini .txt{font-size:26px;font-weight:700;color:var(--ink);margin-top:8px;line-height:1.2}
+.pasos{display:flex;align-items:center;gap:10px;margin-top:16px}
+.paso{flex:1;text-align:center;background:#f1f5fb;border-radius:20px;padding:16px 8px;font-size:25px;font-weight:800;color:var(--ink);line-height:1.15}
+.paso i{display:block;font-style:normal;font-size:40px;margin-bottom:6px}
+.flecha{font-size:36px;color:var(--muted);font-weight:900}
+#fin{position:absolute;left:0;right:0;top:1610px;text-align:center;opacity:0}
+#fin .g{font-size:80px;font-weight:900;color:var(--yellow);text-shadow:0 6px 0 #8a5d0f}
+#fin .w{font-size:42px;font-weight:800;color:#fff;margin-top:8px}
+.pie{position:absolute;left:60px;right:60px;top:1500px;color:#9fb0cf;font-size:22px;font-weight:600}
+#sub{position:absolute;left:40px;right:40px;top:1655px;text-align:center;font-size:58px;font-weight:900;line-height:1.15;color:#fff;-webkit-text-stroke:11px #0b1424;paint-order:stroke fill;text-transform:uppercase}
+#sub span{display:inline-block;margin:0 12px}
+#sub span.on{color:var(--yellow)}
+</style></head><body>
+<div id="bg"></div>
+<div id="lienzo">
+ <header><div class="marca">JUBILÓ<b>METRO</b></div><div class="pill">CIFRAS 2026</div></header>
+ <h1 id="h1">Ley de <span>dependencia</span>: lo que tienes que saber</h1>
+ <div class="sub" id="subt">Grados · cuánto se cobra · novedades · cómo pedirla</div>
+
+ <div class="bloque" id="b1" style="top:400px">
+  <span class="num">1</span><span class="tit">Tu grado (baremo de 0 a 100)</span>
+  <div class="fila"><div class="et">Grado I</div><div class="barra" style="background:#7fb3ff;width:330px">25 – 49 puntos</div></div>
+  <div class="fila"><div class="et">Grado II</div><div class="barra" style="background:var(--blue);width:520px">50 – 74 puntos</div></div>
+  <div class="fila"><div class="et">Grado III</div><div class="barra" style="background:var(--navy);width:740px">75 – 100 puntos</div></div>
+ </div>
+
+ <div class="bloque" id="b2" style="top:745px">
+  <span class="num">2</span><span class="tit">Cuánto se cobra al mes (máx.)</span>
+  <table><tr><th>Grado</th><th>Te cuida un familiar</th><th>Pagas un servicio</th></tr>
+  <tr><td>III</td><td class="g">455,40 €</td><td class="g">747,25 €</td></tr>
+  <tr><td>II</td><td>315,90 €</td><td>445,30 €</td></tr>
+  <tr><td>I</td><td>180 €</td><td>313,50 €</td></tr></table>
+ </div>
+
+ <div class="bloque" id="b3" style="top:1100px;padding:24px 34px">
+  <span class="num">3</span><span class="tit">Lo nuevo</span>
+  <div class="dos"><div class="mini"><div class="big">Teleasistencia</div><div class="txt">Derecho en cualquier grado</div></div>
+  <div class="mini"><div class="big">3 meses</div><div class="txt">Para resolver la ayuda</div></div></div>
+ </div>
+
+ <div class="bloque" id="b4" style="top:1350px;padding:22px 30px">
+  <span class="num">4</span><span class="tit">Cómo pedirla</span>
+  <div class="pasos"><div class="paso"><i>📝</i>Servicios sociales</div><div class="flecha">›</div><div class="paso"><i>🏠</i>Valoración en casa</div><div class="flecha">›</div><div class="paso"><i>✅</i>Grado y ayuda</div></div>
+ </div>
+ <div id="fin"><div class="g">GUÁRDATELO</div><div class="w">jubilometro.com</div></div>
+</div>
+<div id="sub"></div>
+<script>
+let D;
+function init(d){D=d}
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+function render(t){
+  const S=D.segs; let p=S.findIndex(s=>t<s.end); if(p<0)p=S.length-1;
+  const u=t-S[p].start, last=S.length-1, fin=p===last;
+  // cada bloque aparece en su párrafo (1..4); el activo resaltado, los demás atenuados
+  for(let i=1;i<=4;i++){const b=document.getElementById('b'+i);
+    if(p<i){b.style.opacity=0;b.style.transform='translateY(60px) scale(.96)';continue}
+    const k=p===i?ease(u/.5):1; const activo=(p===i)||fin;
+    b.style.opacity=(activo?1:.38)*k; b.style.transform=`translateY(${(1-k)*60}px) scale(${activo&&!fin?1+0.02*Math.sin(Math.min(u,1)*Math.PI/2):1})`;
+    b.style.filter=activo?'none':'grayscale(.6)';}
+  const h=document.getElementById('h1'), st=document.getElementById('subt');
+  const hk=p===0?ease(u/.5):1; h.style.opacity=hk; h.style.transform=`translateY(${(1-hk)*40}px)`; st.style.opacity=hk;
+  // zoom suave hacia el bloque activo
+  const lz=document.getElementById('lienzo'); const foco=[900,560,900,1220,1410,900][p]; const z=fin?1:(p===0?1.0:1.06);
+  lz.style.transformOrigin=`540px ${foco}px`; lz.style.transform=`scale(${z})`;
+  const f=document.getElementById('fin'); f.style.opacity=fin?ease(u/.5):0; f.style.transform=`scale(${fin?0.9+0.1*ease(u/.5):1})`;
+  document.getElementById('sub').style.display=fin?'none':'block';
+  const W=D.words; let wi=W.findIndex(w=>t<w.e); if(wi<0)wi=W.length-1;
+  const c0=Math.floor(wi/3)*3, ch=W.slice(c0,c0+3);
+  document.getElementById('sub').innerHTML=ch.map((w,i)=>`<span class="${c0+i===wi?'on':''}">${w.w.replace(/[.,:]$/,'')}</span>`).join('');
+}
+</script></body></html>

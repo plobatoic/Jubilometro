@@ -10,7 +10,7 @@ from kokoro import KPipeline
 from faster_whisper import WhisperModel
 from num2words import num2words
 
-VOZ, SR = "em_santa", 24000
+VOZ, SR = os.environ.get("VOZ", "em_santa"), 24000
 VELOCIDADES = (1.0, 0.96, 1.04)          # tomas alternativas si un párrafo sale mal
 PAUSA_PARRAFO = 0.6                       # el render corta de plano en las pausas largas
 CADENA = "highpass=f=70,equalizer=f=3500:t=q:w=1:g=1.5,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=8"
