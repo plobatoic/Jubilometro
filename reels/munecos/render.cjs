@@ -39,6 +39,6 @@ console.error(id, 'dur', dur.toFixed(1), 'párrafos', n, 'cortes', cuts.length);
   const inputs = ev.map(e => `-i ${sfxDir}/${e[0]}.wav`).join(' ');
   const filt = ev.map((e, i) => `[${i + 2}:a]adelay=${Math.round(e[1] * 1000)}|${Math.round(e[1] * 1000)},volume=0.35[s${i}]`).join(';');
   const mix = `[1:a]volume=1[v];${filt};[v]${ev.map((_, i) => `[s${i}]`).join('')}amix=inputs=${ev.length + 1}:normalize=0[a]`;
-  execSync(`ffmpeg -y -loglevel error -framerate ${fps} -i ${dir}/%05d.jpg -i "${audio}" ${inputs} -filter_complex "${mix}" -map 0:v -map "[a]" -c:v libx264 -pix_fmt yuv420p -crf 20 -c:a aac -b:a 160k -t ${(N / fps).toFixed(2)} "${out}"`);
+  execSync(`ffmpeg -y -loglevel error -framerate ${fps} -i ${dir}/%05d.jpg -i "${audio}" ${inputs} -filter_complex "${mix}" -map 0:v -map "[a]" -c:v libx264 -preset slow -pix_fmt yuv420p -crf 24 -movflags +faststart -c:a aac -b:a 160k -t ${(N / fps).toFixed(2)} "${out}"`);
   fs.rmSync(dir, { recursive: true }); console.error('ok', out);
 })();
