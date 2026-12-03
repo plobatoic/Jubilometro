@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.52' );
+define( 'JM_THEME_VER', '2.11.53' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -744,6 +744,21 @@ add_action( 'wp_head', function () {
 	if ( ! $id || current_user_can( 'edit_posts' ) ) { return; }
 	printf( '<script data-no-optimize="1">window.jmGA=%s;</script>' . "\n", wp_json_encode( $id ) );
 }, 3 );
+
+/*
+ * Etiqueta de Google (contenedor de Google Tag Manager GTM-MM672WNR), pedida por el titular el 3/12/2026.
+ * Va justo después de <head>, en todas las páginas, una sola vez. Antes, el modo de consentimiento
+ * de Google empieza en «denegado»: las etiquetas de Google leen después la elección del aviso de
+ * privacidad (TCF) y solo miden con permiso. No se carga para los editores conectados.
+ * Si algún día se activa jm_ga4_id, no hay que hacerlo: serían dos etiquetas de Google en la misma página.
+ */
+define( 'JM_GTM_ID', 'GTM-MM672WNR' );
+add_action( 'wp_head', function () {
+	if ( current_user_can( 'edit_posts' ) || is_admin() ) { return; }
+	echo "<script data-no-optimize=\"1\">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});</script>\n"; // phpcs:ignore
+	echo '<script async data-no-optimize="1" src="https://www.googletagmanager.com/gtm.js?id=' . esc_attr( JM_GTM_ID ) . '"></script>' . "\n"; // phpcs:ignore
+	echo "<script data-no-optimize=\"1\">gtag('js', new Date());</script>\n"; // phpcs:ignore
+}, 0 );
 
 // Un tema (página pilar) se indexa cuando tiene al menos 3 guías publicadas; mientras, noindex y fuera del sitemap
 function jm_thin_page( $id ) {
