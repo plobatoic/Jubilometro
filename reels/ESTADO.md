@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 126 terminados · 23 pendientes.**
+**Total: 149 reels en 30 semanas · 128 terminados · 21 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -174,15 +174,15 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s17-requisitos-viudedad | ¿Quién cobra la pensión de VIUDEDAD? Los requisitos 2026 | ✅ |
 | 5 | s17-cuantia-viudedad | Viudedad: ¿52, 60 o 70 %? Así se calcula | ✅ |
 
-## Semana 18 — 3/5 terminados
+## Semana 18 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s18-viudedad-y-trabajo | ¿Puedes TRABAJAR cobrando la viudedad? Sí, pero ojo | ✅ |
 | 2 | s18-viudedad-y-jubilacion | Viudedad Y jubilación a la vez: sí se puede, con un tope | ✅ |
 | 3 | s18-viudedad-minima | Viudedad muy baja: la MÍNIMA llega hasta 1.256,60 € | ✅ |
-| 4 | s18-viudedad-nuevo-matrimonio | ¿Te vuelves a casar? Así NO pierdes la viudedad | 🎙️ |
-| 5 | s18-viudedad-divorciados | Divorciado y tu ex fallece: ¿tienes VIUDEDAD? | 🎙️ |
+| 4 | s18-viudedad-nuevo-matrimonio | ¿Te vuelves a casar? Así NO pierdes la viudedad | ✅ |
+| 5 | s18-viudedad-divorciados | Divorciado y tu ex fallece: ¿tienes VIUDEDAD? | ✅ |
 
 ## Semana 19 — 3/5 terminados
 
