@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 130 terminados · 19 pendientes.**
+**Total: 149 reels en 30 semanas · 133 terminados · 16 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -214,14 +214,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s21-bruta-neta | Pensión bruta y neta: cuánto te retienen de IRPF en 2026 | ✅ |
 | 5 | s21-pension-maxima | Pensión máxima 2026: 3.359,60 € al mes. ¿Quién llega? | ✅ |
 
-## Semana 22 — 2/5 terminados
+## Semana 22 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s22-pension-minima | Pensión mínima 2026: 936,20 € solo, 1.256,60 € con cónyuge a cargo | 🎙️ |
+| 1 | s22-pension-minima | Pensión mínima 2026: 936,20 € solo, 1.256,60 € con cónyuge a cargo | ✅ |
 | 2 | s22-segun-sueldo | Cuánto cobrarás de pensión si ganas 1.500, 2.000 o 3.000 € | ✅ |
-| 3 | s22-porcentaje | Con 30 años cotizados cobras un 85,18 % en 2026, no el 100 % | 🎙️ |
-| 4 | s22-revalorizacion | Las pensiones SUBEN un 3,5 % en enero de 2027 | 🎙️ |
+| 3 | s22-porcentaje | Con 30 años cotizados cobras un 85,18 % en 2026, no el 100 % | ✅ |
+| 4 | s22-revalorizacion | Las pensiones SUBEN un 3,5 % en enero de 2027 | ✅ |
 | 5 | s22-agrarios | Jubilación en el campo: 3 reglas propias de los jornaleros | ✅ |
 
 ## Semana 23 — 4/5 terminados
