@@ -9,8 +9,8 @@ import numpy as np, torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-REF = os.path.join(AQUI, "voz-qwen-A.wav")
-REF_TXT = "¿Sabías que tu pensión de diciembre puede llegar antes de lo que crees? La mayoría de los bancos la adelantan, y llega entre el veintidós y el veintiséis del mismo mes."
+REF = os.path.join(AQUI, "voz-padre.wav")  # voz oficial desde el 3-12-2026 (no se sube a git)
+REF_TXT = "Si tienes cincuenta y dos años o más y estás en paro, hay un subsidio que te paga hasta que te jubilas y encima cotiza por ti. Son cuatrocientos ochenta euros al mes en dos mil veintiséis y dura hasta tu edad ordinaria de"
 PAUSA, PAUSA_LARGA = 0.6, 2.8
 CADENA = "highpass=f=60,afftdn=nf=-30,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1.2:g=3,highshelf=f=7000:g=2.5,acompressor=threshold=-18dB:ratio=2:attack=5:release=120,loudnorm=I=-15:TP=-1.5:LRA=8"  # versión «nítida» elegida el 3-12-2026
 tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
@@ -33,7 +33,7 @@ def recorta(a, sr):
 def toma(texto):
     best = None
     for k in range(3):
-        torch.manual_seed(11 + k)
+        torch.manual_seed(7 + k)
         kw = dict(voice_clone_prompt=prompt) if prompt is not None else dict(ref_audio=REF, ref_text=REF_TXT)
         w, sr = tts.generate_voice_clone(text=texto, language="Spanish", **kw)
         a = recorta(np.asarray(w[0], dtype=np.float32), sr)
