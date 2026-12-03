@@ -12,7 +12,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz-qwen-A.wav")
 REF_TXT = "¿Sabías que tu pensión de diciembre puede llegar antes de lo que crees? La mayoría de los bancos la adelantan, y llega entre el veintidós y el veintiséis del mismo mes."
 PAUSA, PAUSA_LARGA = 0.6, 2.8
-CADENA = "highpass=f=60,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=8"
+CADENA = "highpass=f=60,afftdn=nf=-30,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1.2:g=3,highshelf=f=7000:g=2.5,acompressor=threshold=-18dB:ratio=2:attack=5:release=120,loudnorm=I=-15:TP=-1.5:LRA=8"  # versión «nítida» elegida el 3-12-2026
 tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
 sys.path.insert(0, AQUI)
 from faster_whisper import WhisperModel
