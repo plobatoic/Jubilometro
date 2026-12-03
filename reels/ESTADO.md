@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 136 terminados · 13 pendientes.**
+**Total: 149 reels en 30 semanas · 138 terminados · 11 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -254,12 +254,12 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s25-prejubilacion | Prejubilación: la ley no la reconoce, pero hay convenio especial | ✅ |
 | 5 | s25-regimen-mar | Trabajadores del mar: jubilación hasta 10 años antes y SIN recorte | ✅ |
 
-## Semana 26 — 3/5 terminados
+## Semana 26 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
-| 1 | s26-extra-comunidad | Cobra la pensión no contributiva… y su comunidad le ingresa un EXTRA | 🎙️ |
-| 2 | s26-requisitos-imserso | Tu pareja no cumple NADA… y puede viajar con el Imserso igual | 🎙️ |
+| 1 | s26-extra-comunidad | Cobra la pensión no contributiva… y su comunidad le ingresa un EXTRA | ✅ |
+| 2 | s26-requisitos-imserso | Tu pareja no cumple NADA… y puede viajar con el Imserso igual | ✅ |
 | 3 | s26-ahorro-jubilacion | 250 € al mes de menos durante 25 años = 75.000 € ahorrados | ✅ |
 | 4 | s26-bono-social | Pagaba la luz entera… y tenía derecho a un DESCUENTO | ✅ |
 | 5 | s26-universidad-mayores | Se jubiló SIN bachillerato… y puede estudiar en la universidad | ✅ |
