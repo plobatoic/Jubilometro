@@ -8,7 +8,7 @@ const dur = parseFloat(sh(`ffprobe -v error -show_entries format=duration -of cs
 // Párrafos de la locución por silencios
 const sd = sh(`ffmpeg -i "${audio}" -af silencedetect=n=-35dB:d=0.35 -f null - 2>&1`);
 const sil = [...sd.matchAll(/silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)/g)].map(m => [+m[1], +m[2]]).filter(s => s[0] > .2 && s[1] < dur - .1);
-const paras = g.voz.split(/\n\s*\n/); const n = paras.length;
+const paras = g.voz.replace(/\[pausa\]/g, "").split(/\n\s*\n/); const n = paras.length;
 const cuts = sil.sort((a, b) => (b[1] - b[0]) - (a[1] - a[0])).slice(0, n - 1).sort((a, b) => a[0] - b[0]);
 const segs = []; let st = 0;
 for (let i = 0; i < n; i++) { const e = i < cuts.length ? cuts[i][1] : dur + .6; segs.push({ start: st, end: e, speechEnd: i < cuts.length ? cuts[i][0] : dur }); st = e; }
