@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 147 terminados · 2 pendientes.**
+**Total: 149 reels en 30 semanas · 148 terminados · 1 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -164,14 +164,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s16-revision-grado | Tu grado de incapacidad NO es para siempre: te lo pueden revisar | ✅ |
 | 5 | s16-solicitar-incapacidad | Cómo SOLICITAR la incapacidad permanente: pasos y plazos | ✅ |
 
-## Semana 17 — 4/5 terminados
+## Semana 17 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s17-auxilio-defuncion | Pagaste el entierro: la Seguridad Social te da 46,50 € | ✅ |
 | 2 | s17-fallecimiento-pensionista | Falleció un pensionista: ¿hay que DEVOLVER su pensión? | ✅ |
 | 3 | s17-solicitar-viudedad | Pide la viudedad en 3 MESES o pierdes dinero | ✅ |
-| 4 | s17-requisitos-viudedad | ¿Quién cobra la pensión de VIUDEDAD? Los requisitos 2026 | 🎙️ |
+| 4 | s17-requisitos-viudedad | ¿Quién cobra la pensión de VIUDEDAD? Los requisitos 2026 | ✅ |
 | 5 | s17-cuantia-viudedad | Viudedad: ¿52, 60 o 70 %? Así se calcula | ✅ |
 
 ## Semana 18 — 5/5 terminados
