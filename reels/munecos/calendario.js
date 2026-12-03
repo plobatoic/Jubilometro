@@ -15,6 +15,13 @@ const inicio = new Date(Date.UTC(2026, 11, 7));
 const fmt = d => d.toISOString().slice(0, 10), bonita = d => d.toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 let md = `# Calendario de publicación\n\n5 reels por semana en **TikTok, Instagram (Reels), Facebook (Reels), YouTube (Shorts) y X**, mismo día y hora en todas.\n**Lunes, martes, jueves y viernes a las 19:30; domingo a las 12:00** (hora peninsular).\n\n- Archivo: ruta del vídeo en este repositorio.\n- **YouTube:** usa el título + \`#shorts\`; descripción = texto.\n- **TikTok, Instagram, Facebook y X:** texto + hashtags (en X, si no cabe, solo el título).\n- Los reels con cifras «de 2026» que salgan a partir de febrero de 2027 conviene revisarlos antes con las cifras nuevas.\n\n`;
 const csv = [["fecha", "hora", "dia", "semana", "redes", "archivo", "titulo", "texto", "hashtags"]];
+// Reels extra antes de empezar: jueves 3, viernes 4 y sábado 5 de diciembre
+{ const ex = JSON.parse(fs.readFileSync(`${R}/extra-diciembre/guiones.json`)), pe = pub("extra-diciembre");
+  md += `## Arranque: 3, 4 y 5 de diciembre de 2026\n\n| Día | Hora | Reel | Título | Archivo |\n|---|---|---|---|---|\n`;
+  ex.forEach((r, i) => { const f = new Date(Date.UTC(2026, 11, 3 + i)), dia = ["Jueves", "Viernes", "Sábado"][i], arch = `reels/extra-diciembre/${r.id}.mp4`, p = pe[r.id] || {};
+    md += `| ${dia} ${f.getUTCDate()} | 19:30 | ${r.id} | ${r.titulo} | \`${arch}\` |\n`;
+    csv.push([fmt(f), "19:30", dia, "arranque", "TikTok;Instagram;Facebook;YouTube;X", arch, r.titulo, p.texto, p.tags]); });
+  md += "\n"; }
 lista.forEach((sem, w) => { const lunes = new Date(inicio.getTime() + w * 7 * 864e5);
   md += `## Semana del ${bonita(lunes)}\n\n| Día | Hora | Reel | Título | Archivo |\n|---|---|---|---|---|\n`;
   sem.forEach((r, i) => { const [off, dia, hora] = dias[i], f = new Date(lunes.getTime() + off * 864e5), arch = `reels/${r.semana}/${r.id}.mp4`;

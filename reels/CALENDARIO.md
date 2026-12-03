@@ -8,6 +8,14 @@
 - **TikTok, Instagram, Facebook y X:** texto + hashtags (en X, si no cabe, solo el título).
 - Los reels con cifras «de 2026» que salgan a partir de febrero de 2027 conviene revisarlos antes con las cifras nuevas.
 
+## Arranque: 3, 4 y 5 de diciembre de 2026
+
+| Día | Hora | Reel | Título | Archivo |
+|---|---|---|---|---|
+| Jueves 3 | 19:30 | x1-calculadora | ¿Sabes el DÍA exacto en que te jubilas? Calcúlalo gratis | `reels/extra-diciembre/x1-calculadora.mp4` |
+| Viernes 4 | 19:30 | x2-cuando-cobro | ¿Cuándo llega la pensión de diciembre? Antes de lo que crees | `reels/extra-diciembre/x2-cuando-cobro.mp4` |
+| Sábado 5 | 19:30 | x3-paga-extra | Se jubiló en septiembre… y su primera paga extra fue la MITAD | `reels/extra-diciembre/x3-paga-extra.mp4` |
+
 ## Semana del 7 de diciembre de 2026
 
 | Día | Hora | Reel | Título | Archivo |
