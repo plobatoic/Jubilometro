@@ -11,9 +11,9 @@ from num2words import num2words
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz-oficial-ref.wav")
-PARAMS = dict(exaggeration=0.5, cfg_weight=0.5)
+PARAMS = dict(exaggeration=0.7, cfg_weight=0.5)
 PAUSA_PARRAFO = 0.6
-CADENA = "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=8"
+CADENA = "rubberband=pitch=1.056:formant=preserved,highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=8"
 tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
 asr = WhisperModel("small", device="cpu", compute_type="int8")
 SR = tts.sr
