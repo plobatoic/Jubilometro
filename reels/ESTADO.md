@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 125 terminados · 24 pendientes.**
+**Total: 149 reels en 30 semanas · 126 terminados · 23 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -144,12 +144,12 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s14-enfermedades-tribunal | No hay LISTA de enfermedades que den incapacidad permanente | ✅ |
 | 5 | s14-grados-incapacidad | Los 4 GRADOS de incapacidad permanente y cuánto cobras en cada uno | ✅ |
 
-## Semana 15 — 4/5 terminados
+## Semana 15 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s15-gran-incapacidad | GRAN INCAPACIDAD 2026: 100 % más un complemento para quien te cuida | ✅ |
-| 2 | s15-gran-incapacidad-complemento | ¿Cuánto es el COMPLEMENTO de gran incapacidad en 2026? | 🎙️ |
+| 2 | s15-gran-incapacidad-complemento | ¿Cuánto es el COMPLEMENTO de gran incapacidad en 2026? | ✅ |
 | 3 | s15-incapacidad-absoluta | Incapacidad ABSOLUTA 2026: el 100 % y sin pagar IRPF | ✅ |
 | 4 | s15-incapacidad-parcial | Incapacidad PARCIAL: 24 mensualidades de golpe y sigues trabajando | ✅ |
 | 5 | s15-incapacidad-temporal | BAJA de 365 y 545 días: qué pasa cuando se acaba | ✅ |
