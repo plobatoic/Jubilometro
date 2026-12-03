@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 128 terminados · 21 pendientes.**
+**Total: 149 reels en 30 semanas · 127 terminados · 22 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -164,14 +164,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s16-revision-grado | Tu grado de incapacidad NO es para siempre: te lo pueden revisar | ✅ |
 | 5 | s16-solicitar-incapacidad | Cómo SOLICITAR la incapacidad permanente: pasos y plazos | ✅ |
 
-## Semana 17 — 5/5 terminados
+## Semana 17 — 4/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s17-auxilio-defuncion | Pagaste el entierro: la Seguridad Social te da 46,50 € | ✅ |
 | 2 | s17-fallecimiento-pensionista | Falleció un pensionista: ¿hay que DEVOLVER su pensión? | ✅ |
 | 3 | s17-solicitar-viudedad | Pide la viudedad en 3 MESES o pierdes dinero | ✅ |
-| 4 | s17-requisitos-viudedad | ¿Quién cobra la pensión de VIUDEDAD? Los requisitos 2026 | ✅ |
+| 4 | s17-requisitos-viudedad | ¿Quién cobra la pensión de VIUDEDAD? Los requisitos 2026 | 🎙️ |
 | 5 | s17-cuantia-viudedad | Viudedad: ¿52, 60 o 70 %? Así se calcula | ✅ |
 
 ## Semana 18 — 5/5 terminados
@@ -184,7 +184,7 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s18-viudedad-nuevo-matrimonio | ¿Te vuelves a casar? Así NO pierdes la viudedad | ✅ |
 | 5 | s18-viudedad-divorciados | Divorciado y tu ex fallece: ¿tienes VIUDEDAD? | ✅ |
 
-## Semana 19 — 3/5 terminados
+## Semana 19 — 4/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
@@ -192,7 +192,7 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 2 | s19-prestacion-temporal | Sin viudedad vitalicia, pero SÍ 2 años de prestación | 🎙️ |
 | 3 | s19-pension-orfandad | Pensión de orfandad 2026: mínimo de 286,50 € al mes | ✅ |
 | 4 | s19-favor-de-familiares | Pensión en favor de FAMILIARES: quién la cobra y cuánto | ✅ |
-| 5 | s19-herencia-tramites | Fallece un pensionista: los PLAZOS de la herencia | 🎙️ |
+| 5 | s19-herencia-tramites | Fallece un pensionista: los PLAZOS de la herencia | ✅ |
 
 ## Semana 20 — 4/5 terminados
 
@@ -294,12 +294,12 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s29-pension-baja-comunidad | Pensión baja: en Navarra o el País Vasco, DÓNDE vives lo cambia todo | 🎙️ |
 | 5 | s29-seguro-salud | Firmó un seguro de salud… y pueden NO renovárselo | ✅ |
 
-## Semana 30 — 3/5 terminados
+## Semana 30 — 2/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s30-termalismo | 10 días de balneario con pensión completa… desde 322,45 € | 🎙️ |
-| 2 | s30-herencia-donacion | ¿Donar en vida o dejar en herencia? Puede salir MUCHO más caro | ✅ |
+| 2 | s30-herencia-donacion | ¿Donar en vida o dejar en herencia? Puede salir MUCHO más caro | 🎙️ |
 | 3 | s30-emigrantes-retornados | Volvió a España tras trabajar fuera… y hay un SUBSIDIO esperándole | ✅ |
 | 4 | s30-pension-extranjero | Se fue a vivir al extranjero… ¿y su pensión? | ✅ |
 | 5 | s30-viajes-comunidades | Además del Imserso, tu comunidad también te manda de BALNEARIO | 🎙️ |
