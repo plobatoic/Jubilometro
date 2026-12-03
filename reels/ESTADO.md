@@ -3,7 +3,7 @@
 5 reels por semana, para TikTok, Instagram, Facebook, YouTube y X. **Se hacen y se guardan; no se suben.**
 Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo listo) · 🎙️ pendiente · 🗂️ formato antiguo de tarjetas
 
-**Total: 149 reels en 30 semanas · 128 terminados · 21 pendientes.**
+**Total: 149 reels en 30 semanas · 130 terminados · 19 pendientes.**
 
 ## Semana 01 — 4/4 terminados (formato antiguo de tarjetas)
 
@@ -204,14 +204,14 @@ Voz oficial: Kokoro em_santa (local y gratis). Leyenda: ✅ terminado (vídeo li
 | 4 | s20-brecha-genero | Tuvo hijos y su pensión SUBE: 36,90 € al mes por cada uno | ✅ |
 | 5 | s20-elecciones | Tras las elecciones: ¿qué pasa con tu pensión y la subida de 2027? | ✅ |
 
-## Semana 21 — 3/5 terminados
+## Semana 21 — 5/5 terminados
 
 | # | Reel | Gancho | Estado |
 |---|---|---|---|
 | 1 | s21-vida-laboral | Revisa tu vida laboral: un error puede REBAJAR tu pensión | ✅ |
-| 2 | s21-lagunas | Asalariado: tus meses sin cotizar NO cuentan como cero | 🎙️ |
+| 2 | s21-lagunas | Asalariado: tus meses sin cotizar NO cuentan como cero | ✅ |
 | 3 | s21-mei | MEI: la cotización extra que pagas y NO te da más pensión | ✅ |
-| 4 | s21-bruta-neta | Pensión bruta y neta: cuánto te retienen de IRPF en 2026 | 🎙️ |
+| 4 | s21-bruta-neta | Pensión bruta y neta: cuánto te retienen de IRPF en 2026 | ✅ |
 | 5 | s21-pension-maxima | Pensión máxima 2026: 3.359,60 € al mes. ¿Quién llega? | ✅ |
 
 ## Semana 22 — 2/5 terminados
