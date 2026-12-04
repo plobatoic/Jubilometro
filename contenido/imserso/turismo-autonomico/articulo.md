@@ -6,6 +6,18 @@ url: /imserso/turismo-autonomico/
 categoria: IMSERSO
 miga: Viajes de las comunidades
 palabra_clave_principal: viajes para mayores comunidades autónomas
+palabras_clave_secundarias:
+  - "imserso turismo"
+  - "imserso balnearios"
+  - "imserso y balnearios"
+  - "imserso balnearios 2026"
+  - "imserso programa de turismo"
+  - "imserso sede electronica turismo"
+  - "imserso y turismo"
+  - "imserso zona turismo de escapada"
+  - "imserso que es turismo de escapada"
+  - "imserso viajes turismo social"
+  - "imserso turismo de escapada"
 intencion: informativa (estacional)
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

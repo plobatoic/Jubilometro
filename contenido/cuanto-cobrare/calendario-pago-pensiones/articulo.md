@@ -1,13 +1,17 @@
 ---
-titulo_seo: "Calendario de pago de pensiones 2026-2027: qué día se cobra"
+titulo_seo: "Paga extra y calendario de pago de pensiones 2026-2027"
 h1: "Calendario de pago de las pensiones: qué día se cobra cada mes, las pagas extra y el primer pago"
-meta_descripcion: "La Seguridad Social paga la pensión entre el día 1 y el 4 del mes siguiente, pero los bancos suelen adelantarla al 22-26. Calendario 2026-2027 y pagas extra."
+meta_descripcion: "Cuándo se cobra la pensión y la paga extra de Navidad: entre el 22 y el 26 si tu banco la adelanta y, como tarde, el primer día hábil del mes siguiente."
 url: /cuanto-cobrare/calendario-pago-pensiones/
 categoria: Cuánto cobraré
 miga: Calendario de pago
 palabra_clave_principal: calendario pago pensiones
 palabras_clave_secundarias:
   - "calendario pago pensiones 2026"
+  - "calendario pago pensiones unicaja 2026"
+  - "calendario pago pensiones-bankinter 2026"
+  - "calendario pago pensiones unicaja"
+  - "calendario pago pensiones no contributivas"
 intencion: informativa
 fase_plan: F1 (artículo n.º 35)
 fecha_actualizacion: 2026-11-25

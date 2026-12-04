@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "convenio especial cuidador no profesional requisitos"
   - "alta convenio especial cuidador no profesional"
   - "solicitud convenio especial cuidador no profesional"
+  - "convenio especial cuidador no profesional pdf"
+  - "solicitar convenio especial cuidador no profesional"
+  - "formulario convenio especial cuidador no profesional"
+  - "convenio especial como cuidador no profesional"
+  - "convenio especial seguridad social cuidadores no profesionales"
+  - "alta convenio especial seguridad social requisitos"
+  - "convenio dependencia cantabria"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

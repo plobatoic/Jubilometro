@@ -11,10 +11,6 @@
     "id": 174,
     "estado": "publish"
   },
-  "/ayudas/complemento-alquiler/": {
-    "id": 175,
-    "estado": "draft"
-  },
   "/ayudas/descuentos-transporte/": {
     "id": 177,
     "estado": "publish"
@@ -38,10 +34,6 @@
   "/ayudas/tramites-online/": {
     "id": 179,
     "estado": "publish"
-  },
-  "/cuanto-cobrare/base-reguladora/": {
-    "id": 148,
-    "estado": "draft"
   },
   "/cuanto-cobrare/calendario-pago-pensiones/": {
     "id": 155,
@@ -78,10 +70,6 @@
   "/cuanto-cobrare/mei-cuota-solidaridad/": {
     "id": 495,
     "estado": "publish"
-  },
-  "/cuanto-cobrare/pagas-extra/": {
-    "id": 412,
-    "estado": "draft"
   },
   "/cuanto-cobrare/pension-bruta-y-neta/": {
     "id": 419,
@@ -215,10 +203,6 @@
     "id": 566,
     "estado": "publish"
   },
-  "/dependencia/residencias-publicas/": {
-    "id": 185,
-    "estado": "draft"
-  },
   "/dependencia/solicitar-dependencia/": {
     "id": 181,
     "estado": "publish"
@@ -239,10 +223,6 @@
     "id": 189,
     "estado": "publish"
   },
-  "/dinero/domiciliar-pension/": {
-    "id": 588,
-    "estado": "draft"
-  },
   "/dinero/herencias-donaciones/": {
     "id": 194,
     "estado": "publish"
@@ -251,29 +231,13 @@
     "id": 192,
     "estado": "publish"
   },
-  "/dinero/irpf-pensiones/": {
-    "id": 188,
-    "estado": "draft"
-  },
   "/dinero/pension-extranjero/": {
     "id": 586,
     "estado": "publish"
   },
-  "/dinero/renta-vitalicia/": {
-    "id": 191,
-    "estado": "draft"
-  },
-  "/dinero/rescate-aportaciones-10-anos/": {
-    "id": 439,
-    "estado": "draft"
-  },
   "/dinero/rescate-plan-pensiones/": {
     "id": 190,
     "estado": "publish"
-  },
-  "/dinero/seguro-decesos/": {
-    "id": 442,
-    "estado": "draft"
   },
   "/dinero/seguro-salud-mayores/": {
     "id": 444,
@@ -281,6 +245,10 @@
   },
   "/dinero/vender-vivienda-65/": {
     "id": 193,
+    "estado": "publish"
+  },
+  "/elecciones/propuestas-pensiones-partidos/": {
+    "id": 1358,
     "estado": "publish"
   },
   "/imserso/plazas-libres/": {
@@ -294,10 +262,6 @@
   "/imserso/solicitar-viajes/": {
     "id": 198,
     "estado": "publish"
-  },
-  "/imserso/tarjeta-mayores/": {
-    "id": 558,
-    "estado": "draft"
   },
   "/imserso/termalismo/": {
     "id": 199,
@@ -314,10 +278,6 @@
   "/imserso/viajes-imserso/": {
     "id": 196,
     "estado": "publish"
-  },
-  "/incapacidad/abogado/": {
-    "id": 582,
-    "estado": "draft"
   },
   "/incapacidad/baja-menopausia/": {
     "id": 1013,
@@ -375,10 +335,6 @@
     "id": 432,
     "estado": "publish"
   },
-  "/incapacidad/total-cualificada/": {
-    "id": 499,
-    "estado": "draft"
-  },
   "/jubilacion/15-anos-cotizados/": {
     "id": 290,
     "estado": "publish"
@@ -423,10 +379,6 @@
     "id": 707,
     "estado": "publish"
   },
-  "/jubilacion/compensa-jubilarse-antes/": {
-    "id": 297,
-    "estado": "draft"
-  },
   "/jubilacion/convenio-especial/": {
     "id": 298,
     "estado": "publish"
@@ -438,10 +390,6 @@
   "/jubilacion/demorada/": {
     "id": 142,
     "estado": "publish"
-  },
-  "/jubilacion/despido-a-los-60/": {
-    "id": 301,
-    "estado": "draft"
   },
   "/jubilacion/docentes/": {
     "id": 770,
@@ -462,10 +410,6 @@
   "/jubilacion/faltan-anos-cotizados/": {
     "id": 304,
     "estado": "publish"
-  },
-  "/jubilacion/flexible-activa-o-parcial/": {
-    "id": 305,
-    "estado": "draft"
   },
   "/jubilacion/flexible/": {
     "id": 144,
@@ -578,61 +522,5 @@
   "/viudedad/viudedad-y-jubilacion/": {
     "id": 417,
     "estado": "publish"
-  },
-  "/elecciones/programa-erc-pensiones/": {
-    "id": 1352,
-    "estado": "draft"
-  },
-  "/elecciones/programa-frente-amplio-pensiones/": {
-    "id": 1353,
-    "estado": "draft"
-  },
-  "/elecciones/programa-pnv-pensiones/": {
-    "id": 1354,
-    "estado": "draft"
-  },
-  "/elecciones/programa-pp-pensiones/": {
-    "id": 1355,
-    "estado": "draft"
-  },
-  "/elecciones/programa-psoe-pensiones/": {
-    "id": 1356,
-    "estado": "draft"
-  },
-  "/elecciones/programa-vox-pensiones/": {
-    "id": 1357,
-    "estado": "draft"
-  },
-  "/elecciones/propuestas-pensiones-partidos/": {
-    "id": 1358,
-    "estado": "publish"
-  },
-  "/elecciones/programa-eh-bildu-pensiones/": {
-    "id": 1401,
-    "estado": "draft"
-  },
-  "/elecciones/dependencia-cuidados-partidos/": {
-    "id": 1410,
-    "estado": "draft"
-  },
-  "/elecciones/personas-mayores-partidos/": {
-    "id": 1411,
-    "estado": "draft"
-  },
-  "/elecciones/sanidad-partidos/": {
-    "id": 1412,
-    "estado": "draft"
-  },
-  "/elecciones/impuestos-partidos/": {
-    "id": 1413,
-    "estado": "draft"
-  },
-  "/elecciones/vivienda-partidos/": {
-    "id": 1414,
-    "estado": "draft"
-  },
-  "/elecciones/empleo-bajas-discapacidad-partidos/": {
-    "id": 1415,
-    "estado": "draft"
   }
 }

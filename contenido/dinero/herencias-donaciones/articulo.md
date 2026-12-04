@@ -11,6 +11,12 @@ palabras_clave_secundarias:
   - "herencia o donación en vida como se ahorra más dinero en impuestos"
   - "que es mejor herencia o donacion en vida"
   - "qué es mejor donación o herencia"
+  - "que es mas barato donacion en vida o herencia"
+  - "herencia o donacion en vida en madrid"
+  - "herencia o donacion en vida en galicia"
+  - "herencia vs donacion en vida"
+  - "donación en vida o herencia en cataluña"
+  - "donación en vida o herencia en baleares"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-09-29

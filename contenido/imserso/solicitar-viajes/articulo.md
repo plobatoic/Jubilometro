@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "reservar viaje imserso mundicolor"
   - "reservar viaje imserso 2027"
   - "como reservar viaje imserso por internet"
+  - "cuando se puede reservar viaje imserso"
+  - "como solicitar viajes del imserso"
+  - "imserso mundicolor"
+  - "como reservar viajes del imserso por internet"
+  - "como reservar viaje imserso"
+  - "imserso mundicolor 2026"
+  - "cómo reservar viajes del imserso"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-20

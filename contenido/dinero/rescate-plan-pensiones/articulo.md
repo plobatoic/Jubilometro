@@ -12,6 +12,12 @@ palabras_clave_secundarias:
   - "rescate plan de pensiones 2026"
   - "rescate plan de pensiones aportaciones anteriores a 2006"
   - "rescate plan de pensiones aportaciones anteriores a 2007"
+  - "rescate plan de pensiones fiscalidad"
+  - "rescate plan de pensiones requisitos"
+  - "rescate plan de pensiones banco santander"
+  - "que es un rescate de plan de pensiones"
+  - "cuanto tributa rescate plan de pensiones"
+  - "cuando se puede rescate plan de pensiones"
 intencion: informativa
 fase_plan: F1 (artículo n.º 80)
 fecha_actualizacion: 2026-11-13

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "numero de la seguridad social cual es"
   - "numero de la seguridad social como saberlo"
   - "numero de la seguridad social con certificado digital"
+  - "numero de la seguridad social"
+  - "jubilacion seguridad social"
+  - "numero de la seguridad social madrid"
+  - "número de la seguridad social gratuito"
+  - "numero de la seguridad social españa"
+  - "pensionistas seguridad social"
+  - "número de la seguridad social para pedir cita"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-12

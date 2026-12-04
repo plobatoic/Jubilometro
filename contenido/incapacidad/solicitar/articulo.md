@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "solicitar incapacidad permanente absoluta"
   - "solicitar incapacidad permanente seguridad social"
   - "solicitar incapacidad permanente inss"
+  - "cuando solicitar incapacidad permanente parcial"
+  - "como solicitar incapacidad permanente parcial"
+  - "como solicitar incapacidad permanente absoluta"
+  - "como solicitar incapacidad permanente total"
+  - "solicitar incapacidad permanente online"
+  - "seguridad social pension incapacidad permanente"
+  - "incapacidad permanente revisable"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 49)
 fecha_actualizacion: 2026-10-14

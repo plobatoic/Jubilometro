@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia comunidad de madrid telefono"
   - "dependencia comunidad de madrid sede electronica"
   - "dependencia comunidad de madrid grados"
+  - "dependencia comunidad de madrid cita previa"
+  - "cuanto tarda la dependencia en madrid"
+  - "dependencia comunidad de madrid pdf"
+  - "ley de dependencia comunidad de madrid"
+  - "dependencia comunidad de madrid requisitos"
+  - "dependencia comunidad de madrid cita"
+  - "ley de dependencia madrid"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 64)
 fecha_actualizacion: 2026-12-02

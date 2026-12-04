@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia andalucia telefono"
   - "dependencia andalucia prestaciones"
   - "dependencia andalucia grados"
+  - "cuanto tarda la dependencia en andalucia"
+  - "dependencia andalucia requisitos"
+  - "dependencia junta de andalucia requisitos"
+  - "dependencia andalucía teléfono"
+  - "ley de dependencia junta de andalucia solicitud"
+  - "ley de dependencia junta de andalucia telefono"
+  - "dependencia andalucia normativa"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 63)
 fecha_actualizacion: 2026-12-02

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "cuantia minima pension de viudedad 2026"
   - "cuantía mínima pensión de viudedad"
   - "cuantia pension viudedad seguridad social"
+  - "pension minima viudedad 2026"
+  - "pensión de viudedad mínima"
+  - "pension minima seguridad social 2026"
+  - "cuanto cobra un jubilado minima"
+  - "qué cuantía es la pensión mínima de viudedad"
+  - "pensión de viudedad base reguladora"
+  - "cuánto cobra un jubilado la mínima"
 intencion: informativa
 fase_plan: F1 (artículo n.º 37b)
 fecha_actualizacion: 2026-11-02

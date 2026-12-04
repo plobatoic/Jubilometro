@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "hasta cuando cobra la pensión un fallecido"
   - "fallecimiento pensionista seguridad social"
   - "cómo solicitar pensión por fallecimiento"
+  - "que hacer cuando fallece un pensionista"
+  - "seguridad social baja pension por fallecimiento"
+  - "seguridad social cambio banco pension"
+  - "pension de viudedad fallecido pensionista"
+  - "pension viudedad de un pensionista"
+  - "pension seguridad social fallecimiento"
+  - "pensión de viudedad de un pensionista"
 intencion: informativa
 fase_plan: F2 (artículo n.º 43)
 fecha_actualizacion: 2026-09-28

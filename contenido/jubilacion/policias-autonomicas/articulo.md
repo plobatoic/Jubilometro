@@ -9,6 +9,11 @@ palabra_clave_principal: jubilación mossos d'esquadra
 palabras_clave_secundarias:
   - "edad jubilación mossos d esquadra"
   - "jubilación anticipada mossos d esquadra"
+  - "jubilación mossos d esquadra"
+  - "requisitos jubilacion mossos d esquadra"
+  - "simulador jubilacion mossos d esquadra"
+  - "condiciones jubilación mossos d esquadra"
+  - "sueldo jubilacion mossos d esquadra"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-27

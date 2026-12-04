@@ -11,6 +11,8 @@ palabras_clave_secundarias:
   - "prestacion temporal de viudedad duracion"
   - "prestacion temporal viudedad pareja de hecho"
   - "cuanto dura la prestacion temporal de viudedad"
+  - "que es la prestación temporal de viudedad"
+  - "pension de viudedad temporal"
 intencion: informativa
 fase_plan: F3 (artículo extra de viudedad)
 fecha_actualizacion: 2026-10-21

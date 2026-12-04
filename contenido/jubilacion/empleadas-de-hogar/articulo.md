@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilación empleadas de hogar seguridad social"
   - "cálculo jubilación empleadas de hogar"
   - "jubilación anticipada empleadas de hogar"
+  - "jubilacion empleadas de hogar"
+  - "requisitos jubilacion con 15 años cotizados"
+  - "jubilación empleadas de hogar españa"
+  - "pension de jubilacion sin cotizar"
+  - "pension jubilacion empleadas de hogar"
+  - "edad jubilación empleadas de hogar"
+  - "jubilacion activa empleadas de hogar"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-11-25

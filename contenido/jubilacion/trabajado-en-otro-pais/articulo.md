@@ -9,6 +9,13 @@ palabra_clave_principal: jubilación trabajado en otro país
 palabras_clave_secundarias:
   - "años trabajados para jubilacion españa"
   - "años trabajados para la jubilación"
+  - "jubilacion maxima en españa"
+  - "jubilacion españa"
+  - "jubilacion hombres españa"
+  - "jubilacion ue"
+  - "jubilacion maxima en españa 2026"
+  - "jubilacion media en españa"
+  - "jubilacion de los camioneros en españa"
 intencion: informativa
 fase_plan: F3 (artículo n.º 21)
 fecha_actualizacion: 2026-10-12

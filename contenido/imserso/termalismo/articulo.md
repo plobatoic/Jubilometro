@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "termalismo imserso 2026"
   - "termalismo imserso 2026 solicitud"
   - "termalismo imserso consulta"
+  - "termalismo imserso 2027 solicitud"
+  - "imserso termalismo"
+  - "termalismo imserso requisitos"
+  - "que es termalismo imserso"
+  - "imserso y termalismo"
+  - "cuando solicitar termalismo imserso 2026"
+  - "como solicitar termalismo imserso"
 intencion: informativa (estacional)
 fase_plan: F3 (artículo n.º 91)
 fecha_actualizacion: 2026-11-04

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension de viudedad requisitos divorciados"
   - "pension de viudedad separados y divorciados"
   - "pensión de viudedad divorciados sin pensión compensatoria"
+  - "pension de viudedad tras divorcio"
+  - "pension de viudedad divorcio"
+  - "pension de viudedad despues del divorcio"
+  - "pension compensatoria que es"
+  - "administrativo de la seguridad social requisitos"
+  - "seguridad social pension orfandad requisitos"
+  - "pension de viudedad y divorcio"
 intencion: informativa
 fase_plan: F3 (artículo n.º 41)
 fecha_actualizacion: 2026-12-01

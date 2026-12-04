@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Subida de las pensiones en 2027: cuánto suben y cuándo"
+titulo_seo: "Subida de las pensiones 2027: 3,5 % (mínimas, hasta 14,2 %)"
 h1: "Revalorización de las pensiones en 2027: cuánto suben, cómo se calcula y cuándo se cobra"
 meta_descripcion: "Las pensiones subirán un 3,5 % en 2027 con el IPC adelantado de noviembre; las mínimas, entre un 8,8 % y un 14,2 %. Cálculo, fechas y tu subida."
 url: /cuanto-cobrare/revalorizacion-pensiones/
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "subida pensiones 2027 ipc"
   - "subida pensiones 2027 incapacidad permanente"
   - "subida pensiones 2027 clases pasivas"
+  - "subida pensiones incapacidad permanente total 2027"
+  - "subida pensiones viudedad 2027"
+  - "subida pensiones 2027 españa"
+  - "subida pensiones tabla"
+  - "subida pensiones sanchez"
+  - "subida pensiones para 2027"
+  - "subida pensiones orfandad 2027"
 intencion: informativa
 fase_plan: F1 (artículo n.º 33)
 fecha_actualizacion: 2026-12-01

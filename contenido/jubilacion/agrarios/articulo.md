@@ -6,6 +6,8 @@ url: /jubilacion/agrarios/
 categoria: Jubilación
 miga: Jubilación de los trabajadores agrarios
 palabra_clave_principal: jubilación trabajadores agrarios
+palabras_clave_secundarias:
+  - "jubilacion trabajadores agrarios"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-06

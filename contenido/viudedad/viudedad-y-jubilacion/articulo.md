@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension viudedad y jubilacion compatibles"
   - "compatible viudedad y jubilacion"
   - "es compatible pensión viudedad y jubilación"
+  - "pensión mínima de jubilación y viudedad"
+  - "pension de viudedad una vez divorciada"
+  - "pension de viudedad es compatible con la jubilacion"
+  - "jubilación wyoming"
+  - "jubilacion zafreros"
+  - "jubilacion y trabajo"
+  - "jubilacion transporte"
 intencion: informativa
 fase_plan: F2 (artículo n.º 39)
 fecha_actualizacion: 2026-09-28

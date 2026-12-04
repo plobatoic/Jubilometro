@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "como solicitar ayuda a domicilio para personas mayores"
   - "como solicitar ayuda a domicilio"
   - "como se solicita ayuda a domicilio"
+  - "que es ayuda a domicilio"
+  - "cuanto cobra ayuda a domicilio"
+  - "convenio de ayuda a domicilio en el 2027"
+  - "ayuda a domicilio requisitos"
+  - "que es ayuda a domicilio en españa"
+  - "ayuda a domicilio comunidad de madrid"
+  - "auxiliar de ayuda a domicilio requisitos"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

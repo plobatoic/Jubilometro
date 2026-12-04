@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia aragon telefono"
   - "dependencia aragon documentos"
   - "dependencia aragon prestaciones"
+  - "dependencia aragon requisitos"
+  - "dependencia aragón anexos"
+  - "dependencia aragón telefono"
+  - "dependencia aragón prestaciones"
+  - "dependencia aragón solicitud"
+  - "dependencia aragon cuantia"
+  - "dependencia aragon normativa"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "cuanto se cobra de baja por enfermedad"
   - "cuanto se cobra de baja por la seguridad social"
   - "cuanto se cobra de baja por accidente laboral"
+  - "cuanto se cobra de baja"
+  - "cuanto se cobra de baja por paternidad"
+  - "cuanto se cobra de baja por maternidad"
+  - "cuanto se cobra de baja como autonomo"
+  - "cuánto se cobra de baja por enfermedad común"
+  - "cuánto se cobra de baja por enfermedad"
+  - "cuanto cobra un jubilado por enfermedad"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-21

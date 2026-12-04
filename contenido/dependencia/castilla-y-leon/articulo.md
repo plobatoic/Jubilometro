@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia castilla y leon telefono"
   - "dependencia castilla y leon 2026"
   - "dependencia castilla y leon sede electronica"
+  - "dependencia castilla y león solicitud"
+  - "dependencia castilla y león 2026"
+  - "dependencia castilla y león teléfono"
+  - "dependencia castilla y leon requisitos"
+  - "ley de dependencia castilla y leon"
+  - "cuánto se cobra por dependencia en castilla y león"
+  - "ley de dependencia junta de castilla y leon"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

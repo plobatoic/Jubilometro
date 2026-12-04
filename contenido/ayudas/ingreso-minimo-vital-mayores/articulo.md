@@ -9,6 +9,12 @@ palabra_clave_principal: ingreso mínimo vital mayores de 65
 palabras_clave_secundarias:
   - "requisitos ingreso minimo vital mayores de 65 años"
   - "ingreso mínimo vital mayores de 65 años"
+  - "pension no contributiva o ingreso minimo vital"
+  - "pension minima mayores 65 años"
+  - "pension no contributiva y ingreso minimo vital"
+  - "pension de viudedad mayores de 65 años"
+  - "pension de viudedad para mayores de 65 años"
+  - "pensión de viudedad divorciados mayores de 65 años"
 intencion: informativa
 fase_plan: F3 (artículo n.º 57)
 fecha_actualizacion: 2026-10-20

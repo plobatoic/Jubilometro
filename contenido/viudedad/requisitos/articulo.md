@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "requisitos pension viudedad divorciados"
   - "requisitos para cobrar pensión de viudedad divorciada víctimas"
   - "requisitos para solicitar pensión de viudedad"
+  - "pensión de viudedad divorciados"
+  - "requisitos pension de viudedad"
+  - "pension de viudedad requisitos"
+  - "pension de viudedad requisitos divorciados"
+  - "pensión de viudedad violencia de género requisitos"
+  - "solicitar pension de viudedad requisitos"
+  - "pension de viudedad quien tiene derecho"
 intencion: informativa
 fase_plan: F1 (artículo n.º 37a)
 fecha_actualizacion: 2026-11-20

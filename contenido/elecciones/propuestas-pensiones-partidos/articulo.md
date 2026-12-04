@@ -6,6 +6,18 @@ url: /elecciones/propuestas-pensiones-partidos/
 categoria: Elecciones 2026
 miga: El PP y las pensiones
 palabra_clave_principal: PP pensiones
+palabras_clave_secundarias:
+  - "pensiones pp"
+  - "pp pensiones ipc"
+  - "pensiones"
+  - "pp pensiones mixtas"
+  - "pensiones 2027"
+  - "subida pensiones pp"
+  - "pp pensiones petar"
+  - "subida pensiones con el pp"
+  - "pp pensiones privadas"
+  - "pp pensiones publicas"
+  - "pp pensiones 2026"
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
 fecha_actualizacion: 2026-12-02

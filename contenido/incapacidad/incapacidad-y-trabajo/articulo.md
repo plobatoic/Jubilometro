@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "trabajar con incapacidad permanente total"
   - "puedo trabajar con incapacidad permanente total"
   - "puedo trabajar con incapacidad permanente"
+  - "pension por incapacidad permanente"
+  - "pension minima por incapacidad permanente total 2026"
+  - "pension minima incapacidad total 2026"
+  - "pension minima incapacidad permanente total"
+  - "pension incapacidad permanente"
+  - "pensión mínima incapacidad permanente total 2027"
+  - "pension minima incapacidad absoluta 2026"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-20

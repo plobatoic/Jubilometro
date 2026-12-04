@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion minima con 15 años cotizados"
   - "jubilacion anticipada con 15 años cotizados"
   - "edad jubilacion con 15 años cotizados"
+  - "jubilacion con 15 años cotizados"
+  - "jubilacion con 15 años cotizados a tiempo parcial"
+  - "cobrar jubilacion con 15 años cotizados"
+  - "que jubilacion queda con 15 años cotizados"
+  - "pension minima tras 15 años cotizados"
+  - "jubilacion ultimos 15 años"
+  - "cuánto cobro de jubilación con 15 años cotizados"
 intencion: informativa
 fase_plan: F2 (artículo n.º 19)
 fecha_actualizacion: 2026-10-20

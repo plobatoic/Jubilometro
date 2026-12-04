@@ -11,6 +11,9 @@ palabras_clave_secundarias:
   - "pensionistas descuentos en transporte"
   - "tarjeta dorada renfe"
   - "tarjeta de mayores"
+  - "pensionistas medicamentos gratis"
+  - "pensionistas renfe"
+  - "pensionistas ayudas"
 intencion: informativa
 fase_plan: F3 (artículo n.º 60)
 fecha_actualizacion: 2026-11-25

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion demorada beneficios"
   - "jubilacion demorada y jubilacion activa"
   - "jubilacion demorada y pension maxima"
+  - "que es mejor jubilacion activa o demorada"
+  - "que es jubilación demorada"
+  - "jubilacion demorada 2027"
+  - "jubilacion demorada"
+  - "cuanto se cobra por jubilacion demorada"
+  - "que es la jubilacion demorada en españa"
+  - "jubilación demorada 2026"
 intencion: informativa
 fase_plan: F2 (artículo n.º 5)
 fecha_actualizacion: 2026-12-01

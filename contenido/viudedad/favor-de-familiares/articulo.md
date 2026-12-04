@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension en favor de familiares 2026 requisitos"
   - "pensión en favor de familiares requisitos"
   - "pensión en favor de familiares hijos"
+  - "pensión en favor de familiares incompatibilidades"
+  - "pensión en favor de familiares cuantía mínima"
+  - "pensión en favor de familiares es contributiva"
+  - "pensión en favor de familiares seguridad social"
+  - "seguridad social pension a favor de familiares"
+  - "seguridad social pensión en favor de familiares"
+  - "que es pension en favor de familiares"
 intencion: informativa
 fase_plan: F3 (artículo n.º 44)
 fecha_actualizacion: 2026-10-20

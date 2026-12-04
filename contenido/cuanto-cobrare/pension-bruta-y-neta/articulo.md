@@ -11,6 +11,8 @@ palabras_clave_secundarias:
   - "retención irpf pensión"
   - "cambiar retención irpf pensión"
   - "retencion irpf pension de viudedad"
+  - "pension de viudedad irpf"
+  - "pension de viudedad retencion irpf"
 intencion: informativa
 fase_plan: F2 (artículo n.º 31)
 fecha_actualizacion: 2026-11-24

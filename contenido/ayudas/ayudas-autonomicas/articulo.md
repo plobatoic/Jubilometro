@@ -6,6 +6,7 @@ url: /ayudas/ayudas-autonomicas/
 categoria: Ayudas
 miga: Ayudas por comunidad
 palabra_clave_principal: ayudas para mayores por comunidad autónoma
+palabras_clave_secundarias:
 intencion: informativa
 fase_plan: F3 (artículo n.º 59)
 fecha_actualizacion: 2026-10-20

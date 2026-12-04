@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "lagunas de cotizacion en autonomos"
   - "lagunas de cotizacion 2026"
   - "lagunas de cotizacion regimen general"
+  - "pension de jubilacion regimen general"
+  - "qué son lagunas de cotización"
+  - "lagunas de cotizacion requisitos"
+  - "como rellenar lagunas de cotización"
+  - "lagunas de cotización 2026"
+  - "como integrar lagunas de cotización"
+  - "pension de jubilacion general"
 intencion: informativa
 fase_plan: F2 (artículo n.º 25)
 fecha_actualizacion: 2026-10-14

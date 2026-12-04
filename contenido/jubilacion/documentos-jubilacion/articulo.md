@@ -11,6 +11,7 @@ palabras_clave_secundarias:
   - "documentación para solicitar la jubilación"
   - "documentos para solicitar pensión jubilación"
   - "que documentos necesito para jubilarme"
+  - "que documentos necesito para pedir la jubilación"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 14)
 fecha_actualizacion: 2026-10-20

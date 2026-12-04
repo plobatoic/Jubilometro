@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "subsidio mayores de 52 años 2026"
   - "subsidio mayores de 52 años importe"
   - "como solicitar subsidio mayores de 52 años por internet"
+  - "subsidio mayores de 52 años e incapacidad permanente total"
+  - "subsidio mayores de 52 años 2027"
+  - "que es el subsidio mayores de 52 años"
+  - "cuanto cotiza subsidio mayores de 52 años"
+  - "cuando sube el subsidio mayores de 52 años"
+  - "como pedir subsidio mayores de 52 años"
+  - "subsidio mayores de 52 años requisitos economicos"
 intencion: informativa
 fase_plan: F1 (artículo n.º 17)
 fecha_actualizacion: 2026-10-20

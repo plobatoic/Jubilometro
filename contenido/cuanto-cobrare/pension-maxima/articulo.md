@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension maxima jubilacion 2026 seguridad social"
   - "pension maxima jubilacion 2026 clases pasivas"
   - "pension maxima jubilacion 2026 retencion irpf"
+  - "pension maxima de jubilacion 2026 españa"
+  - "pension maxima de jubilacion 2026"
+  - "seguridad social pension de orfandad"
+  - "pension maxima 2026"
+  - "pension de jubilacion maxima en españa"
+  - "pension de jubilacion maxima 2026"
+  - "pension de jubilacion maxima"
 intencion: informativa
 fase_plan: F1 (artículo n.º 26)
 fecha_actualizacion: 2026-10-20

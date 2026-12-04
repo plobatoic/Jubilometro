@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia murcia solicitud"
   - "imas dependencia murcia"
   - "ley dependencia murcia"
+  - "imserso sede electronica"
+  - "requisitos dependencia murcia"
+  - "ley de dependencia murcia"
+  - "ley de dependencia junta de andalucia sede electronica"
+  - "dependencia murcia telefono"
+  - "ley de dependencia region de murcia"
+  - "cuanto tarda la dependencia en murcia"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

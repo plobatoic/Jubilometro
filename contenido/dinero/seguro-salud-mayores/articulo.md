@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "seguro privado de salud para mayores de 65 años"
   - "seguros de salud mayores de 65"
   - "seguros salud mayores de 60 años"
+  - "seguro complementario de salud mayores de 65 años"
+  - "cuanto cuesta un seguro de salud para mayores de 65 años"
+  - "seguro de salud adeslas para mayores de 65 años"
+  - "seguro de salud mapfre para mayores de 65 años"
+  - "mejor seguro de salud para mayores de 65 años"
+  - "seguro de salud sin copago para mayores de 65 años"
+  - "seguro salud caser mayores de 65 años"
 intencion: informativa
 fase_plan: F2 (artículo n.º 86)
 fecha_actualizacion: 2026-12-02

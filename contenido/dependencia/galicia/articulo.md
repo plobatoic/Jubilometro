@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia galicia telefono"
   - "dependencia galicia ayudas"
   - "ley dependencia galicia"
+  - "cuanto tarda la dependencia en galicia"
+  - "ley dependencia galicia requisitos"
+  - "ley de dependencia telefono"
+  - "ley de dependencia galicia"
+  - "pensionistas galicia"
+  - "dependencia galicia noticias"
+  - "cuanto tarda la ley de dependencia en galicia"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

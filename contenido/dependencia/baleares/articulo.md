@@ -11,6 +11,10 @@ palabras_clave_secundarias:
   - "solicitud dependencia baleares"
   - "ley dependencia baleares"
   - "grados dependencia baleares"
+  - "fundacion dependencia baleares"
+  - "telefono dependencia baleares"
+  - "ley de dependencia baleares"
+  - "revision dependencia baleares"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

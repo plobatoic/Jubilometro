@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "que precio tiene una residencia de mayores"
   - "cuanto cuesta una residencia de mayores"
   - "residencia de personas mayores"
+  - "precio residencia de mayores madrid"
+  - "precio residencia de.mayores en sevilla"
+  - "precio residencia de mayores en granada"
+  - "precio de residencia de mayores en valencia"
+  - "precio de residencia de mayores en murcia"
+  - "precio de residencia de mayores en malaga"
+  - "precio residencia mayores huelva"
 intencion: informativa
 fase_plan: F1 (artículo n.º 72)
 fecha_actualizacion: 2026-11-17

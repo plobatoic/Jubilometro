@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "grados de incapacidad permanente seguridad social"
   - "grados de incapacidad permanente absoluta"
   - "grados de incapacidad permanente y cuantías"
+  - "grados de incapacidad permanente parcial"
+  - "que grados de incapacidad permanente hay"
+  - "cómo se determinan los grados de incapacidad permanente"
+  - "incapacidad permanente que significa"
+  - "incapacidad permanente grados"
+  - "qué significa incapacidad permanente total"
+  - "incapacidad permanente de oficio que significa"
 intencion: informativa
 fase_plan: F1 (artículo n.º 45)
 fecha_actualizacion: 2026-11-02

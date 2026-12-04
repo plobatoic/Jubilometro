@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "complemento brecha de género hombres"
   - "complemento brecha de genero en jubilacion anticipada"
   - "complemento brecha de genero requisitos"
+  - "complemento brecha de género carácter retroactivo"
+  - "complemento brecha de género seguridad social"
+  - "complemento brecha de género 2026"
+  - "seguridad social complemento pension brecha de genero"
+  - "cuanto cobra un jubilado por hijo"
+  - "subida pensiones brecha de genero"
+  - "qué es complemento brecha de género"
 intencion: informativa
 fase_plan: F2 (artículo n.º 29)
 fecha_actualizacion: 2026-12-01

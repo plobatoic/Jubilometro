@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "ley dependencia pais vasco"
   - "ayudas dependencia pais vasco"
   - "grados dependencia pais vasco"
+  - "ley de dependencia requisitos"
+  - "grados de dependencia requisitos"
+  - "dependencia pais vasco"
+  - "ley de dependencia requisitos economicos"
+  - "ley de dependencia bizkaia"
+  - "ley de dependencia requisitos andalucia"
+  - "convenio dependencia pais vasco"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

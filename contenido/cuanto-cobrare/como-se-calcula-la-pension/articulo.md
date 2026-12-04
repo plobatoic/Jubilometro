@@ -12,6 +12,12 @@ palabras_clave_secundarias:
   - "como se calcula la pension de jubilacion con 15 años cotizados"
   - "como se calcula la pensión de jubilación en 2027"
   - "como se calcula la pension de jubilacion anticipada voluntaria"
+  - "como se calcula la pensión de jubilación en españa"
+  - "como se calcula la pensión de jubilación en 2026"
+  - "como se calcula la pensión de jubilación ejemplo"
+  - "pension de jubilacion anticipada voluntaria"
+  - "pension de jubilacion base reguladora"
+  - "como se calcula la pension de jubilacion en 2027"
 intencion: informativa
 fase_plan: F1 (artículo n.º 22, pilar de Cuánto cobraré)
 fecha_actualizacion: 2026-11-13

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "porcentaje pension 29 años cotizados"
   - "porcentaje pension jubilacion segun años cotizados"
   - "porcentaje pension con 35 años cotizados"
+  - "porcentaje pension años cotizados"
+  - "pension de jubilacion con 30 años cotizados"
+  - "porcentaje pension con 32 años cotizados"
+  - "porcentaje pension con 34 años cotizados"
+  - "porcentaje pension con 25 años cotizados"
+  - "porcentaje pension con 31 años cotizados"
+  - "pension de jubilacion segun años cotizados"
 intencion: informativa
 fase_plan: F1 (artículo n.º 24)
 fecha_actualizacion: 2026-10-20

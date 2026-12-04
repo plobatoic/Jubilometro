@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion anticipada voluntaria en 2027"
   - "jubilacion anticipada voluntaria coeficientes reductores"
   - "jubilacion anticipada voluntaria requisitos 2026"
+  - "jubilación anticipada"
+  - "jubilación anticipada voluntaria requisitos"
+  - "jubilación anticipada voluntaria 2027"
+  - "requisitos jubilacion anticipada voluntaria 2027"
+  - "jubilacion anticipada requisitos"
+  - "jubilacion anticipada boletin oficial"
+  - "www jubilacion anticipada"
 intencion: informativa
 fase_plan: F1 (artículo n.º 2)
 fecha_actualizacion: 2026-12-02

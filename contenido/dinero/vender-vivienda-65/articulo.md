@@ -10,6 +10,9 @@ palabras_clave_secundarias:
   - "venta vivienda habitual mayores 65 años 2026"
   - "exención venta vivienda habitual mayores 65"
   - "venta vivienda habitual mayores 65 años irpf"
+  - "pension no contributiva para mayores de 65 años"
+  - "pension no contributiva mayores 65 años"
+  - "pension no contributiva mujeres mayores de 65 años"
 intencion: informativa
 fase_plan: F2 (artículo n.º 83)
 fecha_actualizacion: 2026-12-01

@@ -9,6 +9,15 @@ palabra_clave_principal: universidad para mayores
 palabras_clave_secundarias:
   - "universidad para mayores de 60 años"
   - "universidad para mayores de 50 años"
+  - "universidad para mayores requisitos"
+  - "que es la universidad para mayores"
+  - "imserso cursos"
+  - "universidad para mayores de 65 años"
+  - "universidad para mayores de 25 requisitos"
+  - "que es el acceso a la universidad para mayores de 25 años"
+  - "universidad para mayores ucm"
+  - "universidad para mayores de 60 años en madrid"
+  - "universidad para mayores madrid"
 intencion: informativa
 fase_plan: F3 (artículo n.º 93)
 fecha_actualizacion: 2026-09-29

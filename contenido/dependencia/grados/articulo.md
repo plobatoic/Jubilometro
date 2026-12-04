@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "cuanto grados de dependencia hay"
   - "que grados de dependencia hay"
   - "grados de dependencia puntuación"
+  - "como van los grados de dependencia"
+  - "cuánto cobran los grados de dependencia"
+  - "como son los grados de dependencia"
+  - "que son los grados de dependencia"
+  - "grados de dependencia en cataluña"
+  - "cuanto pagan por los grados de dependencia"
+  - "como funcionan los grados de dependencia"
 intencion: informativa
 fase_plan: F1 (artículo n.º 67)
 fecha_actualizacion: 2026-10-20

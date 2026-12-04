@@ -6,6 +6,7 @@ url: /cuanto-cobrare/pension-segun-sueldo/
 categoria: Cuánto cobraré
 miga: Pensión según el sueldo
 palabra_clave_principal: cuánto cobraré de pensión según mi sueldo
+palabras_clave_secundarias:
 intencion: informativa
 fase_plan: F2 (artículo n.º 30)
 fecha_actualizacion: 2026-09-28

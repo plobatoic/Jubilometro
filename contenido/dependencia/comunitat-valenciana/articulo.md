@@ -8,6 +8,10 @@ miga: Dependencia en la Comunitat Valenciana
 palabra_clave_principal: dependencia Comunitat Valenciana
 palabras_clave_secundarias:
   - "dependencia comunidad valenciana"
+  - "ley de dependencia comunidad valenciana"
+  - "grados de dependencia comunidad valenciana"
+  - "ley de dependencia de la comunidad valenciana"
+  - "ley de dependencia comunidad valenciana 2026"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 66)
 fecha_actualizacion: 2026-12-02

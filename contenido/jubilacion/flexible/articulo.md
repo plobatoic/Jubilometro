@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion flexible 2026 seguridad social"
   - "jubilacion flexible autonomos 2026"
   - "jubilacion flexible agosto 2026"
+  - "jubilación flexible 2026 requisitos"
+  - "jubilacion flexible"
+  - "jubilación flexible 2026 que es"
+  - "jubilacion flexible 2026"
+  - "jubilacion activa autonomos requisitos seguridad social"
+  - "jubilacion flexible autonomos"
+  - "que es la jubilación flexible para autónomos"
 intencion: informativa
 fase_plan: F1 (artículo n.º 6)
 fecha_actualizacion: 2026-12-02

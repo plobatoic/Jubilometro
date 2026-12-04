@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "complemento a minimos pension"
   - "complemento a minimos pension jubilacion 2026"
   - "complemento a minimos pension viudedad"
+  - "pensión de jubilación y otros ingresos"
+  - "pensión de viudedad requisitos ingresos"
+  - "seguridad social pension complemento a minimos"
+  - "complemento a mínimos 2027"
+  - "que es complemento a mínimos"
+  - "cuanto es el complemento a mínimos"
+  - "cuando solicitar complemento a minimos"
 intencion: informativa
 fase_plan: F2 (artículo n.º 28)
 fecha_actualizacion: 2026-12-01

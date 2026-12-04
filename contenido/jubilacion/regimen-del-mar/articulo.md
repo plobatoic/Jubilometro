@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion anticipada regimen del mar"
   - "jubilación régimen especial del mar"
   - "jubilacion activa regimen del mar"
+  - "jubilacion regimen del mar"
+  - "simulador jubilacion regimen del mar"
+  - "calcular jubilacion regimen del mar"
+  - "jubilacion involuntaria coeficientes reductores"
+  - "solicitud jubilacion regimen del mar"
+  - "jubilacion anticipada regimen general"
+  - "coeficiente reductor jubilacion regimen del mar"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-06

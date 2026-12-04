@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia navarra 2026"
   - "valoración dependencia navarra"
   - "ayudas dependencia navarra 2026"
+  - "requisitos dependencia navarra"
+  - "ley de dependencia navarra"
+  - "dependencia severa navarra"
+  - "pensionistas navarra"
+  - "grados de dependencia en navarra"
+  - "dependencia moderada navarra"
+  - "convenio dependencia navarra"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

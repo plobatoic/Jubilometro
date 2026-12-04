@@ -11,6 +11,11 @@ palabras_clave_secundarias:
   - "cuanto dinero necesito para jubilarme a los 50"
   - "cuanto dinero necesito para jubilarme a los 40"
   - "cuanto dinero necesito para jubilarme a los 65 años"
+  - "cuanto dinero necesito para jubilarme a los 55"
+  - "cuanto dinero necesito para jubilarme"
+  - "cuanto dinero necesito para jubilarme en españa"
+  - "cuánto dinero necesito para jubilarme a los 55"
+  - "cuanto dinero necesito ahorrar para jubilarme"
 intencion: informativa
 fase_plan: F2 (artículo n.º 87)
 fecha_actualizacion: 2026-12-02

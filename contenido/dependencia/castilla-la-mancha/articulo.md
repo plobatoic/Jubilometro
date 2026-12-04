@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia castilla la mancha solicitud"
   - "ley dependencia castilla la mancha"
   - "ayudas dependencia castilla la mancha"
+  - "dependencia castilla la mancha"
+  - "requisitos dependencia castilla la mancha"
+  - "requisitos ayuda dependencia castilla la mancha"
+  - "como solicitar la dependencia en castilla la mancha"
+  - "ley de dependencia castilla la mancha"
+  - "grados de dependencia castilla la mancha"
+  - "requisitos teleasistencia castilla la mancha"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

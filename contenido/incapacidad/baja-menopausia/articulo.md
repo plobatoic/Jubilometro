@@ -9,6 +9,15 @@ palabra_clave_principal: baja por menopausia
 palabras_clave_secundarias:
   - "baja laboral por menopausia"
   - "baja medica por menopausia"
+  - "baja por menopausia requisitos"
+  - "baja por menopausia en españa"
+  - "baja por menopausia incapacitante"
+  - "cuanto se cobra de baja medica"
+  - "cuánto se cobra de baja médica"
+  - "presion baja por menopausia"
+  - "baja remunerada por menopausia"
+  - "hemoglobina baja por menopausia"
+  - "nueva baja por menopausia"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-11-20

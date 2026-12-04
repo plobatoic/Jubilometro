@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "plazas libres imserso mundicolor"
   - "plazas libres imserso turismo social"
   - "plazas libres imserso mundicolor 2026"
+  - "imserso turismo social destinos"
+  - "plazas libres imserso mundiplan 2027"
+  - "plazas libres imserso mundiplan"
+  - "plazas libres imserso 2027"
+  - "como ver plazas libres imserso"
+  - "imserso destinos 2026"
+  - "plazas libres imserso mundiplan 2026"
 intencion: informativa (estacional)
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

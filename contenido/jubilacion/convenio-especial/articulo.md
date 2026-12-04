@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "convenio especial seguridad social mayores 52 años"
   - "convenio especial seguridad social requisitos"
   - "convenio especial seguridad social cuanto se paga"
+  - "convenio especial seguridad social autónomos sin actividad"
+  - "convenio especial seguridad social prácticas"
+  - "que es convenio especial seguridad social"
+  - "cuanto cuesta convenio especial seguridad social"
+  - "como solicitar convenio especial seguridad social"
+  - "cuanto se paga convenio especial seguridad social"
+  - "convenio especial seguridad social simulador"
 intencion: comparativa
 fase_plan: F3 (artículo n.º 18)
 fecha_actualizacion: 2026-10-20

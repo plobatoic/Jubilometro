@@ -737,3 +737,9 @@ Cómo: redirección 301 en el tema (`inc/data.json` → `fusionadas`, leída en 
 | Enero 2028 | Retitular las páginas «2027» con el año nuevo solo si el contenido cambia de verdad |
 
 Cada cambio de datos: editar el `articulo.md`, anotarlo en el «Historial de cambios» del artículo y en su `verificacion-fuentes.md`, y regenerar.
+
+### Palabras clave y títulos (4/12/2026, conversación de posicionamiento)
+
+- Investigación con el autocompletado de Google y Search Console: 5.054 búsquedas reales; mapa en `publicacion/seo/palabras-clave-2026-12-04.csv` y resumen en `palabras-clave-2026-12-04.md`.
+- Títulos SEO nuevos en 9 guías con impresiones (calendario de pago con «paga extra», bomberos, militares, docentes, Guardia Civil, Policía Nacional, centro de día, subida 2027 y tabla de jubilación) y descripción nueva en calendario y docentes. Palabras clave secundarias reales en las 131 guías.
+- Subido sin cambiar fechas de modificación (129 solo metadatos, 2 actualizadas), caché vaciada, comprobar-web correcto e IndexNow de 163 páginas.

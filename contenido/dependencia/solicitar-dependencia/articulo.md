@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "como solicitar la dependencia de una persona mayor"
   - "como solicitar la dependencia de un familiar"
   - "que es solicitar la dependencia"
+  - "cuando solicitar la ley de dependencia"
+  - "solicitar dependencia requisitos"
+  - "ley de dependencia solicitar"
+  - "cuando solicitar la dependencia"
+  - "como solicitar ley de dependencia"
+  - "como solicitar dependencia galicia"
+  - "como solicitar dependencia en canarias"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-11-20

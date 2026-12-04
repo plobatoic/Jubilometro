@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "requisitos viajes imserso 50 euros"
   - "requisitos acompañante viajes imserso"
   - "requisitos edad viajes imserso"
+  - "viajes del imserso requisitos"
+  - "viajes imserso 2027 requisitos"
+  - "viajes del imserso 2026 requisitos"
+  - "imserso edad"
+  - "imserso quien se puede apuntar"
+  - "viajes del imserso 2027 requisitos"
+  - "imserso quien puede viajar"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

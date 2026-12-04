@@ -11,6 +11,10 @@ palabras_clave_secundarias:
   - "solicitud dependencia cantabria"
   - "ayudas dependencia cantabria"
   - "icass dependencia cantabria"
+  - "ley de dependencia cantabria requisitos"
+  - "ley de dependencia cantabria"
+  - "valoracion dependencia cantabria"
+  - "expediente dependencia cantabria"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

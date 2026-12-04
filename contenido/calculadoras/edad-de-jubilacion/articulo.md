@@ -10,6 +10,7 @@ palabras_clave_secundarias:
   - "calculadora edad jubilacion seguridad social"
   - "calculadora fecha de jubilación"
   - "años para el cálculo de la jubilación"
+  - "calculadora edad jubilación seguridad social"
 intencion: transaccional (herramienta)
 fase_plan: F1 (herramienta n.º 94)
 fecha_actualizacion: 2026-10-20

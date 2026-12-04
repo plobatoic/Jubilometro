@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "ley de dependencia 2026"
   - "como va mi ley de dependencia"
   - "cuanto tarda ley de dependencia"
+  - "ley de dependencia junta de andalucia"
+  - "ley de dependencia actualizada"
+  - "ley de dependencia andalucia"
+  - "ley de dependencia y discapacidad 2026"
+  - "ley de dependencia boe"
+  - "que es ley de dependencia"
+  - "ley de dependencia zaragoza"
 intencion: informativa
 fase_plan: F1 (artículo n.º 62)
 fecha_actualizacion: 2026-12-02

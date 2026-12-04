@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension de orfandad cuantia"
   - "pension de orfandad edad"
   - "pension de orfandad hasta que edad se cobra"
+  - "cuantía pensión de viudedad"
+  - "cuantía pensión de viudedad 2026"
+  - "pension de viudedad cuantia"
+  - "pensión de viudedad"
+  - "pensión de viudedad en españa"
+  - "pension de viudedad la van a quitar"
+  - "pension viudedad"
 intencion: informativa
 fase_plan: F3 (artículo n.º 42)
 fecha_actualizacion: 2026-10-21

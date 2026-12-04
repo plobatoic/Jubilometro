@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "mei cotizacion seguridad social"
   - "cotizacion mei en nomina"
   - "cotizacion mei desde cuando se aplica"
+  - "que es cotización mei"
+  - "cotizacion mei 2027"
+  - "qué es cotización mei en la nómina"
+  - "mei cotización empresarial"
+  - "cotización mei 2026"
+  - "que es cotizacion mei empleado"
+  - "cotización mei nomina"
 intencion: informativa
 fase_plan: F3 (artículo n.º 36)
 fecha_actualizacion: 2026-09-29

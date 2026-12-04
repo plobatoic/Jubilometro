@@ -9,6 +9,15 @@ palabra_clave_principal: viajes del Imserso
 palabras_clave_secundarias:
   - "viajes del imserso 2026"
   - "viajes del imserso requisitos"
+  - "viajes del imserso 2027 estos son los destinos y precios"
+  - "imserso viajes"
+  - "viajes del imserso 2027"
+  - "imserso viajes 2026"
+  - "imserso reservas"
+  - "que es viajes del imserso"
+  - "imserso zaragoza"
+  - "imserso web"
+  - "imserso usuario"
 intencion: informativa (estacional)
 fase_plan: F1 (artículo n.º 90)
 fecha_actualizacion: 2026-10-20

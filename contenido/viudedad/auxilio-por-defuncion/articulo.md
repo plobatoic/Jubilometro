@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "auxilio por defuncion solicitud"
   - "auxilio por defuncion seguridad social"
   - "auxilio por defuncion prescribe"
+  - "requisitos para solicitar auxilio por defuncion"
+  - "que es auxilio por defunción"
+  - "pension de viudedad y auxilio por defuncion"
+  - "cuanto es el auxilio por defunción"
+  - "cuando prescribe el auxilio por defunción"
+  - "como solicitar auxilio por defuncion"
+  - "auxilio por defunción de la seguridad social"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-11-25

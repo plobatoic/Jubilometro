@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "incapacidad permanente total cualificada"
   - "incapacidad permanente total a partir de 60 años 2026"
   - "incapacidad permanente total a partir de 65 años"
+  - "trabajar con incapacidad permanente total"
+  - "que es incapacidad permanente total"
+  - "incapacidad permanente total requisitos"
+  - "incapacidad permanente total cuánto se cobra"
+  - "incapacidad permanente total 2027"
+  - "incapacidad permanente mayores de 65 años"
+  - "cuanto cobras incapacidad permanente total"
 intencion: informativa
 fase_plan: F1 (artículo n.º 46)
 fecha_actualizacion: 2026-11-13

@@ -10,6 +10,14 @@ palabras_clave_secundarias:
   - "solicitud dependencia extremadura"
   - "ley dependencia extremadura"
   - "ayuda dependencia extremadura"
+  - "dependencia extremadura telefono"
+  - "dependencia extremadura zafra"
+  - "ley dependencia extremadura última hora"
+  - "ley de dependencia extremadura"
+  - "cuando se cobra ley de dependencia"
+  - "ley de dependencia que dia se cobra"
+  - "ley de dependencia junta de extremadura"
+  - "ley de dependencia quien la cobra"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

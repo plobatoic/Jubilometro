@@ -11,6 +11,10 @@ palabras_clave_secundarias:
   - "cuanto tarda en resolverse un expediente de jubilacion"
   - "cuanto se tarda en cobrar la jubilación"
   - "con cuanto tiempo se solicita la jubilación"
+  - "cuanto tarda en resolverse la jubilacion"
+  - "cuanto tarda en resolverse un expediente de jubilación"
+  - "jubilacion tiempo cotizado"
+  - "jubilacion solicitud"
 intencion: informativa
 fase_plan: F3 (artículo n.º 15)
 fecha_actualizacion: 2026-12-01

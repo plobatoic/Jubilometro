@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "incapacidad permanente parcial requisitos"
   - "incapacidad permanente parcial que se cobra"
   - "incapacidad permanente parcial para la profesión habitual"
+  - "incapacidad permanente total para la profesión habitual"
+  - "que es incapacidad permanente parcial"
+  - "cuanto pagan por incapacidad permanente parcial"
+  - "que es incapacidad permanente parcial ejemplo"
+  - "cuanto dura una incapacidad permanente parcial"
+  - "cuando es incapacidad permanente parcial"
+  - "como calcular incapacidad permanente parcial"
 intencion: informativa
 fase_plan: F3 (artículo extra de incapacidad)
 fecha_actualizacion: 2026-09-29

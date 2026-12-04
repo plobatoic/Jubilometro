@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "solicitud revision grado incapacidad permanente"
   - "solicitar revision grado incapacidad permanente"
   - "formulario revision grado incapacidad permanente"
+  - "incapacidad permanente formulario"
+  - "incapacidad permanente solicitud"
+  - "incapacidad permanente en grado total"
+  - "incapacidad permanente grado total"
+  - "incapacidad permanente grado 1"
+  - "incapacidad permanente en el grado de total para la profesion habitual"
+  - "demanda revision grado incapacidad permanente"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-20

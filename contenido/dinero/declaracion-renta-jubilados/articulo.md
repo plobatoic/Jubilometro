@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "declaración de la renta 2026 jubilados y pensionistas"
   - "minimo para hacer la declaracion de la renta jubilados"
   - "los jubilados presentan declaración anual"
+  - "pensionistas y jubilados de españa"
+  - "pensionistas y jubilados con cargo al i.s.s.s.t.e"
+  - "pensionistas que es"
+  - "pensionistas jubilados"
+  - "pensionistas"
+  - "pensionistas y jubilados"
+  - "subida pensiones jubilados"
 intencion: informativa
 fase_plan: F1 (artículo n.º 78)
 fecha_actualizacion: 2026-12-02

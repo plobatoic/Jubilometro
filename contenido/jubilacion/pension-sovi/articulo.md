@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension sovi da derecho a viudedad"
   - "pensión sovi y viudedad"
   - "pensión sovi es contributiva"
+  - "pension de jubilacion"
+  - "pensión sovi requisitos"
+  - "pension de jubilacion por hijos"
+  - "pension de jubilacion que dia se cobra"
+  - "que es pension sovi"
+  - "pensión de jubilación requisitos"
+  - "pension jubilacion"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-20

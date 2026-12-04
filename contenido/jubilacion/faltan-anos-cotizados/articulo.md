@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "me puedo jubilar con 33 años cotizados"
   - "me puedo jubilar con 20 años cotizados"
   - "me puedo jubilar con 39 años cotizados"
+  - "jubilacion que años cuentan"
+  - "jubilacion ultimos años cotizados"
+  - "cuanto cobra un jubilado con 20 años cotizados"
+  - "jubilación jueces 75 años"
+  - "jubilación demorada con más de 70 años"
+  - "jubilacion ultimos 25 años"
+  - "kast jubilacion 75 años"
 intencion: informativa
 fase_plan: F3 (artículo n.º 20)
 fecha_actualizacion: 2026-12-02

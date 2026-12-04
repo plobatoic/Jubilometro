@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pensión de viudedad pareja de hecho no inscrita"
   - "pension de viudedad como pareja de hecho"
   - "pensión de viudedad pareja de hecho con hijos"
+  - "pensión de viudedad pareja de hecho no registrada"
+  - "pensión de viudedad pareja de hecho castilla la mancha"
+  - "pension de viudedad pareja de hecho cataluña"
+  - "pension de viudedad pareja de hecho sin registrar"
+  - "pension de viudedad parejas de hecho"
+  - "pension de viudedad pareja de hecho andalucia"
+  - "pension de viudedad pareja de hecho madrid"
 intencion: informativa
 fase_plan: F2 (artículo n.º 38)
 fecha_actualizacion: 2026-11-20

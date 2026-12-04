@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia asturias revision"
   - "dependencia asturias requisitos"
   - "dependencia asturias grados"
+  - "pensionistas asturias"
+  - "cuanto tarda la dependencia en asturias"
+  - "dependencia asturias teléfono"
+  - "ley de dependencia asturias requisitos"
+  - "dependencia asturias noticias"
+  - "pensionistas en asturias"
+  - "dependencia asturias contacto"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

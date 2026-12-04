@@ -8,6 +8,8 @@ miga: Grado de discapacidad
 palabra_clave_principal: grado de discapacidad 33 y 65
 palabras_clave_secundarias:
   - "grado de discapacidad y grado de dependencia"
+  - "ley de dependencia y grado de discapacidad"
+  - "ley de dependencia grado uno"
 intencion: informativa
 fase_plan: F2 (artículo n.º 77)
 fecha_actualizacion: 2026-12-01

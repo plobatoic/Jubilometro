@@ -8,6 +8,16 @@ miga: Anticipada con 40 años cotizados
 palabra_clave_principal: jubilación anticipada 40 años cotizados sin penalización
 palabras_clave_secundarias:
   - "jubilacion anticipada con mas de 40 años cotizados sin penalizacion"
+  - "jubilacion anticipada 40 años cotizados sin penalizacion"
+  - "jubilacion anticipada con mas de 40 años cotizados"
+  - "jubilacion anticipada con mas de 40 años cotizados sin penalización"
+  - "jubilacion anticipada con 40 años de cotizacion"
+  - "pensionistas con mas de 40 años cotizados"
+  - "jubilación con 40 años cotizados"
+  - "jubilacion anticipada sin penalizacion con 40 años cotizados"
+  - "jubilacion anticipada mas de 40 años cotizados"
+  - "jubilacion tras 40 años cotizados"
+  - "jubilacion con 40 años cotizados y 63 años"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

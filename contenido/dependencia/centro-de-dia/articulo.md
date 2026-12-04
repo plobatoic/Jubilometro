@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Centro de día para mayores: qué ofrece, precio y cómo entrar"
+titulo_seo: "Centro de día para mayores: precio, requisitos y cómo pedirlo"
 h1: "Centro de día para personas mayores: qué ofrece, cuánto cuesta y cómo conseguir plaza pública"
 meta_descripcion: "Centro de día para mayores: atención de día, comida, rehabilitación y transporte, y a dormir a casa. Cómo conseguir plaza, cuánto se paga y qué ayudas hay."
 url: /dependencia/centro-de-dia/
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "centro de dia que es"
   - "cuanto cuesta centro de dia para mayores"
   - "cuanto cuesta centro de dia"
+  - "que es centro de día"
+  - "cuanto cuesta un centro de día para mayores"
+  - "como solicitar un centro de día para mayores"
+  - "centro de dia requisitos"
+  - "que es un centro de día discapacidad"
+  - "cuanto cuesta un centro de día público"
+  - "centro de día para mayores"
 intencion: informativa
 fase_plan: F3 (artículo n.º 75)
 fecha_actualizacion: 2026-12-02

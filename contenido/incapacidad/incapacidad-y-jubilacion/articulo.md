@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "incapacidad permanente absoluta y jubilacion"
   - "incapacidad permanente total y jubilacion"
   - "pension incapacidad permanente y jubilacion"
+  - "incapacidad permanente y jubilación anticipada"
+  - "que es mejor incapacidad permanente o jubilación"
+  - "incapacidad permanente jubilacion"
+  - "pension de jubilacion tras incapacidad permanente total"
+  - "pension de jubilacion por incapacidad permanente absoluta"
+  - "incapacidad permanente o jubilacion"
+  - "incapacidad permanente mayores de 55 años"
 intencion: informativa
 fase_plan: F3 (artículo n.º 53)
 fecha_actualizacion: 2026-10-14

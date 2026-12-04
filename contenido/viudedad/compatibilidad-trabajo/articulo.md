@@ -8,6 +8,10 @@ miga: Viudedad y trabajo
 palabra_clave_principal: viudedad compatible con trabajo
 palabras_clave_secundarias:
   - "pensión viudedad compatible con trabajo"
+  - "pension y trabajo"
+  - "pension de viudedad por accidente de trabajo"
+  - "pensión de viudedad y trabajo"
+  - "pensión de viudedad y trabajo irpf"
 intencion: informativa
 fase_plan: F3 (artículo extra de viudedad)
 fecha_actualizacion: 2026-09-29

@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Jubilación de la Policía Nacional: segunda actividad y pensión"
+titulo_seo: "Jubilación Policía Nacional: edad, segunda actividad y pensión"
 h1: "Jubilación de la Policía Nacional: segunda actividad, jubilación a los 65 y cuánto se cobra"
 meta_descripcion: "Los policías nacionales pueden pasar a segunda actividad desde los 58 y se jubilan a los 65. Cómo se calcula la pensión en Clases Pasivas o Seguridad Social."
 url: /jubilacion/policia-nacional/
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilación policía nacional 60 años"
   - "jubilación policía nacional clases pasivas"
   - "jubilacion policia nacional y guardia civil"
+  - "jubilación policia nacional"
+  - "pension de jubilacion de un policia nacional"
+  - "pensionistas de clases pasivas"
+  - "pension de viudedad a partir de los 65 años"
+  - "cuanto cobra de jubilacion un policia nacional"
+  - "cómo se calcula la pensión de jubilación en clases pasivas"
+  - "pensionistas clases pasivas"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-06

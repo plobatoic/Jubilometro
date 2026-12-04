@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion activa requisitos"
   - "jubilación activa autónomos"
   - "jubilación activa autónomos 2026"
+  - "que es la jubilación activa para autónomos"
+  - "jubilacion activa"
+  - "jubilación activa requisitos"
+  - "qué es la jubilación activa para autónomos societarios"
+  - "que es jubilación activa"
+  - "jubilación activa 2027"
+  - "cuanto se cobra jubilacion activa"
 intencion: informativa
 fase_plan: F1 (artículo n.º 7)
 fecha_actualizacion: 2026-09-27

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "certificado de pensiones seguridad social"
   - "certificado de pensiones inss"
   - "certificado de pensiones 2026"
+  - "seguridad social pensiones"
+  - "que es certificado de pensión"
+  - "certificado de pensión seguridad social"
+  - "seguridad social pension sms"
+  - "seguridad social pension certificado"
+  - "cómo sacar certificado de pensión"
+  - "seguridad social pensiones certificado"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-02

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "incapacidad permanente absoluta que grado de discapacidad tiene"
   - "incapacidad permanente absoluta ejemplos"
   - "incapacidad permanente absoluta se puede trabajar"
+  - "trabajar con incapacidad permanente absoluta"
+  - "incapacidad permanente y absoluta"
+  - "incapacidad permanente absoluta requisitos"
+  - "incapacidad permanente absoluta es revisable"
+  - "que es incapacidad permanente absoluta"
+  - "incapacidad permanente o absoluta"
+  - "incapacidad permanente absoluta 2027"
 intencion: informativa
 fase_plan: F2 (artículo n.º 47)
 fecha_actualizacion: 2026-09-29

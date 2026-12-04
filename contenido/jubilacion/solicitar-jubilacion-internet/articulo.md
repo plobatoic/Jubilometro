@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "solicitar jubilación anticipada por internet"
   - "solicitar pension jubilacion por internet"
   - "se puede solicitar jubilacion por internet"
+  - "seguridad social pension jubilacion"
+  - "pension de jubilacion seguridad social"
+  - "como solicitar la jubilacion parcial por internet"
+  - "seguridad social pension jubilacion simulador"
+  - "seguridad social pension minima jubilacion 2026"
+  - "seguridad social pension jubilacion anticipada"
+  - "seguridad social calcular la pension de jubilacion"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 13)
 fecha_actualizacion: 2026-10-12

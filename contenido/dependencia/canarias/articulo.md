@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "ley dependencia canarias"
   - "pia dependencia canarias"
   - "ayuda dependencia canarias"
+  - "ley de dependencia canarias requisitos"
+  - "cuanto tarda la dependencia en canarias"
+  - "ley de dependencia gobierno de canarias"
+  - "ley de dependencia en canarias últimas noticias"
+  - "dependencia canarias noticias"
+  - "ley de dependencia canarias"
+  - "dependencia canarias telefono"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilación funcionarios clases pasivas 72 años"
   - "jubilación funcionarios justicia clases pasivas"
   - "jubilacion voluntaria funcionarios clases pasivas"
+  - "seguridad social pension calculo"
+  - "pension de jubilacion calculo"
+  - "jubilación anticipada funcionarios"
+  - "pension de jubilacion seguridad social calculo"
+  - "pension de jubilacion funcionarios civiles del estado"
+  - "jubilación demorada funcionarios"
+  - "seguridad social pension jubilacion calculo"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-15

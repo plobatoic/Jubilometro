@@ -6,6 +6,11 @@ url: /cuanto-cobrare/elecciones-y-pensiones/
 categoria: Cuánto cobraré
 miga: Elecciones y pensiones
 palabra_clave_principal: elecciones pensiones subida 2027
+palabras_clave_secundarias:
+  - "subida pensiones antes de las elecciones"
+  - "subida pensiones noviembre 2026"
+  - "subida pensiones elecciones"
+  - "subida pensiones noviembre"
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
 fecha_actualizacion: 2026-12-02

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "prejubilacion a los 63 años requisitos"
   - "prejubilacion como funciona"
   - "como hacer prejubilacion"
+  - "prejubilación requisitos"
+  - "que es prejubilación"
+  - "prejubilación cuánto se cobra"
+  - "prejubilación como funciona"
+  - "prejubilación 2027"
+  - "cuando es la prejubilación en españa"
+  - "prejubilación cuanto te quitan"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-11-24

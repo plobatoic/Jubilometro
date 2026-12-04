@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "teleasistencia como se conecta"
   - "como es la teleasistencia"
   - "teleasistencia como se solicita"
+  - "teleasistencia requisitos"
+  - "teleasistencia cuanto cuesta"
+  - "que es teleasistencia"
+  - "teleasistencia requisitos tecnicos"
+  - "teleasistencia cuanto cobran"
+  - "teleasistencia como solicitarlo"
+  - "que es teleasistencia domiciliaria"
 intencion: informativa
 fase_plan: F3 (artículo n.º 74)
 fecha_actualizacion: 2026-12-02

@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "prestaciones dependencia la rioja"
   - "ley dependencia la rioja"
   - "ayudas dependencia la rioja"
+  - "ley de dependencia la rioja"
+  - "valoracion dependencia la rioja"
+  - "convenio dependencia la rioja"
+  - "grados dependencia la rioja"
+  - "dependencia grado 3 la rioja"
+  - "ley de dependencia de la rioja"
+  - "dependencia gobierno de la rioja"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-12-02

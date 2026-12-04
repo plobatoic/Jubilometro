@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pension no contributiva jubilacion 2026"
   - "pensión no contributiva jubilación requisitos"
   - "como solicitar pension no contributiva por jubilacion"
+  - "pensión no contributiva jubilación 2026"
+  - "pension no contributiva jubilacion"
+  - "pension no contributiva junta de andalucia"
+  - "pension no contributiva galicia"
+  - "pension no contributiva discapacidad"
+  - "pensión no contributiva jubilación cataluña"
+  - "pension no contributiva castilla y leon"
 intencion: informativa
 fase_plan: F1 (artículo n.º 55)
 fecha_actualizacion: 2026-12-02

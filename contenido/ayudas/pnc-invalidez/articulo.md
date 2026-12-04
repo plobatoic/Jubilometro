@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pensión no contributiva de invalidez requisitos"
   - "pension no contributiva de invalidez cuantia"
   - "pensión no contributiva de invalidez pnc"
+  - "pension no contributiva de invalidez canarias"
+  - "pension.no.contributiva de invalidez aragon"
+  - "qué es la pensión no contributiva de invalidez"
+  - "pension no contributiva y trabajo"
+  - "cuánto es la pensión no contributiva de invalidez"
+  - "que es pension no contributiva por invalidez laboral"
+  - "pensión no contributiva invalidez"
 intencion: informativa
 fase_plan: F2 (artículo n.º 56)
 fecha_actualizacion: 2026-12-02

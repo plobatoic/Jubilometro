@@ -1,6 +1,6 @@
 ---
 # Ficha de publicación (ver ficha-seo.md para el detalle)
-titulo_seo: "Edad de jubilación en 2027: tabla por año de nacimiento"
+titulo_seo: "Tabla de jubilación 2027: edad por año de nacimiento"
 h1: "Edad de jubilación en 2027: tabla por año de nacimiento y años cotizados"
 meta_descripcion: "Edad de jubilación 2027: a los 67 años, o a los 65 con 38 años y 6 meses cotizados. Tabla por año y mes de nacimiento, ejemplos y errores frecuentes."
 url: /jubilacion/edad-de-jubilacion/
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "edad ordinaria de jubilación 2027"
   - "nueva edad de jubilación 2027"
   - "edad de jubilacion para 2027"
+  - "jubilacion ordinaria"
+  - "jubilacion ordinaria 2026"
+  - "calculadora edad de jubilacion en españa"
+  - "jubilacion españa edad"
+  - "jubilación ordinaria 2027"
+  - "jubilación demorada hasta que edad"
+  - "jubilación edad"
 intencion: informativa
 fase_plan: F1 (artículo n.º 1 del plan de contenidos)
 fecha_actualizacion: 2026-10-20

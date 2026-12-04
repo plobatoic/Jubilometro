@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion anticipada involuntaria en 2027"
   - "jubilacion anticipada involuntaria 61 años"
   - "jubilación anticipada involuntaria requisitos"
+  - "jubilacion anticipada involuntaria"
+  - "jubilación anticipada involuntaria 2027"
+  - "que es jubilación anticipada involuntaria"
+  - "cuánto descuentan por jubilación anticipada involuntaria"
+  - "cuando es jubilacion anticipada involuntaria"
+  - "como calcular jubilacion anticipada involuntaria"
+  - "tabla jubilación anticipada involuntaria 2027"
 intencion: informativa
 fase_plan: F2 (artículo n.º 3)
 fecha_actualizacion: 2026-10-12

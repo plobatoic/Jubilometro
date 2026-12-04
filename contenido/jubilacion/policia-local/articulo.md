@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion policia local anticipada"
   - "jubilación policía local 59 años"
   - "jubilación policía local 60 años"
+  - "simulador jubilación policía local 2027"
+  - "jubilacion policia local requisitos"
+  - "jubilacion anticipada policia local requisitos"
+  - "jubilacion anticipada policia local"
+  - "requisitos jubilacion policia local 59 años"
+  - "jubilacion policia local andalucia"
+  - "calculadora edad jubilación policía local"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-27

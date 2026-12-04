@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "quién paga el bono social eléctrico"
   - "requisitos para el bono social eléctrico"
   - "condiciones bono social eléctrico"
+  - "bono social electrico pensionistas"
+  - "paga extra pensionistas"
+  - "paga extra para pensionistas"
+  - "paga extra de pensionistas"
+  - "paga extra de los pensionistas"
+  - "paga extra a pensionistas"
+  - "pensionistas paga extra"
 intencion: informativa
 fase_plan: F2 (artículo n.º 58)
 fecha_actualizacion: 2026-10-20

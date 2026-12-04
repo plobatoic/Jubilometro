@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "solicitar pension de viudedad sin certificado digital"
   - "solicitar pension de viudedad con certificado digital"
   - "solicitar pension de viudedad inss"
+  - "solicitar pensión de viudedad online"
+  - "seguridad social pensión viudedad"
+  - "solicitar pensión de viudedad en francia"
+  - "solicitar pension de viudedad"
+  - "seguridad social pension viudedad sede electronica"
+  - "solicitar pension de viudedad online como representante"
+  - "solicitar pension de viudedad como representante"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 37c)
 fecha_actualizacion: 2026-10-21

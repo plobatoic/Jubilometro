@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Jubilación de los bomberos: a los 59 o 60 años y sin recorte"
+titulo_seo: "¿A qué edad se jubila un bombero? A los 59 o 60, sin recorte"
 h1: "Jubilación anticipada de los bomberos y bomberos forestales: a qué edad y con cuántos años de servicio"
 meta_descripcion: "Los bomberos adelantan la jubilación 0,20 años por año trabajado, sin recorte de pensión, hasta los 60 o los 59 con 35 años de servicio. También forestales."
 url: /jubilacion/bomberos/
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilación bomberos forestales"
   - "jubilación bomberos seguridad social"
   - "calculadora jubilacion bomberos"
+  - "jubilación anticipada bomberos"
+  - "jubilacion bomberos"
+  - "jubilación anticipada bomberos forestales"
+  - "jubilación bomberos 55 años"
+  - "jubilación bomberos voluntarios córdoba"
+  - "jubilacion bomberos españa"
+  - "jubilación bomberos voluntarios"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-20

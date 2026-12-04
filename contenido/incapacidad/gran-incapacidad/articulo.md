@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "gran incapacidad de incapacidad permanente absoluta"
   - "gran incapacidad seguridad social"
   - "gran incapacidad y gran invalidez es lo mismo"
+  - "gran incapacidad requisitos"
+  - "seguridad social pension gran invalidez"
+  - "que es gran incapacidad"
+  - "incapacidad permanente gran invalidez"
+  - "cuanto se cobra por gran incapacidad"
+  - "cuando se considera gran incapacidad"
+  - "que es la gran invalidez incapacidad permanente"
 intencion: informativa
 fase_plan: F3 (artículo extra de incapacidad)
 fecha_actualizacion: 2026-12-02

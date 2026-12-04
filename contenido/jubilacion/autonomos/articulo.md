@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion autonomos anticipada"
   - "jubilación autónomos 2027"
   - "jubilacion autonomos cuanto se cobra"
+  - "jubilación autónomos cuánto cobra"
+  - "jubilación autonomos requisitos"
+  - "jubilación anticipada autonomos"
+  - "jubilación autónomos 2026"
+  - "jubilacion anticipada autonomos 2027"
+  - "jubilacion anticipada autonomos 2026"
+  - "pension de jubilacion autonomos"
 intencion: informativa
 fase_plan: F2 (artículo n.º 10)
 fecha_actualizacion: 2026-12-02

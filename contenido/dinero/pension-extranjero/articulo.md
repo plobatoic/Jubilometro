@@ -10,6 +10,7 @@ palabras_clave_secundarias:
   - "puedo cobrar mi pension viviendo en el extranjero"
   - "se puede cobrar la pension de jubilacion viviendo en el extranjero"
   - "pensión para españoles en el extranjero"
+  - "cobrar pension viviendo en el extranjero"
 intencion: informativa
 fase_plan: F3 (artículo n.º 88)
 fecha_actualizacion: 2026-10-12

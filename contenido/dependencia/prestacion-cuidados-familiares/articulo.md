@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "cuantia prestacion cuidados entorno familiar"
   - "prestacion por cuidados entorno familiar"
   - "qué es prestación económica para cuidados en el entorno familiar"
+  - "prestacion cuidados entorno familiar"
+  - "prestacion cuidados entorno familiar junta de andalucia"
+  - "prestacion cuidados entorno familiar madrid"
+  - "requisitos prestacion economica cuidados entorno familiar"
+  - "prestacion economica cuidados entorno familiar madrid"
+  - "prestacion economica cuidados entorno familiar andalucia"
+  - "la ley de dependencia es una prestación"
 intencion: informativa
 fase_plan: F2 (artículo n.º 68)
 fecha_actualizacion: 2026-12-02

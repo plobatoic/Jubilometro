@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion anticipada por discapacidad del 65"
   - "jubilacion anticipada por discapacidad del 33"
   - "jubilacion anticipada por discapacidad superior al 65"
+  - "jubilacion anticipada por discapacidad"
+  - "jubilación anticipada por discapacidad 45"
+  - "jubilación anticipada por discapacidad 65"
+  - "jubilación anticipada por discapacidad requisitos"
+  - "jubilacion anticipada por discapacidad requisitos"
+  - "jubilación anticipada por discapacidad 65 requisitos"
+  - "jubilación anticipada por discapacidad 33"
 intencion: informativa
 fase_plan: F3 (artículo n.º 11)
 fecha_actualizacion: 2026-12-02

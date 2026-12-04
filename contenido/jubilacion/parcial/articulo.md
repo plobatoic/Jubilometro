@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion parcial con contrato relevo 2026"
   - "jubilacion parcial contrato relevo"
   - "jubilacion parcial a los 62 años"
+  - "jubilacion parcial 2027 requisitos"
+  - "que es jubilación parcial"
+  - "jubilación parcial requisitos"
+  - "jubilación parcial cuanto se cobra"
+  - "jubilación parcial con contrato relevo a partir de 2026"
+  - "jubilación parcial 2027"
+  - "cuando puedo pedir jubilacion parcial"
 intencion: informativa
 fase_plan: F2 (artículo n.º 8)
 fecha_actualizacion: 2026-10-20

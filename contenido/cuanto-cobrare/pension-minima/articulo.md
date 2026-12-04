@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "pensión mínima de jubilación 2026 en españa"
   - "pension minima contributiva de jubilacion 2026"
   - "cuantia pension minima de jubilacion 2026"
+  - "pension minima de jubilacion 2026"
+  - "pension minima contributiva"
+  - "pension minima 2026"
+  - "pension minima en españa"
+  - "pension minima jubilacion 2026 sin conyuge a cargo"
+  - "pension minima de jubilacion"
+  - "pension minima contributiva 2026 españa"
 intencion: informativa
 fase_plan: F1 (artículo n.º 27)
 fecha_actualizacion: 2026-11-02

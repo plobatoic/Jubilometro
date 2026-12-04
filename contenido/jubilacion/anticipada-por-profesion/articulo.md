@@ -6,6 +6,10 @@ url: /jubilacion/anticipada-por-profesion/
 categoria: Jubilación
 miga: Jubilación anticipada por profesión
 palabra_clave_principal: coeficientes reductores edad jubilación profesión
+palabras_clave_secundarias:
+  - "jubilacion anticipada que edad"
+  - "jubilacion anticipada edad"
+  - "edad de jubilación anticipada en 2027"
 intencion: informativa
 fase_plan: F3 (artículo n.º 12)
 fecha_actualizacion: 2026-10-27

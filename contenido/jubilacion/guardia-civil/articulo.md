@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Jubilación de la Guardia Civil: reserva, retiro y pensión"
+titulo_seo: "Jubilación Guardia Civil: edad, reserva y cuánto se cobra"
 h1: "Jubilación de la Guardia Civil: pase a la reserva, retiro a los 65 y cuánto se cobra de pensión"
 meta_descripcion: "Los guardias civiles pasan a la reserva a los 58 (oficiales, 61) y se retiran a los 65. Cómo se calcula su pensión en Clases Pasivas o Seguridad Social."
 url: /jubilacion/guardia-civil/
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion guardia civil edad"
   - "jubilacion guardia civil clases pasivas"
   - "jubilación guardia civil 60 años"
+  - "subida pensiones guardia civil"
+  - "pensión de viudedad guardia civil"
+  - "jubilación anticipada guardia civil"
+  - "jubilación guardia civil edad"
+  - "pension de jubilacion guardia civil"
+  - "jubilación guardia civil 55 años"
+  - "incapacidad permanente guardia civil"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-15

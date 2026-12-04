@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "reclamar resolucion dependencia"
   - "reclamar valoracion dependencia"
   - "reclamar grado dependencia"
+  - "como reclamar la dependencia"
+  - "reclamar dependencia junta de andalucia"
+  - "como reclamar ley dependencia"
+  - "reclamar dependencia madrid"
+  - "como reclamar atrasos ley dependencia"
+  - "como reclamar grado de dependencia"
+  - "reclamar ley dependencia"
 intencion: transaccional
 fase_plan: F3 (artículo n.º 70)
 fecha_actualizacion: 2026-11-20

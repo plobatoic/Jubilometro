@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "dependencia cataluña cuando se cobra"
   - "ley dependencia cataluña"
   - "ayuda dependencia cataluña"
+  - "ley de dependencia cataluña requisitos"
+  - "ley de dependencia cataluña"
+  - "cuanto tarda la.dependencia.en.cataluña"
+  - "ley de dependencia en cataluña"
+  - "pensionistas de cataluña"
+  - "ley de dependencia grado 2"
+  - "dependencia cataluña última hora"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 65)
 fecha_actualizacion: 2026-12-02

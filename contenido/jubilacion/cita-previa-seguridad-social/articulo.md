@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "cita previa seguridad social jubilación"
   - "cita previa seguridad social certificado digital"
   - "cita previa seguridad social sms"
+  - "cita previa seguridad social madrid"
+  - "cita previa seguridad social barcelona"
+  - "cita previa seguridad social valencia"
+  - "seguridad social pension orfandad telefono"
+  - "cita previa seguridad social zaragoza"
+  - "como pedir cita previa seguridad social"
+  - "seguridad social pension telefono"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-12

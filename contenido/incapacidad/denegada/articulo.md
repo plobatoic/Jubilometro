@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "incapacidad permanente denegada quién me paga"
   - "reclamacion incapacidad permanente denegada"
   - "resolución incapacidad permanente denegada"
+  - "cómo reclamar una incapacidad permanente denegada"
+  - "incapacidad permanente resolucion"
+  - "incapacidad permanente denegada resuelta"
+  - "incapacidad permanente denegada que hago"
+  - "incapacidad permanente quien paga"
+  - "recurrir incapacidad permanente denegada"
+  - "solicitud incapacidad permanente denegada"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 50)
 fecha_actualizacion: 2026-11-24

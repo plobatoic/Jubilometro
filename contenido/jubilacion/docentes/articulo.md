@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Jubilación de docentes: a qué edad y cuánto cobra un profesor"
+titulo_seo: "¿Cuánto cobra un maestro jubilado? Edad y pensión docente"
 h1: "Jubilación de los docentes: a qué edad se jubila un maestro o un profesor y cuánto cobra"
-meta_descripcion: "Jubilación de docentes: los funcionarios se jubilan a los 65 o al acabar el curso, y en la universidad a los 70. Clases Pasivas o Seguridad Social y pensión."
+meta_descripcion: "Una maestra con 35 años de servicio cobra unos 2.962 € al mes en 2026. Los docentes se jubilan a los 65 (en la universidad, a los 70) o desde los 60."
 url: /jubilacion/docentes/
 categoria: Jubilación
 miga: Jubilación de los docentes
@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "jubilacion docentes 60 años"
   - "jubilacion docentes universitarios"
   - "jubilación docente"
+  - "jubilación docentes canarias"
+  - "jubilacion docentes requisitos"
+  - "jubilación docentes gva"
+  - "jubilación docentes comunidad de madrid"
+  - "jubilación docentes universitarios"
+  - "jubilación docentes nacionales"
+  - "jubilación docentes universitarios investigadores"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-06

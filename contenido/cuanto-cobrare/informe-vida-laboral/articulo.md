@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "informe de vida laboral sms"
   - "informe de vida laboral online"
   - "informe de vida laboral con certificado digital"
+  - "que es informe de vida laboral"
+  - "jubilacion vida laboral"
+  - "cuanto tarda el informe de vida laboral"
+  - "cuando se actualiza el informe de vida laboral"
+  - "como sacar informe de vida laboral"
+  - "que es un informe de vida laboral en españa"
+  - "informe de vida laboral por sms"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 32)
 fecha_actualizacion: 2026-10-20

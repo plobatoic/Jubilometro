@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "hipoteca inversa o nuda propiedad"
   - "hipoteca inversa que es"
   - "como es hipoteca inversa"
+  - "hipoteca inversa requisitos"
+  - "que es hipoteca inversa"
+  - "cuanto pagan por hipoteca inversa"
+  - "como funciona hipoteca inversa"
+  - "que es hipoteca inversa en españa"
+  - "cuanto dan por hipoteca inversa"
+  - "como hacer hipoteca inversa"
 intencion: informativa
 fase_plan: F2 (artículo n.º 82)
 fecha_actualizacion: 2026-11-24

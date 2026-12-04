@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "emigrantes retornados a españa"
   - "que es emigrantes retornados"
   - "emigrantes retornados sepe"
+  - "subsidio emigrantes retornados requisitos"
+  - "cuánto pagan por emigrantes retornados en españa"
+  - "emigrantes retornados que significa"
+  - "emigrantes retornados mayores de 55 años"
+  - "emigrantes retornados gijon"
+  - "emigrantes retornados asturias"
+  - "emigrantes retornados zaidin"
 intencion: informativa
 fase_plan: F3 (artículo extra)
 fecha_actualizacion: 2026-10-14

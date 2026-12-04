@@ -11,6 +11,13 @@ palabras_clave_secundarias:
   - "enfermedades por las que dan incapacidad permanente"
   - "lista de enfermedades que dan incapacidad permanente"
   - "enfermedades que dan derecho a una incapacidad permanente total"
+  - "enfermedades que dan incapacidad permanente en españa"
+  - "incapacidad permanente no contributiva"
+  - "incapacidad permanente no invalidante"
+  - "cuando dan la incapacidad permanente absoluta"
+  - "incapacidad permanente absoluta enfermedades"
+  - "cuando te dan incapacidad permanente total"
+  - "cuando te dan incapacidad permanente parcial"
 intencion: informativa
 fase_plan: F2 (artículo n.º 48)
 fecha_actualizacion: 2026-10-20

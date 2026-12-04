@@ -9,6 +9,13 @@ palabra_clave_principal: pensión de viudedad nuevo matrimonio
 palabras_clave_secundarias:
   - "pension de viudedad compatible con nuevo matrimonio"
   - "pension de viudedad matrimonio requisitos"
+  - "pension de viudedad nuevo matrimonio"
+  - "pension de viudedad matrimonio"
+  - "pension de viudedad nueva ley"
+  - "pension de viudedad y nuevo matrimonio"
+  - "pension de viudedad matrimonio civil"
+  - "pensión de viudedad en caso de divorcio y nuevo matrimonio"
+  - "mantenimiento de la pensión de viudedad por nuevo matrimonio"
 intencion: informativa
 fase_plan: F3 (artículo n.º 40)
 fecha_actualizacion: 2026-10-20
