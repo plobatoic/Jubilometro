@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Ayudas para mayores por comunidad autónoma en 2026"
+titulo_seo: "Ayudas para jubilados y pensionistas por comunidad (2026)"
 h1: "Ayudas para mayores y pensionistas por comunidad autónoma en 2026: complementos a la pensión y servicios"
 meta_descripcion: "Ayudas para mayores por comunidad autónoma en 2026: complementos a la pensión no contributiva y a las pensiones bajas, de Andalucía a Navarra y Euskadi."
 url: /ayudas/ayudas-autonomicas/

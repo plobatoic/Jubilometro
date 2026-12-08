@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Trámites online para mayores: Cl@ve, SMS y la pensión"
+titulo_seo: "Trámites de la Seguridad Social online: Cl@ve, SMS y pensión"
 h1: "Trámites online para mayores: cómo hacer por internet las gestiones de la pensión, paso a paso"
 meta_descripcion: "Trámites online para mayores: cómo registrarte en Cl@ve, sacar la vida laboral o el certificado de tu pensión con un SMS y autorizar a un familiar."
 url: /ayudas/tramites-online/

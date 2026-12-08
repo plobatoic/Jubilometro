@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Informe de vida laboral: errores que rebajan tu pensión"
+titulo_seo: "Informe de vida laboral: cómo pedirlo por SMS y sus errores"
 h1: "Informe de vida laboral: cómo pedirlo, cómo leerlo y cómo corregir los errores que rebajan tu pensión"
 meta_descripcion: "Un periodo que falta en tu vida laboral puede costarte más de 100 € al mes de pensión. Cómo pedir el informe, qué revisar y cómo pedir que lo corrijan."
 url: /cuanto-cobrare/informe-vida-laboral/

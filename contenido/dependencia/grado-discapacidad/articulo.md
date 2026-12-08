@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Grado de discapacidad del 33 % y del 65 %: ventajas y trámite"
+titulo_seo: "Grado de discapacidad 33 % y 65 %: beneficios, IRPF y trámite"
 h1: "Grado de discapacidad del 33 % y del 65 %: qué ventajas da cada uno, cómo se pide y cómo se valora"
 meta_descripcion: "El grado de discapacidad lo reconoce tu comunidad en 6 meses. Con el 33 % pagas menos IRPF; con el 65 %, más ventajas y la PNC. Trámite, baremo y revisión."
 url: /dependencia/grado-discapacidad/

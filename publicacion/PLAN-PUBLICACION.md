@@ -743,3 +743,10 @@ Cada cambio de datos: editar el `articulo.md`, anotarlo en el «Historial de cam
 - Investigación con el autocompletado de Google y Search Console: 5.054 búsquedas reales; mapa en `publicacion/seo/palabras-clave-2026-12-04.csv` y resumen en `palabras-clave-2026-12-04.md`.
 - Títulos SEO nuevos en 9 guías con impresiones (calendario de pago con «paga extra», bomberos, militares, docentes, Guardia Civil, Policía Nacional, centro de día, subida 2027 y tabla de jubilación) y descripción nueva en calendario y docentes. Palabras clave secundarias reales en las 131 guías.
 - Subido sin cambiar fechas de modificación (129 solo metadatos, 2 actualizadas), caché vaciada, comprobar-web correcto e IndexNow de 163 páginas.
+
+### SEO 8/12/2026 (conversación de posicionamiento)
+
+- Tema 2.11.57: foto del autor con texto alternativo (Bing marcaba 131 páginas sin alt).
+- Guía nueva `/cuanto-cobrare/cuanto-cobra-un-jubilado/` (pensión media de noviembre de 2026 por tipo, régimen y provincia; el mayor hueco de búsqueda).
+- Guías con pocas visitas revisadas (`publicacion/seo/guias-pocas-visitas-2026-12-08.md`): ninguna se elimina; 7 títulos nuevos.
+
