@@ -1,5 +1,5 @@
 {
- "duracion": 33.7,
+ "duracion": 45.23,
  "escenas": [
   {
    "ini": -1,
@@ -19,7 +19,11 @@
   },
   {
    "ini": 28.627,
-   "fin": 34.7
+   "fin": 40.143
+  },
+  {
+   "ini": 40.143,
+   "fin": 46.23
   }
  ],
  "palabras": [
@@ -462,70 +466,274 @@
    "tramo": 13
   },
   {
-   "texto": "Si",
+   "texto": "Y",
    "ini": 28.747,
-   "fin": 28.924,
+   "fin": 28.774,
    "tramo": 14
   },
   {
-   "texto": "te",
-   "ini": 28.924,
-   "fin": 29.101,
+   "texto": "puedes",
+   "ini": 28.774,
+   "fin": 28.87,
    "tramo": 14
   },
   {
-   "texto": "gusta",
-   "ini": 29.101,
-   "fin": 29.454,
+   "texto": "elegir:",
+   "ini": 28.87,
+   "fin": 28.966,
    "tramo": 14
+  },
+  {
+   "texto": "el",
+   "ini": 29.232,
+   "fin": 29.453,
+   "tramo": 15
+  },
+  {
+   "texto": "4",
+   "ini": 29.453,
+   "fin": 29.969,
+   "tramo": 15
+  },
+  {
+   "texto": "%",
+   "ini": 29.969,
+   "fin": 30.706,
+   "tramo": 15
+  },
+  {
+   "texto": "más",
+   "ini": 30.706,
+   "fin": 31.001,
+   "tramo": 15
+  },
+  {
+   "texto": "para",
+   "ini": 31.001,
+   "fin": 31.369,
+   "tramo": 15
+  },
+  {
+   "texto": "siempre,",
+   "ini": 31.369,
+   "fin": 31.959,
+   "tramo": 15
+  },
+  {
+   "texto": "el",
+   "ini": 32.18,
+   "fin": 32.361,
+   "tramo": 16
+  },
+  {
+   "texto": "pago",
+   "ini": 32.361,
+   "fin": 32.663,
+   "tramo": 16
+  },
+  {
+   "texto": "único,",
+   "ini": 32.663,
+   "fin": 33.025,
+   "tramo": 16
+  },
+  {
+   "texto": "o",
+   "ini": 33.261,
+   "fin": 33.359,
+   "tramo": 17
+  },
+  {
+   "texto": "una",
+   "ini": 33.359,
+   "fin": 33.555,
+   "tramo": 17
+  },
+  {
+   "texto": "combinación",
+   "ini": 33.555,
+   "fin": 34.141,
+   "tramo": 17
+  },
+  {
+   "texto": "de",
+   "ini": 34.141,
+   "fin": 34.288,
+   "tramo": 17
+  },
+  {
+   "texto": "los",
+   "ini": 34.288,
+   "fin": 34.483,
+   "tramo": 17
+  },
+  {
+   "texto": "dos.",
+   "ini": 34.483,
+   "fin": 34.679,
+   "tramo": 17
+  },
+  {
+   "texto": "Eso",
+   "ini": 34.975,
+   "fin": 35.183,
+   "tramo": 18
+  },
+  {
+   "texto": "sí,",
+   "ini": 35.183,
+   "fin": 35.34,
+   "tramo": 18
+  },
+  {
+   "texto": "tienes",
+   "ini": 35.34,
+   "fin": 35.704,
+   "tramo": 18
+  },
+  {
+   "texto": "que",
+   "ini": 35.704,
+   "fin": 35.913,
+   "tramo": 18
+  },
+  {
+   "texto": "haber",
+   "ini": 35.913,
+   "fin": 36.225,
+   "tramo": 18
+  },
+  {
+   "texto": "cumplido",
+   "ini": 36.225,
+   "fin": 36.694,
+   "tramo": 18
   },
   {
    "texto": "tu",
-   "ini": 29.454,
-   "fin": 29.631,
-   "tramo": 14
+   "ini": 36.694,
+   "fin": 36.85,
+   "tramo": 18
+  },
+  {
+   "texto": "edad",
+   "ini": 36.85,
+   "fin": 37.111,
+   "tramo": 18
+  },
+  {
+   "texto": "ordinaria",
+   "ini": 37.111,
+   "fin": 37.632,
+   "tramo": 18
+  },
+  {
+   "texto": "y",
+   "ini": 37.632,
+   "fin": 37.736,
+   "tramo": 18
+  },
+  {
+   "texto": "tener",
+   "ini": 37.736,
+   "fin": 38.048,
+   "tramo": 18
+  },
+  {
+   "texto": "al",
+   "ini": 38.048,
+   "fin": 38.205,
+   "tramo": 18
+  },
+  {
+   "texto": "menos",
+   "ini": 38.205,
+   "fin": 38.517,
+   "tramo": 18
+  },
+  {
+   "texto": "15",
+   "ini": 38.517,
+   "fin": 38.882,
+   "tramo": 18
+  },
+  {
+   "texto": "años",
+   "ini": 38.882,
+   "fin": 39.142,
+   "tramo": 18
+  },
+  {
+   "texto": "cotizados.",
+   "ini": 39.142,
+   "fin": 39.663,
+   "tramo": 18
+  },
+  {
+   "texto": "Si",
+   "ini": 40.263,
+   "fin": 40.44,
+   "tramo": 19
+  },
+  {
+   "texto": "te",
+   "ini": 40.44,
+   "fin": 40.617,
+   "tramo": 19
+  },
+  {
+   "texto": "gusta",
+   "ini": 40.617,
+   "fin": 40.97,
+   "tramo": 19
+  },
+  {
+   "texto": "tu",
+   "ini": 40.97,
+   "fin": 41.147,
+   "tramo": 19
   },
   {
    "texto": "trabajo,",
-   "ini": 29.631,
-   "fin": 30.103,
-   "tramo": 14
+   "ini": 41.147,
+   "fin": 41.618,
+   "tramo": 19
   },
   {
    "texto": "seguir",
-   "ini": 30.103,
-   "fin": 30.515,
-   "tramo": 14
+   "ini": 41.618,
+   "fin": 42.031,
+   "tramo": 19
   },
   {
    "texto": "puede",
-   "ini": 30.515,
-   "fin": 30.869,
-   "tramo": 14
+   "ini": 42.031,
+   "fin": 42.385,
+   "tramo": 19
   },
   {
    "texto": "salir",
-   "ini": 30.869,
-   "fin": 31.222,
-   "tramo": 14
+   "ini": 42.385,
+   "fin": 42.738,
+   "tramo": 19
   },
   {
    "texto": "a",
-   "ini": 31.222,
-   "fin": 31.34,
-   "tramo": 14
+   "ini": 42.738,
+   "fin": 42.856,
+   "tramo": 19
   },
   {
    "texto": "cuenta.",
-   "ini": 31.34,
-   "fin": 31.753,
-   "tramo": 14
+   "ini": 42.856,
+   "fin": 43.269,
+   "tramo": 19
   },
   {
    "texto": "Guárdatelo.",
-   "ini": 32.057,
-   "fin": 32.8,
-   "tramo": 15
+   "ini": 43.573,
+   "fin": 44.33,
+   "tramo": 20
   }
  ]
 }
