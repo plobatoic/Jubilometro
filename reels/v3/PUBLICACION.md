@@ -13,5 +13,5 @@ Formatos: **tarjetas** (azul marino) prioridad Facebook y X · **3D** (abuelo) p
 | Lun 21-12 | s2/06-despido-60 | tarjetas | Despedido a los 60: 3 pasos hasta jubilarte. #despido #jubilacion |
 | Mar 22-12 | s2/07-demorada | 3D | Retrasar la jubilación: +4 % por año. #jubilaciondemorada #pension |
 | Mié 23-12 | s2/08-involuntaria | tarjetas | Anticipada voluntaria o involuntaria: 2 o 4 años. #jubilacionanticipada |
-| Jue 24-12 | s2/09-marta-anticipada | 3D | Jubilarse 2 años antes le cuesta a Marta un 21 %. #jubilacion #pension |
-| Vie 25-12 | s2/10-quince-o-37 | 3D | 15 años = 50 %, 37 años = 100 %. #pension #cotizacion |
+| Sáb 26-12 | s2/09-marta-anticipada | 3D | Jubilarse 2 años antes le cuesta a Marta un 21 %. #jubilacion #pension |
+| Lun 28-12 | s2/10-quince-o-37 | 3D | 15 años = 50 %, 37 años = 100 %. #pension #cotizacion |
