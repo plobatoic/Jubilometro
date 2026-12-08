@@ -11,9 +11,7 @@ Pero al adelantarse 2 años con menos de 38 años y medio cotizados, el recorte 
 
 Se queda en 1.185 euros al mes. Para siempre.
 
-Si esperase solo 9 meses más, el recorte bajaría bastante. Haz números antes de firmar.
-
-Guárdatelo.`,
+Si esperase solo 9 meses más, el recorte bajaría bastante. Haz números antes de firmar, y guárdatelo.`,
   escenas: [
     { clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "piensa", cara: "neutra" } }, atrezo: [{ tipo: "bocadillo", quien: "rosa", texto: "?", t: 0.3, hasta: 2.4 }] },
@@ -45,7 +43,7 @@ Guárdatelo.`,
         <div class="kicker">Esperando solo</div>
         <div class="cifra m azul" data-a="pop">9 meses</div>
         <div class="titular s" data-a="sube">el recorte baja bastante</div>` },
-    { en: "Guárdatelo", clase: "arriba", transicion: "sube",
+    { en: "Haz números", clase: "arriba", transicion: "sube",
       animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "saluda", cara: "feliz" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } } },
       html: cta("Haz números <mark>antes de firmar</mark>", "Coeficientes reductores, art. 208 LGSS. Ejemplo ilustrativo con 35 años cotizados.") },
   ],
