@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.55' );
+define( 'JM_THEME_VER', '2.11.56' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -581,9 +581,11 @@ add_shortcode( 'jm_guias', function () {
  * ------------------------------------------------------------------ */
 // Las zonas de redacción y los huecos de anuncio vacíos solo existen para el editor conectado:
 // a los lectores y a Google no se les envían (antes solo se ocultaban con CSS).
+// Desde el 8/12/2026 los huecos de anuncio vacíos tampoco se enseñan al editor (el titular quiere la web limpia).
 add_filter( 'the_content', function ( $html ) {
-	if ( is_user_logged_in() ) { return $html; }
-	$html = preg_replace( '#<section class="jm-zone"[^>]*>.*?</section>#s', '', $html );
+	if ( ! is_user_logged_in() ) {
+		$html = preg_replace( '#<section class="jm-zone"[^>]*>.*?</section>#s', '', $html );
+	}
 	return preg_replace_callback( '#<aside class="jm-ad"[^>]*>.*?</aside>#s', function ( $m ) {
 		return false !== strpos( $m[0], 'adsbygoogle' ) ? $m[0] : '';
 	}, $html );

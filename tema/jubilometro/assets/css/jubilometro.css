@@ -708,7 +708,7 @@ html body .jm-mast__search input { flex: 1; min-width: 0; border: 0; outline: 0;
 .jm-ad__slot ins { display: block; width: 100%; min-height: var(--jm-ad-h); }
 .jm-ad__slot:has(ins) { background: none; border: 0; padding: 0; }
 .jm-section > .jm-ad { margin-block: 0; }
-body:not(.jm-ads-on):not(.logged-in) .jm-ad { display: none; }
+body:not(.jm-ads-on) .jm-ad { display: none; }
 
 /* 18. NOVEDADES NORMATIVAS (apuntes del BOE) ------------------------------ */
 .jm-updates { display: grid; gap: 2.5rem; }
