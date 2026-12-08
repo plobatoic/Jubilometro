@@ -1,0 +1,637 @@
+{
+ "duracion": 39.08,
+ "escenas": [
+  {
+   "ini": -1,
+   "fin": 6.522
+  },
+  {
+   "ini": 6.522,
+   "fin": 12.658
+  },
+  {
+   "ini": 12.658,
+   "fin": 18.154
+  },
+  {
+   "ini": 18.154,
+   "fin": 25.637
+  },
+  {
+   "ini": 25.637,
+   "fin": 35.412
+  },
+  {
+   "ini": 35.412,
+   "fin": 40.08
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Rosa",
+   "ini": 0.1,
+   "fin": 0.361,
+   "tramo": 0
+  },
+  {
+   "texto": "tiene",
+   "ini": 0.361,
+   "fin": 0.675,
+   "tramo": 0
+  },
+  {
+   "texto": "56",
+   "ini": 0.886,
+   "fin": 1.748,
+   "tramo": 1
+  },
+  {
+   "texto": "años",
+   "ini": 1.748,
+   "fin": 2.036,
+   "tramo": 1
+  },
+  {
+   "texto": "y",
+   "ini": 2.036,
+   "fin": 2.15,
+   "tramo": 1
+  },
+  {
+   "texto": "se",
+   "ini": 2.15,
+   "fin": 2.323,
+   "tramo": 1
+  },
+  {
+   "texto": "le",
+   "ini": 2.323,
+   "fin": 2.495,
+   "tramo": 1
+  },
+  {
+   "texto": "acaba",
+   "ini": 2.495,
+   "fin": 2.84,
+   "tramo": 1
+  },
+  {
+   "texto": "el",
+   "ini": 2.84,
+   "fin": 3.013,
+   "tramo": 1
+  },
+  {
+   "texto": "paro.",
+   "ini": 3.013,
+   "fin": 3.3,
+   "tramo": 1
+  },
+  {
+   "texto": "Lo",
+   "ini": 3.674,
+   "fin": 3.814,
+   "tramo": 2
+  },
+  {
+   "texto": "que",
+   "ini": 3.814,
+   "fin": 3.999,
+   "tramo": 2
+  },
+  {
+   "texto": "no",
+   "ini": 3.999,
+   "fin": 4.139,
+   "tramo": 2
+  },
+  {
+   "texto": "sabe",
+   "ini": 4.139,
+   "fin": 4.371,
+   "tramo": 2
+  },
+  {
+   "texto": "es",
+   "ini": 4.371,
+   "fin": 4.51,
+   "tramo": 2
+  },
+  {
+   "texto": "que",
+   "ini": 4.51,
+   "fin": 4.696,
+   "tramo": 2
+  },
+  {
+   "texto": "puede",
+   "ini": 4.696,
+   "fin": 4.974,
+   "tramo": 2
+  },
+  {
+   "texto": "cobrar",
+   "ini": 4.974,
+   "fin": 5.299,
+   "tramo": 2
+  },
+  {
+   "texto": "hasta",
+   "ini": 5.299,
+   "fin": 5.578,
+   "tramo": 2
+  },
+  {
+   "texto": "jubilarse.",
+   "ini": 5.578,
+   "fin": 6.042,
+   "tramo": 2
+  },
+  {
+   "texto": "Es",
+   "ini": 6.642,
+   "fin": 6.799,
+   "tramo": 3
+  },
+  {
+   "texto": "el",
+   "ini": 6.799,
+   "fin": 6.957,
+   "tramo": 3
+  },
+  {
+   "texto": "subsidio",
+   "ini": 6.957,
+   "fin": 7.43,
+   "tramo": 3
+  },
+  {
+   "texto": "para",
+   "ini": 7.43,
+   "fin": 7.692,
+   "tramo": 3
+  },
+  {
+   "texto": "mayores",
+   "ini": 7.692,
+   "fin": 8.113,
+   "tramo": 3
+  },
+  {
+   "texto": "de",
+   "ini": 8.113,
+   "fin": 8.27,
+   "tramo": 3
+  },
+  {
+   "texto": "52:",
+   "ini": 8.27,
+   "fin": 9.005,
+   "tramo": 3
+  },
+  {
+   "texto": "480",
+   "ini": 9.326,
+   "fin": 10.435,
+   "tramo": 4
+  },
+  {
+   "texto": "euros",
+   "ini": 10.435,
+   "fin": 10.752,
+   "tramo": 4
+  },
+  {
+   "texto": "al",
+   "ini": 10.752,
+   "fin": 10.911,
+   "tramo": 4
+  },
+  {
+   "texto": "mes",
+   "ini": 10.911,
+   "fin": 11.122,
+   "tramo": 4
+  },
+  {
+   "texto": "en",
+   "ini": 11.122,
+   "fin": 11.28,
+   "tramo": 4
+  },
+  {
+   "texto": "2026.",
+   "ini": 11.28,
+   "fin": 12.178,
+   "tramo": 4
+  },
+  {
+   "texto": "Y",
+   "ini": 12.778,
+   "fin": 12.869,
+   "tramo": 5
+  },
+  {
+   "texto": "no",
+   "ini": 12.869,
+   "fin": 13.006,
+   "tramo": 5
+  },
+  {
+   "texto": "se",
+   "ini": 13.263,
+   "fin": 13.447,
+   "tramo": 6
+  },
+  {
+   "texto": "acaba",
+   "ini": 13.447,
+   "fin": 13.814,
+   "tramo": 6
+  },
+  {
+   "texto": "a",
+   "ini": 13.814,
+   "fin": 13.936,
+   "tramo": 6
+  },
+  {
+   "texto": "los",
+   "ini": 13.936,
+   "fin": 14.181,
+   "tramo": 6
+  },
+  {
+   "texto": "pocos",
+   "ini": 14.181,
+   "fin": 14.548,
+   "tramo": 6
+  },
+  {
+   "texto": "meses:",
+   "ini": 14.548,
+   "fin": 14.915,
+   "tramo": 6
+  },
+  {
+   "texto": "dura",
+   "ini": 15.201,
+   "fin": 15.489,
+   "tramo": 7
+  },
+  {
+   "texto": "hasta",
+   "ini": 15.489,
+   "fin": 15.834,
+   "tramo": 7
+  },
+  {
+   "texto": "su",
+   "ini": 15.834,
+   "fin": 16.006,
+   "tramo": 7
+  },
+  {
+   "texto": "edad",
+   "ini": 16.006,
+   "fin": 16.294,
+   "tramo": 7
+  },
+  {
+   "texto": "ordinaria",
+   "ini": 16.294,
+   "fin": 16.869,
+   "tramo": 7
+  },
+  {
+   "texto": "de",
+   "ini": 16.869,
+   "fin": 17.041,
+   "tramo": 7
+  },
+  {
+   "texto": "jubilación.",
+   "ini": 17.041,
+   "fin": 17.674,
+   "tramo": 7
+  },
+  {
+   "texto": "Además,",
+   "ini": 18.274,
+   "fin": 18.831,
+   "tramo": 8
+  },
+  {
+   "texto": "el",
+   "ini": 19.064,
+   "fin": 19.221,
+   "tramo": 9
+  },
+  {
+   "texto": "SEPE",
+   "ini": 19.221,
+   "fin": 19.482,
+   "tramo": 9
+  },
+  {
+   "texto": "le",
+   "ini": 19.482,
+   "fin": 19.639,
+   "tramo": 9
+  },
+  {
+   "texto": "cotiza",
+   "ini": 19.639,
+   "fin": 20.004,
+   "tramo": 9
+  },
+  {
+   "texto": "por",
+   "ini": 20.004,
+   "fin": 20.213,
+   "tramo": 9
+  },
+  {
+   "texto": "ella",
+   "ini": 20.213,
+   "fin": 20.474,
+   "tramo": 9
+  },
+  {
+   "texto": "sobre",
+   "ini": 20.474,
+   "fin": 20.788,
+   "tramo": 9
+  },
+  {
+   "texto": "1.780",
+   "ini": 20.788,
+   "fin": 21.937,
+   "tramo": 9
+  },
+  {
+   "texto": "euros",
+   "ini": 21.937,
+   "fin": 22.25,
+   "tramo": 9
+  },
+  {
+   "texto": "con",
+   "ini": 22.25,
+   "fin": 22.459,
+   "tramo": 9
+  },
+  {
+   "texto": "50",
+   "ini": 22.459,
+   "fin": 22.981,
+   "tramo": 9
+  },
+  {
+   "texto": "al",
+   "ini": 22.981,
+   "fin": 23.138,
+   "tramo": 9
+  },
+  {
+   "texto": "mes.",
+   "ini": 23.138,
+   "fin": 23.347,
+   "tramo": 9
+  },
+  {
+   "texto": "Eso",
+   "ini": 23.709,
+   "fin": 23.924,
+   "tramo": 10
+  },
+  {
+   "texto": "cuenta",
+   "ini": 23.924,
+   "fin": 24.299,
+   "tramo": 10
+  },
+  {
+   "texto": "para",
+   "ini": 24.299,
+   "fin": 24.567,
+   "tramo": 10
+  },
+  {
+   "texto": "su",
+   "ini": 24.567,
+   "fin": 24.728,
+   "tramo": 10
+  },
+  {
+   "texto": "pensión.",
+   "ini": 24.728,
+   "fin": 25.157,
+   "tramo": 10
+  },
+  {
+   "texto": "¿Qué",
+   "ini": 25.757,
+   "fin": 26.004,
+   "tramo": 11
+  },
+  {
+   "texto": "le",
+   "ini": 26.004,
+   "fin": 26.189,
+   "tramo": 11
+  },
+  {
+   "texto": "piden?",
+   "ini": 26.189,
+   "fin": 26.559,
+   "tramo": 11
+  },
+  {
+   "texto": "Tener",
+   "ini": 26.825,
+   "fin": 27.162,
+   "tramo": 12
+  },
+  {
+   "texto": "cotizado",
+   "ini": 27.162,
+   "fin": 27.668,
+   "tramo": 12
+  },
+  {
+   "texto": "lo",
+   "ini": 27.668,
+   "fin": 27.836,
+   "tramo": 12
+  },
+  {
+   "texto": "necesario",
+   "ini": 27.836,
+   "fin": 28.398,
+   "tramo": 12
+  },
+  {
+   "texto": "para",
+   "ini": 28.398,
+   "fin": 28.679,
+   "tramo": 12
+  },
+  {
+   "texto": "jubilarse,",
+   "ini": 28.679,
+   "fin": 29.241,
+   "tramo": 12
+  },
+  {
+   "texto": "salvo",
+   "ini": 29.241,
+   "fin": 29.578,
+   "tramo": 12
+  },
+  {
+   "texto": "la",
+   "ini": 29.578,
+   "fin": 29.746,
+   "tramo": 12
+  },
+  {
+   "texto": "edad,",
+   "ini": 29.746,
+   "fin": 30.027,
+   "tramo": 12
+  },
+  {
+   "texto": "y",
+   "ini": 30.24,
+   "fin": 30.349,
+   "tramo": 13
+  },
+  {
+   "texto": "que",
+   "ini": 30.349,
+   "fin": 30.568,
+   "tramo": 13
+  },
+  {
+   "texto": "sus",
+   "ini": 30.568,
+   "fin": 30.786,
+   "tramo": 13
+  },
+  {
+   "texto": "rentas",
+   "ini": 30.786,
+   "fin": 31.168,
+   "tramo": 13
+  },
+  {
+   "texto": "propias",
+   "ini": 31.168,
+   "fin": 31.604,
+   "tramo": 13
+  },
+  {
+   "texto": "no",
+   "ini": 31.604,
+   "fin": 31.768,
+   "tramo": 13
+  },
+  {
+   "texto": "pasen",
+   "ini": 31.768,
+   "fin": 32.095,
+   "tramo": 13
+  },
+  {
+   "texto": "de",
+   "ini": 32.095,
+   "fin": 32.259,
+   "tramo": 13
+  },
+  {
+   "texto": "915",
+   "ini": 32.259,
+   "fin": 33.241,
+   "tramo": 13
+  },
+  {
+   "texto": "euros",
+   "ini": 33.241,
+   "fin": 33.568,
+   "tramo": 13
+  },
+  {
+   "texto": "con",
+   "ini": 33.568,
+   "fin": 33.786,
+   "tramo": 13
+  },
+  {
+   "texto": "75",
+   "ini": 33.786,
+   "fin": 34.55,
+   "tramo": 13
+  },
+  {
+   "texto": "al",
+   "ini": 34.55,
+   "fin": 34.714,
+   "tramo": 13
+  },
+  {
+   "texto": "mes.",
+   "ini": 34.714,
+   "fin": 34.932,
+   "tramo": 13
+  },
+  {
+   "texto": "Guárdatelo,",
+   "ini": 35.532,
+   "fin": 36.236,
+   "tramo": 14
+  },
+  {
+   "texto": "o",
+   "ini": 36.497,
+   "fin": 36.603,
+   "tramo": 15
+  },
+  {
+   "texto": "pásaselo",
+   "ini": 36.603,
+   "fin": 37.076,
+   "tramo": 15
+  },
+  {
+   "texto": "a",
+   "ini": 37.076,
+   "fin": 37.181,
+   "tramo": 15
+  },
+  {
+   "texto": "quien",
+   "ini": 37.181,
+   "fin": 37.496,
+   "tramo": 15
+  },
+  {
+   "texto": "esté",
+   "ini": 37.496,
+   "fin": 37.759,
+   "tramo": 15
+  },
+  {
+   "texto": "en",
+   "ini": 37.759,
+   "fin": 37.917,
+   "tramo": 15
+  },
+  {
+   "texto": "paro.",
+   "ini": 37.917,
+   "fin": 38.18,
+   "tramo": 15
+  }
+ ]
+}
