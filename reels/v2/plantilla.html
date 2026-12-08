@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+body.ficha{--bg:#0b1a33;--bg2:#12284d;--card:#fff;--ink:#0f1d36;--mut:#6a7a96;--acc:#ffc845;--ok:#21b37f;--bad:#e5484d;--txt:#fff;--blue:#3f86f0}
+body.caso{--bg:#fff6e8;--bg2:#ffe7c2;--card:#fff;--ink:#1d2433;--mut:#7b6f5c;--acc:#ff7a2f;--ok:#1aa673;--bad:#e0413f;--txt:#1d2433;--blue:#2f6fe0}
+#bg{position:absolute;inset:0;background:var(--bg)}
+body.ficha #bg{background:radial-gradient(1100px 800px at 90% -5%,#1f4382 0%,transparent 60%),radial-gradient(900px 900px at -10% 105%,#0f3b3a 0%,transparent 60%),var(--bg)}
+body.ficha #bg:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.035) 2px,transparent 2px);background-size:90px 90px}
+body.caso #bg{background:radial-gradient(1000px 700px at 50% 0%,#ffe1b0 0%,transparent 65%),var(--bg)}
+#prog{position:absolute;top:0;left:0;height:12px;background:var(--acc);z-index:9}
+header{position:absolute;top:52px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.marca{font-weight:900;font-size:40px;letter-spacing:1px;color:var(--txt)}
+.marca b{color:var(--acc)}
+.pill{background:var(--acc);color:#111;font-weight:900;font-size:26px;padding:10px 22px;border-radius:40px;letter-spacing:.5px}
+#stage{position:absolute;left:0;right:0;top:150px;height:1390px}
+#sub{position:absolute;left:36px;right:36px;top:1580px;text-align:center;font-size:64px;font-weight:900;line-height:1.12;color:#fff;-webkit-text-stroke:12px #0a1222;paint-order:stroke fill;text-transform:uppercase;z-index:6}
+#sub span{display:inline-block;margin:0 10px}
+#sub span.on{color:var(--acc)}
+#fuente{position:absolute;left:56px;right:56px;top:1830px;font-size:24px;font-weight:700;color:var(--mut);text-align:center}
+body.ficha #fuente{color:#8fa3c7}
+/* componentes */
+.abs{position:absolute}
+.big{font-weight:900;line-height:.95;letter-spacing:-3px;text-align:center}
+.card{background:var(--card);border-radius:36px;box-shadow:0 22px 50px rgba(0,0,0,.28);color:var(--ink)}
+.kicker{font-size:38px;font-weight:900;letter-spacing:2px;text-transform:uppercase;text-align:center}
+.row{display:flex;align-items:center;gap:26px;padding:30px 38px;border-top:3px solid #edf0f5;font-size:44px;font-weight:800}
+.row:first-child{border-top:none}
+.row .n{font-size:64px;font-weight:900;min-width:240px;text-align:right}
+.chip{display:inline-block;padding:8px 22px;border-radius:30px;font-weight:900;font-size:30px;color:#fff}
+</style></head><body>
+<div id="bg"></div><div id="prog"></div>
+<header><div class="marca">JUBILÓ<b>METRO</b></div><div class="pill" id="pill">DATOS 2027</div></header>
+<div id="stage"></div>
+<div id="sub"></div>
+<div id="fuente"></div>
+<script>
+let D, E;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)}, back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ap=(k,dy=60)=>`opacity:${ease(k)};transform:translateY(${(1-ease(k))*dy}px) scale(${.92+.08*back(k)})`;
+const num=(v,k)=>{const s=String(v);const m=s.match(/^(\d+)(.*)$/);if(!m)return s;return Math.round(+m[1]*ease(k))+m[2]};
+// Muñeco redondo (tipo CASO)
+function avatar(x,y,s,c,mood,t){const b=Math.sin(t*6)*4, m={happy:'M-26 20 Q0 44 26 20',sad:'M-26 34 Q0 12 26 34',worry:'M-24 28 Q-8 20 0 28 Q8 36 24 28',neutral:'M-22 28 L22 28'}[mood||'neutral'];
+ return `<svg class="abs" style="left:${x-130*s}px;top:${y-170*s+b}px" width="${260*s}" height="${380*s}" viewBox="-130 -170 260 380">
+ <rect x="-70" y="60" width="140" height="150" rx="60" fill="${c}" stroke="#1d2433" stroke-width="8"/>
+ <circle r="110" fill="#ffd9b8" stroke="#1d2433" stroke-width="8"/>
+ ${c==='#b05cff'?'<path d="M-112 -10 Q-120 -120 0 -118 Q120 -120 112 -10 Q90 -80 0 -82 Q-90 -80 -112 -10Z" fill="#c9c3bd" stroke="#1d2433" stroke-width="8"/>':'<path d="M-108 -30 Q-100 -118 0 -116 Q100 -118 108 -30 Q70 -90 0 -86 Q-70 -90 -108 -30Z" fill="#3b2f2a" stroke="#1d2433" stroke-width="8"/>'}
+ <circle cx="-38" cy="-8" r="13" fill="#1d2433"/><circle cx="38" cy="-8" r="13" fill="#1d2433"/>
+ ${Math.sin(t*2.3)>.97?'<rect x="-52" y="-10" width="28" height="6" fill="#ffd9b8"/><rect x="24" y="-10" width="28" height="6" fill="#ffd9b8"/>':''}
+ <path d="${m}" stroke="#1d2433" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <circle cx="-66" cy="22" r="14" fill="#ff9f9f" opacity=".6"/><circle cx="66" cy="22" r="14" fill="#ff9f9f" opacity=".6"/></svg>`}
+const C={
+ hook:(s,u)=>`<div class="abs" style="left:40px;right:40px;top:${s.y||120}px;${ap(u/.35)}">
+   ${s.kicker?`<div class="kicker" style="color:var(--acc)">${s.kicker}</div>`:''}
+   <div class="big" style="font-size:${s.size||150}px;color:var(--txt);margin-top:20px">${s.t}</div>
+   ${s.sub?`<div class="kicker" style="color:var(--txt);opacity:.85;margin-top:34px;font-size:46px;letter-spacing:0;text-transform:none;font-weight:800">${s.sub}</div>`:''}</div>`,
+ cifra:(s,u)=>`<div class="abs" style="left:40px;right:40px;top:${s.y||140}px;text-align:center;${ap(u/.3)}">
+   <div class="kicker" style="color:${s.col||'var(--acc)'}">${s.k}</div>
+   <div class="big" style="font-size:${s.size||330}px;color:${s.col||'var(--acc)'};text-shadow:0 12px 0 rgba(0,0,0,.18)">${num(s.n,u/.8)}</div>
+   <div class="card" style="display:inline-block;padding:30px 44px;margin-top:30px;font-size:50px;font-weight:900;${ap((u-.5)/.4)}">${s.d}</div></div>`,
+ tabla:(s,u)=>`<div class="abs card" style="left:56px;right:56px;top:${s.y||120}px;overflow:hidden;${ap(u/.3)}">
+   ${s.tit?`<div style="background:var(--ink);color:#fff;font-size:38px;font-weight:900;padding:26px 38px;letter-spacing:1px">${s.tit}</div>`:''}
+   ${s.rows.map((r,i)=>{const on=s.on===undefined||s.on===i;return `<div class="row" style="opacity:${ease((u-.3-i*.35)/.3)*(on?1:.35)};background:${on&&s.on!==undefined?'#fff6d6':'transparent'}"><span class="n" style="color:${r[2]||'var(--blue)'}">${r[0]}</span><span>${r[1]}</span></div>`}).join('')}</div>`,
+ vida:(s,u)=>{ // barra de vida laboral: tramos [desde,hasta,color], ventana últimos 15
+   const W=900,x0=90,a0=s.desde,a1=s.hasta,X=a=>x0+(a-a0)/(a1-a0)*W, k=ease(u/1.2);
+   return `<div class="abs" style="left:0;right:0;top:${s.y||200}px;${ap(u/.3)}"><div class="kicker" style="color:var(--txt)">${s.tit}</div>
+   <svg width="1080" height="560" style="margin-top:30px">
+    <rect x="${x0}" y="150" width="${W}" height="110" rx="20" fill="#e7e1d6" stroke="#1d2433" stroke-width="6"/>
+    ${s.tramos.map(t=>`<rect x="${X(t[0])}" y="150" width="${(X(Math.min(t[1],a0+(a1-a0)*k))-X(t[0]))>0?X(Math.min(t[1],a0+(a1-a0)*k))-X(t[0]):0}" height="110" rx="14" fill="${t[2]}"/>`).join('')}
+    ${s.ventana?`<rect x="${X(s.ventana[0])}" y="110" width="${X(s.ventana[1])-X(s.ventana[0])}" height="190" rx="22" fill="none" stroke="var(--bad)" stroke-width="10" stroke-dasharray="26 16" opacity="${ease((u-1.3)/.4)}"/>
+    <text x="540" y="360" text-anchor="middle" font-size="44" font-weight="900" fill="var(--bad)" opacity="${ease((u-1.5)/.4)}">${s.vtxt}</text>`:''}
+    ${s.marcas.map(m=>`<text x="${X(m[0])}" y="${m[2]||120}" text-anchor="middle" font-size="40" font-weight="900" fill="var(--ink)">${m[1]}</text>`).join('')}
+   </svg></div>`},
+ check:(s,u)=>`<div class="abs" style="left:56px;right:56px;top:${s.y||140}px">${s.tit?`<div class="kicker" style="color:var(--txt);margin-bottom:30px">${s.tit}</div>`:''}
+   ${s.items.map((it,i)=>`<div class="card" style="display:flex;align-items:center;gap:30px;padding:34px 40px;margin-bottom:28px;font-size:48px;font-weight:900;${ap((u-.2-i*.45)/.3)}">
+   <span style="flex:none;width:96px;height:96px;border-radius:50%;background:${it[0]?'var(--ok)':'var(--bad)'};color:#fff;display:flex;align-items:center;justify-content:center;font-size:64px">${it[0]?'✓':'✕'}</span><span>${it[1]}</span></div>`).join('')}</div>`,
+ sello:(s,u)=>`<div class="abs" style="left:0;right:0;top:${s.y||300}px;text-align:center"><div style="display:inline-block;border:16px solid ${s.col||'var(--bad)'};color:${s.col||'var(--bad)'};border-radius:30px;padding:30px 60px;font-size:${s.size||120}px;font-weight:900;transform:rotate(-8deg) scale(${1.6-.6*back(u/.35)});opacity:${ease(u/.2)}">${s.t}</div>
+   ${s.d?`<div class="card" style="display:inline-block;margin-top:70px;padding:30px 44px;font-size:46px;font-weight:900;${ap((u-.6)/.4)}">${s.d}</div>`:''}</div>`,
+ barra:(s,u)=>{const k=ease((u-.4)/1.1)*s.pct;return `<div class="abs" style="left:80px;right:80px;top:${s.y}px;${ap((u-.2)/.3)}"><div style="display:flex;justify-content:space-between;font-size:40px;font-weight:900;color:var(--txt);opacity:.8"><span>${s.l}</span><span>${s.r}</span></div><div style="margin-top:16px;height:90px;border-radius:45px;background:rgba(255,255,255,.12);border:5px solid rgba(255,255,255,.35);overflow:hidden"><div style="height:100%;width:${k}%;background:${s.col||'var(--acc)'};border-radius:45px"></div></div><div style="margin-top:22px;text-align:center;font-size:44px;font-weight:900;color:${s.col||'var(--acc)'}">${s.txt||''}</div></div>`},
+ cierre:(s,u)=>`<div class="abs" style="left:40px;right:40px;top:${s.y||180}px;text-align:center">
+   <div class="big" style="font-size:136px;color:var(--acc);${ap(u/.35)}">GUÁRDATELO</div>
+   <div class="kicker" style="color:var(--txt);margin-top:40px;font-size:52px;${ap((u-.5)/.35)}">📌 y compártelo</div>
+   <div class="card" style="display:inline-block;margin-top:80px;padding:34px 60px;font-size:56px;font-weight:900;${ap((u-1)/.35)}">jubilometro.com</div></div>`,
+};
+function init(d){D=d; E=window.VIDEO; document.body.className=E.tipo; document.getElementById('pill').textContent=E.pill||'DATOS 2027'; document.getElementById('fuente').textContent=E.fuente||''}
+function render(t){
+  const S=D.segs; let p=S.findIndex(s=>t<s.end); if(p<0)p=S.length-1; const u=t-S[p].start;
+  const sc=E.escenas[p]; let h=(sc.parts||[sc]).map(x=>C[x.c](x,u-(x.at||0))).join('');
+  if(sc.av){const a=sc.av; h+=avatar(a.x||540,a.y||1220,a.s||1,a.col||'#ff7a2f',a.mood,t)+(a.dice?`<div class="abs card" style="left:${(a.x||540)-330}px;width:660px;top:${(a.y||1220)-430}px;padding:26px 34px;font-size:42px;font-weight:900;text-align:center;${ap((u-.3)/.3,30)}">${a.dice}</div>`:'')}
+  if(sc.nombre)h+=`<div class="abs chip" style="left:56px;top:${sc.nombre[1]||40}px;background:var(--acc);font-size:34px">${sc.nombre[0]}</div>`;
+  // transición: barrido al empezar cada plano
+  const w=p>0?cl(1-u/.25):0; if(w>0)h+=`<div class="abs" style="left:0;top:-150px;width:1080px;height:1920px;background:var(--acc);transform:translateX(${(1-w)*1080}px)"></div>`;
+  document.getElementById('stage').innerHTML=h;
+  document.getElementById('prog').style.width=(t/(S[S.length-1].end)*1080)+'px';
+  const fin=p===S.length-1, sub=document.getElementById('sub'); sub.style.display=fin?'none':'block';
+  const W=D.words; let wi=W.findIndex(w=>t<w.e); if(wi<0)wi=W.length-1; const c0=Math.floor(wi/3)*3;
+  sub.innerHTML=W.slice(c0,c0+3).map((w,i)=>`<span class="${c0+i===wi?'on':''}">${w.w.replace(/[.,:;]$/,'')}</span>`).join('');
+}
+</script></body></html>
