@@ -522,5 +522,9 @@
   "/viudedad/viudedad-y-jubilacion/": {
     "id": 417,
     "estado": "publish"
+  },
+  "/cuanto-cobrare/cuanto-cobra-un-jubilado/": {
+    "id": 1603,
+    "estado": "publish"
   }
 }

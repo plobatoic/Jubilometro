@@ -85,6 +85,7 @@ export const IMAGENES_DESTACADAS = {
   '/jubilacion/faltan-anos-cotizados/': { archivo: 'faltan-anos-cotizados.webp', alt: 'Mujer mayor sonriente con una tableta en su trabajo', pie: 'Foto: StockSnap' },
   '/jubilacion/subsidio-mayores-52/': { archivo: 'subsidio-mayores-52.webp', alt: 'Hombre pensativo sentado junto a una ventana', pie: 'Foto: StockSnap' },
   '/jubilacion/trabajado-en-otro-pais/': { archivo: 'trabajado-en-otro-pais.webp', alt: 'Mapa del mundo con una brújula y objetos de viaje', pie: 'Foto: StockSnap' },
+  '/cuanto-cobrare/cuanto-cobra-un-jubilado/': { archivo: 'cuanto-cobra-un-jubilado.webp', alt: 'Billetes de 50 euros sobre una mesa de madera', pie: 'Foto: rawpixel' },
   '/cuanto-cobrare/pension-minima/': { archivo: 'pension-minima.webp', alt: 'Billetes y monedas de euro', pie: 'Foto: StockSnap' },
   '/incapacidad/grados-incapacidad/': { archivo: 'grados-incapacidad.webp', alt: 'Médico atendiendo en su consulta a un hombre en silla de ruedas', pie: 'Foto: StockSnap' },
   '/dependencia/ley-dependencia/': { archivo: 'ley-dependencia.webp', alt: 'Cuidador dando la mano a una mujer mayor en silla de ruedas', pie: 'Foto: StockSnap' },
