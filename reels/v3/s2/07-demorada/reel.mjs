@@ -11,6 +11,8 @@ O, si lo prefiere, puede cobrar ese premio de golpe: un pago único que va de un
 
 Y desde 2022, también cuenta cada semestre: un 2 % más por cada seis meses.
 
+Y puedes elegir: el 4 % más para siempre, el pago único, o una combinación de los dos. Eso sí, tienes que haber cumplido tu edad ordinaria y tener al menos 15 años cotizados.
+
 Si te gusta tu trabajo, seguir puede salir a cuenta. Guárdatelo.`,
   escenas: [
     { clase: "arriba", transicion: "zoom",
@@ -39,6 +41,14 @@ Si te gusta tu trabajo, seguir puede salir a cuenta. Guárdatelo.`,
         <div class="kicker">También por semestres</div>
         <div class="cifra m azul" data-a="pop">+2 %</div>
         <div class="titular s" data-a="sube">por cada 6 meses</div>` },
+    { en: "Y puedes elegir", clase: "arriba", transicion: "zoom",
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "piensa", cara: "contenta" } } },
+      html: `
+        <div class="kicker">Tú eliges</div>
+        <div class="fila" data-a="sube"><div class="ico n">1</div><div>+4 % para siempre</div></div>
+        <div class="fila" data-en="el pago único" data-a="sube"><div class="ico n">2</div><div>Pago único</div></div>
+        <div class="fila" data-en="una combinación" data-a="sube"><div class="ico n">3</div><div>Una mezcla de los dos</div></div>
+        <div class="nota" data-en="Eso sí" data-a="aparece">Requisito: edad ordinaria cumplida y 15 años cotizados.</div>` },
     { en: "Si te gusta", clase: "arriba", transicion: "sube",
       animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "saluda", cara: "feliz" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } } },
       html: cta("Seguir trabajando <mark>puede salir a cuenta</mark>", "Art. 210.2 LGSS (Ley 21/2021). Requiere la edad ordinaria y los años mínimos cotizados.") },

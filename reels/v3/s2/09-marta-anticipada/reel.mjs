@@ -11,6 +11,8 @@ Pero al adelantarse 2 años con menos de 38 años y medio cotizados, el recorte 
 
 Se queda en 1.185 euros al mes. Para siempre.
 
+El recorte depende de dos cosas: los meses que adelantas y los años que llevas cotizados. Cuantos más años cotizados, menor es el recorte.
+
 Si esperase solo 9 meses más, el recorte bajaría bastante. Haz números antes de firmar, y guárdatelo.`,
   escenas: [
     { clase: "arriba", transicion: "zoom",
@@ -37,6 +39,12 @@ Si esperase solo 9 meses más, el recorte bajaría bastante. Haz números antes 
           <div class="par" data-a="sube"><span>2 años antes</span><b>1.185 €</b></div>
         </div>
         <div class="nota" data-en="Para siempre" data-a="aparece">Para toda la jubilación.</div>` },
+    { en: "El recorte depende", clase: "arriba", transicion: "zoom",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "piensa", cara: "neutra" } } },
+      html: `
+        <div class="kicker">El recorte depende de</div>
+        <div class="fila" data-a="sube"><div class="ico n">1</div><div>Los meses que adelantas</div></div>
+        <div class="fila" data-en="y los años" data-a="sube"><div class="ico n">2</div><div>Los años cotizados<small>más años, menos recorte</small></div></div>` },
     { en: "Si esperase", clase: "arriba", transicion: "latigo",
       animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "sorpresa" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["ADELANTO", "24", "#c24b43"], a: ["ADELANTO", "15", "#1f9d6b"], en: "9 meses" }] },
       html: `

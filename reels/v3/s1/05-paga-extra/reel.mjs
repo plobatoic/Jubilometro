@@ -12,6 +12,8 @@ Pero ojo si te jubilas a mitad de año: la primera extra la cobras en proporció
 
 Por ejemplo, si te jubilas en marzo, en junio cobras solo una parte de la paga extra.
 
+Para hacer cuentas: suma las 14 pagas y divide entre 12. Así sabes lo que cobras de verdad cada mes. Y recuerda que las pagas extra también tributan en el IRPF, como el resto de la pensión.
+
 Guárdatelo, y que no te pille por sorpresa.`,
   escenas: [
     { html: `
@@ -34,6 +36,13 @@ Guárdatelo, y que no te pille por sorpresa.`,
     { en: "Por ejemplo", html: `
         <div class="kicker">Te jubilas en marzo</div>
         <div class="fila" data-a="sube"><div class="ico n">⚠</div><div>En junio, solo una parte de la extra<small>según los meses jubilado</small></div></div>` },
+    { en: "Para hacer cuentas", html: `
+        <div class="kicker">Para hacer cuentas</div>
+        <div class="tarjeta">
+          <div class="par" data-a="sube"><span>Pensión anual</span><b>14 pagas</b></div>
+          <div class="par" data-en="divide entre 12" data-a="sube"><span>Al mes, de verdad</span><b>÷ 12</b></div>
+        </div>
+        <div class="nota" data-en="también tributan" data-a="aparece">Las extras también tributan en el IRPF.</div>` },
     { en: "Guárdatelo", html: cta("Guárdalo y que <mark>no te pille por sorpresa</mark>", "Pensiones contributivas: 14 pagas, extraordinarias en junio y noviembre (Seguridad Social).") },
   ],
   portada: `

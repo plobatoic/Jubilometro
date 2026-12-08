@@ -10,6 +10,8 @@ La involuntaria: cuando te despiden por un ERE o un despido objetivo. Te bastan 
 
 En las dos hay recorte en la pensión, según los meses que adelantes y los años cotizados.
 
+En 2027, la involuntaria se puede pedir desde los 63 años, o desde los 61 si tienes 38 años y medio cotizados. Y en la voluntaria hay un requisito más: la pensión que te quede tiene que superar la pensión mínima.
+
 Saber cuál es la tuya puede cambiar tu edad de jubilación. Guárdatelo.`,
   escenas: [
     { html: `
@@ -34,6 +36,13 @@ Saber cuál es la tuya puede cambiar tu edad de jubilación. Guárdatelo.`,
           <div class="titular s">Hay <mark>recorte</mark> en la pensión</div>
           <div class="nota">Según los meses que adelantes y tus años cotizados.</div>
         </div>` },
+    { en: "En 2027, la involuntaria", html: `
+        <div class="kicker">Involuntaria en 2027</div>
+        <div class="tarjeta">
+          <div class="par" data-a="sube"><span>Desde</span><b>63 años</b></div>
+          <div class="par" data-en="o desde los 61" data-a="sube"><span>Con 38,5 años cotizados</span><b>61 años</b></div>
+        </div>
+        <div class="nota" data-en="Y en la voluntaria" data-a="aparece">Voluntaria: la pensión resultante debe superar la mínima.</div>` },
     { en: "Saber cuál", html: cta("Saber cuál es la tuya <mark>cambia tu edad</mark>", "Arts. 207 y 208 LGSS. Adelanto contado sobre tu edad ordinaria de jubilación.") },
   ],
   portada: `
