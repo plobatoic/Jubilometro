@@ -1,5 +1,5 @@
 {
- "duracion": 26.569,
+ "duracion": 37.847,
  "escenas": [
   {
    "ini": -1,
@@ -19,7 +19,11 @@
   },
   {
    "ini": 21.736,
-   "fin": 27.569
+   "fin": 33.024
+  },
+  {
+   "ini": 33.024,
+   "fin": 38.847
   }
  ],
  "palabras": [
@@ -378,58 +382,268 @@
    "tramo": 9
   },
   {
-   "texto": "¿Te",
+   "texto": "Entre",
    "ini": 21.856,
-   "fin": 22.057,
+   "fin": 22.187,
    "tramo": 10
   },
   {
-   "texto": "faltan",
-   "ini": 22.057,
-   "fin": 22.528,
+   "texto": "15",
+   "ini": 22.187,
+   "fin": 22.574,
    "tramo": 10
   },
   {
-   "texto": "años?",
-   "ini": 22.528,
-   "fin": 22.864,
+   "texto": "y",
+   "ini": 22.574,
+   "fin": 22.685,
    "tramo": 10
   },
   {
-   "texto": "Cada",
-   "ini": 23.132,
-   "fin": 23.39,
+   "texto": "37",
+   "ini": 22.685,
+   "fin": 23.459,
+   "tramo": 10
+  },
+  {
+   "texto": "años,",
+   "ini": 23.459,
+   "fin": 23.735,
+   "tramo": 10
+  },
+  {
+   "texto": "cada",
+   "ini": 23.984,
+   "fin": 24.244,
    "tramo": 11
   },
   {
-   "texto": "año",
-   "ini": 23.39,
-   "fin": 23.596,
+   "texto": "mes",
+   "ini": 24.244,
+   "fin": 24.451,
    "tramo": 11
+  },
+  {
+   "texto": "cotizado",
+   "ini": 24.451,
+   "fin": 24.918,
+   "tramo": 11
+  },
+  {
+   "texto": "suma",
+   "ini": 24.918,
+   "fin": 25.177,
+   "tramo": 11
+  },
+  {
+   "texto": "un",
+   "ini": 25.177,
+   "fin": 25.332,
+   "tramo": 11
+  },
+  {
+   "texto": "poco",
+   "ini": 25.332,
+   "fin": 25.591,
+   "tramo": 11
+  },
+  {
+   "texto": "más",
+   "ini": 25.591,
+   "fin": 25.799,
+   "tramo": 11
+  },
+  {
+   "texto": "de",
+   "ini": 25.799,
+   "fin": 25.954,
+   "tramo": 11
+  },
+  {
+   "texto": "porcentaje.",
+   "ini": 25.954,
+   "fin": 26.525,
+   "tramo": 11
+  },
+  {
+   "texto": "Y",
+   "ini": 26.787,
+   "fin": 26.886,
+   "tramo": 12
+  },
+  {
+   "texto": "para",
+   "ini": 26.886,
+   "fin": 27.132,
+   "tramo": 12
+  },
+  {
+   "texto": "tener",
+   "ini": 27.132,
+   "fin": 27.427,
+   "tramo": 12
+  },
+  {
+   "texto": "pensión,",
+   "ini": 27.427,
+   "fin": 27.82,
+   "tramo": 12
+  },
+  {
+   "texto": "al",
+   "ini": 27.82,
+   "fin": 27.968,
+   "tramo": 12
+  },
+  {
+   "texto": "menos",
+   "ini": 27.968,
+   "fin": 28.263,
+   "tramo": 12
+  },
+  {
+   "texto": "2",
+   "ini": 28.263,
+   "fin": 28.46,
+   "tramo": 12
+  },
+  {
+   "texto": "de",
+   "ini": 28.46,
+   "fin": 28.608,
+   "tramo": 12
+  },
+  {
+   "texto": "los",
+   "ini": 28.608,
+   "fin": 28.804,
+   "tramo": 12
+  },
+  {
+   "texto": "años",
+   "ini": 28.804,
+   "fin": 29.05,
+   "tramo": 12
+  },
+  {
+   "texto": "cotizados",
+   "ini": 29.05,
+   "fin": 29.542,
+   "tramo": 12
+  },
+  {
+   "texto": "tienen",
+   "ini": 29.542,
+   "fin": 29.887,
+   "tramo": 12
   },
   {
    "texto": "que",
-   "ini": 23.596,
-   "fin": 23.802,
-   "tramo": 11
+   "ini": 29.887,
+   "fin": 30.084,
+   "tramo": 12
+  },
+  {
+   "texto": "estar",
+   "ini": 30.084,
+   "fin": 30.379,
+   "tramo": 12
+  },
+  {
+   "texto": "entre",
+   "ini": 30.379,
+   "fin": 30.674,
+   "tramo": 12
+  },
+  {
+   "texto": "los",
+   "ini": 30.674,
+   "fin": 30.871,
+   "tramo": 12
+  },
+  {
+   "texto": "últimos",
+   "ini": 30.871,
+   "fin": 31.264,
+   "tramo": 12
+  },
+  {
+   "texto": "15",
+   "ini": 31.264,
+   "fin": 31.609,
+   "tramo": 12
+  },
+  {
+   "texto": "antes",
+   "ini": 31.609,
+   "fin": 31.904,
+   "tramo": 12
+  },
+  {
+   "texto": "de",
+   "ini": 31.904,
+   "fin": 32.052,
+   "tramo": 12
+  },
+  {
+   "texto": "jubilarte.",
+   "ini": 32.052,
+   "fin": 32.544,
+   "tramo": 12
+  },
+  {
+   "texto": "¿Te",
+   "ini": 33.144,
+   "fin": 33.345,
+   "tramo": 13
+  },
+  {
+   "texto": "faltan",
+   "ini": 33.345,
+   "fin": 33.816,
+   "tramo": 13
+  },
+  {
+   "texto": "años?",
+   "ini": 33.816,
+   "fin": 34.152,
+   "tramo": 13
+  },
+  {
+   "texto": "Cada",
+   "ini": 34.42,
+   "fin": 34.678,
+   "tramo": 14
+  },
+  {
+   "texto": "año",
+   "ini": 34.678,
+   "fin": 34.884,
+   "tramo": 14
+  },
+  {
+   "texto": "que",
+   "ini": 34.884,
+   "fin": 35.09,
+   "tramo": 14
   },
   {
    "texto": "sumes",
-   "ini": 23.802,
-   "fin": 24.111,
-   "tramo": 11
+   "ini": 35.09,
+   "fin": 35.398,
+   "tramo": 14
   },
   {
    "texto": "cuenta.",
-   "ini": 24.111,
-   "fin": 24.471,
-   "tramo": 11
+   "ini": 35.398,
+   "fin": 35.759,
+   "tramo": 14
   },
   {
    "texto": "Guárdatelo.",
-   "ini": 24.839,
-   "fin": 25.669,
-   "tramo": 12
+   "ini": 36.127,
+   "fin": 36.947,
+   "tramo": 15
   }
  ]
 }
