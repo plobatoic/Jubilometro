@@ -7,7 +7,7 @@ FASE 1 · BORRAR LO PROGRAMADO
 4. Comprueba que en cada red la lista de programados queda vacía y dímelo.
 
 FASE 2 · PROGRAMAR LOS 10 NUEVOS
-Usa los vídeos que te paso (nombre del archivo = reel.mp4 de cada carpeta). Programa cada vídeo en las 5 redes, el día indicado, a estas horas (hora de España):
+Usa los vídeos que te paso (archivos 01.mp4 a 10.mp4, todos de menos de 10 MB). Programa cada vídeo en las 5 redes, el día indicado, a estas horas (hora de España):
 - TikTok 17:00 · YouTube Shorts 18:00 · Instagram 19:00 · Facebook 19:45 · X 19:45
 
 | Día | Vídeo | Texto (pie de publicación / título) |
