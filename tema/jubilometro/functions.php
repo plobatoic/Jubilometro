@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.56' );
+define( 'JM_THEME_VER', '2.11.57' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -816,7 +816,7 @@ function jm_author_avatar() {
 	$a = jm_data( 'author' );
 	if ( empty( $a['photo'] ) ) { return '<span class="jm-avatar" aria-hidden="true">' . esc_html( $a['initials'] ) . '</span>'; }
 	$src = JM_THEME_URI . '/assets/img/' . $a['photo'];
-	return '<span class="jm-avatar" aria-hidden="true"><img src="' . esc_url( $src . '-160.webp' ) . '" srcset="' . esc_url( $src . '-320.webp' ) . ' 2x" width="160" height="160" alt="" decoding="async"></span>';
+	return '<span class="jm-avatar" aria-hidden="true"><img src="' . esc_url( $src . '-160.webp' ) . '" srcset="' . esc_url( $src . '-320.webp' ) . ' 2x" width="160" height="160" alt="Pau Lobato, editor de Jubilómetro" decoding="async"></span>';
 }
 
 // Datos estructurados: una sola persona (Pau Lobato) como autor y revisor, y la organización con web y logo
