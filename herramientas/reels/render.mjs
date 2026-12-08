@@ -201,7 +201,7 @@ if (reel.estilo === "dinamico" && reel.efectos !== false) {
   sfx = pistaSfx(eventos, duracion, join(tmp, "sfx.wav"));
   console.log(`Efectos de sonido: ${eventos.length}`);
 }
-const volSfx = reel.volumenEfectos ?? 0.32;
+const volSfx = reel.volumenEfectos ?? 0.2;
 const musicaRuta = reel.musica ? (/^https?:/.test(reel.musica) ? descargar(reel.musica, carpeta) : resolve(carpeta, reel.musica)) : null;
 const musica = musicaRuta && existsSync(musicaRuta) ? musicaRuta : null;
 const bucle = reel.musicaBucle; // { ini, fin } en segundos: el tramo que se repite sin cortes
