@@ -1,5 +1,5 @@
 {
- "duracion": 31.552,
+ "duracion": 43.694,
  "escenas": [
   {
    "ini": -1,
@@ -23,7 +23,11 @@
   },
   {
    "ini": 27.795,
-   "fin": 32.552
+   "fin": 39.939
+  },
+  {
+   "ini": 39.939,
+   "fin": 44.694
   }
  ],
  "palabras": [
@@ -514,52 +518,274 @@
    "tramo": 10
   },
   {
-   "texto": "Guárdatelo,",
+   "texto": "Para",
    "ini": 27.915,
-   "fin": 28.62,
+   "fin": 28.208,
    "tramo": 11
   },
   {
-   "texto": "y",
-   "ini": 28.86,
-   "fin": 28.975,
+   "texto": "hacer",
+   "ini": 28.208,
+   "fin": 28.56,
+   "tramo": 11
+  },
+  {
+   "texto": "cuentas:",
+   "ini": 28.56,
+   "fin": 29.029,
+   "tramo": 11
+  },
+  {
+   "texto": "suma",
+   "ini": 29.301,
+   "fin": 29.589,
    "tramo": 12
+  },
+  {
+   "texto": "las",
+   "ini": 29.589,
+   "fin": 29.819,
+   "tramo": 12
+  },
+  {
+   "texto": "14",
+   "ini": 29.819,
+   "fin": 30.279,
+   "tramo": 12
+  },
+  {
+   "texto": "pagas",
+   "ini": 30.279,
+   "fin": 30.625,
+   "tramo": 12
+  },
+  {
+   "texto": "y",
+   "ini": 30.625,
+   "fin": 30.74,
+   "tramo": 12
+  },
+  {
+   "texto": "divide",
+   "ini": 30.74,
+   "fin": 31.143,
+   "tramo": 12
+  },
+  {
+   "texto": "entre",
+   "ini": 31.143,
+   "fin": 31.489,
+   "tramo": 12
+  },
+  {
+   "texto": "12.",
+   "ini": 31.489,
+   "fin": 31.776,
+   "tramo": 12
+  },
+  {
+   "texto": "Así",
+   "ini": 32.064,
+   "fin": 32.274,
+   "tramo": 13
+  },
+  {
+   "texto": "sabes",
+   "ini": 32.274,
+   "fin": 32.588,
+   "tramo": 13
+  },
+  {
+   "texto": "lo",
+   "ini": 32.588,
+   "fin": 32.745,
+   "tramo": 13
   },
   {
    "texto": "que",
-   "ini": 28.975,
-   "fin": 29.207,
-   "tramo": 12
+   "ini": 32.745,
+   "fin": 32.954,
+   "tramo": 13
+  },
+  {
+   "texto": "cobras",
+   "ini": 32.954,
+   "fin": 33.32,
+   "tramo": 13
+  },
+  {
+   "texto": "de",
+   "ini": 33.32,
+   "fin": 33.477,
+   "tramo": 13
+  },
+  {
+   "texto": "verdad",
+   "ini": 33.477,
+   "fin": 33.843,
+   "tramo": 13
+  },
+  {
+   "texto": "cada",
+   "ini": 33.843,
+   "fin": 34.105,
+   "tramo": 13
+  },
+  {
+   "texto": "mes.",
+   "ini": 34.105,
+   "fin": 34.314,
+   "tramo": 13
+  },
+  {
+   "texto": "Y",
+   "ini": 34.607,
+   "fin": 34.723,
+   "tramo": 14
+  },
+  {
+   "texto": "recuerda",
+   "ini": 34.723,
+   "fin": 35.244,
+   "tramo": 14
+  },
+  {
+   "texto": "que",
+   "ini": 35.244,
+   "fin": 35.475,
+   "tramo": 14
+  },
+  {
+   "texto": "las",
+   "ini": 35.475,
+   "fin": 35.707,
+   "tramo": 14
+  },
+  {
+   "texto": "pagas",
+   "ini": 35.707,
+   "fin": 36.055,
+   "tramo": 14
+  },
+  {
+   "texto": "extra",
+   "ini": 36.055,
+   "fin": 36.402,
+   "tramo": 14
+  },
+  {
+   "texto": "también",
+   "ini": 36.402,
+   "fin": 36.865,
+   "tramo": 14
+  },
+  {
+   "texto": "tributan",
+   "ini": 36.865,
+   "fin": 37.387,
+   "tramo": 14
+  },
+  {
+   "texto": "en",
+   "ini": 37.387,
+   "fin": 37.56,
+   "tramo": 14
+  },
+  {
+   "texto": "el",
+   "ini": 37.56,
+   "fin": 37.734,
+   "tramo": 14
+  },
+  {
+   "texto": "IRPF,",
+   "ini": 37.734,
+   "fin": 38.024,
+   "tramo": 14
+  },
+  {
+   "texto": "como",
+   "ini": 38.3,
+   "fin": 38.507,
+   "tramo": 15
+  },
+  {
+   "texto": "el",
+   "ini": 38.507,
+   "fin": 38.631,
+   "tramo": 15
+  },
+  {
+   "texto": "resto",
+   "ini": 38.631,
+   "fin": 38.879,
+   "tramo": 15
+  },
+  {
+   "texto": "de",
+   "ini": 38.879,
+   "fin": 39.004,
+   "tramo": 15
+  },
+  {
+   "texto": "la",
+   "ini": 39.004,
+   "fin": 39.128,
+   "tramo": 15
+  },
+  {
+   "texto": "pensión.",
+   "ini": 39.128,
+   "fin": 39.459,
+   "tramo": 15
+  },
+  {
+   "texto": "Guárdatelo,",
+   "ini": 40.059,
+   "fin": 40.763,
+   "tramo": 16
+  },
+  {
+   "texto": "y",
+   "ini": 41.004,
+   "fin": 41.119,
+   "tramo": 17
+  },
+  {
+   "texto": "que",
+   "ini": 41.119,
+   "fin": 41.35,
+   "tramo": 17
   },
   {
    "texto": "no",
-   "ini": 29.207,
-   "fin": 29.38,
-   "tramo": 12
+   "ini": 41.35,
+   "fin": 41.524,
+   "tramo": 17
   },
   {
    "texto": "te",
-   "ini": 29.38,
-   "fin": 29.553,
-   "tramo": 12
+   "ini": 41.524,
+   "fin": 41.697,
+   "tramo": 17
   },
   {
    "texto": "pille",
-   "ini": 29.553,
-   "fin": 29.9,
-   "tramo": 12
+   "ini": 41.697,
+   "fin": 42.043,
+   "tramo": 17
   },
   {
    "texto": "por",
-   "ini": 29.9,
-   "fin": 30.132,
-   "tramo": 12
+   "ini": 42.043,
+   "fin": 42.274,
+   "tramo": 17
   },
   {
    "texto": "sorpresa.",
-   "ini": 30.132,
-   "fin": 30.652,
-   "tramo": 12
+   "ini": 42.274,
+   "fin": 42.794,
+   "tramo": 17
   }
  ]
 }
