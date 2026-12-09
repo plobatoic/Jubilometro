@@ -32,7 +32,7 @@ Entre 15 y 37 años, cada mes cotizado suma un poco más de porcentaje. Y para t
         <div class="kicker">Luis · 37 años cotizados</div>
         <div class="cifra m verde" data-en="llega al 100" data-a="cuenta" data-valor="100" data-suf=" %">0 %</div>` },
     { en: "Misma base", clase: "arriba", transicion: "giro",
-      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "sorpresa", cara: "sorpresa" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } } },
+      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "brazosArriba", cara: "sorpresa" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } } },
       html: `
         <div class="tarjeta">
           <div class="par" data-a="sube"><span>Rosa · 15 años</span><b>50 %</b></div>

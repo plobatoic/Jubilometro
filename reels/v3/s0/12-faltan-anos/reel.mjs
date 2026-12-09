@@ -29,7 +29,7 @@ Guárdatelo, o pásaselo a quien le falten años.`,
       animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "pulgar", cara: "contenta" } }, atrezo: [{ tipo: "carpeta", pos: [0.8, 1.38, -0.95], giro: -8, texto: "Convenio especial" }] },
       html: `<div class="paso" data-a="sube"><div class="num">2</div><div class="tx">Convenio especial<small>cotizas tú con la Seguridad Social</small></div></div>` },
     { en: "Tres: recuperar", clase: "arriba", transicion: "giro",
-      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "sorpresa", cara: "sorpresa" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["PLAZO", "2028", "#c24b43"], a: ["31 DIC", "2028", "#c24b43"], en: "el plazo acaba" }] },
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "brazosArriba", cara: "sorpresa" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["PLAZO", "2028", "#c24b43"], a: ["31 DIC", "2028", "#c24b43"], en: "el plazo acaba" }] },
       html: `
         <div class="paso" data-a="sube"><div class="num">3</div><div class="tx">Prácticas y becas antiguas<small>hasta 5 años</small></div></div>
         <div class="nota" data-en="el plazo acaba" data-a="aparece">Plazo: 31 de diciembre de 2028.</div>` },

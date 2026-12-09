@@ -42,7 +42,7 @@ Antes de decidir, haz tu cálculo. Guárdatelo.`,
           <div class="par" data-en="se queda en" data-a="sube"><span>A los 63</span><b>1.620 €</b></div>
         </div>` },
     { en: "Son 380", clase: "arriba", transicion: "latigo",
-      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "sorpresa", cara: "sorpresa" } }, atrezo: [{ tipo: "monedas", en: "60.000", n: 30 }] },
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "brazosArriba", cara: "sorpresa" } }, atrezo: [{ tipo: "monedas", en: "60.000", n: 30 }] },
       html: `
         <div class="cifra m ambar" data-a="pop">−380 €/mes</div>
         <div class="titular s" data-en="En toda" data-a="sube">En toda la jubilación, unos</div>
