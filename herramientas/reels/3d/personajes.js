@@ -169,18 +169,20 @@ export function aplicar(p, pose, cara, t, extra = {}) {
   const respira = Math.sin(t * 2.1 + sem);
   p.torso.scale.set(1, 1 + 0.012 * respira, 1);
   p.torso.rotation.x = pose.tx + 0.015 * respira;
-  p.torso.rotation.y = pose.ty;
-  p.torso.rotation.z = 0.025 * Math.sin(t * 0.9 + sem);
+  // 9-12-2026: algo más de vida (balanceo, giro de hombros, gesto suave de brazos y asentir), sin pasarse
+  const gesto = Math.pow(Math.max(0, Math.sin(t * 1.5 + sem * 2)), 3); // un gesto cada ~4 s
+  p.torso.rotation.y = pose.ty + 0.06 * Math.sin(t * 0.8 + sem);
+  p.torso.rotation.z = 0.04 * Math.sin(t * 0.9 + sem);
   const ola = extra.saludo ? Math.sin(t * 9) * 0.35 : 0;
   const bote = extra.bote ? Math.abs(Math.sin(t * 7)) * 0.12 : 0;
   p.raiz.position.y = (extra.y || 0) + bote;
-  p.bI.hombro.rotation.set(pose.hIx + 0.03 * Math.sin(t * 1.3 + sem), 0, pose.hIz + (extra.celebra ? 0.15 * Math.sin(t * 8) : 0));
-  p.bD.hombro.rotation.set(pose.hDx + 0.03 * Math.sin(t * 1.2 + sem), 0, pose.hDz + ola * 0.5 + (extra.celebra ? 0.15 * Math.sin(t * 8 + 1) : 0));
+  p.bI.hombro.rotation.set(pose.hIx + 0.05 * Math.sin(t * 1.3 + sem) - 0.12 * gesto, 0, pose.hIz + (extra.celebra ? 0.15 * Math.sin(t * 8) : 0));
+  p.bD.hombro.rotation.set(pose.hDx + 0.05 * Math.sin(t * 1.2 + sem) - 0.2 * gesto, 0, pose.hDz + ola * 0.5 + (extra.celebra ? 0.15 * Math.sin(t * 8 + 1) : 0));
   p.bI.codo.rotation.x = pose.cI;
-  p.bD.codo.rotation.x = pose.cD;
+  p.bD.codo.rotation.x = pose.cD - 0.15 * gesto;
   p.bD.codo.rotation.z = ola * 0.6;
   p.bD.pulgar.rotation.x = extra.pulgar ? -1.4 : 0;
-  p.cabeza.rotation.set(pose.cbx + 0.04 * Math.sin(t * 1.1 + sem), pose.cby + 0.06 * Math.sin(t * 0.7 + sem), pose.cbz + 0.035 * Math.sin(t * 1.4 + sem));
+  p.cabeza.rotation.set(pose.cbx + 0.04 * Math.sin(t * 1.1 + sem) + 0.05 * gesto, pose.cby + 0.09 * Math.sin(t * 0.7 + sem), pose.cbz + 0.045 * Math.sin(t * 1.4 + sem));
   // Cara
   for (const cg of p.cejas) { cg.position.y = 0.24 + cara.cejaY; cg.rotation.z = -cg.userData.s * cara.cejaR; }
   const ab = Math.max(cara.abierta, extra.habla || 0);

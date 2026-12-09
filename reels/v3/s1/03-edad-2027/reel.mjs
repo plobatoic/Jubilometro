@@ -33,7 +33,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "senalaArriba", cara: "contenta" } } },
       html: `
         <div class="kicker">La excepción</div>
-        <div class="cifra verde relieve" data-a="golpe3d">38,5 años</div>
+        <div class="cifra m verde relieve" data-a="golpe3d">38,5 años</div>
         <div class="titular s relieve" data-en="te jubilas a los 65" data-a="sube">cotizados: te jubilas a los 65</div>
         <div class="nota" data-en="sin recorte" data-a="aparece">Sin recorte.</div>` },
     { en: "Rosa los tiene", clase: "arriba", transicion: "giro",

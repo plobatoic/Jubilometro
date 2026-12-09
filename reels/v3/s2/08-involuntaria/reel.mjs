@@ -43,7 +43,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "contenta" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["EDAD", "67", "#3d86e0"], a: ["DESDE", "63", "#1f9d6b"], en: "desde los 63" }] },
       html: `
         <div class="kicker">Involuntaria en 2027</div>
-        <div class="cifra verde relieve" data-en="desde los 63" data-a="golpe3d">desde los 63</div>
+        <div class="cifra s verde relieve" data-en="desde los 63" data-a="golpe3d">desde los 63</div>
         <div class="titular s relieve" data-en="O desde los 61" data-a="sube">o desde los 61 con 38,5 años cotizados</div>` },
     { en: "Eso sí", clase: "arriba", transicion: "latigo",
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "encoge", cara: "preocupada" } } },

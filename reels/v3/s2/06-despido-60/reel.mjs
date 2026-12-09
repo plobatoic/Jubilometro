@@ -46,7 +46,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "contenta" } } },
       html: `
         <div class="kicker">No te despistes</div>
-        <div class="cifra relieve" data-a="golpe3d">15 días hábiles</div>
+        <div class="cifra s relieve" data-a="golpe3d">15 días hábiles</div>
         <div class="titular s relieve" data-a="sube">para pedir el paro tras el despido</div>` },
     { en: "¿Conoces un", clase: "arriba", transicion: "giro",
       animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "piensa", cara: "contenta" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "senala", cara: "contenta" } } },

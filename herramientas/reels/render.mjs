@@ -128,7 +128,7 @@ if (combinado && !soloPrevia) {
   const capa3d = join(tmp, "capa3d.mkv");
   await construirFondo3d(datos3d, capa3d, FPS, true);
   execFileSync("ffmpeg", ["-y", "-hide_banner", "-loglevel", "error", "-i", base, "-i", capa3d,
-    "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-r", String(FPS), fondoMp4]);
+    "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-r", String(FPS), fondoMp4]);
   writeFileSync(join(carpeta, "creditos.txt"), "Presentador 3D: hecho con código (three.js).\nVídeo de fondo: Pixabay (licencia de contenido de Pixabay, uso comercial sin atribución obligatoria)\n" +
     clips.map((c) => `- ${c.replace(/^pixabay:/, "https://pixabay.com/videos/id-")}`).join("\n") + "\n" + (reel.musica ? `Música: ${reel.musica}\n` : ""));
 } else if (anim3d && !soloPrevia) {
@@ -229,7 +229,7 @@ const ff = spawn("ffmpeg", ["-y", "-hide_banner", "-loglevel", "error",
   ...vIn, "-i", vozWav, ...musEntrada, ...(sfx ? ["-i", sfx] : []),
   "-filter_complex", video + audio,
   "-map", realista ? "[v]" : "0:v", "-map", "[a]",
-  "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1", "-r", String(FPS),
+  "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1", "-r", String(FPS),
   "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", String(duracion), "-movflags", "+faststart", salidaMp4], { stdio: ["pipe", "inherit", "inherit"] });
 const terminado = new Promise((ok, mal) => ff.on("close", (c) => (c === 0 ? ok() : mal(new Error(`ffmpeg salió con ${c}`)))));
 

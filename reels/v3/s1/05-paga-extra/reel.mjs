@@ -28,7 +28,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "contenta" } } },
       html: `
         <div class="kicker">No son 12</div>
-        <div class="cifra verde relieve" data-a="golpe3d">14 pagas</div>
+        <div class="cifra m verde relieve" data-a="golpe3d">14 pagas</div>
         <div class="titular s relieve" data-en="Dos son extra" data-a="sube">2 de ellas, extra</div>` },
     { en: "La primera llega", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.abierta, actores: { rosa: { pos: [-0.4, 0.5], giro: 28, pose: "senala", cara: "feliz" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["JUNIO", "1", "#1f9d6b"], a: ["NOVIEMBRE", "2", "#1f9d6b"], en: "La segunda" }] },

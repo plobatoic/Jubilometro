@@ -10,7 +10,7 @@ import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara } from 
 import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello } from "./escenarios.js";
 
 const W = 1080, H = 1920;
-const ESCALA = 2 / 3; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
+const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
 const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60, crear: oficina, fondo: "#dfe9f2" },
   // «presentador»: sin decorado y con fondo transparente, para poner el muñeco encima de vídeo real
   presentador: { x: 120, crear: () => new THREE.Group(), fondo: null },
@@ -38,7 +38,7 @@ window.__init3d = (datos) => {
   const pm = new THREE.PMREMGenerator(r); mundo.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; mundo.environmentIntensity = 0.22;
   cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
   mundo.add(new THREE.HemisphereLight("#fff7ec", "#b9a58c", 1.0));
-  sol = new THREE.DirectionalLight("#fff0d8", 2.6); sol.castShadow = true; sol.shadow.mapSize.set(1024, 1024);
+  sol = new THREE.DirectionalLight("#fff0d8", 2.6); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
   Object.assign(sol.shadow.camera, { left: -7, right: 7, top: 7, bottom: -3, near: 0.5, far: 40 }); sol.shadow.radius = 5; sol.shadow.bias = -0.0004;
   mundo.add(sol, sol.target);
   const relleno = new THREE.DirectionalLight("#cfe0ff", 0.7); relleno.position.set(-6, 4, 6); mundo.add(relleno);

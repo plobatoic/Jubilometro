@@ -54,7 +54,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "celebra", cara: "feliz" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["EDAD", "67", "#c24b43"], a: ["EDAD", "65", "#1f9d6b"], en: "te jubilas a los 65" }] },
       html: `
         <div class="kicker">5 · El que casi nadie conoce</div>
-        <div class="cifra ambar relieve" data-a="golpe3d">38,5 años</div>
+        <div class="cifra m ambar relieve" data-a="golpe3d">38,5 años</div>
         <div class="titular s relieve" data-en="te jubilas a los 65" data-a="sube">A los 65, no a los 67</div>` },
     { en: "¿En cuál estás", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "senala", cara: "contenta" } }, atrezo: [{ tipo: "bocadillo", quien: "luis", texto: "?" }] },

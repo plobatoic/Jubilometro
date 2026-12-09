@@ -13,7 +13,7 @@ REF = os.path.join(AQUI, os.environ.get("REF_VOZ", "voz-padre.wav"))  # voz del 
 REF_TXT = os.environ.get("REF_TXT_VOZ", "Si tienes cincuenta y dos años o más y estás en paro, hay un subsidio que te paga hasta que te jubilas. Y encima cotiza por ti. Son cuatrocientos ochenta euros al mes en dos mil veintiséis y dura hasta tu edad ordinaria.")  # 9-12-2026: texto corregido (antes acababa en «de», que no se oye en la grabación, y la voz lo arrastraba al empezar)
 PAUSA, PAUSA_LARGA = 0.6, 2.8
 GEN = json.loads(os.environ.get("GEN_VOZ", '{"temperature": 0.7, "top_p": 0.85}'))  # 9-12-2026: voz «D» elegida por el usuario (más estable)
-TOMAS = int(os.environ.get("TOMAS_VOZ", 3))  # 9-12-2026: 3 tomas por párrafo (antes 5), más rápido; la comprobación con Whisper sigue
+TOMAS = int(os.environ.get("TOMAS_VOZ", 5))
 CADENA = os.environ.get("CADENA_VOZ", "highpass=f=60,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=4500:t=q:w=1.5:g=-2.5,lowpass=f=10500,acompressor=threshold=-22dB:ratio=1.5:attack=20:release=200,loudnorm=I=-15:TP=-1.5:LRA=11")  # 9-12-2026: filtro cálido de la voz «D» (sin reductor de ruido ni brillo: sonaba metálica)
 tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
 sys.path.insert(0, AQUI)

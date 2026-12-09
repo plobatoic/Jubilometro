@@ -34,7 +34,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "celebra", cara: "feliz" } } },
       html: `
         <div class="kicker">Media real · octubre de 2026</div>
-        <div class="cifra verde relieve" data-a="golpe3d">8,9 días</div>
+        <div class="cifra m verde relieve" data-a="golpe3d">8,9 días</div>
         <div class="titular s relieve" data-a="sube">mucho menos de lo que crees</div>` },
     { en: "¿Y si pasan", clase: "arriba", transicion: "giro",
       animacion: { set: "oficina", camara: CAM.oficina, actores: { rosa: { pos: [-0.55, 0.15], giro: 22, pose: "encoge", cara: "preocupada", acciones: [{ en: "puede reclamar", pose: "senalaArriba", cara: "contenta" }] } } },
