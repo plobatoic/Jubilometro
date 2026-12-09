@@ -72,19 +72,10 @@
   // Las calculadoras y las páginas legales no cargan AdSense ni su aviso: allí el botón lleva a la
   // portada con #configurar-cookies, que abre el aviso en cuanto se carga.
   function initCookies() {
-    function abrir() {
-      window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-      window.googlefc.callbackQueue.push(function () { if (window.googlefc.showRevocationMessage) window.googlefc.showRevocationMessage(); });
-    }
-    var conAviso = !!document.querySelector('script[src*="adsbygoogle"]');
-    if (conAviso && location.hash === '#configurar-cookies') {
-      abrir();
-      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* sin historial */ }
-    }
+    // Desde el 9/12/2026 hay ventana propia (window.jmConsent): «Configurar cookies» la reabre en
+    // todas las páginas; si manda el aviso de Google (TCF), abre el de Google.
     $$('[data-jm-cookies]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        if (conAviso) abrir(); else location.href = '/#configurar-cookies';
-      });
+      b.addEventListener('click', function () { if (window.jmConsent && window.jmConsent.abrir) window.jmConsent.abrir(); });
     });
   }
 
@@ -319,15 +310,8 @@
         if (h) localStorage.setItem(key, JSON.stringify({ t: h.textContent.trim(), u: location.pathname }));
       } catch (e) { /* sin almacenamiento */ }
     }
-    var intentos = 0;
-    (function esperar() {
-      if (typeof window.__tcfapi === 'function') {
-        window.__tcfapi('addEventListener', 2, function (tc, ok) {
-          if (!ok || !tc || (tc.eventStatus !== 'tcloaded' && tc.eventStatus !== 'useractioncomplete')) return;
-          aplicar(tc.gdprApplies === false || !!(tc.purpose && tc.purpose.consents && tc.purpose.consents[1]));
-        });
-      } else if (++intentos < 20) { setTimeout(esperar, 500); }
-    })();
+    // Permiso de la ventana propia o del aviso de Google (window.jmConsent avisa de los dos)
+    if (window.jmConsent) window.jmConsent.on(function (s) { aplicar(!!s.almacenar); });
   }
 
   /* ---------- Movimiento (nunca con "reducir movimiento") ---------- */

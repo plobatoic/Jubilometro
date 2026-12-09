@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.56' );
+define( 'JM_THEME_VER', '2.11.57' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -219,7 +219,7 @@ function jm_tema_instalar( WP_REST_Request $req ) {
  * 3. CLASES DEL BODY
  *    jm-live: oculta al público las zonas de redacción (solo las ve el editor conectado)
  *    jm-ads-on: muestra los huecos de anuncio cuando AdSense está configurado
- *    jm-cmp: muestra «Configurar cookies» cuando hay ID de AdSense (y con él, el aviso de Google)
+ *    jm-cmp: hay ID de AdSense (y con él, el aviso de Google). «Configurar cookies» se ve siempre desde el 9/12/2026
  * ------------------------------------------------------------------ */
 add_filter( 'body_class', function ( $c ) {
 	$c[] = 'jm-live';
@@ -748,29 +748,76 @@ add_action( 'wp_head', function () {
 }, 3 );
 
 /*
- * Etiqueta de Google (contenedor de Google Tag Manager GTM-MM672WNR), pedida por el titular el 3/12/2026.
- * Va justo después de <head>, en todas las páginas, una sola vez. No se carga para los editores conectados.
- * Permiso de medición (modo de consentimiento, solo analytics_storage; los permisos de anuncios no se
- * tocan, para no cambiar cómo funciona AdSense):
- * empieza en «denegado» en todos los países y pasa a «concedido» cuando el aviso de privacidad de
- * Google (TCF) da permiso: finalidades 1 y 8 y el proveedor Google (755). La web se presta desde España y el art. 22.2 de la LSSI pide permiso antes de
- * cualquier cookie no necesaria, sea cual sea el país del lector (decidido el 3/12/2026, tras probar
- * unas horas a medir sin permiso fuera de Europa). Sin permiso, Google solo recibe avisos sin cookies.
+ * Etiqueta de Google (contenedor de Google Tag Manager GTM-MM672WNR), pedida por el titular el 3/12/2026,
+ * y ventana de consentimiento propia (9/12/2026, pedida por el titular para no depender de la de AdSense).
+ * - Va justo después de <head>, una sola vez. Tag Manager no se carga para los editores conectados.
+ * - Modo de consentimiento v2: los cuatro permisos (analytics_storage, ad_storage, ad_user_data y
+ *   ad_personalization) empiezan en «denegado» en todos los países (art. 22.2 LSSI) y solo pasan a
+ *   «concedido» si el lector pulsa «Aceptar» en la ventana propia (se guarda 13 meses en jm_consent,
+ *   almacenamiento local) o da permiso en el aviso de Google (TCF).
+ * - Sin dos ventanas: si el aviso de Google se enseña (cmpuishown) o ya tiene la elección del lector
+ *   (TCF con gdprApplies y tcString), manda el de Google y la ventana propia se oculta. Correspondencia
+ *   TCF: analítica = finalidades 1 y 8; ad_storage = 1; ad_user_data = 1 y 7; ad_personalization = 3 y 4;
+ *   siempre con el proveedor Google (755).
+ * - window.jmConsent avisa a jubilometro.js («Seguir leyendo» y «Configurar cookies»).
  * Si algún día se activa jm_ga4_id, no hay que hacerlo: serían dos etiquetas de Google en la misma página.
  */
 define( 'JM_GTM_ID', 'GTM-MM672WNR' );
 add_action( 'wp_head', function () {
-	if ( current_user_can( 'edit_posts' ) || is_admin() ) { return; }
-	echo "<script data-no-optimize=\"1\">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
-		. "gtag('consent','default',{analytics_storage:'denied',wait_for_update:500});"
-		. "(function(n){function l(){if(typeof window.__tcfapi!=='function'){if(n++<40)setTimeout(l,250);return;}"
-		. "window.__tcfapi('addEventListener',2,function(tc,ok){if(!ok||!tc||(tc.eventStatus!=='tcloaded'&&tc.eventStatus!=='useractioncomplete'))return;"
-		. "var p=tc.purpose&&tc.purpose.consents||{},v=tc.vendor&&tc.vendor.consents||{};"
-		. "var si=!!p[1]&&!!p[8]&&!!v[755];"
-		. "gtag('consent','update',{analytics_storage:si?'granted':'denied'});});}l();})(0);</script>\n"; // phpcs:ignore
+	if ( is_admin() ) { return; }
+	$js = <<<'JS'
+(function(w){w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments);}w.gtag=w.gtag||gtag;
+var K='jm_consent',MAX=395*864e5,
+SI={ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'},
+NO={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'};
+function leer(){try{var v=JSON.parse(localStorage.getItem(K)||'null');if(v&&(v.v==='si'||v.v==='no')&&Date.now()-v.t<MAX)return v.v;}catch(e){}return null;}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+gtag('set','ads_data_redaction',true);
+var C=w.jmConsent={estado:leer(),google:false,fns:[],
+on:function(f){this.fns.push(f);if(this.listo)f(this.listo);},
+avisar:function(s){this.listo=s;for(var i=0;i<this.fns.length;i++){try{this.fns[i](s);}catch(e){}}},
+elegir:function(v){try{localStorage.setItem(K,JSON.stringify({v:v,t:Date.now()}));}catch(e){}
+this.estado=v;gtag('consent','update',v==='si'?SI:NO);this.avisar({analitica:v==='si',almacenar:v==='si'});
+w.dataLayer.push({event:v==='si'?'jm_consent_si':'jm_consent_no'});}};
+if(C.estado){gtag('consent','update',C.estado==='si'?SI:NO);C.avisar({analitica:C.estado==='si',almacenar:C.estado==='si'});}
+(function(n){function l(){if(typeof w.__tcfapi!=='function'){if(n++<40)setTimeout(l,250);return;}
+w.__tcfapi('addEventListener',2,function(tc,ok){if(!ok||!tc)return;
+if(tc.eventStatus==='cmpuishown'){C.google=true;if(C.ocultar)C.ocultar();return;}
+if(tc.eventStatus!=='tcloaded'&&tc.eventStatus!=='useractioncomplete')return;
+if(!tc.gdprApplies||!tc.tcString)return;
+C.google=true;if(C.ocultar)C.ocultar();
+var p=tc.purpose&&tc.purpose.consents||{},v=tc.vendor&&tc.vendor.consents||{},g=!!v[755];
+function x(b){return b&&g?'granted':'denied';}
+var u={analytics_storage:x(p[1]&&p[8]),ad_storage:x(p[1]),ad_user_data:x(p[1]&&p[7]),ad_personalization:x(p[3]&&p[4])};
+gtag('consent','update',u);C.avisar({analitica:u.analytics_storage==='granted',almacenar:!!p[1]});});}l();})(0);
+})(window);
+JS;
+	echo '<script data-no-optimize="1" data-no-defer="1">' . $js . "</script>\n"; // phpcs:ignore
+	if ( current_user_can( 'edit_posts' ) ) { return; }
 	echo '<script async data-no-optimize="1" src="https://www.googletagmanager.com/gtm.js?id=' . esc_attr( JM_GTM_ID ) . '"></script>' . "\n"; // phpcs:ignore
 	echo "<script data-no-optimize=\"1\">gtag('js', new Date());</script>\n"; // phpcs:ignore
 }, 0 );
+
+// Ventana de consentimiento propia (ver arriba). Oculta hasta que el script decide; Aceptar y Rechazar iguales.
+add_action( 'wp_footer', function () {
+	if ( is_admin() ) { return; }
+	?>
+<div class="jm-cc" id="jm-cc" role="dialog" aria-labelledby="jm-cc-t" aria-describedby="jm-cc-x" hidden>
+	<p class="jm-cc__t" id="jm-cc-t">Tus cookies, tu decisión</p>
+	<p class="jm-cc__x" id="jm-cc-x">Con tu permiso, usamos cookies de Google para contar las visitas (Google Analytics) y para los anuncios (Google AdSense), que pueden ser personalizados. Si las rechazas, no se guarda ninguna y la web funciona igual. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página. <a href="/politica-cookies/">Política de cookies</a></p>
+	<div class="jm-cc__b">
+		<button type="button" class="jm-cc__btn" data-jm-cc="no">Rechazar</button>
+		<button type="button" class="jm-cc__btn" data-jm-cc="si">Aceptar</button>
+	</div>
+</div>
+<script data-no-optimize="1" data-no-defer="1">(function(){var C=window.jmConsent,b=document.getElementById('jm-cc');if(!C||!b)return;
+C.ocultar=function(){b.hidden=true;};
+C.abrir=function(){if(C.google&&window.googlefc){window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];window.googlefc.callbackQueue.push(function(){if(window.googlefc.showRevocationMessage)window.googlefc.showRevocationMessage();});return;}b.hidden=false;var f=b.querySelector('button');if(f)f.focus();};
+b.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute&&e.target.getAttribute('data-jm-cc');if(!v)return;C.elegir(v);b.hidden=true;});
+function mostrar(){if(!C.estado&&!C.google)b.hidden=false;}
+if(document.querySelector('script[src*="adsbygoogle"]'))setTimeout(mostrar,1500);else mostrar();})();</script>
+	<?php
+}, 5 );
 
 // Un tema (página pilar) se indexa cuando tiene al menos 3 guías publicadas; mientras, noindex y fuera del sitemap
 function jm_thin_page( $id ) {
