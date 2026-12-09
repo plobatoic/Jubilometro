@@ -10,6 +10,7 @@ import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara } from 
 import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello } from "./escenarios.js";
 
 const W = 1080, H = 1920;
+const ESCALA = 2 / 3; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
 const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60, crear: oficina, fondo: "#dfe9f2" },
   // «presentador»: sin decorado y con fondo transparente, para poner el muñeco encima de vídeo real
   presentador: { x: 120, crear: () => new THREE.Group(), fondo: null },
@@ -28,7 +29,7 @@ const tmp = new THREE.Vector3();
 window.__init3d = (datos) => {
   D = datos;
   r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true, premultipliedAlpha: false });
-  r.setPixelRatio(1); r.setSize(W, H);
+  r.setPixelRatio(ESCALA); r.setSize(W, H); // se dibuja a 720×1280 y el navegador lo escala a 1080×1920: ~2,2 veces más rápido sin tarjeta gráfica
   r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
   r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05; r.outputColorSpace = THREE.SRGBColorSpace;
   document.body.appendChild(r.domElement);
@@ -37,7 +38,7 @@ window.__init3d = (datos) => {
   const pm = new THREE.PMREMGenerator(r); mundo.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; mundo.environmentIntensity = 0.22;
   cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
   mundo.add(new THREE.HemisphereLight("#fff7ec", "#b9a58c", 1.0));
-  sol = new THREE.DirectionalLight("#fff0d8", 2.6); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
+  sol = new THREE.DirectionalLight("#fff0d8", 2.6); sol.castShadow = true; sol.shadow.mapSize.set(1024, 1024);
   Object.assign(sol.shadow.camera, { left: -7, right: 7, top: 7, bottom: -3, near: 0.5, far: 40 }); sol.shadow.radius = 5; sol.shadow.bias = -0.0004;
   mundo.add(sol, sol.target);
   const relleno = new THREE.DirectionalLight("#cfe0ff", 0.7); relleno.position.set(-6, 4, 6); mundo.add(relleno);
@@ -73,7 +74,7 @@ window.__init3d = (datos) => {
     return { ...e, ox, props };
   });
   // Cámara de foto: desenfoque de fondo y del primer plano (solo en decorados 3D, no en fondo transparente)
-  comp = new EffectComposer(r); comp.setPixelRatio(1); comp.setSize(W, H);
+  comp = new EffectComposer(r); comp.setPixelRatio(ESCALA); comp.setSize(W, H);
   comp.addPass(new RenderPass(mundo, cam));
   bokeh = new BokehPass(mundo, cam, { focus: 10, aperture: 0.004, maxblur: 0.008 }); comp.addPass(bokeh);
   comp.addPass(new OutputPass());
