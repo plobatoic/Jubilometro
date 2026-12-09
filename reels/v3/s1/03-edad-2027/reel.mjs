@@ -3,7 +3,7 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("b"),
   tema: "Edad 2027", marcaAgua: "2027",
-  guion: `Luis y Rosa cumplen 65 en 2027. Rosa se jubila ese día. Luis tiene que esperar dos años. ¿Por qué?
+  guion: `Luis y Rosa cumplen 65 en 2027. Ella se jubila ese mismo día. Él, dos años después. ¿Por qué?
 
 Porque desde 2027 la edad de jubilación es de 67 años.
 

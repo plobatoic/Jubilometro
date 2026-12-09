@@ -3,7 +3,7 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("c"),
   tema: "Cuánto tarda", marcaAgua: "90",
-  guion: `Rosa acaba de pedir la jubilación. ¿Cuánto tardará en cobrarla? La respuesta la sorprendió.
+  guion: `Rosa pidió la jubilación y temía pasar meses sin cobrar. La respuesta la sorprendió.
 
 La ley da a la Seguridad Social hasta 90 días para responder.
 
