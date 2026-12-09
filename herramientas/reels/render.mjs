@@ -201,7 +201,7 @@ if (reel.estilo === "dinamico" && reel.efectos !== false) {
   sfx = pistaSfx(eventos, duracion, join(tmp, "sfx.wav"));
   console.log(`Efectos de sonido: ${eventos.length}`);
 }
-const volSfx = reel.volumenEfectos ?? 0.2;
+const volSfx = reel.volumenEfectos ?? 0.12; // 9-12-2026: efectos más suaves
 const musicaRuta = reel.musica ? (/^https?:/.test(reel.musica) ? descargar(reel.musica, carpeta) : resolve(carpeta, reel.musica)) : null;
 const musica = musicaRuta && existsSync(musicaRuta) ? musicaRuta : null;
 const bucle = reel.musicaBucle; // { ini, fin } en segundos: el tramo que se repite sin cortes
@@ -213,7 +213,7 @@ const musEntrada = musica ? (bucle ? ["-i", musica] : ["-stream_loop", "-1", "-i
 const musFiltro = bucle
   ? `[${a0 + 1}:a]aformat=sample_rates=48000:channel_layouts=stereo,aloop=loop=-1:size=${Math.round((bucle.fin - bucle.ini) * 48000)}:start=${Math.round(bucle.ini * 48000)},asetpts=N/SR/TB,`
   : `[${a0 + 1}:a]aformat=sample_rates=48000:channel_layouts=stereo,`;
-const vozFiltro = `[${a0}:a]highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,apad=whole_dur=${duracion}`;
+const vozFiltro = `[${a0}:a]highpass=f=70,acompressor=threshold=-18dB:ratio=1.5:attack=15:release=150,apad=whole_dur=${duracion}`;
 const sfxIdx = a0 + (musica ? 2 : 1);
 const final = sfx
   ? `[pre]aformat=sample_rates=48000:channel_layouts=stereo[pre2];[${sfxIdx}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=${volSfx},apad=whole_dur=${duracion}[sx];` +

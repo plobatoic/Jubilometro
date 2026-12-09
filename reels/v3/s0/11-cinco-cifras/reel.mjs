@@ -1,49 +1,76 @@
-// Las 5 cifras de años cotizados. Fuente: contenido/jubilacion/faltan-anos-cotizados/articulo.md
-import { cta } from "../../comun.mjs";
+// Las 5 cifras de años cotizados. Fuente: contenido/jubilacion/faltan-anos-cotizados/articulo.md y edad-de-jubilacion
+import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
-  estilo: "dinamico", velo: "suave",
-  musica: "https://cdn.orshot.com/library/music/59610ed8-671e-4654-8b95-bc066c1bf45a.m4a", musicaBucle: { ini: 2.4, fin: 14.4 }, volumenMusica: 0.1,
+  ...BASE("a"),
   tema: "Años cotizados", marcaAgua: "5",
-  guion: `Cinco cifras de años cotizados deciden cuándo y cuánto cobras de jubilación. Apúntalas. La última es la que menos gente conoce.
+  guion: `Hay cinco números que deciden cuándo te jubilas y cuánto cobras. Y casi nadie se sabe el último.
 
-15 años: es el mínimo para tener pensión. Y 2 de ellos tienen que estar dentro de los últimos 15.
+El primero, 15 años cotizados. Es el mínimo para tener pensión. Y dos de ellos tienen que estar dentro de los últimos 15.
 
-33 años: te abren la jubilación anticipada involuntaria, si te despiden, y también la jubilación parcial.
+El segundo, 33 años. Si te despiden, con 33 años cotizados puedes jubilarte antes de tiempo.
 
-35 años: puedes pedir la anticipada voluntaria, hasta 2 años antes de tu edad ordinaria.
+El tercero, 35 años. Con ellos puedes irte por tu cuenta hasta dos años antes, aunque con recorte.
 
-37 años: cobras el 100 % de tu base reguladora.
+El cuarto, 37 años. Es lo que necesitas para cobrar el 100 % de tu base reguladora.
 
-Y 38 años y 6 meses: te jubilas a los 65, en vez de a los 67.
+Y el último, el que casi nadie conoce: 38 años y medio. Con eso, en 2027 te jubilas a los 65 en vez de a los 67.
 
-¿Tienes dudas con tu caso? Déjalas en los comentarios.
+¿En cuál estás tú? Dímelo en los comentarios.
 
-¿En cuál estás tú? Mira tu vida laboral y guárdatelo.`,
+Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
-    { html: `
+    { clase: "arriba",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "piensa", cara: "preocupada", acciones: [{ en: "Y casi nadie", pose: "senalaArriba", cara: "sorpresa" }] } }, atrezo: [{ tipo: "bocadillo", quien: "luis", texto: "?", t: 0.3, hasta: 2.6 }] },
+      html: `
         <div class="kicker" data-a="fijo">Años cotizados</div>
-        <div class="cifra azul" data-a="fijo">5 cifras</div>
-        <div class="titular s relieve" data-a="fijo">que deciden tu jubilación</div>` },
-    { en: "15 años", transicion: "latigo", html: `
-        <div class="cifra m verde" data-a="golpe3d">15 años</div>
-        <div class="titular s relieve" data-a="sube">Mínimo para tener pensión</div>
-        <div class="nota" data-en="Y 2 de ellos" data-a="aparece">2 de ellos, dentro de los últimos 15.</div>` },
-    { en: "33 años", transicion: "zoom", html: `
-        <div class="cifra m ambar" data-a="golpe3d">33 años</div>
-        <div class="titular s relieve" data-a="sube">Anticipada involuntaria y jubilación parcial</div>` },
-    { en: "35 años", transicion: "giro", html: `
-        <div class="cifra m ambar" data-a="golpe3d">35 años</div>
-        <div class="titular s relieve" data-a="sube">Anticipada voluntaria, hasta 2 años antes</div>` },
-    { en: "37 años", transicion: "sube", html: `
-        <div class="cifra m verde" data-a="golpe3d">37 años</div>
+        <div class="titular relieve" data-a="fijo">5 números que deciden <span class="ambar">tu jubilación</span></div>` },
+    { en: "El primero", clase: "arriba", transicion: "latigo",
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "senala", cara: "contenta" } } },
+      html: `
+        <div class="kicker">1 · El mínimo</div>
+        <div class="cifra verde relieve" data-a="golpe3d">15 años</div>
+        <div class="titular s relieve" data-a="sube">para tener pensión</div>
+        <div class="nota" data-en="Y dos de ellos" data-a="aparece">2 de ellos, dentro de los últimos 15</div>` },
+    { en: "El segundo", clase: "arriba", transicion: "zoom",
+      animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "preocupada" } }, atrezo: [{ tipo: "carpeta", pos: [0.8, 1.38, -0.95], giro: -8, texto: "Despido" }] },
+      html: `
+        <div class="kicker">2 · Si te despiden</div>
+        <div class="cifra relieve" data-a="golpe3d">33 años</div>
+        <div class="titular s relieve" data-a="sube">jubilación antes de tiempo</div>` },
+    { en: "El tercero", clase: "arriba", transicion: "giro",
+      animacion: { set: "salon", camara: CAM.abierta, actores: { luis: { pos: [-0.4, 0.5], giro: 28, pose: "movilEnsena", cara: "neutra" } } },
+      html: `
+        <div class="kicker">3 · Por tu cuenta</div>
+        <div class="cifra ambar relieve" data-a="golpe3d">35 años</div>
+        <div class="titular s relieve" data-a="sube">hasta 2 años antes</div>
+        <div class="nota" data-en="aunque con recorte" data-a="aparece">con recorte en la pensión</div>` },
+    { en: "El cuarto", clase: "arriba", transicion: "sube",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "pulgar", cara: "feliz" } } },
+      html: `
+        <div class="kicker">4 · Pensión completa</div>
+        <div class="cifra verde relieve" data-a="golpe3d">37 años</div>
         <div class="titular s relieve" data-a="sube">100 % de tu base reguladora</div>` },
-    { en: "Y 38 años", transicion: "latigo", html: `
-        <div class="cifra m azul" data-a="golpe3d">38,5 años</div>
-        <div class="nota" data-a="aparece">38 años y 6 meses cotizados</div>
-        <div class="titular s relieve" data-a="sube">Te jubilas a los 65, no a los 67</div>` },
-    { en: "¿En cuál", transicion: "zoom", html: cta("¿En cuál estás? <mark>Mira tu vida laboral</mark>", "Umbrales de la LGSS aplicables desde 2027. Consulta tu informe de vida laboral en la Seguridad Social.") },
+    { en: "Y el último", clase: "arriba", transicion: "latigo",
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "celebra", cara: "feliz" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["EDAD", "67", "#c24b43"], a: ["EDAD", "65", "#1f9d6b"], en: "te jubilas a los 65" }] },
+      html: `
+        <div class="kicker">5 · El que casi nadie conoce</div>
+        <div class="cifra ambar relieve" data-a="golpe3d">38,5 años</div>
+        <div class="titular s relieve" data-en="te jubilas a los 65" data-a="sube">A los 65, no a los 67</div>` },
+    { en: "¿En cuál estás", clase: "arriba", transicion: "zoom",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "senala", cara: "contenta" } }, atrezo: [{ tipo: "bocadillo", quien: "luis", texto: "?" }] },
+      html: `
+        <div class="tarjeta">
+          <div class="par" data-a="sube"><span>Mínimo</span><b>15</b></div>
+          <div class="par" data-a="sube"><span>Si te despiden</span><b>33</b></div>
+          <div class="par" data-a="sube"><span>Por tu cuenta</span><b>35</b></div>
+          <div class="par" data-a="sube"><span>Pensión completa</span><b>37</b></div>
+          <div class="par" data-a="sube"><span>Jubilarte a los 65</span><b>38,5</b></div>
+        </div>` },
+    { en: "Calcula tu caso", clase: "arriba", transicion: "sube",
+      animacion: FINAL(),
+      html: cta("¿En cuál estás? <mark>Guárdalo</mark>", "Umbrales de la LGSS aplicables en 2027 (arts. 205, 207, 208 y 210). Consulta tu vida laboral en la Seguridad Social.") },
   ],
   portada: `
     <div class="kicker" data-a="fijo">Años cotizados</div>
-    <div class="cifra xl azul" data-a="fijo">15 · 33 · 35 · 37 · 38,5</div>`,
+    <div class="titular relieve" data-a="fijo">5 números que deciden <span class="ambar">tu jubilación</span></div>`,
 };

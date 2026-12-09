@@ -14,3 +14,15 @@ export const CAM = {
   final: { desde: { pos: [0.2, 2.9, 12.0], mira: [0, 3.35, 0] }, hasta: { pos: [0.1, 2.9, 11.2], mira: [0, 3.3, 0] } },
   oficina: { desde: { pos: [0.6, 3.9, 10.6], mira: [0.2, 2.35, -0.6] }, hasta: { pos: [0.5, 3.8, 9.7], mira: [0.2, 2.3, -0.6] } },
 };
+// Base común de todos los reels (desde el 9-12-2026 todos son de muñecos)
+const MUS = {
+  a: { musica: "https://cdn.orshot.com/library/music/04ccbe32-a3e1-4c80-aa68-879342c36b94.m4a", musicaBucle: { ini: 2.727, fin: 13.636 } },
+  b: { musica: "https://cdn.orshot.com/library/music/59610ed8-671e-4654-8b95-bc066c1bf45a.m4a", musicaBucle: { ini: 2.4, fin: 14.4 } },
+  c: { musica: "https://cdn.orshot.com/library/music/26e7ebf8-2abd-406c-9eb4-bd33a4ae8d8e.m4a", musicaBucle: { ini: 2.069, fin: 14.483 } },
+};
+export const BASE = (m = "a") => ({ estilo: "dinamico", velo: "suave", volumenMusica: 0.08, volumenEfectos: 0.1, ...MUS[m] });
+// Cierre hablado: nombra la web. En pantalla «jubilometro.com», la voz dice «jubilómetro punto com».
+export const WEB = "[[jubilometro.com|jubilómetro punto com]]";
+export const FINAL = (rosa = true) => ({ set: "salon", camara: CAM.final, actores: rosa
+  ? { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "saluda", cara: "feliz" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } }
+  : { luis: { pos: [0, 0.4], giro: 0, pose: "pulgar", cara: "feliz" } } });
