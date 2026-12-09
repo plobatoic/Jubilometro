@@ -14,6 +14,16 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Las cifras se comprueban en los artículos de la rama `origin/claude/keen-mccarthy-i7kn75` (`contenido/jubilacion/<slug>/articulo.md`).
 - Los avisos al usuario se dan en español, cortos y de vez en cuando.
 
+## Listón de calidad (obligatorio en TODOS los reels)
+- **Gancho** en la primera frase: cifra o situación concreta + una frase de intriga (p. ej. «Y hay un requisito que pilla a mucha gente»).
+- **Tema interesante** para mayores de 55: dinero, edad, años cotizados, despido, pagas. Nada de trámites menores ni elecciones.
+- **Duración 45-55 s.** Antes del cierre, la línea «¿Tienes dudas con tu caso? Déjalas en los comentarios.» y al final «Guárdatelo».
+- **Edición igual que los originales** (rama eager-dijkstra):
+  - azules: `estilo: "dinamico"`, `velo: "suave"`, música de orshot con `musicaBucle` y `volumenMusica: 0.1`, `transicion` en cada escena (latigo/zoom/giro/sube), titulares con `relieve`, cifras con `golpe3d` o `cuenta`, filas con `giro3d`/`sube`;
+  - muñecos: solo poses que existen (reposo, saluda, senala, senalaArriba, pulgar, celebra, piensa, encoge, movil, movilEnsena, carpeta, brazosArriba). «sorpresa» es una cara, no una pose.
+- **Voz**: revisar el «peor párrafo» de Whisper (≥ 0,9). Si una frase suena mal o Whisper la entiende mal, reescribirla y volver a locutar. Las frases de `data-en` deben estar en el guion para que todo cuadre con la voz.
+- **Revisión final**: hoja de contacto (ningún elemento cortado, nada tapado, muñecos enteros) y ebur128 (−14/−15 LUFS, sin picos).
+
 ## Cómo se hace un reel
 1. Crea `reels/v3/<sN>/<NN-tema>/reel.mjs` con `guion` y `escenas`. Copia de uno parecido; las piezas comunes están en `reels/v3/comun.mjs`. Las frases de `data-en` tienen que estar escritas tal cual en el guion.
 2. Prepara la voz: `node reels/v3/preparar-voz.mjs` genera `guiones.json`. Después ejecuta `python3 reels/munecos/voz/locutar_qwen.py <carpeta>` y copia el mp3 a `voz-original.mp3`.
@@ -26,24 +36,7 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 7. Envía los mp4 con SendUserFile y escribe o actualiza el prompt de la extensión en `reels/v3/PROMPT-EXTENSION*.md`.
 
 ## Estado (actualizar al final de cada sesión)
-- **Programados ya por el usuario:**
-  - reels 01 a 10 (`subir/01.mp4` a `10.mp4`) del 14 al 28-12: 01 a 08 del 14 al 23, 09 el 26 y 10 el 28;
-  - reels del 9 al 13-12 (`subir/2026-12-09.mp4` a `2026-12-13.mp4`). El 10 y el 12 se corrigieron el 9-12; el usuario tiene que cambiarlos en la extensión.
-- **Calendario:** `reels/v3/PUBLICACION.md`. **Prompts:** `PROMPT-EXTENSION.md` y `PROMPT-EXTENSION-9a13.md`.
-- **Días sin reel:** 19, 20, 24, 25 y 27-12, y del 29-12 en adelante.
-- **Temas ya hechos:**
-  - 15 años cotizados;
-  - anticipada 63 vs 65;
-  - edad 2027;
-  - subsidio +52;
-  - paga extra;
-  - despido a los 60;
-  - jubilación demorada;
-  - anticipada involuntaria;
-  - Marta anticipada;
-  - 15 o 37 años;
-  - documentos;
-  - cinco cifras;
-  - me faltan años;
-  - cuánto tarda la pensión;
-  - pago único.
+- 9-12-2026: el reel del 9-12 ya está subido. Todos los demás se rehacen con el listón de calidad y el usuario los vuelve a subir.
+- Calendario nuevo, un reel al día del 10 al 23-12 (`subir/2026-12-DD.mp4`):
+  10 cinco-cifras · 11 faltan-anos · 12 cuanto-tarda · 13 pago-unico · 14 quince-anos · 15 anticipada-63-65 · 16 edad-2027 · 17 subsidio-52-rosa · 18 paga-extra · 19 demorada · 20 despido-60 · 21 marta-anticipada · 22 involuntaria · 23 quince-o-37.
+- Temas ya hechos: los 15 anteriores más documentos (10-documentos). Del 24-12 en adelante, sin reel.

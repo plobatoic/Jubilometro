@@ -3,7 +3,7 @@ import { cta, CAM } from "../../comun.mjs";
 export default {
   estilo: "dinamico", velo: "suave",
   tema: "Jubilación demorada", marcaAgua: "+4%",
-  guion: `Luis podría jubilarse ya, pero ha decidido seguir trabajando. Y eso le sube la pensión.
+  guion: `Luis podría jubilarse ya, pero ha decidido seguir trabajando. Y eso le sube la pensión. Y puede elegir cómo cobrarlo.
 
 Por cada año completo que retrasa la jubilación, gana un 4 % más de pensión. Para siempre.
 
@@ -12,6 +12,8 @@ O, si lo prefiere, puede cobrar ese premio de golpe: un pago único que va de un
 Y desde 2022, también cuenta cada semestre: un 2 % más por cada seis meses.
 
 Y puedes elegir: el 4 % más para siempre, el pago único, o una combinación de los dos. Eso sí, tienes que haber cumplido tu edad ordinaria y tener al menos 15 años cotizados.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Si te gusta tu trabajo, seguir puede salir a cuenta. Guárdatelo.`,
   escenas: [

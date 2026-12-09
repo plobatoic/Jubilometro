@@ -4,7 +4,7 @@ export default {
   estilo: "dinamico", velo: "suave",
   musica: "https://cdn.orshot.com/library/music/04ccbe32-a3e1-4c80-aa68-879342c36b94.m4a", musicaBucle: { ini: 2.727, fin: 13.636 }, volumenMusica: 0.1,
   tema: "Voluntaria o involuntaria", marcaAgua: "2",
-  guion: `Jubilarte antes no es lo mismo si te vas tú que si te echan. Hay dos formas, y no se parecen en nada.
+  guion: `Jubilarte antes no es lo mismo si te vas tú que si te echan. Hay dos formas, y no se parecen en nada. Y una te deja irte dos años antes que la otra.
 
 La voluntaria: la eliges tú. Necesitas 35 años cotizados y te puedes adelantar hasta 2 años.
 
@@ -13,6 +13,8 @@ La involuntaria: cuando te despiden por un ERE o un despido objetivo. Te bastan 
 En las dos hay recorte en la pensión, según los meses que adelantes y los años cotizados.
 
 En 2027, la involuntaria se puede pedir desde los 63 años, o desde los 61 si tienes 38 años y medio cotizados. Y en la voluntaria hay un requisito más: la pensión que te quede tiene que superar la pensión mínima.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Saber cuál es la tuya puede cambiar tu edad de jubilación. Guárdatelo.`,
   escenas: [

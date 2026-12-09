@@ -3,7 +3,7 @@ import { cta, CAM } from "../../comun.mjs";
 export default {
   estilo: "dinamico", velo: "suave",
   tema: "15 o 37 años", marcaAgua: "37",
-  guion: `Luis y Rosa se jubilan el mismo año, con el mismo sueldo. Pero uno cobra el doble que el otro.
+  guion: `Luis y Rosa se jubilan el mismo año, con el mismo sueldo. Pero uno cobra el doble que el otro. La diferencia está en un solo número.
 
 Rosa cotizó 15 años. Es el mínimo, y le da el 50 % de su base reguladora.
 
@@ -12,6 +12,8 @@ Luis cotizó 37 años. Con eso llega al 100 %.
 Misma base, mismo año, pero la pensión de Luis es el doble.
 
 Entre 15 y 37 años, cada mes cotizado suma un poco más de porcentaje. Y para tener pensión, al menos 2 de los años cotizados tienen que estar entre los últimos 15 antes de jubilarte.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 ¿Te faltan años? Cada año que sumes cuenta. Guárdatelo.`,
   escenas: [

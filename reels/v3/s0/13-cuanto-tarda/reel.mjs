@@ -4,7 +4,7 @@ export default {
   estilo: "dinamico", velo: "suave",
   musica: "https://cdn.orshot.com/library/music/04ccbe32-a3e1-4c80-aa68-879342c36b94.m4a", musicaBucle: { ini: 2.727, fin: 13.636 }, volumenMusica: 0.1,
   tema: "Cuánto tarda", marcaAgua: "90",
-  guion: `Pides la jubilación… ¿y cuánto tardas en cobrar? La Seguridad Social tiene un plazo máximo de 90 días.
+  guion: `Pides la jubilación… ¿y cuánto tardas en cobrar? La Seguridad Social tiene un plazo máximo de 90 días. Y si se retrasa, hay algo que te interesa saber.
 
 Pero en la práctica tarda mucho menos. En octubre de 2026, la media fue de 8,9 días.
 
@@ -13,6 +13,8 @@ Si pasan los 90 días sin respuesta, tu solicitud se entiende denegada por silen
 Lo bueno: aunque la resolución se retrase, cobras los atrasos desde la fecha de efectos de tu pensión. No pierdes ni un euro.
 
 Un consejo: pídela dentro de los 3 meses siguientes a dejar de trabajar. Así cobras desde el día siguiente a tu cese.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo para cuando la pidas.`,
   escenas: [

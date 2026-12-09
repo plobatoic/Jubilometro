@@ -3,7 +3,7 @@ import { cta, CAM } from "../../comun.mjs";
 export default {
   estilo: "dinamico", velo: "suave",
   tema: "Anticipada: el caso de Marta", marcaAgua: "21%",
-  guion: `Marta quiere jubilarse 2 años antes. Tiene 35 años cotizados, justo el mínimo.
+  guion: `Marta quiere jubilarse 2 años antes. Tiene 35 años cotizados, justo el mínimo. Pero el recorte la acompañará toda la vida.
 
 Su pensión a la edad ordinaria serían 1.500 euros al mes.
 
@@ -12,6 +12,8 @@ Pero al adelantarse 2 años con menos de 38 años y medio cotizados, el recorte 
 Se queda en 1.185 euros al mes. Para siempre.
 
 El recorte depende de dos cosas: los meses que adelantas y los años que llevas cotizados. Cuantos más años cotizados, menor es el recorte.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Si esperase solo 9 meses más, el recorte bajaría bastante. Haz números antes de firmar, y guárdatelo.`,
   escenas: [

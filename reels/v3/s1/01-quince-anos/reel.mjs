@@ -5,7 +5,7 @@ export default {
   musica: "https://cdn.orshot.com/library/music/59610ed8-671e-4654-8b95-bc066c1bf45a.m4a", musicaBucle: { ini: 2.4, fin: 14.4 }, volumenMusica: 0.1,
   tema: "15 años cotizados",
   marcaAgua: "15",
-  guion: `Con solo 15 años cotizados ya cobras pensión. Pero cuidado: solo el 50 % de tu base reguladora.
+  guion: `Con solo 15 años cotizados ya cobras pensión. Pero cuidado: solo el 50 % de tu base reguladora. Y hay un requisito que pilla a mucha gente.
 
 Es el mínimo para jubilarte. Y ojo: al menos 2 de esos 15 años tienen que estar dentro de los últimos 15 antes de jubilarte.
 
@@ -14,6 +14,8 @@ Con 15 años, la edad de jubilación en 2027 es de 67 años. No hay atajo.
 Cada año que sumas a partir de ahí sube el porcentaje, hasta llegar al 100 % con 37 años cotizados.
 
 Y si tu pensión sale muy baja, puede entrar el complemento a mínimos, según tus ingresos.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo, y compártelo con quien vaya justo de años.`,
   escenas: [

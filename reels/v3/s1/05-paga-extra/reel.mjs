@@ -4,7 +4,7 @@ export default {
   estilo: "dinamico", velo: "suave",
   musica: "https://cdn.orshot.com/library/music/26e7ebf8-2abd-406c-9eb4-bd33a4ae8d8e.m4a", musicaBucle: { ini: 2.069, fin: 14.483 }, volumenMusica: 0.1,
   tema: "Paga extra", marcaAgua: "14",
-  guion: `Tu pensión no se cobra en 12 pagas, sino en 14. Y hay dos meses en los que cobras el doble.
+  guion: `Tu pensión no se cobra en 12 pagas, sino en 14. Y hay dos meses en los que cobras el doble. Y no todo el mundo sabe cuándo llegan.
 
 La primera llega con la nómina de junio. La segunda, con la de noviembre.
 
@@ -15,6 +15,8 @@ Pero ojo si te jubilas a mitad de año: la primera extra la cobras en proporció
 Por ejemplo, si te jubilas en marzo, en junio cobras solo una parte de la paga extra.
 
 Para hacer cuentas: suma las 14 pagas y divide entre 12. Así sabes lo que cobras de verdad cada mes. Y recuerda que las pagas extra también tributan en el IRPF, como el resto de la pensión.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo, y que no te pille por sorpresa.`,
   escenas: [

@@ -4,7 +4,7 @@ export default {
   estilo: "dinamico", velo: "suave",
   musica: "https://cdn.orshot.com/library/music/04ccbe32-a3e1-4c80-aa68-879342c36b94.m4a", musicaBucle: { ini: 2.727, fin: 13.636 }, volumenMusica: 0.1,
   tema: "Edad 2027", marcaAgua: "2027",
-  guion: `En 2027 casi todos se jubilan a los 67 años. Pero no para todos: hay una cifra que te adelanta dos años.
+  guion: `En 2027 casi todos se jubilan a los 67 años. Pero no para todos: hay una cifra que te adelanta dos años. Mira si es tu caso.
 
 Si tienes 38 años y 6 meses cotizados o más, te jubilas a los 65, con el 100 % de pensión.
 
@@ -13,6 +13,8 @@ Si tienes menos, tu edad ordinaria es 67.
 Y para cobrar el 100 % de la base reguladora necesitas 37 años cotizados.
 
 Dos cifras que conviene tener a mano: 38 y medio para jubilarte a los 65, y 37 para la pensión completa.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo para cuando te toque.`,
   escenas: [

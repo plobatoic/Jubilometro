@@ -3,7 +3,7 @@ import { cta, CAM } from "../../comun.mjs";
 export default {
   estilo: "dinamico", velo: "suave",
   tema: "Subsidio +52", marcaAgua: "+52",
-  guion: `Rosa tiene 56 años y se le acaba el paro. Lo que no sabe es que puede cobrar hasta jubilarse.
+  guion: `Rosa tiene 56 años y se le acaba el paro. Lo que no sabe es que puede cobrar hasta jubilarse. Y además le siguen cotizando para la pensión.
 
 Es el subsidio para mayores de 52: 480 euros al mes en 2026.
 
@@ -12,6 +12,8 @@ Y no se acaba a los pocos meses: dura hasta su edad ordinaria de jubilación.
 Además, el SEPE le cotiza por ella sobre 1.780 euros con 50 al mes. Eso cuenta para su pensión.
 
 ¿Qué le piden? Tener cotizado lo necesario para jubilarse, salvo la edad, y que sus rentas propias no pasen de 915 euros con 75 al mes.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo, o pásaselo a quien esté en paro.`,
   escenas: [

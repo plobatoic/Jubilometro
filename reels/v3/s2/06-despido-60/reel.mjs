@@ -4,7 +4,7 @@ export default {
   estilo: "dinamico", velo: "suave",
   musica: "https://cdn.orshot.com/library/music/59610ed8-671e-4654-8b95-bc066c1bf45a.m4a", musicaBucle: { ini: 2.4, fin: 14.4 }, volumenMusica: 0.1,
   tema: "Despido a los 60", marcaAgua: "60",
-  guion: `¿Te despiden con 60 años? No estás perdido: hay un camino de tres pasos hasta la jubilación.
+  guion: `¿Te despiden con 60 años? No estás perdido: hay un camino de tres pasos hasta la jubilación. El segundo paso es el que casi nadie conoce.
 
 Paso uno: el paro. Hasta 2 años, y mientras lo cobras sigues cotizando.
 
@@ -13,6 +13,8 @@ Paso dos: cuando se acaba, el subsidio para mayores de 52. 480 euros al mes, has
 Paso tres: la jubilación. Si el despido fue un ERE o un despido objetivo, puedes adelantarla: en 2027, desde los 63. O desde los 61 si tienes 38 años y medio cotizados.
 
 Y un consejo: pide el paro en los 15 días hábiles siguientes al despido.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo, o pásaselo a quien le acaba de pasar.`,
   escenas: [

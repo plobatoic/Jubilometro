@@ -3,7 +3,7 @@ import { cta, CAM } from "../../comun.mjs";
 export default {
   estilo: "dinamico", velo: "suave",
   tema: "63 o 65", marcaAgua: "63",
-  guion: `Luis tiene 63 años y una pregunta: ¿me jubilo ya o espero a los 65?
+  guion: `Luis tiene 63 años y una pregunta: ¿me jubilo ya o espero a los 65? La respuesta vale miles de euros.
 
 Luis tiene más de 38 años y medio cotizados, así que su edad ordinaria es 65. Puede adelantarse hasta 2 años, si tiene al menos 35 cotizados.
 
@@ -12,6 +12,8 @@ Pero adelantarse tiene precio: un 19 % menos de pensión, para siempre.
 Su pensión de 2.000 euros se queda en 1.620 euros al mes.
 
 Son 380 euros menos cada mes. En toda la jubilación, unos 60.000 euros.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Antes de decidir, haz tu cálculo. Guárdatelo.`,
   escenas: [

@@ -4,7 +4,7 @@ export default {
   estilo: "dinamico", velo: "suave",
   musica: "https://cdn.orshot.com/library/music/59610ed8-671e-4654-8b95-bc066c1bf45a.m4a", musicaBucle: { ini: 2.4, fin: 14.4 }, volumenMusica: 0.1,
   tema: "Años cotizados", marcaAgua: "5",
-  guion: `Cinco cifras de años cotizados deciden cuándo y cuánto cobras de jubilación. Apúntalas.
+  guion: `Cinco cifras de años cotizados deciden cuándo y cuánto cobras de jubilación. Apúntalas. La última es la que menos gente conoce.
 
 15 años: es el mínimo para tener pensión. Y 2 de ellos tienen que estar dentro de los últimos 15.
 
@@ -15,6 +15,8 @@ export default {
 37 años: cobras el 100 % de tu base reguladora.
 
 Y 38 años y 6 meses: te jubilas a los 65, en vez de a los 67.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 ¿En cuál estás tú? Mira tu vida laboral y guárdatelo.`,
   escenas: [

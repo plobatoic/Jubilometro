@@ -3,7 +3,7 @@ import { cta, CAM } from "../../comun.mjs";
 export default {
   estilo: "dinamico", velo: "suave",
   tema: "Te faltan años", marcaAgua: "+",
-  guion: `A Luis le faltan años cotizados para jubilarse como quiere. Tiene cuatro vías legales para sumarlos.
+  guion: `A Luis le faltan años cotizados para jubilarse como quiere. Tiene cuatro vías legales para sumarlos. Y la tercera tiene fecha de caducidad.
 
 Una: seguir trabajando, aunque sea a tiempo parcial.
 
@@ -14,6 +14,8 @@ Tres: recuperar prácticas y becas antiguas. Se pueden sumar hasta 5 años, y el
 Cuatro: revisar su vida laboral. Puede haber periodos sin registrar, días por parto, cuidado de hijos o años cotizados en otro país.
 
 Y si aun así no llega a 15 años, le queda la pensión no contributiva.
+
+¿Tienes dudas con tu caso? Déjalas en los comentarios.
 
 Guárdatelo, o pásaselo a quien le falten años.`,
   escenas: [
