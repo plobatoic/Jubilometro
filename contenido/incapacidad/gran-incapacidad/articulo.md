@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Gran incapacidad 2026: requisitos, complemento y cuantía"
+titulo_seo: "Gran incapacidad 2026: qué es, requisitos y cuánto se cobra"
 h1: "Gran incapacidad en 2026: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia"
 meta_descripcion: "La gran incapacidad da el 100 % de la base reguladora más un complemento para quien te cuida. Cálculo del complemento, mínima de 1.404,30 € y dependencia."
 url: /incapacidad/gran-incapacidad/

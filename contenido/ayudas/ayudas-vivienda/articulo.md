@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Ayudas para adaptar la casa de una persona mayor (2026)"
+titulo_seo: "Ayudas de accesibilidad para adaptar la casa de mayores 2026"
 h1: "Ayudas para adaptar la vivienda de una persona mayor en 2026: subvenciones, obras en la comunidad de vecinos y alquiler"
 meta_descripcion: "Ayudas para adaptar la vivienda de personas mayores: el plan 2026-2030 paga hasta el 80 % de las obras de accesibilidad si vive un mayor de 65 años."
 url: /ayudas/ayudas-vivienda/

@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Cuidadora interna o externa en 2026: coste y obligaciones"
+titulo_seo: "Precio de una cuidadora interna o externa en 2026"
 h1: "Cuidadora interna o externa para una persona mayor: cuánto cuesta en 2026, qué contrato hacer y qué ayudas hay"
 meta_descripcion: "Una cuidadora interna con el salario mínimo cuesta unos 20.900 € al año con la Seguridad Social. Interna o externa: salario, horarios, cotización y ayudas."
 url: /dependencia/cuidadora-interna-externa/
