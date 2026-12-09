@@ -34,7 +34,8 @@ Y 38 años y 6 meses: te jubilas a los 65, en vez de a los 67.
         <div class="cifra m verde" data-a="pop">37 años</div>
         <div class="titular s" data-a="sube">100 % de tu base reguladora</div>` },
     { en: "Y 38 años", html: `
-        <div class="cifra m azul" data-a="pop">38 años y 6 meses</div>
+        <div class="cifra m azul" data-a="pop">38,5 años</div>
+        <div class="nota" data-a="aparece">38 años y 6 meses cotizados</div>
         <div class="titular s" data-a="sube">Te jubilas a los 65, no a los 67</div>` },
     { en: "¿En cuál", html: cta("¿En cuál estás? <mark>Mira tu vida laboral</mark>", "Umbrales de la LGSS aplicables desde 2027. Consulta tu informe de vida laboral en la Seguridad Social.") },
   ],

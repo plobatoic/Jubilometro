@@ -20,9 +20,9 @@ Guárdatelo para cuando la pidas.`,
         <div class="titular s" data-a="fijo">de plazo máximo</div>` },
     { en: "Pero en la práctica", html: `
         <div class="kicker">Media en octubre de 2026</div>
-        <div class="cifra m verde" data-en="la media fue" data-a="cuenta" data-valor="8.9" data-dec="1" data-suf=" días">0 días</div>` },
+        <div class="cifra m verde" data-a="cuenta" data-valor="8.9" data-dec="1" data-suf=" días">0 días</div>` },
     { en: "Si pasan", html: `
-        <div class="tarjeta mala">
+        <div class="tarjeta mala" data-a="sube">
           <div class="etq">A los 90 días sin respuesta</div>
           <div class="titular s">Se entiende <mark>denegada</mark></div>
           <div class="nota" data-en="puedes reclamar" data-a="aparece">Y puedes reclamar.</div>
