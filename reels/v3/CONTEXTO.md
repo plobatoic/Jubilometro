@@ -10,14 +10,14 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Dos formatos que se alternan:
   - **tarjetas**: infografía azul marino de cristal;
   - **3D**: abuelos `luis` y `rosa`.
-- Cada reel es informativo, de 45 a 55 s, con una cifra en la primera frase, la fuente legal en pantalla y «Guárdatelo» al final.
+- Cada reel es informativo, de menos de 45 s, con una cifra en la primera frase, la fuente legal en pantalla y «Guárdatelo» al final.
 - Las cifras se comprueban en los artículos de la rama `origin/claude/keen-mccarthy-i7kn75` (`contenido/jubilacion/<slug>/articulo.md`).
 - Los avisos al usuario se dan en español, cortos y de vez en cuando.
 
 ## Listón de calidad (obligatorio en TODOS los reels)
 - **Gancho** en la primera frase: cifra o situación concreta + una frase de intriga (p. ej. «Y hay un requisito que pilla a mucha gente»).
 - **Tema interesante** para mayores de 55: dinero, edad, años cotizados, despido, pagas. Nada de trámites menores ni elecciones.
-- **Duración 45-55 s.** Antes del cierre, la línea «¿Tienes dudas con tu caso? Déjalas en los comentarios.» y al final «Guárdatelo».
+- **Duración: menos de 45 s** (unas 100 palabras; pedido del usuario el 9-12-2026). Antes del cierre, la línea «¿Tienes dudas con tu caso? Déjalas en los comentarios.» y al final «Guárdatelo».
 - **Edición igual que los originales** (rama eager-dijkstra):
   - azules: `estilo: "dinamico"`, `velo: "suave"`, música de orshot con `musicaBucle` y `volumenMusica: 0.1`, `transicion` en cada escena (latigo/zoom/giro/sube), titulares con `relieve`, cifras con `golpe3d` o `cuenta`, filas con `giro3d`/`sube`;
   - muñecos: solo poses que existen (reposo, saluda, senala, senalaArriba, pulgar, celebra, piensa, encoge, movil, movilEnsena, carpeta, brazosArriba). «sorpresa» es una cara, no una pose.
