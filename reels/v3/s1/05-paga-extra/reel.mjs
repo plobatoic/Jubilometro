@@ -1,55 +1,71 @@
 // Pagas extra de la pensión. Fuente: contenido/pension/pagas-extra/articulo.md
-import { cta } from "../../comun.mjs";
+import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
-  estilo: "dinamico", velo: "suave",
-  musica: "https://cdn.orshot.com/library/music/26e7ebf8-2abd-406c-9eb4-bd33a4ae8d8e.m4a", musicaBucle: { ini: 2.069, fin: 14.483 }, volumenMusica: 0.1,
+  ...BASE("a"),
   tema: "Paga extra", marcaAgua: "14",
-  guion: `Tu pensión no se cobra en 12 pagas, sino en 14. Y hay dos meses en los que cobras el doble. Y no todo el mundo sabe cuándo llegan.
+  guion: `Hay dos meses al año en los que Rosa cobra el doble de pensión. Y mucha gente se jubila sin saber cuáles son.
+
+Porque la pensión de jubilación no se cobra en 12 pagas, sino en 14. Dos de ellas son extra.
 
 La primera llega con la nómina de junio. La segunda, con la de noviembre.
 
-Cada paga extra es igual que una mensualidad de tu pensión.
+Y cada paga extra es igual que una mensualidad de tu pensión. Por eso esos meses cobras el doble.
 
-Pero ojo si te jubilas a mitad de año: la primera extra la cobras en proporción a los meses que llevas jubilado.
+Pero ojo si te jubilas a mitad de año: la primera extra la cobras en proporción a los meses que llevas jubilado. Si te jubilas en marzo, en junio cobras solo una parte.
 
-Por ejemplo, si te jubilas en marzo, en junio cobras solo una parte de la paga extra.
+Un truco para hacer cuentas: suma las 14 pagas y divide entre 12. Así sabes lo que cobras de verdad cada mes.
 
-Para hacer cuentas: suma las 14 pagas y divide entre 12. Así sabes lo que cobras de verdad cada mes. Y recuerda que las pagas extra también tributan en el IRPF, como el resto de la pensión.
+¿Sabías que eran 14 pagas? Dímelo en los comentarios.
 
-¿Tienes dudas con tu caso? Déjalas en los comentarios.
-
-Guárdatelo, y que no te pille por sorpresa.`,
+Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
-    { html: `
-        <div class="kicker" data-a="fijo">Tu pensión se cobra en</div>
-        <div class="cifra verde" data-a="fijo">14 pagas</div>
-        <div class="titular s relieve" data-a="fijo">no en 12</div>` },
-    { en: "La primera", transicion: "latigo", html: `
-        <div class="kicker">Cuándo llegan</div>
-        <div class="paso" data-a="sube"><div class="num">1</div><div class="tx">Junio<small>con la nómina del mes</small></div></div>
-        <div class="paso" data-en="La segunda" data-a="sube"><div class="num">2</div><div class="tx">Noviembre<small>con la nómina del mes</small></div></div>` },
-    { en: "Cada paga", transicion: "zoom", html: `
+    { clase: "arriba",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "movilEnsena", cara: "contenta", acciones: [{ en: "Y mucha gente", pose: "piensa", cara: "sorpresa" }] } }, atrezo: [{ tipo: "bocadillo", quien: "rosa", texto: "x2", t: 0.4, hasta: 3.2 }] },
+      html: `
+        <div class="kicker" data-a="fijo">Dos meses al año</div>
+        <div class="titular relieve" data-a="fijo">cobras <span class="verde">el doble</span> de pensión</div>` },
+    { en: "Porque la pensión", clase: "arriba", transicion: "latigo",
+      animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "contenta" } } },
+      html: `
+        <div class="kicker">No son 12</div>
+        <div class="cifra verde relieve" data-a="golpe3d">14 pagas</div>
+        <div class="titular s relieve" data-en="Dos de ellas" data-a="sube">2 de ellas, extra</div>` },
+    { en: "La primera llega", clase: "arriba", transicion: "zoom",
+      animacion: { set: "salon", camara: CAM.abierta, actores: { rosa: { pos: [-0.4, 0.5], giro: 28, pose: "senala", cara: "feliz" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["JUNIO", "1", "#1f9d6b"], a: ["NOVIEMBRE", "2", "#1f9d6b"], en: "La segunda" }] },
+      html: `
         <div class="tarjeta">
-          <div class="par" data-a="giro3d"><span>Paga extra</span><b>= 1 mensualidad</b></div>
+          <div class="par" data-a="giro3d"><span>Primera extra</span><b>Junio</b></div>
+          <div class="par" data-en="La segunda" data-a="giro3d"><span>Segunda extra</span><b>Noviembre</b></div>
         </div>` },
-    { en: "Pero ojo", transicion: "giro", html: `
-        <div class="tarjeta mala">
-          <div class="etq">Ojo</div>
-          <div class="titular s relieve">Si te jubilas a mitad de año, la primera extra es <mark>proporcional</mark></div>
+    { en: "Y cada paga extra", clase: "arriba", transicion: "giro",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "celebra", cara: "feliz" } }, atrezo: [{ tipo: "monedas", en: "cobras el doble", n: 30 }] },
+      html: `
+        <div class="kicker">Cada extra</div>
+        <div class="titular relieve" data-a="golpe3d">= <span class="verde">una mensualidad</span></div>
+        <div class="nota" data-en="cobras el doble" data-a="aparece">Esos meses, el doble.</div>` },
+    { en: "Pero ojo", clase: "arriba", transicion: "latigo",
+      animacion: { set: "oficina", camara: CAM.oficina, actores: { rosa: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "preocupada" } } },
+      html: `
+        <div class="tarjeta mala" data-a="sube">
+          <div class="etq">Si te jubilas a mitad de año</div>
+          <div class="titular s">La primera extra, <mark>en proporción</mark></div>
+          <div class="nota" data-en="Si te jubilas en marzo" data-a="aparece">Jubilación en marzo: en junio, solo una parte.</div>
         </div>` },
-    { en: "Por ejemplo", transicion: "sube", html: `
-        <div class="kicker">Te jubilas en marzo</div>
-        <div class="fila" data-a="sube"><div class="ico n">⚠</div><div>En junio, solo una parte de la extra<small>según los meses jubilado</small></div></div>` },
-    { en: "Para hacer cuentas", transicion: "latigo", html: `
-        <div class="kicker">Para hacer cuentas</div>
-        <div class="tarjeta">
-          <div class="par" data-a="giro3d"><span>Pensión anual</span><b>14 pagas</b></div>
-          <div class="par" data-en="divide entre 12" data-a="sube"><span>Al mes, de verdad</span><b>÷ 12</b></div>
-        </div>
-        <div class="nota" data-en="también tributan" data-a="aparece">Las extras también tributan en el IRPF.</div>` },
-    { en: "Guárdatelo", transicion: "zoom", html: cta("Guárdalo y que <mark>no te pille por sorpresa</mark>", "Pensiones contributivas: 14 pagas, extraordinarias en junio y noviembre (Seguridad Social).") },
+    { en: "Un truco", clase: "arriba", transicion: "zoom",
+      animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "contenta" } } },
+      html: `
+        <div class="kicker">Lo que cobras de verdad al mes</div>
+        <div class="titular relieve" data-a="golpe3d">14 pagas <span class="ambar">÷ 12</span></div>` },
+    { en: "¿Sabías que", clase: "arriba", transicion: "giro",
+      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "senala", cara: "contenta" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "piensa", cara: "sorpresa" } } },
+      html: `
+        <div class="kicker" data-a="fijo">Cuéntamelo</div>
+        <div class="titular relieve" data-a="golpe3d">¿Sabías que eran <span class="ambar">14 pagas?</span></div>` },
+    { en: "Calcula tu caso", clase: "arriba", transicion: "sube",
+      animacion: FINAL(),
+      html: cta("Guárdalo y que <mark>no te pille por sorpresa</mark>", "Pensiones contributivas: 14 pagas, extraordinarias en junio y noviembre (Seguridad Social).") },
   ],
   portada: `
-    <div class="kicker" data-a="fijo">Paga extra de la pensión</div>
-    <div class="cifra xl verde" data-a="fijo">Junio y noviembre</div>`,
+    <div class="kicker" data-a="fijo">Dos meses al año</div>
+    <div class="titular relieve" data-a="fijo">cobras <span class="verde">el doble</span> de pensión</div>`,
 };

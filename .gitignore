@@ -10,3 +10,4 @@ reels/munecos/voz/candidatas/*.wav
 reels/v3/**/.build/
 herramientas/reels/.cache/
 reels/v3/voz-*.mp3
+reels/v3/**/.hecho

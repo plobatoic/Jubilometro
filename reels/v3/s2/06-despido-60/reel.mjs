@@ -1,48 +1,63 @@
 // Despido a los 60: paro, subsidio y jubilación. Fuente: contenido/jubilacion/despido-a-los-60/articulo.md
-import { cta } from "../../comun.mjs";
+import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
-  estilo: "dinamico", velo: "suave",
-  musica: "https://cdn.orshot.com/library/music/59610ed8-671e-4654-8b95-bc066c1bf45a.m4a", musicaBucle: { ini: 2.4, fin: 14.4 }, volumenMusica: 0.1,
+  ...BASE("c"),
   tema: "Despido a los 60", marcaAgua: "60",
-  guion: `¿Te despiden con 60 años? No estás perdido: hay un camino de tres pasos hasta la jubilación. El segundo paso es el que casi nadie conoce.
+  guion: `A Luis lo despidieron con 60 años. Pensaba que se quedaba sin nada hasta la jubilación. Se equivocaba: tiene un camino de tres pasos.
 
-Paso uno: el paro. Hasta 2 años, y mientras lo cobras sigues cotizando.
+Paso uno: el paro. Hasta dos años, y mientras lo cobra sigue cotizando para su pensión.
 
-Paso dos: cuando se acaba, el subsidio para mayores de 52. 480 euros al mes, hasta tu edad de jubilación.
+Paso dos, el que casi nadie conoce: cuando se acaba el paro, el subsidio para mayores de 52. Son 480 euros al mes, hasta su edad de jubilación.
 
-Paso tres: la jubilación. Si el despido fue un ERE o un despido objetivo, puedes adelantarla: en 2027, desde los 63. O desde los 61 si tienes 38 años y medio cotizados.
+Paso tres: la jubilación. Si el despido fue un ERE o un despido objetivo, puede adelantarla. En 2027, desde los 63. O desde los 61 si tiene 38 años y medio cotizados.
 
-Y un consejo: pide el paro en los 15 días hábiles siguientes al despido.
+Y un consejo importante: pide el paro en los 15 días hábiles siguientes al despido.
 
-¿Tienes dudas con tu caso? Déjalas en los comentarios.
+¿Conoces a alguien a quien le haya pasado? Dímelo en los comentarios.
 
-Guárdatelo, o pásaselo a quien le acaba de pasar.`,
+Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
-    { html: `
+    { clase: "arriba",
+      animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "encoge", cara: "preocupada", acciones: [{ en: "Se equivocaba", pose: "senalaArriba", cara: "contenta" }] } }, atrezo: [{ tipo: "carpeta", pos: [0.8, 1.38, -0.95], giro: -8, texto: "Despido" }] },
+      html: `
         <div class="kicker" data-a="fijo">Despedido a los 60</div>
-        <div class="cifra azul" data-a="fijo">3 pasos</div>
-        <div class="titular s relieve" data-a="fijo">hasta tu jubilación</div>` },
-    { en: "Paso uno", transicion: "latigo", html: `
-        <div class="paso" data-a="sube"><div class="num">1</div><div class="tx">El paro<small>hasta 2 años</small></div></div>
-        <div class="fila" data-en="sigues cotizando" data-a="giro3d"><div class="ico si">✓</div><div>Sigues cotizando</div></div>` },
-    { en: "Paso dos", transicion: "zoom", html: `
-        <div class="paso" data-a="sube"><div class="num">2</div><div class="tx">Subsidio para mayores de 52</div></div>
-        <div class="cifra m ambar" data-en="480 euros" data-a="cuenta" data-valor="480" data-suf=" €">0 €</div>
-        <div class="titular s relieve" data-en="hasta tu edad" data-a="sube">al mes, hasta tu edad de jubilación</div>` },
-    { en: "Paso tres", transicion: "giro", html: `
-        <div class="paso" data-a="sube"><div class="num">3</div><div class="tx">Jubilación anticipada<small>si fue ERE o despido objetivo</small></div></div>
+        <div class="titular relieve" data-a="fijo">No se queda <span class="verde">sin nada</span></div>
+        <div class="nota" data-en="tiene un camino" data-a="aparece">3 pasos hasta la jubilación 👇</div>` },
+    { en: "Paso uno", clase: "arriba", transicion: "latigo",
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "senala", cara: "neutra" } } },
+      html: `
+        <div class="paso" data-a="giro3d"><div class="num">1</div><div class="tx">El paro<small>hasta 2 años</small></div></div>
+        <div class="fila" data-en="sigue cotizando" data-a="sube"><div class="ico si">✓</div><div>Sigue cotizando para su pensión</div></div>` },
+    { en: "Paso dos", clase: "arriba", transicion: "zoom",
+      animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "piensa", cara: "sorpresa", acciones: [{ en: "Son 480", pose: "celebra", cara: "feliz" }] } } },
+      html: `
+        <div class="paso" data-a="giro3d"><div class="num">2</div><div class="tx">Subsidio para mayores de 52<small>el que casi nadie conoce</small></div></div>
+        <div class="cifra m ambar relieve" data-en="Son 480" data-a="golpe3d">480 €/mes</div>
+        <div class="nota" data-en="hasta su edad" data-a="aparece">Hasta la edad de jubilación.</div>` },
+    { en: "Paso tres", clase: "arriba", transicion: "giro",
+      animacion: { set: "salon", camara: CAM.lado, actores: { luis: { pos: [0.2, 0.5], giro: -10, pose: "pulgar", cara: "contenta" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["JUBILACIÓN", "67", "#3d86e0"], a: ["ANTICIPADA", "63", "#1f9d6b"], en: "En 2027, desde" }] },
+      html: `
+        <div class="paso" data-a="giro3d"><div class="num">3</div><div class="tx">Jubilación anticipada<small>si fue un ERE o despido objetivo</small></div></div>
         <div class="tarjeta">
-          <div class="par" data-en="desde los 63" data-a="sube"><span>En 2027</span><b>63 años</b></div>
-          <div class="par" data-en="O desde los 61" data-a="giro3d"><span>Con 38,5 años cotizados</span><b>61 años</b></div>
+          <div class="par" data-en="En 2027, desde" data-a="sube"><span>En 2027</span><b>desde los 63</b></div>
+          <div class="par" data-en="O desde los" data-a="sube"><span>Con 38,5 años cotizados</span><b>desde los 61</b></div>
         </div>` },
-    { en: "Y un consejo", transicion: "sube", html: `
-        <div class="kicker">Un consejo</div>
-        <div class="cifra m rojo" data-a="golpe3d">15 días</div>
-        <div class="titular s relieve" data-a="sube">hábiles para pedir el paro</div>` },
-    { en: "Guárdatelo", transicion: "latigo", html: cta("Pásaselo a <mark>quien le acaba de pasar</mark>", "Arts. 269, 274 y 207 LGSS. La anticipada involuntaria exige 33 años cotizados y tiene recorte.") },
+    { en: "Y un consejo", clase: "arriba", transicion: "latigo",
+      animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "contenta" } } },
+      html: `
+        <div class="kicker">No te despistes</div>
+        <div class="cifra relieve" data-a="golpe3d">15 días hábiles</div>
+        <div class="titular s relieve" data-a="sube">para pedir el paro tras el despido</div>` },
+    { en: "¿Conoces a alguien", clase: "arriba", transicion: "giro",
+      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "piensa", cara: "contenta" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "senala", cara: "contenta" } } },
+      html: `
+        <div class="kicker" data-a="fijo">Cuéntamelo</div>
+        <div class="titular relieve" data-a="golpe3d">¿Conoces <span class="ambar">un caso así?</span></div>` },
+    { en: "Calcula tu caso", clase: "arriba", transicion: "sube",
+      animacion: FINAL(),
+      html: cta("Guárdalo o pásaselo a <mark>quien lo necesite</mark>", "Arts. 269, 274 y 207 LGSS. La anticipada involuntaria exige 33 años cotizados y tiene recorte.") },
   ],
   portada: `
-    <div class="kicker" data-a="fijo">Despido a los 60</div>
-    <div class="cifra xl azul" data-a="fijo">3 pasos</div>
-    <div class="titular relieve" data-a="fijo">hasta jubilarte</div>`,
+    <div class="kicker" data-a="fijo">Despedido a los 60</div>
+    <div class="titular relieve" data-a="fijo">No se queda <span class="verde">sin nada</span></div>`,
 };

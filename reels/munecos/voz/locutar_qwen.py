@@ -12,9 +12,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, os.environ.get("REF_VOZ", "voz-padre.wav"))  # voz del padre (no se sube a git)
 REF_TXT = os.environ.get("REF_TXT_VOZ", "Si tienes cincuenta y dos años o más y estás en paro, hay un subsidio que te paga hasta que te jubilas. Y encima cotiza por ti. Son cuatrocientos ochenta euros al mes en dos mil veintiséis y dura hasta tu edad ordinaria.")  # 9-12-2026: texto corregido (antes acababa en «de», que no se oye en la grabación, y la voz lo arrastraba al empezar)
 PAUSA, PAUSA_LARGA = 0.6, 2.8
-GEN = json.loads(os.environ.get("GEN_VOZ", "{}"))
+GEN = json.loads(os.environ.get("GEN_VOZ", '{"temperature": 0.7, "top_p": 0.85}'))  # 9-12-2026: voz «D» elegida por el usuario (más estable)
 TOMAS = int(os.environ.get("TOMAS_VOZ", 5))
-CADENA = os.environ.get("CADENA_VOZ", "highpass=f=70,equalizer=f=300:t=q:w=1:g=-2.5,equalizer=f=3500:t=q:w=1.2:g=2.5,highshelf=f=8000:g=1.5,acompressor=threshold=-20dB:ratio=1.8:attack=10:release=150,loudnorm=I=-15:TP=-1.5:LRA=9")  # 9-12-2026: sin afftdn (el reductor de ruido la dejaba «apagada», como debajo de algo)
+CADENA = os.environ.get("CADENA_VOZ", "highpass=f=60,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=4500:t=q:w=1.5:g=-2.5,lowpass=f=10500,acompressor=threshold=-22dB:ratio=1.5:attack=20:release=200,loudnorm=I=-15:TP=-1.5:LRA=11")  # 9-12-2026: filtro cálido de la voz «D» (sin reductor de ruido ni brillo: sonaba metálica)
 tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
 sys.path.insert(0, AQUI)
 from faster_whisper import WhisperModel
@@ -59,7 +59,7 @@ def locuta(texto, salida):
         partes += [a, np.zeros(int((PAUSA_LARGA if larga else PAUSA) * sr), dtype=np.float32)]
     with tempfile.NamedTemporaryFile(suffix=".wav") as f:
         sf.write(f.name, np.concatenate(partes[:-1]), sr)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f.name, "-af", CADENA, "-ar", "44100", "-b:a", "160k", salida], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f.name, "-af", CADENA, "-ar", "44100", "-b:a", "192k", salida], check=True)
     print(f"ok {salida} · peor párrafo {min(x[0] for x in inf):.2f}")
     for s, p, o in inf:
         if s < .9: print(f"   REVISAR {s:.2f}: «{p}» → oído: «{o.strip()}»")

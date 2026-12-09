@@ -1,21 +1,21 @@
 // Jubilarse a los 63 o esperar a los 65. Fuente: contenido/jubilacion/anticipada-voluntaria/articulo.md
-import { cta, CAM } from "../../comun.mjs";
+import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
-  estilo: "dinamico", velo: "suave",
+  ...BASE("c"),
   tema: "63 o 65", marcaAgua: "63",
-  guion: `Luis tiene 63 años y una pregunta: ¿me jubilo ya o espero a los 65? La respuesta vale miles de euros.
+  guion: `Luis tiene 63 años. Si se jubila ya, en vez de esperar a los 65, puede perder unos 60.000 euros. Te explico por qué.
 
 Luis tiene más de 38 años y medio cotizados, así que su edad ordinaria es 65. Puede adelantarse hasta 2 años, si tiene al menos 35 cotizados.
 
-Pero adelantarse tiene precio: un 19 % menos de pensión, para siempre.
+Pero adelantarse tiene precio: un 19 % menos de pensión, para siempre. Y ese recorte no se recupera nunca, ni siquiera al cumplir los 65.
 
 Su pensión de 2.000 euros se queda en 1.620 euros al mes.
 
 Son 380 euros menos cada mes. En toda la jubilación, unos 60.000 euros.
 
-¿Tienes dudas con tu caso? Déjalas en los comentarios.
+¿Tú te jubilarías antes o esperarías? Dímelo en los comentarios.
 
-Antes de decidir, haz tu cálculo. Guárdatelo.`,
+Antes de decidir, calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
     { clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "piensa", cara: "neutra" } }, atrezo: [{ tipo: "bocadillo", quien: "luis", texto: "?", t: 0.3, hasta: 2.4 }] },
@@ -49,8 +49,13 @@ Antes de decidir, haz tu cálculo. Guárdatelo.`,
         <div class="cifra m ambar" data-a="pop">−380 €/mes</div>
         <div class="titular s" data-en="En toda" data-a="sube">En toda la jubilación, unos</div>
         <div class="cifra m rojo" data-en="60.000" data-a="cuenta" data-valor="60000" data-suf=" €">0 €</div>` },
+    { en: "¿Tú te", clase: "arriba", transicion: "giro",
+      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "piensa", cara: "contenta" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "senala", cara: "contenta" } } },
+      html: `
+        <div class="kicker" data-a="fijo">Cuéntamelo</div>
+        <div class="titular relieve" data-a="golpe3d">¿Tú te jubilarías antes o esperarías?</div>` },
     { en: "Antes de decidir", clase: "arriba", transicion: "sube",
-      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "saluda", cara: "feliz" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } } },
+      animacion: FINAL(),
       html: cta("Antes de decidir, <mark>haz tu cálculo</mark>", "Coeficientes reductores de la jubilación anticipada voluntaria (art. 208 LGSS). Ejemplo ilustrativo.") },
   ],
   portada: `
