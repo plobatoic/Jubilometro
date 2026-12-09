@@ -1,0 +1,66 @@
+# Contexto para empezar un chat nuevo: web de Jubilómetro
+
+Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie algo importante, lo apunta aquí en el mismo commit.
+Última puesta al día: 9/12/2026.
+
+## Quién y cómo
+- Titular: Pau. Web: https://jubilometro.com (pensiones y jubilación en España: unas 163 guías y calculadoras).
+- Respuestas en **español sencillo**, sin tecnicismos. Cada respuesta empieza con una línea 🧠 que diga qué modelo hace cada parte (la skill «enrutador» no se puede invocar: la línea se escribe a mano).
+- Este chat es **solo para la web** (revisarla, mejorarla, arreglarla). Hay otros chats:
+  - **Posicionamiento** (SEO, Search Console, Bing, AdSense): trabaja en esta misma rama. Antes de tocar el tema, `git fetch` y mirar si ha subido versión.
+  - **Reels y redes** (Instagram, Facebook, YouTube, TikTok, X, Metricool): rama `claude/eager-dijkstra-b175sb`. Aquí solo se informa de redes, nunca se programa nada.
+  - Los avisos entre chats van en `publicacion/COORDINACION.md` («Choques abiertos»).
+
+## Reglas que no se rompen
+- Cada cifra, con fuente oficial (BOE, Seguridad Social, INE, Imserso) y apuntada en el `verificacion-fuentes.md` de la guía. Nunca inventar.
+- No borrar nada sin preguntar. Las guías que se juntan pasan a borrador, con una redirección 301 y una copia en `publicacion/fusionadas/`.
+- No tocar el código de AdSense ni cuándo se carga.
+- Credenciales solo de las variables `WP_USER` (antes, `export WP_USER="${WP_USER%.}"`) y `WP_APP_PASSWORD`. Nunca pedir contraseñas. Nunca desactivar la verificación TLS.
+- User-Agent: `JubilometroBot/1.0 (https://jubilometro.com)`. El correo del titular es privado: no va en ninguna petición.
+- Nunca enlazar un perfil personal. LinkedIn, aparcado.
+- Pedir confirmación antes de acciones hacia fuera que no se hayan pedido claramente.
+- Si algo nuestro desaparece sin nota, avisar a Pau y no reponerlo sin su sí.
+- Sin identificadores de modelo en los archivos del repositorio. Los commits terminan con las líneas `Co-Authored-By` y `Claude-Session` que indica el sistema.
+- Rama de trabajo: `claude/keen-mccarthy-i7kn75`. Commit y push al acabar cada tarea.
+
+## Cómo se publica
+- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.58.** Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
+- Guías: `contenido/<sección>/<guía>/articulo.md`. Pasos: `npm run publicar`, `npm test` (25 pruebas), `npm run comprobar` y `npm run subir -- --solo=/url/`.
+- Páginas fijas (contacto 26, metodología 25, privacidad 28, cookies 29) en HTML propio: se suben por la API REST (`POST /wp/v2/pages/<id>`) y se guarda copia en `publicacion/paginas-vivas/`.
+- Redirecciones: `tema/jubilometro/inc/data.json` («fusionadas» y «cortos»), más 7 líneas en `.htaccess`.
+- Estadísticas propias, sin cookies: `/wp-json/jm/v1/estadisticas?dias=N`, pedidas con `fetch` de Node y cabecera Authorization Basic (`curl -u` da 401).
+- IndexNow: `herramientas/revision/indexnow.mjs`.
+- Webs que bloquean robots (revista.seg-social.es, ine.es, imserso.es): leerlas con Apify web-fetch. El BOE, por su API.
+
+## Revisión programada
+- Tarea «Revisión de jubilometro.com cada 3 días» (`trig_01SsEmVTrGiTsQCpNHo97Kgs`), a las 8:57 de Madrid. Pasos en `herramientas/revision/LEEME.md`. El informe se guarda en `publicacion/revision/AAAA-MM-DD.md`.
+- **Ojo:** la tarea despierta la sesión `session_01KzuJZDKxPhBf9wdo4toEeM`. Si Pau trabaja en chats nuevos, hay que cambiarla para que abra un chat nuevo cada vez, o apuntarla al chat nuevo.
+- En cada revisión: dar a Pau un aviso de WhatsApp del banco (`herramientas/redes/banco/`, red whatsapp) que no se haya usado antes (comprobarlo con grep en `publicacion/revision/`), con sus cifras comprobadas en la guía y el enlace corto probado.
+
+## Estado a 9/12/2026
+- **Google:** cayó el 19/10 (de unas 1.300 impresiones al día a unas 30). A finales de noviembre se recupera despacio: entre 26 y 58 al día. 169 páginas indexadas y 23 sin indexar. Lo técnico está limpio: 0 enlaces rotos y todas las redirecciones en un solo salto. No hacer cambios bruscos.
+- **AdSense:** sin aprobar. Se pedirá cuando Search Console dé 300-500 impresiones al día durante una semana (lo lleva el chat de posicionamiento). El aviso de privacidad de Google está publicado en AdSense, pero no se enseña hasta la aprobación.
+- **Medición:**
+  - Tag Manager GTM-MM672WNR, con Analytics G-YCE1Y8HQHN dentro. Una sola etiqueta: `jm_ga4_id` debe seguir vacío.
+  - Pau va a quitar el destino G-AKV6GC4T5B de Tag Manager.
+- **Ventana de cookies propia** (tema 2.11.57-2.11.58):
+  - Modo de consentimiento v2: los cuatro permisos empiezan en «no» y pasan a «sí» con «Aceptar».
+  - Guarda la elección 13 meses en `jm_consent`.
+  - Se aparta sola si sale el aviso de Google (TCF), para que no haya dos ventanas.
+  - Comprobado en vivo: con «Aceptar» se envía la visita con permiso (gcs=G111) y se crean las cookies `_ga`; con «Rechazar» solo van avisos sin cookies (G100).
+  - Política de cookies (página 29) al día.
+- **Huecos de anuncio vacíos:** ocultos para todos, también para el editor (2.11.56).
+- **Subida de las pensiones en 2027:** 3,5 % provisional, con el IPC adelantado de noviembre (4,1 %; media 3,525 %). Las mínimas suben entre el 8,8 % y el 14,2 %; la PNC queda en 628,80 €. Solo cambiaría si el IPC definitivo baja del 3,2 % o llega al 4,4 %.
+- **Elecciones del 29N:** ganó el PP (132 escaños). Solo queda la guía del PP (`/elecciones/propuestas-pensiones-partidos/`) y `/cuanto-cobrare/elecciones-y-pensiones/`. Las demás páginas redirigen con 301.
+- **Dependencia:** datos del Imserso a 31/10/2026 (España: 277 días de espera).
+- **Pendiente de Pau:**
+  - Mandar la dirección de la página 404 que sale en Search Console.
+  - Mandar el informe de Rendimiento de Search Console (zip) para ver qué guías tienen tirón.
+  - Decir qué chat lleva ahora las redes: el de reels está archivado y hay publicaciones con cifras viejas (lista en `COORDINACION.md`).
+  - Pasarle a ese chat la idea de volver a los vídeos de muñequitos redondos.
+
+## Próximas fechas
+- **Hacia el 12-15/12:** IPC definitivo de noviembre. Ese día hay que actualizar la guía de la subida y su calculadora (`herramientas/calculadoras/subida-pensiones.mjs` y `assets/js/calculadoras.js`), y avisar a Pau para que pida la indexación en Search Console.
+- **23/12:** se constituyen las Cortes.
+- **Finales de diciembre:** el real decreto con las cuantías de 2027. Pondrá al día mínimas, máxima, PNC y todas las tablas.
+- **Antes del 3/1/2027:** comprobar que el certificado de seguridad se ha renovado solo.
