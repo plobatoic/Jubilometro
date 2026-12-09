@@ -35,11 +35,14 @@ export async function abrirMotor3d(datos) {
 }
 
 // alfa = true: fotogramas PNG con transparencia y salida .mkv (FFV1 con canal alfa) para ponerla encima de vídeo real
-export async function construirFondo3d(datos, salida, fps = 30, alfa = false) {
+export async function construirFondo3d(datos, salida, fpsSalida = 30, alfa = false) {
+  // 9-12-2026: el 3D se dibuja a 15 fps (FPS_3D) y ffmpeg duplica fotogramas hasta 30: la mitad de trabajo.
+  // Los textos de encima siguen a 30 fps.
+  const fps = Number(process.env.FPS_3D || 15);
   const { pag, cerrar } = await abrirMotor3d(datos);
-  const codec = alfa ? ["-c:v", "ffv1", "-pix_fmt", "yuva420p"] : ["-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p"];
+  const codec = alfa ? ["-c:v", "ffv1", "-pix_fmt", "yuva420p"] : ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p"];
   const ff = spawn("ffmpeg", ["-y", "-hide_banner", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(fps), "-c:v", alfa ? "png" : "mjpeg", "-i", "-",
-    ...codec, "-r", String(fps), salida], { stdio: ["pipe", "inherit", "inherit"] });
+    ...codec, "-r", String(fpsSalida), salida], { stdio: ["pipe", "inherit", "inherit"] });
   const fin = new Promise((ok, mal) => ff.on("close", (c) => (c === 0 ? ok() : mal(new Error(`ffmpeg salió con ${c}`)))));
   const total = Math.ceil(datos.duracion * fps);
   for (let f = 0; f < total; f++) {
