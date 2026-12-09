@@ -32,10 +32,8 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - IndexNow: `herramientas/revision/indexnow.mjs`.
 - Webs que bloquean robots (revista.seg-social.es, ine.es, imserso.es): leerlas con Apify web-fetch. El BOE, por su API.
 
-## Revisión programada
-- Tarea «Revisión de jubilometro.com cada 3 días» (`trig_01SsEmVTrGiTsQCpNHo97Kgs`), a las 8:57 de Madrid. Pasos en `herramientas/revision/LEEME.md`. El informe se guarda en `publicacion/revision/AAAA-MM-DD.md`.
-- **Ojo:** la tarea despierta la sesión `session_01KzuJZDKxPhBf9wdo4toEeM`. Si Pau trabaja en chats nuevos, hay que cambiarla para que abra un chat nuevo cada vez, o apuntarla al chat nuevo.
-- En cada revisión: dar a Pau un aviso de WhatsApp del banco (`herramientas/redes/banco/`, red whatsapp) que no se haya usado antes (comprobarlo con grep en `publicacion/revision/`), con sus cifras comprobadas en la guía y el enlace corto probado.
+## Revisiones
+- Las revisiones programadas están **paradas** desde el 9/12/2026 por decisión de Pau (tarea `trig_01SsEmVTrGiTsQCpNHo97Kgs`, pausada, no borrada). Solo se revisa cuando Pau lo pide; el método está en `herramientas/revision/LEEME.md`.
 
 ## Estado a 9/12/2026
 - **Google:** cayó el 19/10 (de unas 1.300 impresiones al día a unas 30). A finales de noviembre se recupera despacio: entre 26 y 58 al día. 169 páginas indexadas y 23 sin indexar. Lo técnico está limpio: 0 enlaces rotos y todas las redirecciones en un solo salto. No hacer cambios bruscos.
