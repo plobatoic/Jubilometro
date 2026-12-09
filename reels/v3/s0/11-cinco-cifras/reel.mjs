@@ -3,19 +3,19 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("a"),
   tema: "Años cotizados", marcaAgua: "5",
-  guion: `Hay cinco números que deciden cuándo te jubilas y cuánto cobras. Y casi nadie se sabe el último.
+  guion: `Cinco números deciden cuándo te jubilas y cuánto cobras. Y casi nadie se sabe el último.
 
-El primero, 15 años cotizados. Es el mínimo para tener pensión. Y dos de ellos tienen que estar dentro de los últimos 15.
+El primero, 15 años: el mínimo para tener pensión. Y dos de ellos, dentro de los últimos 15.
 
-El segundo, 33 años. Si te despiden, con 33 años cotizados puedes jubilarte antes de tiempo.
+El segundo, 33 años: si te despiden, puedes jubilarte antes.
 
-El tercero, 35 años. Con ellos puedes irte por tu cuenta hasta dos años antes, aunque con recorte.
+El tercero, 35: puedes irte por tu cuenta hasta dos años antes, aunque con recorte.
 
-El cuarto, 37 años. Es lo que necesitas para cobrar el 100 % de tu base reguladora.
+El cuarto, 37: cobras el 100 % de tu base reguladora.
 
-Y el último, el que casi nadie conoce: 38 años y medio. Con eso, en 2027 te jubilas a los 65 en vez de a los 67.
+Y el último: 38 años y medio. En 2027, con eso te jubilas a los 65, no a los 67.
 
-¿En cuál estás tú? Dímelo en los comentarios.
+¿En cuál estás tú? Dímelo en comentarios.
 
 Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [

@@ -3,19 +3,19 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("b"),
   tema: "Edad 2027", marcaAgua: "2027",
-  guion: `Luis y Rosa cumplen 65 años en 2027. Rosa se jubila ese mismo día. Luis tiene que esperar dos años más. ¿Por qué?
+  guion: `Luis y Rosa cumplen 65 en 2027. Rosa se jubila ese día. Luis tiene que esperar dos años. ¿Por qué?
 
-Porque desde 2027 la edad normal de jubilación es de 67 años.
+Porque desde 2027 la edad de jubilación es de 67 años.
 
-Pero hay una excepción: si tienes 38 años y 6 meses cotizados o más, te jubilas a los 65, sin ningún recorte.
+Salvo que tengas 38 años y 6 meses cotizados: entonces te jubilas a los 65, sin recorte.
 
-Rosa los tiene. Luis no. Por eso a él le toca esperar hasta los 67.
+Rosa los tiene. Luis no.
 
-Y ojo, que hay otra cifra que se confunde mucho: para cobrar el 100 % de la base reguladora bastan 37 años cotizados.
+Y ojo: para cobrar el 100 % de la base bastan 37 años.
 
-Así que apúntate dos números: 38 y medio para jubilarte a los 65, y 37 para la pensión completa.
+Apúntatelo: 38 y medio para jubilarte a los 65, y 37 para la pensión completa.
 
-¿Tú a qué edad te jubilas? Dímelo en los comentarios.
+¿Tú a qué edad te jubilas? Dímelo en comentarios.
 
 Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
@@ -29,13 +29,13 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       html: `
         <div class="kicker">Edad ordinaria desde 2027</div>
         <div class="cifra relieve" data-a="golpe3d">67 años</div>` },
-    { en: "Pero hay una excepción", clase: "arriba", transicion: "zoom",
+    { en: "Salvo que tengas", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "senalaArriba", cara: "contenta" } } },
       html: `
         <div class="kicker">La excepción</div>
         <div class="cifra verde relieve" data-a="golpe3d">38,5 años</div>
         <div class="titular s relieve" data-en="te jubilas a los 65" data-a="sube">cotizados: te jubilas a los 65</div>
-        <div class="nota" data-en="sin ningún recorte" data-a="aparece">Sin ningún recorte.</div>` },
+        <div class="nota" data-en="sin recorte" data-a="aparece">Sin recorte.</div>` },
     { en: "Rosa los tiene", clase: "arriba", transicion: "giro",
       animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "pulgar", cara: "feliz" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "encoge", cara: "preocupada" } } },
       html: `
@@ -49,7 +49,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
         <div class="kicker">No lo confundas</div>
         <div class="cifra ambar relieve" data-a="golpe3d">37 años</div>
         <div class="titular s relieve" data-a="sube">para el 100 % de la base reguladora</div>` },
-    { en: "Así que apúntate", clase: "arriba", transicion: "zoom",
+    { en: "Apúntatelo", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "pulgar", cara: "contenta" } } },
       html: `
         <div class="tarjeta">

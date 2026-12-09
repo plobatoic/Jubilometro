@@ -5,17 +5,17 @@ export default {
   tema: "15 años cotizados", marcaAgua: "15",
   guion: `Luis cotizó 15 años justos. Pidió la jubilación… y le dieron solo la mitad. ¿Por qué?
 
-Porque con 15 años cotizados tienes derecho a pensión, pero solo al 50 % de tu base reguladora.
+Porque con 15 años cotizados solo cobras el 50 % de tu base reguladora.
 
-Y hay un requisito que pilla a mucha gente: al menos dos de esos 15 años tienen que estar dentro de los últimos 15 antes de jubilarte.
+Y hay un requisito que pilla a mucha gente: dos de esos años tienen que estar en los últimos 15.
 
-Además, con tan pocos años no hay atajo: en 2027 te jubilas a los 67.
+Además, con tan pocos años te jubilas a los 67.
 
-La buena noticia es que cada mes que sumas a partir de ahí sube el porcentaje, hasta el 100 % con 37 años cotizados.
+La buena noticia: cada año más sube el porcentaje, hasta el 100 % con 37.
 
 Y si la pensión sale muy baja, puede entrar el complemento a mínimos, según tus ingresos.
 
-¿Cuántos años llevas tú cotizados? Cuéntamelo en los comentarios.
+¿Cuántos años llevas tú? Cuéntamelo en comentarios.
 
 Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [

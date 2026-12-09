@@ -3,19 +3,19 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("c"),
   tema: "Anticipada: el caso de Marta", marcaAgua: "21%",
-  guion: `Marta se jubiló 2 años antes de tiempo. Y desde ese día cobra 315 euros menos al mes, para toda la vida. Tenía 35 años cotizados, justo el mínimo.
+  guion: `Marta se jubiló dos años antes. Y desde ese día cobra 315 euros menos al mes, para siempre.
 
-Su pensión a la edad ordinaria habría sido de 1.500 euros al mes.
+Tenía 35 años cotizados, justo el mínimo. Su pensión habría sido de 1.500 euros.
 
-Pero al adelantarse 2 años, con menos de 38 años y medio cotizados, el recorte es el máximo: un 21 %.
+Pero al adelantarse dos años con menos de 38 y medio cotizados, el recorte es el máximo: un 21 %.
 
 Se quedó en 1.185 euros al mes. Para siempre.
 
-El recorte depende de dos cosas: los meses que adelantas y los años que llevas cotizados. Cuantos más años cotizados, menor es el recorte.
+El recorte depende de los meses que adelantas y de los años cotizados.
 
 Si hubiera esperado solo 9 meses más, el recorte habría bajado bastante.
 
-¿Tú te jubilarías antes con este recorte? Dímelo en los comentarios.
+¿Tú te jubilarías antes? Dímelo en comentarios.
 
 Haz números antes de firmar en ${WEB}. Y guárdatelo.`,
   escenas: [
@@ -48,7 +48,7 @@ Haz números antes de firmar en ${WEB}. Y guárdatelo.`,
       html: `
         <div class="kicker">El recorte depende de</div>
         <div class="fila" data-a="sube"><div class="ico n">1</div><div>Los meses que adelantas</div></div>
-        <div class="fila" data-en="y los años" data-a="sube"><div class="ico n">2</div><div>Los años cotizados<small>más años, menos recorte</small></div></div>` },
+        <div class="fila" data-en="de los años" data-a="sube"><div class="ico n">2</div><div>Los años cotizados<small>más años, menos recorte</small></div></div>` },
     { en: "Si hubiera esperado", clase: "arriba", transicion: "latigo",
       animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "sorpresa" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["ADELANTO", "24", "#c24b43"], a: ["ADELANTO", "15", "#1f9d6b"], en: "9 meses" }] },
       html: `

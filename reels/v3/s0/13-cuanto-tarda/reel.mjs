@@ -3,19 +3,19 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("c"),
   tema: "Cuánto tarda", marcaAgua: "90",
-  guion: `Rosa acaba de pedir la jubilación. Y ahora se pregunta: ¿cuánto voy a tardar en cobrarla? La respuesta la sorprendió.
+  guion: `Rosa acaba de pedir la jubilación. ¿Cuánto tardará en cobrarla? La respuesta la sorprendió.
 
-La ley le da a la Seguridad Social un plazo máximo de 90 días para responder.
+La ley da a la Seguridad Social hasta 90 días para responder.
 
-Pero en la práctica tarda mucho menos. En octubre de 2026, la media fue de 8,9 días.
+Pero en la práctica tarda mucho menos: en octubre de 2026, la media fue de 8,9 días.
 
-¿Y si pasan los 90 días sin respuesta? Entonces la solicitud se entiende denegada, y Rosa puede reclamar.
+¿Y si pasan 90 días sin respuesta? Se entiende denegada, y puede reclamar.
 
-Lo bueno es que, aunque se retrase, cobra los atrasos desde la fecha de efectos de su pensión. No pierde ni un euro.
+Lo bueno: aunque se retrase, cobra los atrasos desde la fecha de efectos. No pierde ni un euro.
 
-Y un consejo: pídela dentro de los tres meses siguientes a dejar de trabajar. Así cobras desde el día siguiente a tu cese.
+Un consejo: pídela en los tres meses tras dejar de trabajar, y cobras desde el día siguiente.
 
-¿Cuánto tardó la tuya? Cuéntamelo en los comentarios.
+¿Cuánto tardó la tuya? Cuéntamelo en comentarios.
 
 Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
@@ -24,8 +24,8 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
       html: `
         <div class="kicker" data-a="fijo">Pedir la jubilación</div>
         <div class="titular relieve" data-a="fijo">¿Cuánto tardas <span class="ambar">en cobrarla?</span></div>` },
-    { en: "La ley le da", clase: "arriba", transicion: "latigo",
-      animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senala", cara: "neutra" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["PLAZO", "90", "#c24b43"], a: ["PLAZO", "90", "#c24b43"], en: "plazo máximo" }] },
+    { en: "La ley da", clase: "arriba", transicion: "latigo",
+      animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senala", cara: "neutra" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["PLAZO", "90", "#c24b43"], a: ["PLAZO", "90", "#c24b43"], en: "hasta 90 días" }] },
       html: `
         <div class="kicker">Plazo legal</div>
         <div class="cifra relieve" data-a="golpe3d">90 días</div>
@@ -50,7 +50,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
         <div class="kicker">Si se retrasa</div>
         <div class="titular relieve" data-en="cobra los atrasos" data-a="golpe3d">Cobras <span class="verde">los atrasos</span></div>
         <div class="nota" data-en="No pierde" data-a="aparece">No pierdes ni un euro.</div>` },
-    { en: "Y un consejo", clase: "arriba", transicion: "zoom",
+    { en: "Un consejo", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "senalaArriba", cara: "contenta" } } },
       html: `
         <div class="kicker">Un consejo</div>

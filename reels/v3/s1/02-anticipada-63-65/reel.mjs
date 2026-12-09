@@ -3,17 +3,17 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("c"),
   tema: "63 o 65", marcaAgua: "63",
-  guion: `Luis tiene 63 años. Si se jubila ya, en vez de esperar a los 65, puede perder unos 60.000 euros. Te explico por qué.
+  guion: `Luis tiene 63 años. Si se jubila ya en vez de esperar a los 65, puede perder unos 60.000 euros.
 
-Luis tiene más de 38 años y medio cotizados, así que su edad ordinaria es 65. Puede adelantarse hasta 2 años, si tiene al menos 35 cotizados.
+Luis tiene más de 38 años y medio cotizados, y su edad ordinaria es 65. Puede adelantarse hasta 2 años, si tiene al menos 35 cotizados.
 
-Pero adelantarse tiene precio: un 19 % menos de pensión, para siempre. Y ese recorte no se recupera nunca, ni siquiera al cumplir los 65.
+Pero tiene precio: un 19 % menos de pensión, para siempre.
 
-Su pensión de 2.000 euros se queda en 1.620 euros al mes.
+Su pensión de 2.000 euros se queda en 1.620 al mes.
 
-Son 380 euros menos cada mes. En toda la jubilación, unos 60.000 euros.
+Son 380 euros menos cada mes. En toda la jubilación, unos 60.000.
 
-¿Tú te jubilarías antes o esperarías? Dímelo en los comentarios.
+¿Tú te jubilarías antes? Dímelo en comentarios.
 
 Antes de decidir, calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
@@ -30,7 +30,7 @@ Antes de decidir, calcula tu caso en ${WEB}. Y guárdatelo.`,
           <div class="par" data-en="Puede adelantarse" data-a="sube"><span>Adelanto máximo</span><b>2 años</b></div>
           <div class="par" data-en="si tiene al menos" data-a="sube"><span>Requisito</span><b>35 cotizados</b></div>
         </div>` },
-    { en: "Pero adelantarse", clase: "arriba", transicion: "zoom",
+    { en: "Pero tiene precio", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "encoge", cara: "preocupada" } } },
       html: `
         <div class="kicker">El precio</div>

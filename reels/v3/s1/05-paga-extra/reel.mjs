@@ -3,33 +3,33 @@ import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
 export default {
   ...BASE("a"),
   tema: "Paga extra", marcaAgua: "14",
-  guion: `Hay dos meses al año en los que Rosa cobra el doble de pensión. Y mucha gente se jubila sin saber cuáles son.
+  guion: `Hay dos meses al año en los que Rosa cobra el doble de pensión. ¿Sabes cuáles son?
 
-Porque la pensión de jubilación no se cobra en 12 pagas, sino en 14. Dos de ellas son extra.
+La pensión no se cobra en 12 pagas, sino en 14. Dos son extra.
 
-La primera llega con la nómina de junio. La segunda, con la de noviembre.
+La primera llega en junio. La segunda, en noviembre.
 
-Y cada paga extra es igual que una mensualidad de tu pensión. Por eso esos meses cobras el doble.
+Y cada extra es una mensualidad más. Por eso esos meses cobras el doble.
 
-Pero ojo si te jubilas a mitad de año: la primera extra la cobras en proporción a los meses que llevas jubilado. Si te jubilas en marzo, en junio cobras solo una parte.
+Pero ojo: si te jubilas en marzo, en junio cobras solo una parte.
 
-Un truco para hacer cuentas: suma las 14 pagas y divide entre 12. Así sabes lo que cobras de verdad cada mes.
+Un truco: suma las 14 pagas y divide entre 12. Eso es lo que cobras de verdad al mes.
 
-¿Sabías que eran 14 pagas? Dímelo en los comentarios.
+¿Sabías que eran 14? Dímelo en comentarios.
 
 Calcula tu caso en ${WEB}. Y guárdatelo.`,
   escenas: [
     { clase: "arriba",
-      animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "movilEnsena", cara: "contenta", acciones: [{ en: "Y mucha gente", pose: "piensa", cara: "sorpresa" }] } }, atrezo: [{ tipo: "bocadillo", quien: "rosa", texto: "x2", t: 0.4, hasta: 3.2 }] },
+      animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "movilEnsena", cara: "contenta", acciones: [{ en: "¿Sabes cuáles", pose: "piensa", cara: "sorpresa" }] } }, atrezo: [{ tipo: "bocadillo", quien: "rosa", texto: "x2", t: 0.4, hasta: 3.2 }] },
       html: `
         <div class="kicker" data-a="fijo">Dos meses al año</div>
         <div class="titular relieve" data-a="fijo">cobras <span class="verde">el doble</span> de pensión</div>` },
-    { en: "Porque la pensión", clase: "arriba", transicion: "latigo",
+    { en: "La pensión no", clase: "arriba", transicion: "latigo",
       animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "contenta" } } },
       html: `
         <div class="kicker">No son 12</div>
         <div class="cifra verde relieve" data-a="golpe3d">14 pagas</div>
-        <div class="titular s relieve" data-en="Dos de ellas" data-a="sube">2 de ellas, extra</div>` },
+        <div class="titular s relieve" data-en="Dos son extra" data-a="sube">2 de ellas, extra</div>` },
     { en: "La primera llega", clase: "arriba", transicion: "zoom",
       animacion: { set: "salon", camara: CAM.abierta, actores: { rosa: { pos: [-0.4, 0.5], giro: 28, pose: "senala", cara: "feliz" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["JUNIO", "1", "#1f9d6b"], a: ["NOVIEMBRE", "2", "#1f9d6b"], en: "La segunda" }] },
       html: `
@@ -37,7 +37,7 @@ Calcula tu caso en ${WEB}. Y guárdatelo.`,
           <div class="par" data-a="giro3d"><span>Primera extra</span><b>Junio</b></div>
           <div class="par" data-en="La segunda" data-a="giro3d"><span>Segunda extra</span><b>Noviembre</b></div>
         </div>` },
-    { en: "Y cada paga extra", clase: "arriba", transicion: "giro",
+    { en: "Y cada extra", clase: "arriba", transicion: "giro",
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "celebra", cara: "feliz" } }, atrezo: [{ tipo: "monedas", en: "cobras el doble", n: 30 }] },
       html: `
         <div class="kicker">Cada extra</div>
