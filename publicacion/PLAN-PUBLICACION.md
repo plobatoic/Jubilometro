@@ -750,3 +750,7 @@ Cada cambio de datos: editar el `articulo.md`, anotarlo en el «Historial de cam
 - Guía nueva `/cuanto-cobrare/cuanto-cobra-un-jubilado/` (pensión media de noviembre de 2026 por tipo, régimen y provincia; el mayor hueco de búsqueda).
 - Guías con pocas visitas revisadas (`publicacion/seo/guias-pocas-visitas-2026-12-08.md`): ninguna se elimina; 7 títulos nuevos.
 
+### Auditoría de SEO y rastreo (10/12/2026, conversación de posicionamiento)
+
+- Sin errores técnicos en 164 páginas; tema 2.11.59 sin enlaces a /wp-json/ en la cabecera. Detalle en `publicacion/seo/auditoria-seo-2026-12-10.md`.
+

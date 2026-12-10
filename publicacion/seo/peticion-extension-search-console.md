@@ -8,6 +8,7 @@ Trabaja en Google Search Console, propiedad jubilometro.com, y después en Bing 
 
 **Google Search Console**
 
+0. **LO PRIMERO: Seguridad y acciones manuales → Acciones manuales.** Copia literalmente lo que diga. Si hay una acción manual, abre su detalle y copia el motivo, las URL de ejemplo y la fecha.
 1. **Sitemaps**: comprueba que está enviado `https://jubilometro.com/sitemap_index.xml` y que su estado es «Correcto». Si no está, envíalo. Apunta cuántas URL descubiertas dice.
 2. **Rendimiento → Resultados de búsqueda**: periodo «Últimos 3 meses», tipo «Web». Pulsa «Exportar» → «Descargar CSV» (o ZIP). Después cambia a «Últimos 28 días» y exporta otra vez.
 3. **Inspección de URLs → Solicitar indexación**, de una en una (Google deja unas 10 al día; si sale el aviso de cuota, para y dime cuáles faltan):
