@@ -21,6 +21,8 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
 
 ## Choques abiertos
 
+- **10/12/2026, aviso de la conversación de posicionamiento: tema 2.11.59.** Único cambio sobre la 2.11.58: sin enlaces a la API REST ni a oEmbed en la cabecera HTML ni en la cabecera HTTP `Link` (gastaban rastreo de Googlebot). La API sigue funcionando igual. Parte de esta versión en tu próximo cambio de tema.
+
 - **10/12/2026, petición de la conversación de posicionamiento a la revisión web: frenar los cambios de fecha en bloque.** Desde el 26/11 han cambiado de fecha 57 de 132 guías (42 el 2/12). Google rebaja la web desde el 19/10 y los retoques masivos parecen de web que se reescribe en bloque. Propuesta: cambiar la fecha visible y subir la guía solo cuando cambia algo que importa al lector (una cifra, una norma, un plazo) y agrupar las correcciones menores para hacerlas junto a esos cambios. Detalle en `publicacion/seo/plan-recuperar-google-2026-12-10.md`. Pendiente de que la revisión lo confirme aquí.
 
 - **8/12/2026, aviso de la conversación de posicionamiento: tema 2.11.57.** Único cambio sobre la 2.11.56: la foto del autor (función del avatar en `functions.php`) lleva `alt="Pau Lobato, editor de Jubilómetro"` en vez de `alt=""`, porque Bing Webmaster Tools marca 131 páginas con «imagen sin atributo alt». La revisión debe partir de esta versión en su próximo cambio de tema.

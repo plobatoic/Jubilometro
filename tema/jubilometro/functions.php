@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.58' );
+define( 'JM_THEME_VER', '2.11.59' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -146,6 +146,10 @@ remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
 add_filter( 'xmlrpc_enabled', '__return_false' );
 add_filter( 'wp_headers', function ( $h ) { unset( $h['X-Pingback'] ); return $h; } );
 remove_action( 'wp_head', 'rsd_link' );
+// Rastreo: sin enlaces a la API REST ni a oEmbed en la cabecera (Googlebot los seguía sin que aporten nada)
+remove_action( 'wp_head', 'rest_output_link_wp_head', 10 );
+remove_action( 'wp_head', 'wp_oembed_add_discovery_links' );
+remove_action( 'template_redirect', 'rest_output_link_header', 11 );
 remove_action( 'wp_print_styles', 'print_emoji_styles' );
 // Sin avisos de conexión a servicios que la web no usa
 add_filter( 'wp_resource_hints', function ( $urls ) {
