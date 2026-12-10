@@ -11,7 +11,9 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Credenciales: `export WP_USER="${WP_USER%.}"` y `WP_APP_PASSWORD` (variables del entorno). Estadísticas propias: `/wp-json/jm/v1/estadisticas?dias=N` con fetch de Node y Authorization Basic.
 - Reglas: nunca editar WordPress a mano (salvo metadatos de Rank Math), no tocar el código de AdSense, no borrar nada, no inventar cifras (todo con fuente oficial y `verificacion-fuentes.md`), máximo 2-3 piezas nuevas a la semana entre todas las conversaciones.
 
-## Estado (8/12/2026)
+## Estado (10/12/2026)
+
+- **Correos listos para enviar** (10/12): en `publicacion/seo/correos/`. Falta que el titular los envíe.
 
 - **Diagnóstico**: el 19/10 Google rebajó toda la web (de ~1.100 a ~20-30 impresiones al día), probablemente por publicar unas 150 guías en pocas semanas en un tema YMYL. AdSense la rechazó por «contenido de poco valor». La parte técnica está limpia.
 - **AdSense**: no se pide hasta que Search Console dé **300-500 impresiones al día durante una semana** (decisión del titular, 1/12). Último dato de Search Console: 25/11.
@@ -19,6 +21,8 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Lo que mejor posiciona en Google: guías de jubilación por profesión (militares, docentes, bomberos, Guardia Civil, Policía Nacional; posición 6-9), ingreso mínimo vital para mayores y la calculadora de la subida.
 
 ## Hecho (por fecha)
+
+- **10/12 (correos)**: `correos/prensa-provincias-2026-12.md` (52 correos a periódicos locales, uno por provincia, rellenados con la nómina de noviembre) y `correos/asociaciones-calculadoras-2026-12.md` (4 versiones: asociaciones, sindicatos, ayuntamientos y versión corta sin web).
 
 - **26/11**: 72 imágenes destacadas a 1.200 px (Discover), IndexNow configurado, guías de partidos a borrador con 301, noindex en 6 guías electorales por tema, sección de profesiones en la portada.
 - **1/12**: reparto de parcelas; subida de 2027 del 3,5 % (IPC adelantado) en guías y calculadora.
@@ -31,7 +35,7 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 ## Pendiente
 
 - **Actualización principal de Google de diciembre de 2026** (anunciada el 24/11; empieza en diciembre, suele durar ~3 semanas). No hacer cambios grandes mientras dure; al acabar, pedir al titular Rendimiento de 28 días de Search Console y comparar con antes. Es la oportunidad de recuperar Google.
-- **Titular**: enviar la nota de prensa a periódicos locales, ofrecer las calculadoras a asociaciones y mirar Ajustes → Estadísticas de rastreo (estado del host y respuestas 403/5xx). Propuesta para el próximo chat: redactarle los correos listos para enviar.
+- **Titular**: enviar los correos de `publicacion/seo/correos/` (empezar por las provincias de los extremos, que dan más noticia: Bizkaia, Álava, Ourense, Lugo) y mirar Ajustes → Estadísticas de rastreo. Cuando salga la nómina de diciembre, regenerar los correos de prensa con los datos nuevos. Si contestan o publican, apuntarlo aquí (enlaces conseguidos).
 
 0. **Recuperar Google** (10/12): diagnóstico y plan en `plan-recuperar-google-2026-12-10.md`. Prioridad: menciones y enlaces (nota de prensa mensual con datos por provincia, calculadoras para insertar a asociaciones), frenar los cambios de fecha en bloque (pedido a la revisión) y estadísticas de rastreo de Search Console (pedido a la extensión).
 
