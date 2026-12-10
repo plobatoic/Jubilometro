@@ -1,7 +1,7 @@
 # Contexto para empezar un chat nuevo: web de Jubilómetro
 
 Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie algo importante, lo apunta aquí en el mismo commit.
-Última puesta al día: 9/12/2026.
+Última puesta al día: 10/12/2026.
 
 ## Quién y cómo
 - Titular: Pau. Web: https://jubilometro.com (pensiones y jubilación en España: unas 163 guías y calculadoras).
@@ -37,7 +37,8 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 ## Revisiones
 - Las revisiones programadas están **paradas** desde el 9/12/2026 por decisión de Pau (tarea `trig_01SsEmVTrGiTsQCpNHo97Kgs`, pausada, no borrada). Solo se revisa cuando Pau lo pide; el método está en `herramientas/revision/LEEME.md`.
 
-## Estado a 9/12/2026
+## Estado a 10/12/2026
+- **Chequeo del 10/12:** 25 pruebas bien, `npm run comprobar` sin avisos ni enlaces rotos, portada, sitemap, robots y llms.txt responden 200, ya no sale la cabecera `Link` de la API (2.11.59 en vivo). El certificado caduca el 9/1/2027.
 - **Google:** cayó el 19/10 (de unas 1.300 impresiones al día a unas 30). A finales de noviembre se recupera despacio: entre 26 y 58 al día. 169 páginas indexadas y 23 sin indexar. Lo técnico está limpio: 0 enlaces rotos y todas las redirecciones en un solo salto. No hacer cambios bruscos.
 - **AdSense:** sin aprobar. Se pedirá cuando Search Console dé 300-500 impresiones al día durante una semana (lo lleva el chat de posicionamiento). El aviso de privacidad de Google está publicado en AdSense, pero no se enseña hasta la aprobación.
 - **Medición:**
