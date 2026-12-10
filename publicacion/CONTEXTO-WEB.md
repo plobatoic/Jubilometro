@@ -17,7 +17,8 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - No tocar el código de AdSense ni cuándo se carga.
 - Credenciales solo de las variables `WP_USER` (antes, `export WP_USER="${WP_USER%.}"`) y `WP_APP_PASSWORD`. Nunca pedir contraseñas. Nunca desactivar la verificación TLS.
 - User-Agent: `JubilometroBot/1.0 (https://jubilometro.com)`. El correo del titular es privado: no va en ninguna petición.
-- Nunca enlazar un perfil personal. LinkedIn, aparcado.
+- Nunca enlazar un perfil personal. LinkedIn, aparcado. Perfiles de la marca (opción `jm_redes`, salen en el pie y en el schema `sameAs`): WhatsApp, Facebook, X, Instagram, TikTok (@jubilometro, añadido el 10/12) y YouTube.
+- Hostinger Tools: **no activar** su `llms.txt` (taparía el nuestro, hecho a mano) ni `web2agent` (no se sabe qué cambia). Decidido el 10/12/2026.
 - Pedir confirmación antes de acciones hacia fuera que no se hayan pedido claramente.
 - Si algo nuestro desaparece sin nota, avisar a Pau y no reponerlo sin su sí.
 - Sin identificadores de modelo en los archivos del repositorio. Los commits terminan con las líneas `Co-Authored-By` y `Claude-Session` que indica el sistema.
