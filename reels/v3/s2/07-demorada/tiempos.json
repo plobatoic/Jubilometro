@@ -1,739 +1,683 @@
 {
- "duracion": 45.23,
+ "duracion": 43.818,
  "escenas": [
   {
    "ini": -1,
-   "fin": 5.862
+   "fin": 6.917
   },
   {
-   "ini": 5.862,
-   "fin": 12.428
+   "ini": 6.917,
+   "fin": 12.922
   },
   {
-   "ini": 12.428,
-   "fin": 22.212
+   "ini": 12.922,
+   "fin": 20.591
   },
   {
-   "ini": 22.212,
-   "fin": 28.627
+   "ini": 20.591,
+   "fin": 25.991
   },
   {
-   "ini": 28.627,
-   "fin": 40.143
+   "ini": 25.991,
+   "fin": 33.959
   },
   {
-   "ini": 40.143,
-   "fin": 46.23
+   "ini": 33.959,
+   "fin": 37.242
+  },
+  {
+   "ini": 37.242,
+   "fin": 44.818
   }
  ],
  "palabras": [
   {
    "texto": "Luis",
    "ini": 0.1,
-   "fin": 0.451,
+   "fin": 0.406,
    "tramo": 0
   },
   {
-   "texto": "podría",
-   "ini": 0.451,
-   "fin": 0.941,
+   "texto": "podía",
+   "ini": 0.406,
+   "fin": 0.773,
    "tramo": 0
   },
   {
-   "texto": "jubilarse",
-   "ini": 0.941,
-   "fin": 1.642,
-   "tramo": 0
-  },
-  {
-   "texto": "ya,",
-   "ini": 1.642,
-   "fin": 1.853,
+   "texto": "jubilarse,",
+   "ini": 0.773,
+   "fin": 1.384,
    "tramo": 0
   },
   {
    "texto": "pero",
-   "ini": 2.179,
-   "fin": 2.409,
+   "ini": 1.619,
+   "fin": 1.861,
    "tramo": 1
   },
   {
-   "texto": "ha",
-   "ini": 2.409,
-   "fin": 2.547,
-   "tramo": 1
-  },
-  {
-   "texto": "decidido",
-   "ini": 2.547,
-   "fin": 2.961,
-   "tramo": 1
-  },
-  {
-   "texto": "seguir",
-   "ini": 2.961,
-   "fin": 3.283,
+   "texto": "siguió",
+   "ini": 1.861,
+   "fin": 2.201,
    "tramo": 1
   },
   {
    "texto": "trabajando.",
-   "ini": 3.283,
-   "fin": 3.789,
+   "ini": 2.201,
+   "fin": 2.733,
    "tramo": 1
   },
   {
    "texto": "Y",
-   "ini": 4.081,
-   "fin": 4.185,
+   "ini": 3.016,
+   "fin": 3.118,
    "tramo": 2
   },
   {
    "texto": "eso",
-   "ini": 4.185,
-   "fin": 4.394,
+   "ini": 3.118,
+   "fin": 3.322,
    "tramo": 2
   },
   {
    "texto": "le",
-   "ini": 4.394,
-   "fin": 4.55,
+   "ini": 3.322,
+   "fin": 3.475,
    "tramo": 2
   },
   {
    "texto": "sube",
-   "ini": 4.55,
-   "fin": 4.81,
+   "ini": 3.475,
+   "fin": 3.729,
    "tramo": 2
   },
   {
    "texto": "la",
-   "ini": 4.81,
-   "fin": 4.966,
+   "ini": 3.729,
+   "fin": 3.882,
    "tramo": 2
   },
   {
-   "texto": "pensión.",
-   "ini": 4.966,
-   "fin": 5.382,
+   "texto": "pensión",
+   "ini": 3.882,
+   "fin": 4.289,
    "tramo": 2
   },
   {
-   "texto": "Por",
-   "ini": 5.982,
-   "fin": 6.201,
+   "texto": "para",
+   "ini": 4.289,
+   "fin": 4.544,
+   "tramo": 2
+  },
+  {
+   "texto": "siempre.",
+   "ini": 4.544,
+   "fin": 4.952,
+   "tramo": 2
+  },
+  {
+   "texto": "O",
+   "ini": 5.254,
+   "fin": 5.342,
    "tramo": 3
   },
   {
-   "texto": "cada",
-   "ini": 6.201,
-   "fin": 6.474,
+   "texto": "le",
+   "ini": 5.342,
+   "fin": 5.473,
    "tramo": 3
   },
   {
-   "texto": "año",
-   "ini": 6.474,
-   "fin": 6.693,
+   "texto": "da",
+   "ini": 5.473,
+   "fin": 5.605,
    "tramo": 3
-  },
-  {
-   "texto": "completo",
-   "ini": 6.693,
-   "fin": 7.185,
-   "tramo": 3
-  },
-  {
-   "texto": "que",
-   "ini": 7.185,
-   "fin": 7.403,
-   "tramo": 3
-  },
-  {
-   "texto": "retrasa",
-   "ini": 7.403,
-   "fin": 7.841,
-   "tramo": 3
-  },
-  {
-   "texto": "la",
-   "ini": 7.841,
-   "fin": 8.005,
-   "tramo": 3
-  },
-  {
-   "texto": "jubilación,",
-   "ini": 8.005,
-   "fin": 8.606,
-   "tramo": 3
-  },
-  {
-   "texto": "gana",
-   "ini": 8.908,
-   "fin": 9.168,
-   "tramo": 4
   },
   {
    "texto": "un",
-   "ini": 9.168,
-   "fin": 9.324,
-   "tramo": 4
+   "ini": 5.605,
+   "fin": 5.736,
+   "tramo": 3
   },
   {
-   "texto": "4",
-   "ini": 9.324,
-   "fin": 9.689,
-   "tramo": 4
-  },
-  {
-   "texto": "%",
-   "ini": 9.689,
-   "fin": 10.21,
-   "tramo": 4
-  },
-  {
-   "texto": "más",
-   "ini": 10.21,
-   "fin": 10.418,
-   "tramo": 4
+   "texto": "cheque",
+   "ini": 5.736,
+   "fin": 6.043,
+   "tramo": 3
   },
   {
    "texto": "de",
-   "ini": 10.418,
-   "fin": 10.574,
+   "ini": 6.043,
+   "fin": 6.174,
+   "tramo": 3
+  },
+  {
+   "texto": "golpe.",
+   "ini": 6.174,
+   "fin": 6.437,
+   "tramo": 3
+  },
+  {
+   "texto": "Por",
+   "ini": 7.037,
+   "fin": 7.268,
    "tramo": 4
+  },
+  {
+   "texto": "cada",
+   "ini": 7.268,
+   "fin": 7.555,
+   "tramo": 4
+  },
+  {
+   "texto": "año",
+   "ini": 7.555,
+   "fin": 7.785,
+   "tramo": 4
+  },
+  {
+   "texto": "que",
+   "ini": 7.785,
+   "fin": 8.016,
+   "tramo": 4
+  },
+  {
+   "texto": "retrasa",
+   "ini": 8.016,
+   "fin": 8.476,
+   "tramo": 4
+  },
+  {
+   "texto": "la",
+   "ini": 8.476,
+   "fin": 8.648,
+   "tramo": 4
+  },
+  {
+   "texto": "jubilación,",
+   "ini": 8.648,
+   "fin": 9.281,
+   "tramo": 4
+  },
+  {
+   "texto": "gana",
+   "ini": 9.508,
+   "fin": 9.785,
+   "tramo": 5
+  },
+  {
+   "texto": "un",
+   "ini": 9.785,
+   "fin": 9.951,
+   "tramo": 5
+  },
+  {
+   "texto": "4",
+   "ini": 9.951,
+   "fin": 10.339,
+   "tramo": 5
+  },
+  {
+   "texto": "%",
+   "ini": 10.339,
+   "fin": 10.892,
+   "tramo": 5
+  },
+  {
+   "texto": "más",
+   "ini": 10.892,
+   "fin": 11.113,
+   "tramo": 5
+  },
+  {
+   "texto": "de",
+   "ini": 11.113,
+   "fin": 11.279,
+   "tramo": 5
   },
   {
    "texto": "pensión.",
-   "ini": 10.574,
-   "fin": 10.991,
-   "tramo": 4
+   "ini": 11.279,
+   "fin": 11.722,
+   "tramo": 5
   },
   {
    "texto": "Para",
-   "ini": 11.414,
-   "fin": 11.62,
+   "ini": 11.722,
+   "fin": 11.999,
    "tramo": 5
   },
   {
    "texto": "siempre.",
-   "ini": 11.62,
-   "fin": 11.948,
+   "ini": 11.999,
+   "fin": 12.442,
    "tramo": 5
   },
   {
    "texto": "O,",
-   "ini": 12.548,
-   "fin": 12.827,
+   "ini": 13.042,
+   "fin": 13.162,
    "tramo": 6
   },
   {
    "texto": "si",
-   "ini": 13.034,
-   "fin": 13.173,
-   "tramo": 7
+   "ini": 13.162,
+   "fin": 13.344,
+   "tramo": 6
   },
   {
    "texto": "lo",
-   "ini": 13.173,
-   "fin": 13.312,
-   "tramo": 7
+   "ini": 13.344,
+   "fin": 13.525,
+   "tramo": 6
   },
   {
    "texto": "prefiere,",
-   "ini": 13.312,
-   "fin": 13.728,
-   "tramo": 7
-  },
-  {
-   "texto": "puede",
-   "ini": 13.989,
-   "fin": 14.26,
-   "tramo": 8
-  },
-  {
-   "texto": "cobrar",
-   "ini": 14.26,
-   "fin": 14.576,
-   "tramo": 8
-  },
-  {
-   "texto": "ese",
-   "ini": 14.576,
-   "fin": 14.757,
-   "tramo": 8
-  },
-  {
-   "texto": "premio",
-   "ini": 14.757,
-   "fin": 15.073,
-   "tramo": 8
-  },
-  {
-   "texto": "de",
-   "ini": 15.073,
-   "fin": 15.208,
-   "tramo": 8
-  },
-  {
-   "texto": "golpe:",
-   "ini": 15.208,
-   "fin": 15.479,
-   "tramo": 8
+   "ini": 13.525,
+   "fin": 14.069,
+   "tramo": 6
   },
   {
    "texto": "un",
-   "ini": 15.87,
-   "fin": 16.06,
-   "tramo": 9
+   "ini": 14.069,
+   "fin": 14.25,
+   "tramo": 6
   },
   {
    "texto": "pago",
-   "ini": 16.06,
-   "fin": 16.376,
-   "tramo": 9
+   "ini": 14.25,
+   "fin": 14.552,
+   "tramo": 6
   },
   {
    "texto": "único",
-   "ini": 16.376,
-   "fin": 16.756,
-   "tramo": 9
-  },
-  {
-   "texto": "que",
-   "ini": 16.756,
-   "fin": 17.009,
-   "tramo": 9
-  },
-  {
-   "texto": "va",
-   "ini": 17.009,
-   "fin": 17.199,
-   "tramo": 9
+   "ini": 14.552,
+   "fin": 14.915,
+   "tramo": 6
   },
   {
    "texto": "de",
-   "ini": 17.199,
-   "fin": 17.389,
-   "tramo": 9
+   "ini": 14.915,
+   "fin": 15.096,
+   "tramo": 6
   },
   {
-   "texto": "unos",
-   "ini": 17.389,
-   "fin": 17.705,
-   "tramo": 9
+   "texto": "golpe:",
+   "ini": 15.096,
+   "fin": 15.459,
+   "tramo": 6
+  },
+  {
+   "texto": "entre",
+   "ini": 15.681,
+   "fin": 16.017,
+   "tramo": 7
   },
   {
    "texto": "4.800",
-   "ini": 17.705,
-   "fin": 19.034,
-   "tramo": 9
-  },
-  {
-   "texto": "a",
-   "ini": 19.034,
-   "fin": 19.16,
-   "tramo": 9
-  },
-  {
-   "texto": "13.500",
-   "ini": 19.16,
-   "fin": 20.362,
-   "tramo": 9
-  },
-  {
-   "texto": "euros",
-   "ini": 20.362,
-   "fin": 20.742,
-   "tramo": 9
-  },
-  {
-   "texto": "por",
-   "ini": 20.742,
-   "fin": 20.995,
-   "tramo": 9
-  },
-  {
-   "texto": "año,",
-   "ini": 20.995,
-   "fin": 21.248,
-   "tramo": 9
-  },
-  {
-   "texto": "según",
-   "ini": 21.848,
-   "fin": 21.942,
-   "tramo": 10
-  },
-  {
-   "texto": "su",
-   "ini": 21.942,
-   "fin": 21.989,
-   "tramo": 10
-  },
-  {
-   "texto": "pensión.",
-   "ini": 21.989,
-   "fin": 22.115,
-   "tramo": 10
-  },
-  {
-   "texto": "Y",
-   "ini": 22.332,
-   "fin": 22.427,
-   "tramo": 11
-  },
-  {
-   "texto": "desde",
-   "ini": 22.427,
-   "fin": 22.712,
-   "tramo": 11
-  },
-  {
-   "texto": "2022,",
-   "ini": 22.712,
-   "fin": 23.47,
-   "tramo": 11
-  },
-  {
-   "texto": "también",
-   "ini": 23.813,
-   "fin": 24.268,
-   "tramo": 12
-  },
-  {
-   "texto": "cuenta",
-   "ini": 24.268,
-   "fin": 24.666,
-   "tramo": 12
-  },
-  {
-   "texto": "cada",
-   "ini": 24.666,
-   "fin": 24.95,
-   "tramo": 12
-  },
-  {
-   "texto": "semestre:",
-   "ini": 24.95,
-   "fin": 25.461,
-   "tramo": 12
-  },
-  {
-   "texto": "un",
-   "ini": 25.71,
-   "fin": 25.888,
-   "tramo": 13
-  },
-  {
-   "texto": "2",
-   "ini": 25.888,
-   "fin": 26.126,
-   "tramo": 13
-  },
-  {
-   "texto": "%",
-   "ini": 26.126,
-   "fin": 26.72,
-   "tramo": 13
-  },
-  {
-   "texto": "más",
-   "ini": 26.72,
-   "fin": 26.958,
-   "tramo": 13
-  },
-  {
-   "texto": "por",
-   "ini": 26.958,
-   "fin": 27.196,
-   "tramo": 13
-  },
-  {
-   "texto": "cada",
-   "ini": 27.196,
-   "fin": 27.493,
-   "tramo": 13
-  },
-  {
-   "texto": "seis",
-   "ini": 27.493,
-   "fin": 27.79,
-   "tramo": 13
-  },
-  {
-   "texto": "meses.",
-   "ini": 27.79,
-   "fin": 28.147,
-   "tramo": 13
-  },
-  {
-   "texto": "Y",
-   "ini": 28.747,
-   "fin": 28.774,
-   "tramo": 14
-  },
-  {
-   "texto": "puedes",
-   "ini": 28.774,
-   "fin": 28.87,
-   "tramo": 14
-  },
-  {
-   "texto": "elegir:",
-   "ini": 28.87,
-   "fin": 28.966,
-   "tramo": 14
-  },
-  {
-   "texto": "el",
-   "ini": 29.232,
-   "fin": 29.453,
-   "tramo": 15
-  },
-  {
-   "texto": "4",
-   "ini": 29.453,
-   "fin": 29.969,
-   "tramo": 15
-  },
-  {
-   "texto": "%",
-   "ini": 29.969,
-   "fin": 30.706,
-   "tramo": 15
-  },
-  {
-   "texto": "más",
-   "ini": 30.706,
-   "fin": 31.001,
-   "tramo": 15
-  },
-  {
-   "texto": "para",
-   "ini": 31.001,
-   "fin": 31.369,
-   "tramo": 15
-  },
-  {
-   "texto": "siempre,",
-   "ini": 31.369,
-   "fin": 31.959,
-   "tramo": 15
-  },
-  {
-   "texto": "el",
-   "ini": 32.18,
-   "fin": 32.361,
-   "tramo": 16
-  },
-  {
-   "texto": "pago",
-   "ini": 32.361,
-   "fin": 32.663,
-   "tramo": 16
-  },
-  {
-   "texto": "único,",
-   "ini": 32.663,
-   "fin": 33.025,
-   "tramo": 16
-  },
-  {
-   "texto": "o",
-   "ini": 33.261,
-   "fin": 33.359,
-   "tramo": 17
-  },
-  {
-   "texto": "una",
-   "ini": 33.359,
-   "fin": 33.555,
-   "tramo": 17
-  },
-  {
-   "texto": "combinación",
-   "ini": 33.555,
-   "fin": 34.141,
-   "tramo": 17
-  },
-  {
-   "texto": "de",
-   "ini": 34.141,
-   "fin": 34.288,
-   "tramo": 17
-  },
-  {
-   "texto": "los",
-   "ini": 34.288,
-   "fin": 34.483,
-   "tramo": 17
-  },
-  {
-   "texto": "dos.",
-   "ini": 34.483,
-   "fin": 34.679,
-   "tramo": 17
-  },
-  {
-   "texto": "Eso",
-   "ini": 34.975,
-   "fin": 35.183,
-   "tramo": 18
-  },
-  {
-   "texto": "sí,",
-   "ini": 35.183,
-   "fin": 35.34,
-   "tramo": 18
-  },
-  {
-   "texto": "tienes",
-   "ini": 35.34,
-   "fin": 35.704,
-   "tramo": 18
-  },
-  {
-   "texto": "que",
-   "ini": 35.704,
-   "fin": 35.913,
-   "tramo": 18
-  },
-  {
-   "texto": "haber",
-   "ini": 35.913,
-   "fin": 36.225,
-   "tramo": 18
-  },
-  {
-   "texto": "cumplido",
-   "ini": 36.225,
-   "fin": 36.694,
-   "tramo": 18
-  },
-  {
-   "texto": "tu",
-   "ini": 36.694,
-   "fin": 36.85,
-   "tramo": 18
-  },
-  {
-   "texto": "edad",
-   "ini": 36.85,
-   "fin": 37.111,
-   "tramo": 18
-  },
-  {
-   "texto": "ordinaria",
-   "ini": 37.111,
-   "fin": 37.632,
-   "tramo": 18
+   "ini": 16.017,
+   "fin": 17.195,
+   "tramo": 7
   },
   {
    "texto": "y",
-   "ini": 37.632,
-   "fin": 37.736,
-   "tramo": 18
+   "ini": 17.195,
+   "fin": 17.307,
+   "tramo": 7
   },
   {
-   "texto": "tener",
-   "ini": 37.736,
-   "fin": 38.048,
-   "tramo": 18
+   "texto": "13.500",
+   "ini": 17.307,
+   "fin": 18.373,
+   "tramo": 7
   },
   {
-   "texto": "al",
-   "ini": 38.048,
-   "fin": 38.205,
-   "tramo": 18
+   "texto": "euros",
+   "ini": 18.373,
+   "fin": 18.709,
+   "tramo": 7
   },
   {
-   "texto": "menos",
-   "ini": 38.205,
-   "fin": 38.517,
-   "tramo": 18
+   "texto": "por",
+   "ini": 18.709,
+   "fin": 18.933,
+   "tramo": 7
+  },
+  {
+   "texto": "año,",
+   "ini": 18.933,
+   "fin": 19.158,
+   "tramo": 7
+  },
+  {
+   "texto": "según",
+   "ini": 19.158,
+   "fin": 19.494,
+   "tramo": 7
+  },
+  {
+   "texto": "su",
+   "ini": 19.494,
+   "fin": 19.662,
+   "tramo": 7
+  },
+  {
+   "texto": "pensión.",
+   "ini": 19.662,
+   "fin": 20.111,
+   "tramo": 7
+  },
+  {
+   "texto": "Y",
+   "ini": 20.711,
+   "fin": 20.837,
+   "tramo": 8
+  },
+  {
+   "texto": "desde",
+   "ini": 20.837,
+   "fin": 21.215,
+   "tramo": 8
+  },
+  {
+   "texto": "2022,",
+   "ini": 21.215,
+   "fin": 22.222,
+   "tramo": 8
+  },
+  {
+   "texto": "también",
+   "ini": 22.468,
+   "fin": 22.894,
+   "tramo": 9
+  },
+  {
+   "texto": "cuenta",
+   "ini": 22.894,
+   "fin": 23.267,
+   "tramo": 9
+  },
+  {
+   "texto": "cada",
+   "ini": 23.267,
+   "fin": 23.533,
+   "tramo": 9
+  },
+  {
+   "texto": "semestre:",
+   "ini": 23.533,
+   "fin": 24.012,
+   "tramo": 9
+  },
+  {
+   "texto": "un",
+   "ini": 24.246,
+   "fin": 24.427,
+   "tramo": 10
+  },
+  {
+   "texto": "2",
+   "ini": 24.427,
+   "fin": 24.668,
+   "tramo": 10
+  },
+  {
+   "texto": "%",
+   "ini": 24.668,
+   "fin": 25.27,
+   "tramo": 10
+  },
+  {
+   "texto": "más.",
+   "ini": 25.27,
+   "fin": 25.511,
+   "tramo": 10
+  },
+  {
+   "texto": "Puede",
+   "ini": 26.111,
+   "fin": 26.469,
+   "tramo": 11
+  },
+  {
+   "texto": "elegir",
+   "ini": 26.469,
+   "fin": 26.887,
+   "tramo": 11
+  },
+  {
+   "texto": "el",
+   "ini": 26.887,
+   "fin": 27.066,
+   "tramo": 11
+  },
+  {
+   "texto": "4",
+   "ini": 27.066,
+   "fin": 27.484,
+   "tramo": 11
+  },
+  {
+   "texto": "%,",
+   "ini": 27.484,
+   "fin": 28.081,
+   "tramo": 11
+  },
+  {
+   "texto": "el",
+   "ini": 28.081,
+   "fin": 28.26,
+   "tramo": 11
+  },
+  {
+   "texto": "pago",
+   "ini": 28.26,
+   "fin": 28.559,
+   "tramo": 11
+  },
+  {
+   "texto": "único",
+   "ini": 28.559,
+   "fin": 28.917,
+   "tramo": 11
+  },
+  {
+   "texto": "o",
+   "ini": 28.917,
+   "fin": 29.036,
+   "tramo": 11
+  },
+  {
+   "texto": "una",
+   "ini": 29.036,
+   "fin": 29.275,
+   "tramo": 11
+  },
+  {
+   "texto": "mezcla.",
+   "ini": 29.275,
+   "fin": 29.693,
+   "tramo": 11
+  },
+  {
+   "texto": "Eso",
+   "ini": 29.911,
+   "fin": 30.141,
+   "tramo": 12
+  },
+  {
+   "texto": "sí,",
+   "ini": 30.141,
+   "fin": 30.314,
+   "tramo": 12
+  },
+  {
+   "texto": "con",
+   "ini": 30.314,
+   "fin": 30.544,
+   "tramo": 12
+  },
+  {
+   "texto": "la",
+   "ini": 30.544,
+   "fin": 30.716,
+   "tramo": 12
+  },
+  {
+   "texto": "edad",
+   "ini": 30.716,
+   "fin": 31.004,
+   "tramo": 12
+  },
+  {
+   "texto": "ordinaria",
+   "ini": 31.004,
+   "fin": 31.58,
+   "tramo": 12
+  },
+  {
+   "texto": "cumplida",
+   "ini": 31.58,
+   "fin": 32.098,
+   "tramo": 12
+  },
+  {
+   "texto": "y",
+   "ini": 32.098,
+   "fin": 32.213,
+   "tramo": 12
   },
   {
    "texto": "15",
-   "ini": 38.517,
-   "fin": 38.882,
-   "tramo": 18
+   "ini": 32.213,
+   "fin": 32.616,
+   "tramo": 12
   },
   {
    "texto": "años",
-   "ini": 38.882,
-   "fin": 39.142,
-   "tramo": 18
+   "ini": 32.616,
+   "fin": 32.904,
+   "tramo": 12
   },
   {
    "texto": "cotizados.",
-   "ini": 39.142,
-   "fin": 39.663,
-   "tramo": 18
+   "ini": 32.904,
+   "fin": 33.479,
+   "tramo": 12
   },
   {
-   "texto": "Si",
-   "ini": 40.263,
-   "fin": 40.44,
-   "tramo": 19
+   "texto": "¿Tú",
+   "ini": 34.079,
+   "fin": 34.254,
+   "tramo": 13
   },
   {
-   "texto": "te",
-   "ini": 40.44,
-   "fin": 40.617,
-   "tramo": 19
+   "texto": "seguirías",
+   "ini": 34.254,
+   "fin": 34.838,
+   "tramo": 13
   },
   {
-   "texto": "gusta",
-   "ini": 40.617,
-   "fin": 40.97,
-   "tramo": 19
+   "texto": "trabajando?",
+   "ini": 34.838,
+   "fin": 35.479,
+   "tramo": 13
   },
   {
-   "texto": "tu",
-   "ini": 40.97,
-   "fin": 41.147,
-   "tramo": 19
+   "texto": "Dímelo",
+   "ini": 35.479,
+   "fin": 35.888,
+   "tramo": 13
   },
   {
-   "texto": "trabajo,",
-   "ini": 41.147,
-   "fin": 41.618,
-   "tramo": 19
+   "texto": "en",
+   "ini": 35.888,
+   "fin": 36.062,
+   "tramo": 13
   },
   {
-   "texto": "seguir",
-   "ini": 41.618,
-   "fin": 42.031,
-   "tramo": 19
+   "texto": "comentarios.",
+   "ini": 36.062,
+   "fin": 36.762,
+   "tramo": 13
+  },
+  {
+   "texto": "Seguir",
+   "ini": 37.362,
+   "fin": 37.717,
+   "tramo": 14
+  },
+  {
+   "texto": "trabajando",
+   "ini": 37.717,
+   "fin": 38.275,
+   "tramo": 14
   },
   {
    "texto": "puede",
-   "ini": 42.031,
-   "fin": 42.385,
-   "tramo": 19
+   "ini": 38.275,
+   "fin": 38.579,
+   "tramo": 14
   },
   {
    "texto": "salir",
-   "ini": 42.385,
-   "fin": 42.738,
-   "tramo": 19
+   "ini": 38.579,
+   "fin": 38.883,
+   "tramo": 14
   },
   {
    "texto": "a",
-   "ini": 42.738,
-   "fin": 42.856,
-   "tramo": 19
+   "ini": 38.883,
+   "fin": 38.984,
+   "tramo": 14
   },
   {
    "texto": "cuenta.",
-   "ini": 42.856,
-   "fin": 43.269,
-   "tramo": 19
+   "ini": 38.984,
+   "fin": 39.339,
+   "tramo": 14
   },
   {
-   "texto": "Guárdatelo.",
-   "ini": 43.573,
-   "fin": 44.33,
-   "tramo": 20
+   "texto": "Calcula",
+   "ini": 39.644,
+   "fin": 40.088,
+   "tramo": 15
+  },
+  {
+   "texto": "tu",
+   "ini": 40.088,
+   "fin": 40.255,
+   "tramo": 15
+  },
+  {
+   "texto": "caso",
+   "ini": 40.255,
+   "fin": 40.532,
+   "tramo": 15
+  },
+  {
+   "texto": "en",
+   "ini": 40.532,
+   "fin": 40.698,
+   "tramo": 15
+  },
+  {
+   "texto": "jubilometro.com.",
+   "ini": 40.698,
+   "fin": 41.808,
+   "tramo": 15
+  },
+  {
+   "texto": "Y",
+   "ini": 42.11,
+   "fin": 42.235,
+   "tramo": 16
+  },
+  {
+   "texto": "guárdatelo.",
+   "ini": 42.235,
+   "fin": 42.918,
+   "tramo": 16
   }
  ]
 }
