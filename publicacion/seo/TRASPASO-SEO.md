@@ -30,6 +30,9 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 
 ## Pendiente
 
+- **Actualización principal de Google de diciembre de 2026** (anunciada el 24/11; empieza en diciembre, suele durar ~3 semanas). No hacer cambios grandes mientras dure; al acabar, pedir al titular Rendimiento de 28 días de Search Console y comparar con antes. Es la oportunidad de recuperar Google.
+- **Titular**: enviar la nota de prensa a periódicos locales, ofrecer las calculadoras a asociaciones y mirar Ajustes → Estadísticas de rastreo (estado del host y respuestas 403/5xx). Propuesta para el próximo chat: redactarle los correos listos para enviar.
+
 0. **Recuperar Google** (10/12): diagnóstico y plan en `plan-recuperar-google-2026-12-10.md`. Prioridad: menciones y enlaces (nota de prensa mensual con datos por provincia, calculadoras para insertar a asociaciones), frenar los cambios de fecha en bloque (pedido a la revisión) y estadísticas de rastreo de Search Console (pedido a la extensión).
 
 1. **Datos de Search Console y Bing**: el titular pasa la petición a la extensión de Chrome y sube aquí lo exportado. Con eso: revisión de AdSense y siguientes títulos a mejorar.
