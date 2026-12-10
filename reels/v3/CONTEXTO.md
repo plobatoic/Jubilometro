@@ -43,3 +43,5 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Reels nuevos: `s3/` (24-31 dic) y `s4/` (1-31 ene), escritos con `fabrica.mjs` (ficha corta → reel con el mismo estilo).
 - Colas automáticas: `cola.txt` (carpeta + fecha), `cola-voces.sh` (voz de una en una) y `cola-montaje.sh M1` / `M2` (monta, comprime a subir/AAAA-MM y hace commit). Si el contenedor se reinicia o caducan (2 h), relanzarlas; quitar `.lock`/`.comp` huérfanos y `.hecho` de reels sin reel.mp4 válido.
 - Al final: mandar todos los de diciembre juntos y luego todos los de enero; hacer el prompt de publicación.
+
+**10-12-2026 09:20 UTC:** diciembre completo (9–31) en reels/v3/subir/2026-12/ y entregado. Enero (s4) cancelado por el usuario: guiones escritos pero sin voz ni montaje. Cola parada. Ojo: el contenedor se reinicia si no hay tarea en segundo plano; usar run_in_background con timeout 7200000 y relevo.
