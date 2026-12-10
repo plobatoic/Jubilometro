@@ -35,7 +35,8 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - Webs que bloquean robots (revista.seg-social.es, ine.es, imserso.es): leerlas con Apify web-fetch. El BOE, por su API.
 
 ## Revisiones
-- Las revisiones programadas están **paradas** desde el 9/12/2026 por decisión de Pau (tarea `trig_01SsEmVTrGiTsQCpNHo97Kgs`, pausada, no borrada). Solo se revisa cuando Pau lo pide; el método está en `herramientas/revision/LEEME.md`.
+- Desde el 10/12/2026, **cada 3 días a las 8:57** (hora de Madrid) se revisa **solo lo nuevo**: los cambios desde el último informe, las novedades del BOE, del INE y de la Seguridad Social, y una comprobación rápida. La tarea es `trig_01U56Pv3BfaQoChad2XWtyXU` y se lanza en este chat. El informe va a `publicacion/revision/AAAA-MM-DD.md`.
+- La revisión completa antigua (`trig_01SsEmVTrGiTsQCpNHo97Kgs`) sigue pausada, no borrada. Su método está en `herramientas/revision/LEEME.md`.
 
 ## Estado a 10/12/2026
 - **Chequeo del 10/12:** 25 pruebas bien, `npm run comprobar` sin avisos ni enlaces rotos, portada, sitemap, robots y llms.txt responden 200, ya no sale la cabecera `Link` de la API (2.11.59 en vivo). El certificado caduca el 9/1/2027.
