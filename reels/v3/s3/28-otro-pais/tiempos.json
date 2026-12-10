@@ -1,0 +1,609 @@
+{
+ "duracion": 35.902,
+ "escenas": [
+  {
+   "ini": -1,
+   "fin": 6.144
+  },
+  {
+   "ini": 6.144,
+   "fin": 11.315
+  },
+  {
+   "ini": 11.315,
+   "fin": 16.029
+  },
+  {
+   "ini": 16.029,
+   "fin": 21.205
+  },
+  {
+   "ini": 21.205,
+   "fin": 24.528
+  },
+  {
+   "ini": 24.528,
+   "fin": 28.176
+  },
+  {
+   "ini": 28.176,
+   "fin": 31.473
+  },
+  {
+   "ini": 31.473,
+   "fin": 36.902
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Trabajaste",
+   "ini": 0.1,
+   "fin": 0.71,
+   "tramo": 0
+  },
+  {
+   "texto": "unos",
+   "ini": 0.71,
+   "fin": 0.987,
+   "tramo": 0
+  },
+  {
+   "texto": "años",
+   "ini": 0.987,
+   "fin": 1.264,
+   "tramo": 0
+  },
+  {
+   "texto": "en",
+   "ini": 1.264,
+   "fin": 1.43,
+   "tramo": 0
+  },
+  {
+   "texto": "Alemania,",
+   "ini": 1.43,
+   "fin": 1.929,
+   "tramo": 0
+  },
+  {
+   "texto": "Francia",
+   "ini": 1.929,
+   "fin": 2.372,
+   "tramo": 0
+  },
+  {
+   "texto": "o",
+   "ini": 2.372,
+   "fin": 2.483,
+   "tramo": 0
+  },
+  {
+   "texto": "Argentina?",
+   "ini": 2.483,
+   "fin": 3.037,
+   "tramo": 0
+  },
+  {
+   "texto": "Esos",
+   "ini": 3.466,
+   "fin": 3.721,
+   "tramo": 1
+  },
+  {
+   "texto": "años",
+   "ini": 3.721,
+   "fin": 3.977,
+   "tramo": 1
+  },
+  {
+   "texto": "no",
+   "ini": 3.977,
+   "fin": 4.13,
+   "tramo": 1
+  },
+  {
+   "texto": "se",
+   "ini": 4.13,
+   "fin": 4.284,
+   "tramo": 1
+  },
+  {
+   "texto": "pierden",
+   "ini": 4.284,
+   "fin": 4.693,
+   "tramo": 1
+  },
+  {
+   "texto": "para",
+   "ini": 4.693,
+   "fin": 4.948,
+   "tramo": 1
+  },
+  {
+   "texto": "tu",
+   "ini": 4.948,
+   "fin": 5.102,
+   "tramo": 1
+  },
+  {
+   "texto": "jubilación.",
+   "ini": 5.102,
+   "fin": 5.664,
+   "tramo": 1
+  },
+  {
+   "texto": "Si",
+   "ini": 6.264,
+   "fin": 6.426,
+   "tramo": 2
+  },
+  {
+   "texto": "es",
+   "ini": 6.426,
+   "fin": 6.587,
+   "tramo": 2
+  },
+  {
+   "texto": "un",
+   "ini": 6.587,
+   "fin": 6.749,
+   "tramo": 2
+  },
+  {
+   "texto": "país",
+   "ini": 6.749,
+   "fin": 7.018,
+   "tramo": 2
+  },
+  {
+   "texto": "de",
+   "ini": 7.018,
+   "fin": 7.18,
+   "tramo": 2
+  },
+  {
+   "texto": "la",
+   "ini": 7.18,
+   "fin": 7.342,
+   "tramo": 2
+  },
+  {
+   "texto": "Unión",
+   "ini": 7.342,
+   "fin": 7.665,
+   "tramo": 2
+  },
+  {
+   "texto": "Europea",
+   "ini": 7.665,
+   "fin": 8.096,
+   "tramo": 2
+  },
+  {
+   "texto": "o",
+   "ini": 8.096,
+   "fin": 8.204,
+   "tramo": 2
+  },
+  {
+   "texto": "con",
+   "ini": 8.204,
+   "fin": 8.42,
+   "tramo": 2
+  },
+  {
+   "texto": "convenio,",
+   "ini": 8.42,
+   "fin": 8.905,
+   "tramo": 2
+  },
+  {
+   "texto": "los",
+   "ini": 9.191,
+   "fin": 9.384,
+   "tramo": 3
+  },
+  {
+   "texto": "años",
+   "ini": 9.384,
+   "fin": 9.626,
+   "tramo": 3
+  },
+  {
+   "texto": "se",
+   "ini": 9.626,
+   "fin": 9.771,
+   "tramo": 3
+  },
+  {
+   "texto": "suman",
+   "ini": 9.771,
+   "fin": 10.062,
+   "tramo": 3
+  },
+  {
+   "texto": "a",
+   "ini": 10.062,
+   "fin": 10.158,
+   "tramo": 3
+  },
+  {
+   "texto": "los",
+   "ini": 10.158,
+   "fin": 10.352,
+   "tramo": 3
+  },
+  {
+   "texto": "de",
+   "ini": 10.352,
+   "fin": 10.497,
+   "tramo": 3
+  },
+  {
+   "texto": "España.",
+   "ini": 10.497,
+   "fin": 10.835,
+   "tramo": 3
+  },
+  {
+   "texto": "Rosa",
+   "ini": 11.435,
+   "fin": 11.698,
+   "tramo": 4
+  },
+  {
+   "texto": "tiene",
+   "ini": 11.698,
+   "fin": 12.013,
+   "tramo": 4
+  },
+  {
+   "texto": "20",
+   "ini": 12.013,
+   "fin": 12.381,
+   "tramo": 4
+  },
+  {
+   "texto": "años",
+   "ini": 12.381,
+   "fin": 12.644,
+   "tramo": 4
+  },
+  {
+   "texto": "aquí",
+   "ini": 12.644,
+   "fin": 12.907,
+   "tramo": 4
+  },
+  {
+   "texto": "y",
+   "ini": 12.907,
+   "fin": 13.012,
+   "tramo": 4
+  },
+  {
+   "texto": "12",
+   "ini": 13.012,
+   "fin": 13.275,
+   "tramo": 4
+  },
+  {
+   "texto": "en",
+   "ini": 13.275,
+   "fin": 13.433,
+   "tramo": 4
+  },
+  {
+   "texto": "Alemania:",
+   "ini": 13.433,
+   "fin": 13.906,
+   "tramo": 4
+  },
+  {
+   "texto": "cuentan",
+   "ini": 14.176,
+   "fin": 14.615,
+   "tramo": 5
+  },
+  {
+   "texto": "como",
+   "ini": 14.615,
+   "fin": 14.89,
+   "tramo": 5
+  },
+  {
+   "texto": "32.",
+   "ini": 14.89,
+   "fin": 15.549,
+   "tramo": 5
+  },
+  {
+   "texto": "Después,",
+   "ini": 16.149,
+   "fin": 16.586,
+   "tramo": 6
+  },
+  {
+   "texto": "cada",
+   "ini": 16.844,
+   "fin": 17.097,
+   "tramo": 7
+  },
+  {
+   "texto": "país",
+   "ini": 17.097,
+   "fin": 17.351,
+   "tramo": 7
+  },
+  {
+   "texto": "paga",
+   "ini": 17.351,
+   "fin": 17.604,
+   "tramo": 7
+  },
+  {
+   "texto": "su",
+   "ini": 17.604,
+   "fin": 17.756,
+   "tramo": 7
+  },
+  {
+   "texto": "parte",
+   "ini": 17.756,
+   "fin": 18.06,
+   "tramo": 7
+  },
+  {
+   "texto": "de",
+   "ini": 18.06,
+   "fin": 18.212,
+   "tramo": 7
+  },
+  {
+   "texto": "la",
+   "ini": 18.212,
+   "fin": 18.364,
+   "tramo": 7
+  },
+  {
+   "texto": "pensión.",
+   "ini": 18.364,
+   "fin": 18.769,
+   "tramo": 7
+  },
+  {
+   "texto": "España,",
+   "ini": 19.051,
+   "fin": 19.455,
+   "tramo": 8
+  },
+  {
+   "texto": "la",
+   "ini": 19.455,
+   "fin": 19.628,
+   "tramo": 8
+  },
+  {
+   "texto": "de",
+   "ini": 19.628,
+   "fin": 19.801,
+   "tramo": 8
+  },
+  {
+   "texto": "los",
+   "ini": 19.801,
+   "fin": 20.032,
+   "tramo": 8
+  },
+  {
+   "texto": "20",
+   "ini": 20.032,
+   "fin": 20.436,
+   "tramo": 8
+  },
+  {
+   "texto": "años.",
+   "ini": 20.436,
+   "fin": 20.725,
+   "tramo": 8
+  },
+  {
+   "texto": "Y",
+   "ini": 21.325,
+   "fin": 21.438,
+   "tramo": 9
+  },
+  {
+   "texto": "cada",
+   "ini": 21.438,
+   "fin": 21.722,
+   "tramo": 9
+  },
+  {
+   "texto": "país",
+   "ini": 21.722,
+   "fin": 22.005,
+   "tramo": 9
+  },
+  {
+   "texto": "aplica",
+   "ini": 22.005,
+   "fin": 22.403,
+   "tramo": 9
+  },
+  {
+   "texto": "su",
+   "ini": 22.403,
+   "fin": 22.573,
+   "tramo": 9
+  },
+  {
+   "texto": "propia",
+   "ini": 22.573,
+   "fin": 22.97,
+   "tramo": 9
+  },
+  {
+   "texto": "edad",
+   "ini": 22.97,
+   "fin": 23.254,
+   "tramo": 9
+  },
+  {
+   "texto": "de",
+   "ini": 23.254,
+   "fin": 23.424,
+   "tramo": 9
+  },
+  {
+   "texto": "jubilación.",
+   "ini": 23.424,
+   "fin": 24.048,
+   "tramo": 9
+  },
+  {
+   "texto": "Ojo:",
+   "ini": 24.648,
+   "fin": 25.097,
+   "tramo": 10
+  },
+  {
+   "texto": "los",
+   "ini": 25.307,
+   "fin": 25.524,
+   "tramo": 11
+  },
+  {
+   "texto": "años",
+   "ini": 25.524,
+   "fin": 25.795,
+   "tramo": 11
+  },
+  {
+   "texto": "en",
+   "ini": 25.795,
+   "fin": 25.958,
+   "tramo": 11
+  },
+  {
+   "texto": "un",
+   "ini": 25.958,
+   "fin": 26.121,
+   "tramo": 11
+  },
+  {
+   "texto": "país",
+   "ini": 26.121,
+   "fin": 26.393,
+   "tramo": 11
+  },
+  {
+   "texto": "sin",
+   "ini": 26.393,
+   "fin": 26.61,
+   "tramo": 11
+  },
+  {
+   "texto": "convenio",
+   "ini": 26.61,
+   "fin": 27.099,
+   "tramo": 11
+  },
+  {
+   "texto": "no",
+   "ini": 27.099,
+   "fin": 27.262,
+   "tramo": 11
+  },
+  {
+   "texto": "cuentan.",
+   "ini": 27.262,
+   "fin": 27.696,
+   "tramo": 11
+  },
+  {
+   "texto": "¿Has",
+   "ini": 28.296,
+   "fin": 28.497,
+   "tramo": 12
+  },
+  {
+   "texto": "trabajado",
+   "ini": 28.497,
+   "fin": 28.999,
+   "tramo": 12
+  },
+  {
+   "texto": "fuera?",
+   "ini": 28.999,
+   "fin": 29.3,
+   "tramo": 12
+  },
+  {
+   "texto": "Dime",
+   "ini": 29.572,
+   "fin": 29.845,
+   "tramo": 13
+  },
+  {
+   "texto": "dónde",
+   "ini": 29.845,
+   "fin": 30.173,
+   "tramo": 13
+  },
+  {
+   "texto": "en",
+   "ini": 30.173,
+   "fin": 30.337,
+   "tramo": 13
+  },
+  {
+   "texto": "comentarios.",
+   "ini": 30.337,
+   "fin": 30.993,
+   "tramo": 13
+  },
+  {
+   "texto": "Calcula",
+   "ini": 31.593,
+   "fin": 32.117,
+   "tramo": 14
+  },
+  {
+   "texto": "tu",
+   "ini": 32.117,
+   "fin": 32.314,
+   "tramo": 14
+  },
+  {
+   "texto": "caso",
+   "ini": 32.314,
+   "fin": 32.642,
+   "tramo": 14
+  },
+  {
+   "texto": "en",
+   "ini": 32.642,
+   "fin": 32.838,
+   "tramo": 14
+  },
+  {
+   "texto": "jubilometro.com.",
+   "ini": 32.838,
+   "fin": 34.149,
+   "tramo": 14
+  },
+  {
+   "texto": "Y",
+   "ini": 34.149,
+   "fin": 34.281,
+   "tramo": 14
+  },
+  {
+   "texto": "guárdatelo.",
+   "ini": 34.281,
+   "fin": 35.002,
+   "tramo": 14
+  }
+ ]
+}
