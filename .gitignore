@@ -12,3 +12,4 @@ herramientas/reels/.cache/
 reels/v3/voz-*.mp3
 reels/v3/**/.hecho
 reels/v3/**/.lock
+reels/v3/**/.comp

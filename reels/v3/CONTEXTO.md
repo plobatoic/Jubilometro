@@ -36,7 +36,10 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 7. Envía los mp4 con SendUserFile y escribe o actualiza el prompt de la extensión en `reels/v3/PROMPT-EXTENSION*.md`.
 
 ## Estado (actualizar al final de cada sesión)
-- 9-12-2026: el reel del 9-12 ya está subido. Todos los demás se rehacen con el listón de calidad y el usuario los vuelve a subir.
-- Calendario nuevo, un reel al día del 10 al 23-12 (`subir/2026-12-DD.mp4`):
-  10 cinco-cifras · 11 faltan-anos · 12 cuanto-tarda · 13 pago-unico · 14 quince-anos · 15 anticipada-63-65 · 16 edad-2027 · 17 subsidio-52-rosa · 18 paga-extra · 19 demorada · 20 despido-60 · 21 marta-anticipada · 22 involuntaria · 23 quince-o-37.
-- Temas ya hechos: los 15 anteriores más documentos (10-documentos). Del 24-12 en adelante, sin reel.
+
+**10-12-2026 (noche):** encargo de tener hechos TODOS los reels de diciembre y enero (uno por día). No se suben: al acabar cada mes se mandan al usuario todos juntos, clasificados en `subir/AAAA-MM/AAAA-MM-DD.mp4`.
+- Calidad: la del reel del día 10 (3D nativo a 30 fps, 5 tomas de voz). Muñecos con algo más de movimiento (personajes.js). Cifras largas con clase m/s automática.
+- Hechos: 10 al 15-12 (en `subir/2026-12/`). Del 16 al 31-12 y del 1 al 31-01 en cola.
+- Reels nuevos: `s3/` (24-31 dic) y `s4/` (1-31 ene), escritos con `fabrica.mjs` (ficha corta → reel con el mismo estilo).
+- Colas automáticas: `cola.txt` (carpeta + fecha), `cola-voces.sh` (voz de una en una) y `cola-montaje.sh M1` / `M2` (monta, comprime a subir/AAAA-MM y hace commit). Si el contenedor se reinicia o caducan (2 h), relanzarlas; quitar `.lock`/`.comp` huérfanos y `.hecho` de reels sin reel.mp4 válido.
+- Al final: mandar todos los de diciembre juntos y luego todos los de enero; hacer el prompt de publicación.
