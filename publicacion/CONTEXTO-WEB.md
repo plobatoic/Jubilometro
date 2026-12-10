@@ -22,10 +22,11 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - Pedir confirmación antes de acciones hacia fuera que no se hayan pedido claramente.
 - Si algo nuestro desaparece sin nota, avisar a Pau y no reponerlo sin su sí.
 - Sin identificadores de modelo en los archivos del repositorio. Los commits terminan con las líneas `Co-Authored-By` y `Claude-Session` que indica el sistema.
+- Fechas de las guías: la fecha visible solo cambia, y la guía solo se sube, si cambia algo que importa al lector (cifra, norma o plazo). Las correcciones menores esperan a ese cambio (acordado con posicionamiento el 10/12/2026).
 - Rama de trabajo: `claude/keen-mccarthy-i7kn75`. Commit y push al acabar cada tarea.
 
 ## Cómo se publica
-- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.58.** Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
+- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.59** (la subió el chat de posicionamiento: sin enlaces a la API REST ni oEmbed en la cabecera). Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
 - Guías: `contenido/<sección>/<guía>/articulo.md`. Pasos: `npm run publicar`, `npm test` (25 pruebas), `npm run comprobar` y `npm run subir -- --solo=/url/`.
 - Páginas fijas (contacto 26, metodología 25, privacidad 28, cookies 29) en HTML propio: se suben por la API REST (`POST /wp/v2/pages/<id>`) y se guarda copia en `publicacion/paginas-vivas/`.
 - Redirecciones: `tema/jubilometro/inc/data.json` («fusionadas» y «cortos»), más 7 líneas en `.htaccess`.
