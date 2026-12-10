@@ -45,3 +45,5 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Al final: mandar todos los de diciembre juntos y luego todos los de enero; hacer el prompt de publicación.
 
 **10-12-2026 09:20 UTC:** diciembre completo (9–31) en reels/v3/subir/2026-12/ y entregado. Enero (s4) cancelado por el usuario: guiones escritos pero sin voz ni montaje. Cola parada. Ojo: el contenedor se reinicia si no hay tarea en segundo plano; usar run_in_background con timeout 7200000 y relevo.
+
+**10-12-2026 (tarde):** cola depurada: `cola.txt` vacía, sin `.lock`/`.comp`/`.hecho`, ningún bucle en marcha. El usuario ya tiene todos los reels; no hay nada pendiente. El guion de `s3/24-compensa-antes` tiene la tabla corregida («Compensa» / «También compensa»), pero el mp4 de `subir/2026-12/2026-12-24.mp4` sigue siendo el antiguo (el render dio TimeoutError). Solo hacer reels nuevos si el usuario los pide.
