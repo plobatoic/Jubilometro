@@ -29,3 +29,5 @@ Pedida por el titular: «mejora la web para el rastreo de Google y revisa el SEO
 ## Conclusión sobre el desplome del 19/10
 
 No hay un error técnico en la web que lo explique. Una caída del 97 % en un solo día, con la posición media de 22 a 60 en toda la web a la vez, es típica de una **acción manual** de Google (contenido a escala o de poco valor) o de una rebaja de confianza de todo el sitio. **Lo primero es mirar Search Console → Seguridad y acciones manuales → Acciones manuales** (primer paso de `peticion-extension-search-console.md`). Si hay acción manual, se corrige lo que diga y se pide la reconsideración; si no, se sigue `plan-recuperar-google-2026-12-10.md`.
+
+**Actualización (titular, 10/12 por la noche):** Acciones manuales → «No se ha detectado ningún problema». Descartada la penalización manual.
