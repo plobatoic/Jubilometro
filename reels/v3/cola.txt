@@ -14,3 +14,9 @@ s3/28-otro-pais 2026-12-28
 s3/29-autonomos 2026-12-29
 s3/30-documentos 2026-12-30
 s3/31-cambia-2027 2026-12-31
+s4/01-nacidos-1962 2027-01-01
+s4/02-discapacidad-56 2027-01-02
+s4/03-discapacidad-65 2027-01-03
+s4/04-profesion 2027-01-04
+s4/05-flexible 2027-01-05
+s4/06-internet 2027-01-06
