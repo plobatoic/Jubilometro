@@ -23,9 +23,12 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - **26/11**: 72 imágenes destacadas a 1.200 px (Discover), IndexNow configurado, guías de partidos a borrador con 301, noindex en 6 guías electorales por tema, sección de profesiones en la portada.
 - **1/12**: reparto de parcelas; subida de 2027 del 3,5 % (IPC adelantado) en guías y calculadora.
 - **4/12**: investigación de 5.054 búsquedas reales (`palabras-clave-2026-12-04.csv` y `.md`); títulos nuevos en 9 guías con impresiones; palabras clave secundarias en las 131 guías.
+- **10/12**: diagnóstico Google vs Bing (técnica bien; falta de menciones/enlaces, web nueva con mucho contenido y retoques en bloque); nota de prensa por provincia; petición a la revisión sobre fechas; estadísticas de rastreo en la petición a la extensión.
 - **8/12**: tema 2.11.57 (foto del autor con alt; Bing marcaba 131 páginas); guía nueva `/cuanto-cobrare/cuanto-cobra-un-jubilado/`; revisión de guías con pocas visitas (`guias-pocas-visitas-2026-12-08.md`: no se borra ninguna, 7 títulos nuevos); mensaje para la extensión de Chrome (`peticion-extension-search-console.md`).
 
 ## Pendiente
+
+0. **Recuperar Google** (10/12): diagnóstico y plan en `plan-recuperar-google-2026-12-10.md`. Prioridad: menciones y enlaces (nota de prensa mensual con datos por provincia, calculadoras para insertar a asociaciones), frenar los cambios de fecha en bloque (pedido a la revisión) y estadísticas de rastreo de Search Console (pedido a la extensión).
 
 1. **Datos de Search Console y Bing**: el titular pasa la petición a la extensión de Chrome y sube aquí lo exportado. Con eso: revisión de AdSense y siguientes títulos a mejorar.
 2. **Solicitar indexación** (lo hace la extensión): las 17 URL de `peticion-extension-search-console.md`.

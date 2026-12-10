@@ -27,6 +27,9 @@ Trabaja en Google Search Console, propiedad jubilometro.com, y después en Bing 
 6. **Experiencia → Métricas web principales**: dime cuántas URL están en «Buenas», «Necesitan mejorar» y «Malas», en móvil y en ordenador.
 7. **Enlaces**: exporta «Sitios que más enlazan».
 
+8b. **Ajustes → Estadísticas de rastreo**: dime el estado del host (correcto o con problemas), cuántas peticiones al día hace Googlebot, el tiempo medio de respuesta y el reparto de respuestas (200, 301, 404, 403, 5xx). Si hay 403 o 5xx, dime en qué fechas.
+8c. **Inspección de URLs** con https://jubilometro.com/jubilacion/militares/ → **«Probar URL publicada»**: dime si dice «La URL está disponible para Google» y, en «Ver página probada», si la captura muestra la página normal o un aviso de verificación o de bloqueo.
+
 **Bing Webmaster Tools** (bing.com/webmasters, sitio jubilometro.com)
 
 8. **Sitemaps**: comprueba que está `https://jubilometro.com/sitemap_index.xml`; si no, añádelo.
