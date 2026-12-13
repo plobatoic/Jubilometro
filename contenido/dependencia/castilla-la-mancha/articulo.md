@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "requisitos teleasistencia castilla la mancha"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-13
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,7 +33,7 @@ fuentes_legales:
 
 # Dependencia en Castilla-La Mancha: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Comunidades de Castilla-La Mancha, Imserso y BOE*
+*Actualizado el 13 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Comunidades de Castilla-La Mancha, Imserso y BOE*
 
 > **Respuesta rápida**
 >
@@ -100,6 +100,8 @@ Cada persona recibe de media **1,52 prestaciones** (en España, 1,45). Destacan 
 
 **Cuantía media de la prestación por cuidados familiares en Castilla-La Mancha**: 156,72 euros al mes con grado I, 267,18 con grado II y 364,35 con grado III (en España, 174,91, 278,78 y 386,36). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
+**Desde el 1 de enero de 2027, las ayudas en dinero suben un 20 % en Castilla-La Mancha.** Lo dice la [Ley 8/2026 de Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115), que la Junta paga con su propio dinero. Los máximos de la prestación por cuidados familiares pasan a **216 euros al mes con grado I, 379,08 con grado II y 546,48 con grado III**. La prestación vinculada al servicio y la de asistencia personal llegan a 986,80 euros con grado III. Los mínimos quedan en 120, 180 y 240 euros. La subida también llega a quien ya cobra la ayuda: la Junta la aplica de oficio, sin que tengas que pedirla.
+
 ## Preguntas frecuentes
 
 ### ¿Dónde se pide la dependencia en Castilla-La Mancha?
@@ -129,6 +131,7 @@ Dos: la primera reconoce tu grado de dependencia y la segunda, tu Programa Indiv
 - [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
+- [Ley 8/2026, de 16 de noviembre, de medidas urgentes en materia de dependencia en Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115) (BOE del 12/12/2026).
 
 ## Siguiente paso
 
@@ -140,4 +143,4 @@ Dos: la primera reconoce tu grado de dependencia y la segunda, tu Programa Indiv
 
 *Este artículo es informativo y no sustituye la información de la Junta de Comunidades de Castilla-La Mancha, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; comparación precisada. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 13 de diciembre de 2026, subida del 20 % de las prestaciones económicas desde el 1/1/2027 (Ley 8/2026 de Castilla-La Mancha, BOE del 12/12/2026). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; comparación precisada. 5 de octubre de 2026, primera versión.*

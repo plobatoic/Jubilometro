@@ -20,3 +20,10 @@
 - Fuente: Imserso, «Información estadística del SAAD. Situación a 31 de octubre de 2026» (estsisaad_20261031.xlsx, https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx), descargado el 2/12/2026.
 - Método: cada cifra de la guía que venía del informe a 30/09/2026 (estsisaad_20260930.xlsx) se localizó en su celda (hoja, fila de la comunidad o «Total Nacional», columna) y se sustituyó por la misma celda del informe de octubre. Hojas: 9TiempoEspera (tiempos), 10pend (personas esperando seis meses o más), 41benpresaad y 12BenefEfect (personas con PIA y prestaciones), 63cperfcuidadorCCAA (parentesco del cuidador), 7IntensidadCCAA (horas), 8Cuantía* (cuantías medias). Los tiempos se calculan sobre las resoluciones del 1/11/2025 al 31/10/2026.
 - Comparaciones revisadas con los datos nuevos (más rápidas: Ceuta 71, Aragón 107, Castilla y León 122, La Rioja 124, País Vasco 130; más lentas: Murcia 527, Asturias 407, Andalucía 396; ocho territorios por debajo de 180 días; media de España 277).
+
+## 13/12/2026 · Ley 8/2026 de Castilla-La Mancha (subida del 20 %)
+
+- Fuente: Ley 8/2026, de 16 de noviembre, de medidas urgentes en materia de atención a las personas en situación de dependencia en Castilla-La Mancha. BOE n.º 308, de 12/12/2026, BOE-A-2026-26115 (DOCM n.º 225, de 24/11/2026). Leída por la API del BOE el 13/12/2026.
+- Artículo 1.a: máximos de cuidados en el entorno familiar 546,48 (III), 379,08 (II) y 216,00 (I); vinculada al servicio y asistencia personal, grado III, 986,80. Artículo 1.b: mínimos 240, 180 y 120.
+- Comprobado: 455,40 × 1,2 = 546,48; 315,90 × 1,2 = 379,08; 180 × 1,2 = 216.
+- Disposición final segunda: la actualización de las prestaciones ya reconocidas se hace de oficio. Entrada en vigor: 1 de enero de 2027.
