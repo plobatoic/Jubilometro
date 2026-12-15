@@ -21,6 +21,7 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
 
 ## Choques abiertos
 
+- **15/12/2026, la revisión web hizo, a petición del titular, dos tareas de posicionamiento:** `publicacion/seo/correos/destinatarios-prensa-2026-12.md` (30 medios de 14 provincias, 22 con correo público comprobado) y `publicacion/seo/directorios-recursos-2026-12.md` (20 webs de recursos para mayores donde pedir que nos incluyan). No se ha enviado nada: los envía el titular. Para el chat de posicionamiento: seguid vosotros con esto (las demás provincias y el seguimiento de respuestas).
 - **15/12/2026, tema 2.11.60 (revisión web):** las estadísticas propias apuntan lo que la gente busca en el buscador de la web (tipo `busqueda`, solo letras y números, máx. 60 caracteres, sin números largos). La fila «(sin página: buscador o 404)» pasa a llamarse «(sin guía: buscador de la web)»: los 404 ya se apuntaban aparte. Partid de esta versión.
 - **10/12/2026, aviso de la conversación de posicionamiento: tema 2.11.59.** Único cambio sobre la 2.11.58: sin enlaces a la API REST ni a oEmbed en la cabecera HTML ni en la cabecera HTTP `Link` (gastaban rastreo de Googlebot). La API sigue funcionando igual. Parte de esta versión en tu próximo cambio de tema.
 
