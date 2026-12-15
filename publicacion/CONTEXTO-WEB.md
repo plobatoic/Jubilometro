@@ -6,6 +6,7 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 ## Quién y cómo
 - Titular: Pau. Web: https://jubilometro.com (pensiones y jubilación en España: unas 163 guías y calculadoras).
 - Respuestas en **español sencillo**, sin tecnicismos. Cada respuesta empieza con una línea 🧠 que diga qué modelo hace cada parte (la skill «enrutador» no se puede invocar: la línea se escribe a mano).
+- **Respuestas cortas** y gastando pocos tokens (15/12/2026): lo justo, sin rodeos ni pasos de más.
 - Este chat es **solo para la web** (revisarla, mejorarla, arreglarla). Hay otros chats:
   - **Posicionamiento** (SEO, Search Console, Bing, AdSense): trabaja en esta misma rama. Antes de tocar el tema, `git fetch` y mirar si ha subido versión.
   - **Reels y redes** (Instagram, Facebook, YouTube, TikTok, X, Metricool): rama `claude/eager-dijkstra-b175sb`. Aquí solo se informa de redes, nunca se programa nada.
