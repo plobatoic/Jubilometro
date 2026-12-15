@@ -250,6 +250,7 @@
     var d = { action: 'jm_hit', id: b.getAttribute('data-jm-id') || '0', r: r && r === location.hostname ? '=' : r,
       s: q.get('utm_source') || '', c: q.get('utm_campaign') || '', w: !touch ? 'd' : (Math.min(screen.width, screen.height) < 600 ? 'm' : 't') };
     if (b.classList.contains('error404')) d.p = location.pathname;
+    if (b.classList.contains('search')) d.q = (q.get('s') || '').slice(0, 60);
     function send() { if (sent) return; sent = true; d.l = Date.now() - t0 >= 4000 ? 1 : 0; beacon(d); }
     function start() {
       t0 = Date.now();

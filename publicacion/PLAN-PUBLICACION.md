@@ -754,3 +754,4 @@ Cada cambio de datos: editar el `articulo.md`, anotarlo en el «Historial de cam
 
 - Sin errores técnicos en 164 páginas; tema 2.11.59 sin enlaces a /wp-json/ en la cabecera. Detalle en `publicacion/seo/auditoria-seo-2026-12-10.md`.
 
+- **15/12/2026, tema 2.11.60 (revisión web):** las estadísticas propias apuntan lo que la gente busca en el buscador de la web (tipo `busqueda`, solo letras y números, máx. 60 caracteres, sin números largos). La fila «(sin página: buscador o 404)» pasa a llamarse «(sin guía: buscador de la web)»: los 404 ya se apuntaban aparte. Partid de esta versión.

@@ -26,11 +26,11 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - Rama de trabajo: `claude/keen-mccarthy-i7kn75`. Commit y push al acabar cada tarea.
 
 ## Cómo se publica
-- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.59** (la subió el chat de posicionamiento: sin enlaces a la API REST ni oEmbed en la cabecera). Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
+- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.60** (2.11.59: sin enlaces a la API REST ni oEmbed en la cabecera; 2.11.60: las estadísticas apuntan lo que se busca en el buscador de la web, tipo `busqueda`). Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
 - Guías: `contenido/<sección>/<guía>/articulo.md`. Pasos: `npm run publicar`, `npm test` (25 pruebas), `npm run comprobar` y `npm run subir -- --solo=/url/`.
 - Páginas fijas (contacto 26, metodología 25, privacidad 28, cookies 29) en HTML propio: se suben por la API REST (`POST /wp/v2/pages/<id>`) y se guarda copia en `publicacion/paginas-vivas/`.
 - Redirecciones: `tema/jubilometro/inc/data.json` («fusionadas» y «cortos»), más 7 líneas en `.htaccess`.
-- Estadísticas propias, sin cookies: `/wp-json/jm/v1/estadisticas?dias=N`, pedidas con `fetch` de Node y cabecera Authorization Basic (`curl -u` da 401).
+- Estadísticas propias, sin cookies (desde el 10/12 cuentan unas 4 veces más que antes en todas las fuentes a la vez; sin confirmar si es real o cambio de medida, falta comparar con Search Console): `/wp-json/jm/v1/estadisticas?dias=N`, pedidas con `fetch` de Node y cabecera Authorization Basic (`curl -u` da 401).
 - IndexNow: `herramientas/revision/indexnow.mjs`.
 - Webs que bloquean robots (revista.seg-social.es, ine.es, imserso.es): leerlas con Apify web-fetch. El BOE, por su API.
 

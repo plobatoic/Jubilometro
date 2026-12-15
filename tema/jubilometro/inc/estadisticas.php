@@ -126,6 +126,12 @@ function jm_stats_hit() {
 		jm_stats_add_libre( '404', mb_substr( $ruta, 0, 120 ) );
 	}
 
+	if ( ! $id && isset( $p['q'] ) ) { // Qué busca la gente en el buscador de la web (solo letras y números, sin números largos)
+		$bq = mb_strtolower( trim( preg_replace( '/\s+/u', ' ', preg_replace( '/[^\p{L}\p{N} ]/u', ' ', (string) $p['q'] ) ) ) );
+		$bq = trim( preg_replace( '/\d{5,}/', '', $bq ) );
+		if ( '' !== $bq ) { jm_stats_add_libre( 'busqueda', mb_substr( $bq, 0, 60 ) ); }
+	}
+
 	// Entrada a la web (no un clic dentro de ella): de dónde llega
 	$ref  = isset( $p['r'] ) ? strtolower( (string) $p['r'] ) : '';
 	$utm  = isset( $p['s'] ) ? jm_stats_red( $p['s'] ) : '';
@@ -207,7 +213,7 @@ add_action( 'rest_api_init', function () {
 			$r = jm_stats_resumen( $req['dias'] );
 			foreach ( array( 'pagina', 'entrada' ) as $tipo ) { // el ID de cada página, con su dirección al lado
 				foreach ( $r['tipos'][ $tipo ] ?? array() as $id => $n ) {
-					$r['urls'][ $id ] = $id ? wp_make_link_relative( get_permalink( (int) $id ) ) : '(sin página: buscador o 404)';
+					$r['urls'][ $id ] = $id ? wp_make_link_relative( get_permalink( (int) $id ) ) : '(sin guía: buscador de la web)';
 				}
 			}
 			return $r;
@@ -230,7 +236,7 @@ function jm_stats_nombre( $tipo, $clave ) {
 		'reddit' => 'Reddit', 'sin-red' => 'sin red (escrito a mano o sin sufijo)', 'movil' => 'Móvil', 'tableta' => 'Tableta', 'ordenador' => 'Ordenador',
 	);
 	if ( in_array( $tipo, array( 'pagina', 'entrada' ), true ) ) {
-		return $clave ? get_the_title( (int) $clave ) : '(sin página: buscador o 404)';
+		return $clave ? get_the_title( (int) $clave ) : '(sin guía: buscador de la web)';
 	}
 	if ( in_array( $tipo, array( 'campana', 'corto' ), true ) ) {
 		list( $c, $o ) = array_pad( explode( '|', $clave, 2 ), 2, '' );
@@ -265,6 +271,7 @@ function jm_stats_panel() {
 		'dispositivo' => array( 'Dispositivo', 'Entradas' ),
 		'corto'       => array( 'Clics en enlaces cortos (antes de llegar a la guía)', 'Clics' ),
 		'404'         => array( 'Direcciones que no existen (enlaces rotos)', 'Vistas' ),
+		'busqueda'    => array( 'Lo que buscan en el buscador de la web', 'Búsquedas' ),
 		'velocidad'   => array( 'Velocidad real de los lectores (carga, respuesta al tocar y saltos; tramos de Google)', 'Visitas' ),
 	);
 	echo '<div class="wrap"><h1>Estadísticas de Jubilómetro</h1>';
