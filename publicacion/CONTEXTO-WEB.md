@@ -61,6 +61,9 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
   - Decir qué chat lleva ahora las redes: el de reels está archivado y hay publicaciones con cifras viejas (lista en `COORDINACION.md`).
   - Pasarle a ese chat la idea de volver a los vídeos de muñequitos redondos.
 
+## Difusión (15/12/2026)
+- Contactos para que Pau envíe los correos (los textos están en `publicacion/seo/correos/`): `destinatarios-prensa-2026-12.md` (22 periódicos con correo), `../directorios-recursos-2026-12.md` (20 webs de recursos y federaciones estatales: Fundación Pilares y CEOMA con correo) y `destinatarios-asociaciones-prueba-2026-12.md` (prueba floja: las asociaciones locales casi nunca publican correo, no se amplía). Apify está conectado como conector de Claude (buscador general); la clave para su API no funciona aún. El seguimiento lo lleva el chat de posicionamiento.
+
 ## Próximas fechas
 - **Hacia el 12-15/12:** IPC definitivo de noviembre. Ese día hay que actualizar la guía de la subida y su calculadora (`herramientas/calculadoras/subida-pensiones.mjs` y `assets/js/calculadoras.js`), y avisar a Pau para que pida la indexación en Search Console.
 - **23/12:** se constituyen las Cortes.

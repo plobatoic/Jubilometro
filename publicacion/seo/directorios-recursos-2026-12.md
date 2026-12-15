@@ -35,3 +35,14 @@ Notas de método: investigación rápida con búsqueda y lectura de páginas pú
 1. Abrir manualmente las páginas de contacto marcadas "no verificado" (UDP, CEOMA, Cibervoluntarios, FACUA, universidades) y anotar correo o formulario antes de enviar nada.
 2. Preparar un mensaje breve y personalizado: qué es Jubilómetro, que es gratuito y sin venta, 2 o 3 páginas concretas útiles para su público, y que no exigimos enlace recíproco.
 3. Empezar por los de prioridad 1 a 7 y las páginas de enlaces de universidades (12 a 14), que son las de mejor relación esfuerzo/valor.
+
+## Federaciones estatales de mayores (15/12/2026)
+
+| Entidad | Correo | Formulario o teléfono | Boletín o revista | Fuente (URL) |
+|---|---|---|---|---|
+| Fundación Pilares | pilares@fundacionpilares.org (comprobado) | Formulario web; tel. +34 91 130 52 28 | Boletín F.P. (suscripción en el formulario de contacto) | https://www.fundacionpilares.org/contacto/ |
+| CEOMA | ceoma@ceoma.org (comprobado) | Página de contacto con formulario roto («Formulario de contacto no encontrado»); sin teléfono verificado | No comprobado (la web enlaza contenido de issuu, sin confirmar revista) | https://ceoma.org/aviso-legal-y-politica-de-privacidad/ |
+| UDP (Unión Democrática de Pensionistas) | No encontrado | mayoresudp.org es un sitio GoDaddy casi vacío («prueba»), con formulario genérico; /contacto/ da 404 | No comprobado | https://mayoresudp.org/ |
+| Federación de Pensionistas CCOO (estatal) | No encontrado en /Contacta | Tel. 91 757 26 22 (C/ Albasanz 3, 28037 Madrid); sección «Contacta» sin correo | No comprobado | https://pensionistas.ccoo.es/Contacta |
+| UJP-UGT (estatal) | No encontrado (solo se leyó el buscador, sin correos en los resultados) | Pendiente revisar jubiladosugt.org | No comprobado | https://www.jubiladosugt.org/ |
+| Plataforma de Mayores y Pensionistas (PMP) | No consultada (sin llamadas disponibles) | Web: https://www.pmp.org.es/ (enlazada desde ceoma.org) | No comprobado | https://www.pmp.org.es/ |
