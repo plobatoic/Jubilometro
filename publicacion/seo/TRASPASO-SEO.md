@@ -11,7 +11,10 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Credenciales: `export WP_USER="${WP_USER%.}"` y `WP_APP_PASSWORD` (variables del entorno). Estadísticas propias: `/wp-json/jm/v1/estadisticas?dias=N` con fetch de Node y Authorization Basic.
 - Reglas: nunca editar WordPress a mano (salvo metadatos de Rank Math), no tocar el código de AdSense, no borrar nada, no inventar cifras (todo con fuente oficial y `verificacion-fuentes.md`), máximo 2-3 piezas nuevas a la semana entre todas las conversaciones.
 
-## Estado (10/12/2026)
+## Estado (16/12/2026)
+
+- **Search Console a 14/12** (sacado a mano por el titular el 16/12): 28 días 196 clics y 1.380 impresiones. Últimos 7 días (8-14/12): media de 81 impresiones al día (máximo 127 el 14/12); del 5 al 9/12 eran unas 53. Sube, pero lejos de 300. 116 de los 196 clics son de gente que busca «jubilometro». 166 indexadas y 21 sin indexar. Sin acciones manuales. **AdSense: no se pide todavía.**
+- **Acceso a Search Console (16/12)**: el titular ha guardado en el entorno `GSC_EMAIL` y `GSC_CLAVE` (cuenta de servicio con permiso restringido; la clave lleva los `\n` escritos tal cual). Los chats nuevos deberían poder leer Search Console solos: probarlo y, si falla, ver red, permiso o API habilitada.
 
 - **Correos listos para enviar** (10/12): en `publicacion/seo/correos/`. Falta que el titular los envíe.
 
@@ -21,6 +24,8 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Lo que mejor posiciona en Google: guías de jubilación por profesión (militares, docentes, bomberos, Guardia Civil, Policía Nacional; posición 6-9), ingreso mínimo vital para mayores y la calculadora de la subida.
 
 ## Hecho (por fecha)
+
+- **16/12**: revisión de AdSense con los datos de Search Console (no se pide: 81 impresiones al día de media, la regla pide 300 durante 7 días); acceso de Search Console preparado con el titular.
 
 - **10/12 (correos)**: `correos/prensa-provincias-2026-12.md` (52 correos a periódicos locales, uno por provincia, rellenados con la nómina de noviembre) y `correos/asociaciones-calculadoras-2026-12.md` (4 versiones: asociaciones, sindicatos, ayuntamientos y versión corta sin web).
 
