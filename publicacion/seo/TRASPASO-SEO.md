@@ -25,6 +25,7 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 
 ## Hecho (por fecha)
 
+- **16/12**: el único 404 de Search Console (`/wp-content/plugins/*`) sale del bloque «speculationrules» que pone WordPress en todas las páginas (lista de rutas que no se precargan; no es un enlace). Es inofensivo y habitual: **no se toca** (ni redirección ni robots.txt).
 - **16/12**: revisión de AdSense con los datos de Search Console (no se pide: 81 impresiones al día de media, la regla pide 300 durante 7 días); acceso de Search Console preparado con el titular.
 
 - **10/12 (correos)**: `correos/prensa-provincias-2026-12.md` (52 correos a periódicos locales, uno por provincia, rellenados con la nómina de noviembre) y `correos/asociaciones-calculadoras-2026-12.md` (4 versiones: asociaciones, sindicatos, ayuntamientos y versión corta sin web).
