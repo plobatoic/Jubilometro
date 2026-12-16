@@ -17,3 +17,4 @@
 - Mínimas de viudedad 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I): <60 10.810,80 €/año = 772,20 €/mes; 60-64 13.347,60 = 953,40; 65+ 14.266,00 = 1.019,00 (anual / 14).
 - Límite de ingresos para mínimos 2027: 9.773 €/año (anexo I). Las sumas con la mínima anual no se recalculan para 2027.
 - Cifras de 2026 se mantienen como 2026.
+- Ejemplo de Carmen 2027: 9.773 + 10.810,80 = 20.583,80; ingresos 8.400 + 10.000 = 18.400; diferencia 2.183,80 €/año / 14 = 155,99 €/mes (anexo I RDL 46/2026).

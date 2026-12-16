@@ -14,3 +14,4 @@
 ## 16/12/2026
 - Subida de 2027: 3,5 % confirmada (Real Decreto-ley 46/2026, BOE-A-2026-26373, BOE 16/12/2026, art. 2.1; IPC definitivo de noviembre 4,0 %, INE 15/12/2026). Ya no es provisional.
 - Pensión media de jubilación de 2027: 1.580,58 × 1,035 = 1.635,90 €/mes (cálculo propio sobre la media de noviembre de 2026; no es una cifra oficial).
+- Máxima 2027 3.481 €/mes (art. 1); mínima 65+ sin cónyuge 14.266 / 14 = 1.019 €/mes (anexo I).

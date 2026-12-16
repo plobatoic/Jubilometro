@@ -17,3 +17,4 @@
 - Mínimas de viudedad 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I, €/año): cargas familiares 20.088,60; 65+ o discapacidad 65 % 14.266,00; 60-64 13.347,60; <60 10.810,80. Mensual = anual / 14: 1.434,90; 1.019,00; 953,40; 772,20.
 - Límite de ingresos para mínimos 2027: 9.773 €/año (sin cónyuge a cargo, anexo I).
 - No se actualizan los límites del 60 % y 70 % (9.442 € y sumas de 2026): el decreto no los da. Cifras de 2026 se mantienen como 2026.
+- Ejemplo de Rosa 2027: 1.019 - 900 = 119 €/mes (mínima 65+ 14.266 / 14, anexo I). El ejemplo de Ana (límite de 19.373,60 € para el 70 %) se queda en 2026: el decreto no da ese límite.

@@ -90,7 +90,7 @@ Si te jubilas anticipadamente de forma voluntaria y tu pensión antes del recort
 
 Si retrasas la jubilación, ganas un 4 % por cada año completo de demora. Pero la pensión resultante **no puede superar la máxima**. Para que no pierdas el incentivo, el artículo 210.2 prevé que la parte del porcentaje que no cabe se pague aparte: una cantidad anual igual a **la pensión máxima multiplicada por el porcentaje no utilizado**, repartida en 14 pagas. La suma de esta cantidad y tus pensiones no puede superar el tope máximo de cotización en cómputo anual (61.214,40 euros en 2026).
 
-**Ejemplo: Luis** tiene una base reguladora de 3.500 euros y el 100 %, así que su pensión ya estaría en la máxima. Retrasa la jubilación 2 años completos y gana un 8 % adicional, que no cabe en la pensión. Cobra la máxima, 3.359,60 euros, y además 3.359,60 × 8 % = **268,77 euros al mes en 14 pagas**.
+**Ejemplo: Luis** tiene una base reguladora de 3.500 euros y el 100 %, así que su pensión ya estaría en la máxima. Retrasa la jubilación 2 años completos y gana un 8 % adicional, que no cabe en la pensión. Cobra la máxima, 3.359,60 euros, y además 3.359,60 × 8 % = **268,77 euros al mes en 14 pagas**. Con la máxima de 2027 (3.481 euros), el 8 % serían 3.481 × 8 % = **278,48 euros al mes**.
 
 También puedes elegir cobrar el incentivo como un pago único en lugar del porcentaje. Todas las opciones están en [jubilación demorada](/jubilacion/demorada/).
 
@@ -150,4 +150,4 @@ Lo que suban las pensiones, más 0,115 puntos adicionales acumulativos cada año
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien calcula y reconoce tu pensión. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, pensión máxima de 2027: 3.481 euros al mes (Real Decreto-ley 46/2026, BOE del 16/12). 25 de noviembre de 2026, enlace a las tablas de datos propios. 20 de octubre de 2026, corrección gramatical. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, el ejemplo de Luis, con la máxima de 2027. pensión máxima de 2027: 3.481 euros al mes (Real Decreto-ley 46/2026, BOE del 16/12). 25 de noviembre de 2026, enlace a las tablas de datos propios. 20 de octubre de 2026, corrección gramatical. 28 de septiembre de 2026, primera versión.*

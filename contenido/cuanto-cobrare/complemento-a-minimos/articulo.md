@@ -88,13 +88,13 @@ No lo pierdes todo. Si **tus otros ingresos más tu pensión**, al año, quedan 
 
 ## Ejemplos
 
-**Julián, 70 años, viudo, pensión de jubilación de 750 euros al mes y sin otros ingresos.** Le corresponde la mínima de 65 años o más sin cónyuge, 936,20 euros. Cobra un complemento de **186,20 euros al mes**, por debajo del tope de 628,80.
+**Julián, 70 años, viudo, pensión de jubilación de 750 euros al mes y sin otros ingresos.** Le corresponde la mínima de 65 años o más sin cónyuge, 936,20 euros. Cobra un complemento de **186,20 euros al mes**, por debajo del tope de 628,80. En 2027, con la mínima de 1.019 euros, sería de **269 euros al mes** (tope de 717,50).
 
 **Pilar, 66 años, vive sola, pensión de 700 euros al mes (9.800 al año) y 9.800 euros al año de un alquiler.** Sus otros ingresos superan 9.442 euros, pero:
 
 - Límite total: 9.442 + 13.106,80 (mínima anual) = 22.548,80 euros.
 - Sus ingresos: 9.800 + 9.800 = 19.600 euros.
-- Complemento: 2.948,80 euros al año, **210,63 euros al mes** en 14 pagas (sin el alquiler cobraría 236,20).
+- Complemento: 2.948,80 euros al año, **210,63 euros al mes** en 14 pagas (sin el alquiler cobraría 236,20). En 2027: límite total 9.773 + 14.266 = 24.039 euros; ingresos 19.600; diferencia 4.439 euros al año, **317,07 euros al mes** (sin el alquiler, 319).
 
 ## Cómo se pide y qué obligaciones tiene
 
@@ -155,4 +155,4 @@ Se pide junto con la pensión: en la solicitud declaras los ingresos que prevés
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, límite de ingresos y tope del complemento a mínimos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 25 de noviembre de 2026, enlace a las tablas de datos propios. 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, quitado un enlace repetido. 14 de octubre de 2026, enlaces a la pensión a favor de familiares y a lo que pagan los mayores en la farmacia. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, exención del copago farmacéutico (Real Decreto-ley 11/2026).*
+*Historial de cambios: 16 de diciembre de 2026, los ejemplos de Julián y Pilar, también con las cifras de 2027. límite de ingresos y tope del complemento a mínimos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 25 de noviembre de 2026, enlace a las tablas de datos propios. 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, quitado un enlace repetido. 14 de octubre de 2026, enlaces a la pensión a favor de familiares y a lo que pagan los mayores en la farmacia. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, exención del copago farmacéutico (Real Decreto-ley 11/2026).*

@@ -50,7 +50,7 @@ La Seguridad Social publica cada mes la nómina de pensiones con el número de p
 
 Son **importes brutos**: lo que llega al banco es algo menos por la retención del IRPF. Lo explicamos en [pensión bruta y neta](/cuanto-cobrare/pension-bruta-y-neta/).
 
-La media no es lo que cobra «un jubilado típico»: mezcla pensiones muy altas y muy bajas. Para 2026, la **pensión máxima** es de **3.359,60 euros al mes** y la **mínima** de jubilación, con 65 años o más y sin cónyuge a cargo, de **936,20 euros** ([Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)). Te lo contamos en la [pensión máxima](/cuanto-cobrare/pension-maxima/) y la [pensión mínima](/cuanto-cobrare/pension-minima/).
+La media no es lo que cobra «un jubilado típico»: mezcla pensiones muy altas y muy bajas. Para 2026, la **pensión máxima** es de **3.359,60 euros al mes** y la **mínima** de jubilación, con 65 años o más y sin cónyuge a cargo, de **936,20 euros** ([Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)). En 2027 serán de **3.481 euros** y **1.019 euros** ([Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)). Te lo contamos en la [pensión máxima](/cuanto-cobrare/pension-maxima/) y la [pensión mínima](/cuanto-cobrare/pension-minima/).
 
 ## Cuánto cobra un jubilado según su régimen
 
@@ -143,4 +143,4 @@ Con la subida del 3,5 % ya aprobada, la pensión media de jubilación pasaría d
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien reconoce tu pensión. Si detectas un error, escríbenos a plobatoic@gmail.com.*
 
-*Historial de cambios: 16 de diciembre de 2026, la subida del 3,5 % de enero de 2027 ya es oficial (Real Decreto-ley 46/2026); la pensión media de 2027 es una estimación nuestra. 8 de diciembre de 2026, primera versión, con los datos de la nómina de noviembre de 2026.*
+*Historial de cambios: 16 de diciembre de 2026, la máxima y la mínima de 2027. la subida del 3,5 % de enero de 2027 ya es oficial (Real Decreto-ley 46/2026); la pensión media de 2027 es una estimación nuestra. 8 de diciembre de 2026, primera versión, con los datos de la nómina de noviembre de 2026.*

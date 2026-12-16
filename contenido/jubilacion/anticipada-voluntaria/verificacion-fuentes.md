@@ -33,3 +33,6 @@
 ## 16/12/2026
 - Mínima de jubilación a los 65 en 2027: 20.088,60 €/año con cónyuge a cargo; 14.266,00 €/año sin cónyuge (RDL 46/2026, BOE-A-2026-26373, anexo I). Mensual / 14: 1.434,90 y 1.019,00 €.
 - Se retira la frase «aún no están aprobadas». Las cifras de 2026 y los ejemplos de la guía se mantienen como 2026.
+
+## 16/12/2026
+- Ejemplo de Marta (se jubila en 2027): mínima con cónyuge a cargo 20.088,60 / 14 = 1.434,90 €/mes; sin cónyuge 14.266,00 / 14 = 1.019,00 €/mes (RDL 46/2026, anexo I). 1.185 < 1.434,90 y 1.185 > 1.019; 1.185 × 14 = 16.590 < 20.088,60. La conclusión no cambia.

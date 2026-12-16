@@ -22,3 +22,4 @@
 - Complemento 2027: 38,20 €/mes por hijo (RDL 46/2026, BOE-A-2026-26373, art. 2.2).
 - Tabla: 38,20 × 1, 2, 3, 4 = 38,20; 76,40; 114,60; 152,80 €/mes; × 14 = 534,80; 1.069,60; 1.604,40; 2.139,20 €/año. El máximo de cuatro hijos es el de la ley (art. 60 LGSS).
 - Importes de 2026 (36,90 €) se mantienen como 2026.
+- Ejemplos 2027: Carmen 1.400 + 3 × 38,20 = 1.514,60; Pilar 1.019 + 2 × 38,20 = 1.095,40 (mínima 14.266 / 14, anexo I); Andrés 38,20 (art. 2.2).

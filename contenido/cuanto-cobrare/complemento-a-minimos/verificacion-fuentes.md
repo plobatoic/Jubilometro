@@ -24,3 +24,4 @@
 - Mínima 2027 de 65+ sin cónyuge: 14.266,00 / 14 = 1.019,00 €/mes (anexo I).
 - Tope 2027 = PNC: 10.045,00 €/año (art. 2.5); 10.045 / 14 = 717,50 €/mes. El decreto no da la PNC de dos beneficiarios: 1.068,96 € de 2026 se mantiene como cifra de 2026.
 - Cifras de 2026 (9.442, 11.013, 628,80, 936,20) se mantienen como 2026.
+- Ejemplos 2027 (anexo I RDL 46/2026; PNC art. 2.5): Julián 1.019 - 750 = 269 €/mes (< 717,50). Pilar: 9.773 + 14.266 = 24.039; ingresos 9.800 + 9.800 = 19.600; 24.039 - 19.600 = 4.439 / 14 = 317,07 €/mes; sin alquiler 1.019 - 700 = 319.

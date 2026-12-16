@@ -15,3 +15,4 @@
 - Máxima 2027: 3.481,00 €/mes, 48.734,00 €/año (RDL 46/2026, BOE-A-2026-26373, art. 1).
 - Mínima de viudedad 65+ 2027: 14.266,00 / 14 = 1.019,00 €/mes (anexo I).
 - El ejemplo de Rosario sigue con las cifras de 2026. Cifras de 2026 se mantienen como 2026.
+- Ejemplo de Rosario 2027: 1.019 - 900 = 119 €. Tomás (3.359,60) se queda en 2026: caso fechado en 2026.

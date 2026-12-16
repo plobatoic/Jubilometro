@@ -20,3 +20,4 @@
 - Pensión máxima 2027: 3.481,00 €/mes o 48.734,00 €/año (Real Decreto-ley 46/2026, BOE-A-2026-26373, art. 1). 48.734 / 14 = 3.481,00.
 - En 12 pagas: 48.734 / 12 = 4.061,17 (4.061,1667) €/mes; mismo método que el 3.919,53 de 2026.
 - Pensiones en curso suben el 3,5 % (art. 2.1). Las cifras de 2026 se mantienen como 2026.
+- Ejemplo de Luis con la máxima 2027: 3.481 × 0,08 = 278,48 €/mes (art. 1 del RDL 46/2026). Los ejemplos de Ana y Mercedes están fechados en 2026 y se quedan.

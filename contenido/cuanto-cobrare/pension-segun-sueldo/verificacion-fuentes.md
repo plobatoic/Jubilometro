@@ -19,3 +19,10 @@
 ## 16/12/2026
 - 2027 (RDL 46/2026, BOE-A-2026-26373): mínima 65+ sin cónyuge 14.266,00 / 14 = 1.019,00 €/mes (anexo I); límite de ingresos 9.773 €/año (anexo I); máxima 3.481,00 €/mes (art. 1).
 - Las tablas y ejemplos (293,34 y 79,06 €) siguen siendo de 2026.
+
+## 16/12/2026
+- Máxima 2027: 3.481,00 €/mes y 48.734,00 €/año (RDL 46/2026, BOE-A-2026-26373, art. 1). Base para llegar a la máxima = 48.734 / 12 = 4.061,17 €.
+- Mínima 65+ sin cónyuge 2027: 14.266,00 / 14 = 1.019,00 €/mes; límite de ingresos 9.773 €/año (anexo I).
+- Tabla 2027 (cuentas propias): pensión = base × 6/7 × % (50 %, 72,80 % de la escala de 2027 de la guía de porcentajes, 100 %), tope 3.481. Ejemplos: 1.500 → 1.285,71 / 642,86 / 936,00; 2.000 → 1.714,29 / 857,14 / 1.248,00; 2.500 → 2.142,86 / 1.071,43 / 1.560,00; 3.000 → 2.571,43 / 1.285,71 / 1.872,00; 4.000 → 3.428,57 / 1.714,29 / 2.496,00; 4.061,17 → 3.481 (tope) / 1.740,50 / 2.534,17 (3.481 × 0,5 y × 0,728).
+- Complementos: 1.019 − 642,86 = 376,14; 1.019 − 857,14 = 161,86; 1.019 − 936,00 = 83,00.
+- No calculados: neto/IRPF de 2027 y base máxima y mínima de cotización de 2027 (no publicadas en el decreto). Tablas de 2026 sin cambios.

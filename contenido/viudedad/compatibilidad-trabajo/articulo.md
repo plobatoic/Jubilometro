@@ -59,7 +59,7 @@ Si tu viudedad está por debajo de la mínima (709,40 euros al mes con menos de 
 
 **Laura, 48 años, viudedad de 900 euros al mes** (12.600 al año, por encima de la mínima). Empieza a trabajar con un sueldo de 24.000 euros brutos al año. **Sigue cobrando sus 900 euros**: no tenía complemento a mínimos que perder.
 
-**Carmen, 58 años, viudedad de 600 euros** completada hasta la mínima de 709,40 (9.931,60 al año). Encuentra un trabajo de 10.000 euros al año: pasa de 9.442, pero su pensión sin complemento (8.400) más el sueldo suman 18.400, menos que 9.442 + 9.931,60 = 19.373,60. **Cobra un complemento reducido** de 973,60 euros al año (69,54 al mes). Si ganara 15.000 euros, lo perdería entero y cobraría 600 euros al mes de viudedad más su sueldo.
+**Carmen, 58 años, viudedad de 600 euros** completada hasta la mínima de 709,40 (9.931,60 al año). Encuentra un trabajo de 10.000 euros al año: pasa de 9.442, pero su pensión sin complemento (8.400) más el sueldo suman 18.400, menos que 9.442 + 9.931,60 = 19.373,60. **Cobra un complemento reducido** de 973,60 euros al año (69,54 al mes). Si ganara 15.000 euros, lo perdería entero y cobraría 600 euros al mes de viudedad más su sueldo. En 2027 el límite sería 9.773 + 10.810,80 = 20.583,80 euros: el complemento reducido sería de 2.183,80 euros al año (155,99 al mes).
 
 **Antonio, 67 años, cobra el 60 %** de una base de 1.500 euros (900 euros). Si empieza a trabajar, pierde los requisitos del 60 % y **vuelve al 52 %: 780 euros**.
 
@@ -112,4 +112,4 @@ Si tu empresa te paga más de 1.500 euros al año y en total ingresas más de 15
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, mínimas de viudedad y límite de ingresos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, el ejemplo de Carmen, con las cifras de 2027. mínimas de viudedad y límite de ingresos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 29 de septiembre de 2026, primera versión.*

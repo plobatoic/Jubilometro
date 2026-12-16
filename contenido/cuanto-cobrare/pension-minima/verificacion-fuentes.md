@@ -20,3 +20,4 @@
 - Límite de ingresos para mínimos: 9.773 €/año sin cónyuge a cargo y 11.399 € con cónyuge a cargo (anexo I).
 - PNC: 10.045,00 €/año (art. 2.5); 10.045 / 14 = 717,50 €/mes. El decreto no da la cuantía para dos beneficiarios ni el mínimo de 2027: no se actualizan 1.068,96 € ni 157,20 €.
 - Las cifras de 2026 se mantienen como cifras de 2026 (rigen hasta el 31/12/2026).
+- Ejemplos con cifras de 2027 (anexo I RDL 46/2026): Rosa 1.019 - 700 = 319 €/mes (< tope 717,50). Pedro: 9.773 + 14.266 = 24.039; ingresos 10.000 + 800 × 14 = 21.200; 24.039 - 21.200 = 2.839 €/año / 14 = 202,79 €/mes; sin alquiler 1.019 - 800 = 219. Antonio 1.434,90 - 950 = 484,90 €/mes.

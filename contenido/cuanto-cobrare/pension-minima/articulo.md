@@ -91,15 +91,15 @@ No lo pierdes todo de golpe. Si tus otros ingresos más tu pensión, en cómputo
 
 ## Ejemplos
 
-**Rosa, 66 años, viuda, sin otros ingresos.** Su pensión de jubilación es de 700 euros al mes. Le corresponde la mínima sin cónyuge de 65 o más años: 936,20 euros. Cobra un complemento de **236,20 euros al mes**, por debajo del tope de 628,80, y su pensión queda en **936,20 euros en 14 pagas**.
+**Rosa, 66 años, viuda, sin otros ingresos.** Su pensión de jubilación es de 700 euros al mes. Le corresponde la mínima sin cónyuge de 65 o más años: 936,20 euros. Cobra un complemento de **236,20 euros al mes**, por debajo del tope de 628,80, y su pensión queda en **936,20 euros en 14 pagas**. Con la mínima de 2027 (1.019 euros) y la misma pensión de 700 euros, el complemento sería de **319 euros al mes**.
 
 **Pedro, 67 años, vive solo, cobra 800 euros de pensión y 10.000 euros al año de un alquiler.** Sus ingresos superan el límite de 9.442 euros, pero no por mucho:
 
 - Límite total: 9.442 + 13.106,80 (mínima anual) = 22.548,80 euros.
 - Sus ingresos: 10.000 + 11.200 (800 × 14) = 21.200 euros.
-- Diferencia: 1.348,80 euros al año, **96,34 euros al mes** de complemento en 14 pagas, en lugar de los 136,20 euros que cobraría sin el alquiler.
+- Diferencia: 1.348,80 euros al año, **96,34 euros al mes** de complemento en 14 pagas, en lugar de los 136,20 euros que cobraría sin el alquiler. En 2027 el límite total sería 9.773 + 14.266 = 24.039 euros, y con los mismos ingresos (21.200) la diferencia sería de 2.839 euros al año: **202,79 euros al mes**, en lugar de los 219 que cobraría sin el alquiler.
 
-**Antonio, 68 años, casado; su mujer no tiene pensión ni ingresos.** Cobra 950 euros de pensión y ninguno de los dos tiene otros ingresos. Le corresponde la mínima con cónyuge a cargo, 1.256,60 euros: cobra un complemento de **306,60 euros al mes**.
+**Antonio, 68 años, casado; su mujer no tiene pensión ni ingresos.** Cobra 950 euros de pensión y ninguno de los dos tiene otros ingresos. Le corresponde la mínima con cónyuge a cargo, 1.256,60 euros: cobra un complemento de **306,60 euros al mes**. En 2027, con la mínima de 1.434,90 euros, sería de **484,90 euros al mes**.
 
 ## Cómo se pide y qué obligaciones tiene
 
@@ -174,4 +174,4 @@ Tienes que comunicarlo a la Seguridad Social en el plazo de un mes. Si al final 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien reconoce tu pensión y sus complementos. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, cuantías de las pensiones mínimas de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, cuántas pensiones de jubilación cobran la mínima y enlace a los datos por provincia. 28 de septiembre de 2026, primera versión, con el tope del complemento para quien tiene cónyuge a cargo.*
+*Historial de cambios: 16 de diciembre de 2026, los ejemplos de Rosa, Pedro y Antonio, también con las mínimas de 2027. cuantías de las pensiones mínimas de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, cuántas pensiones de jubilación cobran la mínima y enlace a los datos por provincia. 28 de septiembre de 2026, primera versión, con el tope del complemento para quien tiene cónyuge a cargo.*

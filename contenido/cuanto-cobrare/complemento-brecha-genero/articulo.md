@@ -97,11 +97,11 @@ Las pensiones causadas entre el 1 de enero de 2016 y la entrada en vigor del nue
 
 ## Ejemplos
 
-**Carmen se jubila en 2026 con 1.400 euros de pensión y tres hijos.** Suma 3 × 36,90 = **110,70 euros al mes**: cobra 1.510,70 euros en 14 pagas.
+**Carmen se jubila en 2026 con 1.400 euros de pensión y tres hijos.** Suma 3 × 36,90 = **110,70 euros al mes**: cobra 1.510,70 euros en 14 pagas. En 2027 serían 3 × 38,20 = **114,60 euros al mes** y 1.514,60 euros en total.
 
-**Pilar cobra la pensión mínima de viudedad de 65 años o más (936,20 euros) y tiene dos hijos.** El complemento no cuenta como ingreso, así que mantiene la mínima y además cobra 73,80 euros: **1.010 euros al mes**.
+**Pilar cobra la pensión mínima de viudedad de 65 años o más (936,20 euros) y tiene dos hijos.** El complemento no cuenta como ingreso, así que mantiene la mínima y además cobra 73,80 euros: **1.010 euros al mes**. En 2027, con la mínima de 1.019 euros y 2 × 38,20 = 76,40 euros: **1.095,40 euros al mes**.
 
-**Andrés se jubila en 2026 con dos hijos nacidos en 1998 y 2001.** Tras el nacimiento de su primer hijo redujo su jornada y sus bases de los 24 meses siguientes fueron un 30 % menores que las anteriores. Como su pensión es menor que la de su mujer, puede pedir el complemento por ese hijo: **36,90 euros al mes**. Por el segundo, si su carrera no se vio afectada, lo mantiene la madre.
+**Andrés se jubila en 2026 con dos hijos nacidos en 1998 y 2001.** Tras el nacimiento de su primer hijo redujo su jornada y sus bases de los 24 meses siguientes fueron un 30 % menores que las anteriores. Como su pensión es menor que la de su mujer, puede pedir el complemento por ese hijo: **36,90 euros al mes**. Por el segundo, si su carrera no se vio afectada, lo mantiene la madre. En 2027, el del primer hijo sería de **38,20 euros al mes**.
 
 ## Cómo se pide
 
@@ -155,4 +155,4 @@ Si ya cobras una pensión de jubilación, incapacidad permanente o viudedad caus
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, importe del complemento de 2027: 38,20 euros al mes por hijo (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, requisitos de los padres más precisos. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, los ejemplos de Carmen, Pilar y Andrés, con el complemento de 2027. importe del complemento de 2027: 38,20 euros al mes por hijo (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, requisitos de los padres más precisos. 28 de septiembre de 2026, primera versión.*
