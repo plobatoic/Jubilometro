@@ -17,7 +17,7 @@ palabras_clave_secundarias:
   - "pension media jubilacion 2027"
 intencion: informativa
 fase_plan: SEO (hueco de búsqueda, 8/12/2026)
-fecha_actualizacion: 2026-12-08
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-12-08
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -28,13 +28,13 @@ fuentes_legales:
 
 # Cuánto cobra un jubilado en España: la pensión media de 2026 por régimen y por provincia
 
-*Actualizado el 8 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos de la Seguridad Social (nómina de noviembre de 2026)*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos de la Seguridad Social (nómina de noviembre de 2026)*
 
 > **Respuesta rápida**
 >
 > Un jubilado cobra en España, de media, **1.580,58 euros brutos al mes** en 14 pagas, según la nómina de pensiones de **noviembre de 2026** de la Seguridad Social. Es la media de **6.787.474 pensiones de jubilación**.
 >
-> Depende mucho de lo cotizado: en el **Régimen General** la media es de **1.738,87 euros** y en el de **autónomos**, de **1.064,82 euros**. Por provincias, va de los **1.945,59 euros de Bizkaia** a los **1.150,92 de Ourense**. Y en enero de 2027 todas las pensiones contributivas suben un **3,5 %** (cifra provisional con el IPC adelantado).
+> Depende mucho de lo cotizado: en el **Régimen General** la media es de **1.738,87 euros** y en el de **autónomos**, de **1.064,82 euros**. Por provincias, va de los **1.945,59 euros de Bizkaia** a los **1.150,92 de Ourense**. Y en enero de 2027 todas las pensiones contributivas suben un **3,5 %** (ya es oficial, Real Decreto-ley 46/2026).
 
 ## La pensión media de jubilación en noviembre de 2026
 
@@ -95,7 +95,7 @@ En **diciembre de 2010** la pensión media de jubilación era de **892,38 euros*
 
 ## Cuánto cobrará un jubilado en 2027
 
-Las pensiones contributivas suben en enero de 2027 la inflación media de diciembre de 2025 a noviembre de 2026: un **3,5 %**, con el IPC adelantado de noviembre. Aplicado a la media actual, la pensión media de jubilación pasaría a unos **1.635,90 euros al mes**. La cifra es provisional hasta el IPC definitivo y el decreto del Gobierno. Calcula la tuya en la [calculadora de la subida de las pensiones](/calculadoras/subida-pensiones/) y lee los detalles en la [subida de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/).
+Las pensiones contributivas suben en enero de 2027 la inflación media de diciembre de 2025 a noviembre de 2026: un **3,5 %**, como fija el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), publicado en el BOE el 16 de diciembre. Aplicado a la media actual, la pensión media de jubilación pasaría a unos **1.635,90 euros al mes**: es un cálculo nuestro sobre la media de noviembre, no una cifra oficial. Calcula la tuya en la [calculadora de la subida de las pensiones](/calculadoras/subida-pensiones/) y lee los detalles en la [subida de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/).
 
 ## Cuánto vas a cobrar tú
 
@@ -125,7 +125,7 @@ En Bizkaia, con 1.945,59 euros de pensión media de jubilación, seguida de Ála
 
 ### ¿Cuánto subirá la pensión media en 2027?
 
-Si la subida es del 3,5 %, la pensión media de jubilación pasaría de 1.580,58 a unos 1.635,90 euros al mes. Las pensiones mínimas y no contributivas suben más.
+Con la subida del 3,5 % ya aprobada, la pensión media de jubilación pasaría de 1.580,58 a unos 1.635,90 euros al mes. Las pensiones mínimas y no contributivas suben más.
 
 ## Fuentes oficiales
 
@@ -143,4 +143,4 @@ Si la subida es del 3,5 %, la pensión media de jubilación pasaría de 1.580,58
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien reconoce tu pensión. Si detectas un error, escríbenos a plobatoic@gmail.com.*
 
-*Historial de cambios: 8 de diciembre de 2026, primera versión, con los datos de la nómina de noviembre de 2026.*
+*Historial de cambios: 16 de diciembre de 2026, la subida del 3,5 % de enero de 2027 ya es oficial (Real Decreto-ley 46/2026); la pensión media de 2027 es una estimación nuestra. 8 de diciembre de 2026, primera versión, con los datos de la nómina de noviembre de 2026.*

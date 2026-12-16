@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "incapacidad permanente de oficio que significa"
 intencion: informativa
 fase_plan: F1 (artículo n.º 45)
-fecha_actualizacion: 2026-11-02
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Grados de incapacidad permanente: parcial, total, absoluta y gran incapacidad, qué significa cada uno y cuánto se cobra
 
-*Actualizado el 2 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -101,6 +101,17 @@ Si tu pensión queda por debajo y cumples los requisitos de ingresos, se complet
 | Total, entre 60 y 64 años | 1.256,60 € | 875,90 € | 827,90 € |
 | Total por enfermedad común, menos de 60 años | 690,20 € | 690,20 € | 684,30 € |
 
+Desde el 1 de enero de 2027 rigen las del [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I). En euros al mes, en 14 pagas:
+
+<!-- tabla: Pensiones mínimas de incapacidad permanente en 2027 (al mes, 14 pagas) -->
+| Grado | Con cónyuge a cargo | Sin cónyuge | Con cónyuge no a cargo |
+|---|---|---|---|
+| Gran incapacidad | 2.152 € | 1.528,50 € | 1.450,90 € |
+| Absoluta | 1.434,90 € | 1.019 € | 967,30 € |
+| Total, con 65 años o más | 1.434,90 € | 1.019 € | 967,30 € |
+| Total, entre 60 y 64 años | 1.434,90 € | 953,40 € | 901,10 € |
+| Total por enfermedad común, menos de 60 años | 751,30 € | 751,30 € | 744,90 € |
+
 **La media real.** En octubre de 2026 había 1.062.509 pensiones de incapacidad permanente, con una media de 1.255,34 euros al mes: 1.275,49 en el Régimen General y 976,30 en el de autónomos. Las cifras de cada régimen están en [la pensión media por régimen](/datos/pension-media-regimen/).
 
 ## Ejemplos con una base reguladora de 1.600 euros
@@ -128,7 +139,7 @@ Con la total no puedes hacer tu trabajo habitual, pero sí otro, y cobras el 55 
 
 ### ¿Cuánto se cobra con una incapacidad permanente total?
 
-El 55 % de la base reguladora, en 14 pagas. Desde los 55 años, si no trabajas, sube al 75 % (total cualificada). La mínima en 2026 va de 684,30 a 1.256,60 euros al mes según la edad y la situación familiar.
+El 55 % de la base reguladora, en 14 pagas. Desde los 55 años, si no trabajas, sube al 75 % (total cualificada). La mínima en 2026 va de 684,30 a 1.256,60 euros al mes según la edad y la situación familiar; en 2027, de 744,90 a 1.434,90 euros.
 
 ### ¿La incapacidad permanente absoluta paga IRPF?
 
@@ -165,4 +176,4 @@ No hay una lista oficial de enfermedades: el INSS valora cómo tus limitaciones 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien declara la incapacidad permanente y su grado. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de noviembre de 2026, número y pensión media de incapacidad permanente en octubre (Seguridad Social) y enlace a la tabla por régimen. 20 de octubre de 2026, dos frases más claras. 14 de octubre de 2026, enlace a la guía de la incapacidad parcial. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, suspensión de la pensión absoluta o de gran incapacidad si se trabaja con alta (artículo 198.2).*
+*Historial de cambios: 16 de diciembre de 2026, mínimas de incapacidad permanente de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, número y pensión media de incapacidad permanente en octubre (Seguridad Social) y enlace a la tabla por régimen. 20 de octubre de 2026, dos frases más claras. 14 de octubre de 2026, enlace a la guía de la incapacidad parcial. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, suspensión de la pensión absoluta o de gran incapacidad si se trabaja con alta (artículo 198.2).*

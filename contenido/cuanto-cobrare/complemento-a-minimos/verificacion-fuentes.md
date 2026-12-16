@@ -18,3 +18,9 @@
 ## 01/12/2026 · Nómina de noviembre de 2026
 
 - Cifras tomadas de la nota de la Seguridad Social del 27/11/2026 (https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026) y de su Excel «Pensiones 11_2026.xlsx», con las herramientas de herramientas/datos/ (CSV en publicacion/datos/*-2026-11.csv). Coinciden con la nota: jubilación Régimen General 1.738,9 €, autónomos 1.064,8 €; complemento de brecha 1.770.706 pensiones y 76,6 € de media.
+
+## 16/12/2026
+- Límite de ingresos 2027: 9.773 €/año sin cónyuge a cargo; 11.399 €/año con cónyuge a cargo (RDL 46/2026, BOE-A-2026-26373, anexo I).
+- Mínima 2027 de 65+ sin cónyuge: 14.266,00 / 14 = 1.019,00 €/mes (anexo I).
+- Tope 2027 = PNC: 10.045,00 €/año (art. 2.5); 10.045 / 14 = 717,50 €/mes. El decreto no da la PNC de dos beneficiarios: 1.068,96 € de 2026 se mantiene como cifra de 2026.
+- Cifras de 2026 (9.442, 11.013, 628,80, 936,20) se mantienen como 2026.

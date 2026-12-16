@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pension viudedad"
 intencion: informativa
 fase_plan: F3 (artículo n.º 42)
-fecha_actualizacion: 2026-10-21
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Pensión de orfandad en 2026: quién la cobra, cuánto es, hasta qué edad y qué pasa si faltan los dos padres
 
-*Actualizado el 21 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -61,7 +61,7 @@ Según el [artículo 224 de la Ley General de la Seguridad Social](https://www.b
 | Huérfano menor de 18 años con discapacidad del 65 % o más | 20 % de la base reguladora | 563 € |
 | Orfandad absoluta (no queda progenitor con viudedad) | 20 % + el 52 % de la viudedad, repartido entre los hermanos | 286,50 € + 709,40 € repartidos |
 
-Porcentajes del [artículo 17 de la Orden de 13 de febrero de 1967](https://www.boe.es/buscar/act.php?id=BOE-A-1967-2876) y mínimas del [Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (anexo I: 4.011, 7.882 y 9.931,60 euros al año). La **base reguladora** se calcula igual que la de la viudedad; lo explicamos en [cuantía de la pensión de viudedad](/viudedad/cuantia/).
+Porcentajes del [artículo 17 de la Orden de 13 de febrero de 1967](https://www.boe.es/buscar/act.php?id=BOE-A-1967-2876) y mínimas del [Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (anexo I: 4.011, 7.882 y 9.931,60 euros al año). **En 2027**, el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I) fija los mínimos así, desde el 1 de enero: **311,90 euros al mes** por huérfano (4.366,60 al año), **612,80 euros** si es menor de 18 años con una discapacidad del 65 % o más (8.579,20 al año) y, en la orfandad absoluta, **772,20 euros al mes** más a repartir entre los hermanos (10.810,80 al año). La **base reguladora** se calcula igual que la de la viudedad; lo explicamos en [cuantía de la pensión de viudedad](/viudedad/cuantia/).
 
 **Hay un límite**: la suma de la viudedad y las orfandades no puede superar el **100 % de la base reguladora**. Si la viudedad es del 70 % (por cargas familiares), el límite puede superarse, pero las orfandades juntas no pueden pasar del **48 %** ([artículo 229](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a229)).
 
@@ -123,4 +123,4 @@ No, si el huérfano tiene menos de 22 años o está incapacitado para todo traba
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 21 de octubre de 2026, el Real Decreto-ley 31/2026 ya está en el BOE: orfandad por violencia contra la mujer. 20 de octubre de 2026, aviso del real decreto-ley aprobado el 20 de octubre sobre la prestación de orfandad por violencia contra la mujer (pendiente del BOE). 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínimos de orfandad de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 21 de octubre de 2026, el Real Decreto-ley 31/2026 ya está en el BOE: orfandad por violencia contra la mujer. 20 de octubre de 2026, aviso del real decreto-ley aprobado el 20 de octubre sobre la prestación de orfandad por violencia contra la mujer (pendiente del BOE). 29 de septiembre de 2026, primera versión.*

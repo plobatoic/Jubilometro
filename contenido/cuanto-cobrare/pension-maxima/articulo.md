@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pension de jubilacion maxima"
 intencion: informativa
 fase_plan: F1 (artículo n.º 26)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,7 +31,7 @@ fuentes_legales:
 
 # Pensión máxima de jubilación en 2026: cuánto es, quién la cobra y qué pasa si tu pensión la supera
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -51,6 +51,19 @@ El [Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6
 | Al mes si se cobra en 12 pagas | 3.919,53 € |
 
 Si alguien cobra su pensión en menos de 14 pagas, el límite mensual se ajusta para que al año no supere los 47.034,40 euros. Son cantidades **brutas**: de ellas se descuenta la retención de IRPF, que depende de tu comunidad autónoma y de tu situación familiar.
+
+### La pensión máxima en 2027
+
+El [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, artículo 1) fija el límite de las pensiones públicas causadas en 2027, con efectos desde el 1 de enero:
+
+<!-- tabla: Pensión máxima en 2027 -->
+| Periodo | Importe bruto |
+|---|---|
+| Al mes (14 pagas) | 3.481,00 € |
+| Al año | 48.734,00 € |
+| Al mes si se cobra en 12 pagas | 4.061,17 € |
+
+Las pensiones que ya cobras y están en la máxima suben el 3,5 % general; este límite es para las pensiones que se causan en 2027. Hasta el 31 de diciembre de 2026 sigue valiendo la cifra de 2026.
 
 ### Sube más que las demás pensiones
 
@@ -137,4 +150,4 @@ Lo que suban las pensiones, más 0,115 puntos adicionales acumulativos cada año
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien calcula y reconoce tu pensión. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 25 de noviembre de 2026, enlace a las tablas de datos propios. 20 de octubre de 2026, corrección gramatical. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, pensión máxima de 2027: 3.481 euros al mes (Real Decreto-ley 46/2026, BOE del 16/12). 25 de noviembre de 2026, enlace a las tablas de datos propios. 20 de octubre de 2026, corrección gramatical. 28 de septiembre de 2026, primera versión.*

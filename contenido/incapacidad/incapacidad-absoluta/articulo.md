@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "incapacidad permanente absoluta 2027"
 intencion: informativa
 fase_plan: F2 (artículo n.º 47)
-fecha_actualizacion: 2026-09-29
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Incapacidad permanente absoluta en 2026: requisitos, cuánto se cobra, IRPF y si se puede trabajar
 
-*Actualizado el 29 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -73,6 +73,15 @@ Si tu pensión queda por debajo y cumples los requisitos de ingresos, se complet
 | Con cónyuge a cargo | 1.256,60 € | 17.592,40 € |
 | Sin cónyuge (vives solo) | 936,20 € | 13.106,80 € |
 | Con cónyuge no a cargo | 888,70 € | 12.441,80 € |
+
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I):
+
+<!-- tabla: Pensión mínima de incapacidad permanente absoluta en 2027 -->
+| Situación | Al mes (14 pagas) | Al año |
+|---|---|---|
+| Con cónyuge a cargo | 1.434,90 € | 20.088,60 € |
+| Sin cónyuge (vives solo) | 1.019 € | 14.266 € |
+| Con cónyuge no a cargo | 967,30 € | 13.542,20 € |
 
 <!-- calculadora-web:incapacidad -->
 
@@ -146,4 +155,4 @@ Como cualquier incapacidad permanente: se abre un expediente y el tribunal médi
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien declara la incapacidad y su grado. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 3 de noviembre de 2026, pregunta frecuente nueva. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, suspensión de la pensión si se trabaja con alta (artículo 198.2 en la redacción de la Ley 7/2024).*
+*Historial de cambios: 16 de diciembre de 2026, mínima de la incapacidad permanente absoluta de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 3 de noviembre de 2026, pregunta frecuente nueva. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, suspensión de la pensión si se trabaja con alta (artículo 198.2 en la redacción de la Ley 7/2024).*

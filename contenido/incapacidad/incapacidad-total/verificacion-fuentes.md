@@ -19,3 +19,8 @@
 | 15 | A los 67 años pasa a denominarse jubilación | Art. 200.4 LGSS | Texto del BOE | Verificado en BOE |
 | 16 | Ejemplos (Raúl: 1.542,86 €, 100 %, 848,57 € y 1.157,14 €; Isabel; 1.600 × 55 % = 880 € y × 75 % = 1.200 €) | — | Cálculo propio | Cálculo propio |
 | 17 | Fusión 13/11/2026: tabla 55 % / 75 % por base reguladora (1.000 a 2.500 €), incompatibilidad del 20 % con cualquier trabajo, cómo se pide, ejemplo de mínima (61 años, base 900 €: 675 € → 875,90 €; límite 9.442 €) | Art. 198.1 LGSS; Decreto 1646/1972, art. 6; RD 241/2026, anexo I | Ya verificado en la guía fusionada `publicacion/fusionadas/incapacidad/total-cualificada/`; cálculo propio | Verificado en BOE |
+
+## 16/12/2026
+- Mínima total 2027 (Real Decreto-ley 46/2026, BOE-A-2026-26373, anexo I (€/año)): 65+ 20.088,60 / 14.266,00 / 13.542,20; 60-64 20.088,60 / 13.347,60 / 12.615,40; <60 enfermedad común 10.518,20 / 10.518,20 / 10.428,60.
+- Mensual / 14: 1.434,90 / 1.019,00 / 967,30; 1.434,90 / 953,40 / 901,10; 751,30 / 751,30 / 744,90.
+- Cifras de 2026 se mantienen como 2026.

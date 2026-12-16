@@ -38,3 +38,5 @@
 ## 16/12/2026
 - Subida 3,5 %, máxima 3.481 €/mes (48.734 €/año), brecha de género 38,20 €/mes, PNC 10.045 €/año, mínimas (anexo I: 20.088,60 / 14.266,00 / 13.542,20 €/año jubilación 65 años): Real Decreto-ley 46/2026, BOE-A-2026-26373, BOE 16/12/2026, arts. 1-2 y anexo I. Mensuales = anual / 14.
 - IPC definitivo noviembre 2026: 4,0 % (INE, nota IPC1126, 15/12/2026). Media dic-2025 a nov-2026 = 42,2 / 12 = 3,52 %.
+- Horquilla de las mínimas: 1.019 / 936,20 = 1,0884 (+8,8 %); 1.434,90 / 1.256,60 = 1,1419 (+14,2 %); PNC 10.045 / 8.803,20 = 1,1411 (+14,1 %). Cifras de 2027 del RDL 46/2026, anexo I y art. 2.5; cifras de 2026 de la guía.
+- Calendario: IPC definitivo de noviembre 4,0 % el 15/12/2026 (INE); RDL 46/2026 aprobado el 15/12 y publicado en el BOE el 16/12/2026 (BOE-A-2026-26373); efectos desde el 1/1/2027 (disposición final tercera).

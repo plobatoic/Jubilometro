@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Elecciones del 29N y pensiones: qué pasa con la subida de 2027"
 h1: "Elecciones generales del 29 de noviembre de 2026: qué pasa con tu pensión y con la subida de 2027"
-meta_descripcion: "El PP ganó el 29N y suma mayoría con Vox y UPN. La subida de 2027 (3,5 %) la fija la ley con el IPC. Qué cambia para tu pensión y qué falta por aprobar."
+meta_descripcion: "El PP ganó el 29N y suma mayoría con Vox y UPN. La subida de 2027 (3,5 %) ya está aprobada. Qué cambia para tu pensión y qué leyes decaen."
 url: /cuanto-cobrare/elecciones-y-pensiones/
 categoria: Cuánto cobraré
 miga: Elecciones y pensiones
@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "subida pensiones noviembre"
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-10-10
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,15 +25,15 @@ fuentes_legales:
 
 # Elecciones generales del 29 de noviembre de 2026: qué pasa con tu pensión y con la subida de 2027
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
 > En las elecciones generales del **29 de noviembre de 2026** ganó el **PP, con 132 diputados**; con Vox (52) y UPN (2) suma 186, por encima de la mayoría absoluta de 176 (resultados provisionales del Ministerio del Interior). Las nuevas Cortes se constituyen el **23 de diciembre** y después llega la investidura; hasta entonces sigue el Gobierno en funciones.
 >
-> **Tu pensión no cambia de inmediato.** La pensión de diciembre llega como siempre, y la **subida de enero de 2027** la marca la ley con el IPC: un **3,5 %** con el dato adelantado de noviembre (provisional hasta el definitivo de mediados de diciembre).
+> **Tu pensión no cambia de inmediato.** La pensión de diciembre llega como siempre, y la **subida de enero de 2027** la marca la ley con el IPC: un **3,5 %**, ya confirmado con el IPC definitivo de noviembre.
 >
-> Lo que queda pendiente es el **decreto** que fija las cuantías de 2027 y la subida extra de las pensiones mínimas y no contributivas, que podría llegar más tarde de lo habitual. Y **decaen** las leyes que estaban a medio tramitar, como la de jubilación anticipada sin recorte con 40 años cotizados.
+> El Gobierno en funciones aprobó el 15 de diciembre el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), publicado en el BOE el 16 de diciembre, con la subida y las cuantías de 2027 (mínimas, no contributivas y máxima): llega a tiempo para la pensión de enero. Y **decaen** las leyes que estaban a medio tramitar, como la de jubilación anticipada sin recorte con 40 años cotizados.
 
 ## El resultado del 29N y qué cambia para tu pensión
 
@@ -80,21 +80,22 @@ El [Real Decreto 806/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2
 | 6 de octubre de 2026 | Disolución de las Cortes y convocatoria de elecciones (BOE) |
 | Del 13 al 27 de noviembre | Campaña electoral |
 | Del 22 al 26 de noviembre | Pensión de noviembre y paga extra, si tu banco adelanta el pago |
-| 27 de noviembre | IPC adelantado de noviembre (4,1 %): la subida de 2027 será del 3,5 % |
+| 27 de noviembre | IPC adelantado de noviembre (4,1 %) |
 | 29 de noviembre | Elecciones generales: gana el PP; PP, Vox y UPN suman mayoría absoluta |
 | Primer día hábil de diciembre | Pensión de noviembre y paga extra si tu banco no adelanta el pago |
-| Mediados de diciembre | IPC definitivo de noviembre |
+| 15 de diciembre | IPC definitivo de noviembre (4,0 %): la subida de 2027 es del 3,5 %. El Gobierno aprueba el Real Decreto-ley 46/2026 |
+| 16 de diciembre | Se publica el Real Decreto-ley 46/2026 en el BOE, con las cuantías de 2027 |
 | 23 de diciembre | Se constituyen las nuevas Cortes |
 | 1 de enero de 2027 | La subida tiene efectos desde este día |
-| Finales de enero de 2027 | Primera pensión con la subida, si el decreto está aprobado |
+| Finales de enero de 2027 | Primera pensión con la subida |
 
 ## ¿Subirán las pensiones en enero aunque haya elecciones?
 
 Sí. La subida no depende de quién gobierne: la fija el [artículo 58 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58), en la redacción de la Ley 21/2021. Las pensiones contributivas suben al comienzo de cada año lo que haya subido de media el IPC en los doce meses anteriores a diciembre. Para 2027, de diciembre de 2025 a noviembre de 2026.
 
-Con el IPC adelantado de noviembre (4,1 %), publicado por el INE el 27 de noviembre, esa media es del 3,525 %: la subida será del **3,5 %**, a falta del dato definitivo de mediados de diciembre. Con una pensión de 1.000 euros, 35 euros más al mes. Las mínimas y las no contributivas subirán entre un 8,8 % y un 14,2 %, según la Seguridad Social. Lo explicamos con detalle en [la subida de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/), y puedes calcular la tuya en la [calculadora de la subida](/calculadoras/subida-pensiones/).
+Con el IPC definitivo de noviembre (4,0 %), publicado por el INE el 15 de diciembre, esa media es del 3,52 %: la subida es del **3,5 %**, y así la fija el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (artículo 2). Con una pensión de 1.000 euros, 35 euros más al mes. Las mínimas y las no contributivas suben más: sus cuantías están en el mismo decreto. Lo explicamos con detalle en [la subida de las pensiones en 2027](/cuanto-cobrare/revalorizacion-pensiones/), y puedes calcular la tuya en la [calculadora de la subida](/calculadoras/subida-pensiones/).
 
-La ley marca la fórmula, pero cada año hace falta una norma que la aplique y fije las cuantías nuevas: la pensión mínima, la no contributiva o la máxima. En los últimos años ha sido un **real decreto-ley** aprobado a finales de diciembre y, después, un real decreto con las cifras. Aquí es donde las elecciones sí pueden notarse.
+La ley marca la fórmula, pero cada año hace falta una norma que la aplique y fije las cuantías nuevas: la pensión mínima, la no contributiva o la máxima. Este año ha sido un **real decreto-ley**, el 46/2026, aprobado por el Gobierno en funciones el 15 de diciembre. Con las elecciones de por medio, era aquí donde podía haber un retraso, como en 2020; esta vez no lo ha habido.
 
 ### Qué puede hacer el Gobierno antes y después del 29 de noviembre
 
@@ -110,7 +111,7 @@ La ley marca la fórmula, pero cada año hace falta una norma que la aplique y f
 
 ### ¿Y las pensiones mínimas y no contributivas?
 
-Suben el porcentaje general y, además, lo que marca la ley para acercarlas al umbral de la pobreza ([disposición adicional 53.ª de la LGSS](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)). Esas cuantías se fijan en el mismo decreto, así que siguen el mismo calendario. Mientras tanto, rigen las de 2026: por ejemplo, la [pensión mínima de jubilación](/cuanto-cobrare/pension-minima/) es de 936,20 euros al mes si vives solo y la [no contributiva](/ayudas/pension-no-contributiva/), de 628,80 euros.
+Suben el porcentaje general y, además, lo que marca la ley para acercarlas al umbral de la pobreza ([disposición adicional 53.ª de la LGSS](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)). Esas cuantías están en el mismo decreto y valen desde el 1 de enero de 2027: la [pensión mínima de jubilación](/cuanto-cobrare/pension-minima/) con 65 años y sin cónyuge será de 1.019 euros al mes (14.266 euros al año) y la [no contributiva](/ayudas/pension-no-contributiva/), de 717,50 euros al mes (10.045 al año). Hasta diciembre rigen las de 2026: 936,20 y 628,80 euros.
 
 ## La paga extra y las pensiones de noviembre y diciembre
 
@@ -135,7 +136,7 @@ Lo que ya está publicado en el BOE **sigue en vigor**: por ejemplo, las reglas 
 
 ### ¿Las elecciones pueden parar la subida de las pensiones de 2027?
 
-No. La subida la fija el artículo 58 de la Ley General de la Seguridad Social y tiene efectos desde el 1 de enero. Lo que puede retrasarse es el decreto que la aplica: en 2020 llegó el 14 de enero y lo de enero se pagó como atrasos en febrero.
+No. La subida la fija el artículo 58 de la Ley General de la Seguridad Social y tiene efectos desde el 1 de enero. El decreto que la aplica, el Real Decreto-ley 46/2026, ya está publicado (BOE del 16 de diciembre), así que no hay retraso: en 2020 llegó el 14 de enero y lo de enero se pagó como atrasos en febrero.
 
 ### ¿Cobraré la paga extra de Navidad aunque haya elecciones?
 
@@ -143,15 +144,15 @@ Sí. Llega con la pensión de noviembre: entre el 22 y el 26 de noviembre si tu 
 
 ### ¿Cuándo se sabrá cuánto suben las pensiones en 2027?
 
-Con el IPC adelantado de noviembre, que el INE tiene previsto publicar el 27 de noviembre, dos días antes de votar. Con ese dato ya se puede calcular la media de los doce meses que fija la ley.
+Ya se sabe: el INE publicó el IPC definitivo de noviembre el 15 de diciembre (4,0 %) y la media de los doce meses da un 3,52 %. El Gobierno aprobó ese mismo día el 3,5 % en el Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre.
 
 ### ¿Qué cambia para mi pensión con el nuevo Gobierno?
 
-De momento, nada: la subida de enero (3,5 %) la marca la ley y las reglas de jubilación siguen igual. Cualquier cambio tendría que aprobarlo el nuevo Gobierno o las nuevas Cortes, que se constituyen el 23 de diciembre. Te lo contaremos aquí si pasa.
+De momento, nada: la subida de enero (3,5 %) ya está aprobada en el Real Decreto-ley 46/2026 y las reglas de jubilación siguen igual. Cualquier cambio tendría que aprobarlo el nuevo Gobierno o las nuevas Cortes, que se constituyen el 23 de diciembre. Te lo contaremos aquí si pasa.
 
 ### ¿Qué pasa si en enero todavía no hay Gobierno nuevo?
 
-Un Gobierno en funciones solo puede aprobar medidas urgentes o de interés general. En 2020, en esa misma situación, la subida la aprobó el nuevo Gobierno el 14 de enero, con efectos desde el 1 de enero, y la diferencia de enero se cobró como atrasos en febrero.
+La subida de 2027 ya está aprobada: el Gobierno en funciones aprobó el Real Decreto-ley 46/2026 el 15 de diciembre por urgencia, con efectos desde el 1 de enero. En 2020, sin norma a tiempo, la aprobó el nuevo Gobierno el 14 de enero y la diferencia de enero se cobró como atrasos en febrero.
 
 ### ¿Qué pasa con la jubilación anticipada sin recorte con 40 años cotizados?
 
@@ -161,6 +162,7 @@ La proposición de ley decae con la disolución de las Cortes. Para que salga ad
 ## Fuentes oficiales
 
 - [Real Decreto 806/2026, de 5 de octubre, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742) (BOE del 6 de octubre de 2026).
+- [Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026).
 - [Ley General de la Seguridad Social, artículo 58](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58) (BOE).
 - [Constitución Española, artículos 78, 86 y 101](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) (BOE).
 - [Ley 50/1997, del Gobierno, artículo 21](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21) (BOE).
@@ -180,4 +182,4 @@ La proposición de ley decae con la disolución de las Cortes. Para que salga ad
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). No recoge opiniones políticas: solo lo que dicen las normas y los organismos oficiales. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, solo lo que propone el PP, el partido ganador. 1 de diciembre de 2026, resultado del 29N (resultados provisionales del Ministerio del Interior), qué cambia para tu pensión y qué propone el PP; quitado lo del voto por correo, que ya no sirve; subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20); cerrado el plazo para pedir el voto por correo. 19 de noviembre de 2026, programa de EH Bildu. 17 de noviembre de 2026, los partidos ya han publicado sus programas: enlace a la comparativa y a la guía de cada uno. 13 de noviembre de 2026, estimación de la subida con el IPC definitivo de octubre (3,4 % a 3,6 %; antes 3,3 % a 3,7 %). 24 de octubre de 2026, situación de los programas electorales revisada en las webs oficiales de los partidos. 22 de octubre de 2026, situación de los programas a 22 de octubre y criterios de la comparativa. 21 de octubre de 2026, ejemplo del Real Decreto-ley 31/2026, aprobado con las Cortes disueltas. 10 de octubre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, la subida del 3,5 % y las cuantías de 2027 ya están aprobadas por el Real Decreto-ley 46/2026 (BOE del 16/12); IPC definitivo de noviembre (4,0 %). 2 de diciembre de 2026, solo lo que propone el PP, el partido ganador. 1 de diciembre de 2026, resultado del 29N (resultados provisionales del Ministerio del Interior), qué cambia para tu pensión y qué propone el PP; quitado lo del voto por correo, que ya no sirve; subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20); cerrado el plazo para pedir el voto por correo. 19 de noviembre de 2026, programa de EH Bildu. 17 de noviembre de 2026, los partidos ya han publicado sus programas: enlace a la comparativa y a la guía de cada uno. 13 de noviembre de 2026, estimación de la subida con el IPC definitivo de octubre (3,4 % a 3,6 %; antes 3,3 % a 3,7 %). 24 de octubre de 2026, situación de los programas electorales revisada en las webs oficiales de los partidos. 22 de octubre de 2026, situación de los programas a 22 de octubre y criterios de la comparativa. 21 de octubre de 2026, ejemplo del Real Decreto-ley 31/2026, aprobado con las Cortes disueltas. 10 de octubre de 2026, primera versión.*

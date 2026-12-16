@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "cuando solicitar complemento a minimos"
 intencion: informativa
 fase_plan: F2 (artículo n.º 28)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,11 +31,11 @@ fuentes_legales:
 
 # Complemento a mínimos en 2026: quién lo cobra, límite de ingresos, tope y cómo se pide
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
-> El complemento a mínimos es la cantidad que la Seguridad Social **añade a tu pensión contributiva para que llegue a la pensión mínima** (en 2026, por ejemplo, 936,20 euros al mes si tienes 65 años o más y vives solo).
+> El complemento a mínimos es la cantidad que la Seguridad Social **añade a tu pensión contributiva para que llegue a la pensión mínima** (en 2026, por ejemplo, 936,20 euros al mes si tienes 65 años o más y vives solo; en 2027, 1.019 euros).
 >
 > Lo cobras si **vives en España** y tus **otros ingresos** (sin contar la pensión) **no pasan de 9.442 euros al año**, o de 11.013 euros entre los dos si tienes cónyuge a cargo. En las pensiones causadas desde 2013 tiene un **tope**: **628,80 euros al mes**, o **1.068,96 euros** con cónyuge a cargo.
 
@@ -61,6 +61,8 @@ Según los [artículos 9 y 10 del Real Decreto 241/2026](https://www.boe.es/diar
 | Sin cónyuge a cargo (vives solo o tu cónyuge tiene ingresos o pensión propia) | 9.442 € |
 | Con cónyuge a cargo | 11.013 € (sumando los tuyos y los de tu cónyuge) |
 
+**En 2027**, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I), el límite sube a **9.773 euros al año** sin cónyuge a cargo y a **11.399 euros** con cónyuge a cargo. Rige desde el 1 de enero de 2027.
+
 ### Qué ingresos cuentan
 
 Cuentan los rendimientos del **trabajo**, del **capital** (intereses, dividendos, alquileres), de **actividades económicas** y las **ganancias patrimoniales**, con el concepto del IRPF, y **descontando los gastos deducibles** que permite la ley fiscal. No cuenta la propia pensión que se complementa.
@@ -75,6 +77,7 @@ En las pensiones causadas **desde el 1 de enero de 2013**, el complemento **no p
 
 - **628,80 euros al mes** en 2026 (8.803,20 al año) con carácter general.
 - **1.068,96 euros al mes** (14.965,44 al año) si tienes **cónyuge a cargo**: la cuantía de la no contributiva para dos beneficiarios.
+- **En 2027**, el tope general será el de la no contributiva: **717,50 euros al mes** (10.045 euros al año), según el decreto-ley 46/2026. El decreto no da la cifra de dos beneficiarios, así que la de 2026 con cónyuge a cargo (1.068,96 euros) no se actualiza aquí.
 - Sin tope en las pensiones de **[gran incapacidad](/incapacidad/gran-incapacidad/)** con complemento por tercera persona.
 
 Si tu pensión es muy baja, puedes quedarte por debajo de la mínima aunque cumplas todo lo demás. Las pensiones causadas antes de 2013 no tienen este tope ([disposición transitoria 27.ª](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)).
@@ -152,4 +155,4 @@ Se pide junto con la pensión: en la solicitud declaras los ingresos que prevés
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 25 de noviembre de 2026, enlace a las tablas de datos propios. 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, quitado un enlace repetido. 14 de octubre de 2026, enlaces a la pensión a favor de familiares y a lo que pagan los mayores en la farmacia. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, exención del copago farmacéutico (Real Decreto-ley 11/2026).*
+*Historial de cambios: 16 de diciembre de 2026, límite de ingresos y tope del complemento a mínimos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 25 de noviembre de 2026, enlace a las tablas de datos propios. 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, quitado un enlace repetido. 14 de octubre de 2026, enlaces a la pensión a favor de familiares y a lo que pagan los mayores en la farmacia. 28 de septiembre de 2026, primera versión; 29 de septiembre de 2026, exención del copago farmacéutico (Real Decreto-ley 11/2026).*

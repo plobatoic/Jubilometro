@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "cuánto cobra un jubilado la mínima"
 intencion: informativa
 fase_plan: F1 (artículo n.º 37b)
-fecha_actualizacion: 2026-11-02
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,7 +33,7 @@ fuentes_legales:
 
 # Cuánto se cobra de pensión de viudedad en 2026: el 52, el 60 o el 70 % de la base reguladora, con ejemplos
 
-*Actualizado el 2 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -95,6 +95,16 @@ Si tu pensión queda por debajo de la mínima, la Seguridad Social la completa c
 | 65 años o más, o discapacidad del 65 % o más | 936,20 € | 13.106,80 € |
 | Entre 60 y 64 años | 875,90 € | 12.262,60 € |
 | Menos de 60 años | 709,40 € | 9.931,60 € |
+
+**Desde el 1 de enero de 2027**, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I), las mínimas de viudedad son estas, y el límite de otros ingresos para el complemento a mínimos pasa a **9.773 euros al año**:
+
+<!-- tabla: Pensiones mínimas de viudedad en 2027 (14 pagas) -->
+| Situación | Al mes (14 pagas) | Al año |
+|---|---|---|
+| Con cargas familiares | 1.434,90 € | 20.088,60 € |
+| 65 años o más, o discapacidad del 65 % o más | 1.019 € | 14.266 € |
+| Entre 60 y 64 años | 953,40 € | 13.347,60 € |
+| Menos de 60 años | 772,20 € | 10.810,80 € |
 
 Si trabajas y ganas más de 9.442 euros al año, no tienes complemento a mínimos, aunque sí cobras tu pensión de viudedad entera: **[la viudedad es compatible con cualquier sueldo](/viudedad/compatibilidad-trabajo/)**. Tampoco se complementan las pensiones de [viudedad de divorciados](/viudedad/divorcio-separacion/) limitadas a la pensión compensatoria.
 
@@ -159,4 +169,4 @@ Con la misma base reguladora de su pensión de jubilación, actualizada con las 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien calcula la pensión de viudedad. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de noviembre de 2026, pensión media de viudedad de octubre (Seguridad Social) y enlaces a las tablas de datos. 20 de octubre de 2026, aclarado un ejemplo. 30 de septiembre de 2026, el ejemplo de Rosa incluye el complemento a mínimos que le corresponde. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínimas de viudedad de 2027 y nuevo límite de ingresos (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, pensión media de viudedad de octubre (Seguridad Social) y enlaces a las tablas de datos. 20 de octubre de 2026, aclarado un ejemplo. 30 de septiembre de 2026, el ejemplo de Rosa incluye el complemento a mínimos que le corresponde. 28 de septiembre de 2026, primera versión.*

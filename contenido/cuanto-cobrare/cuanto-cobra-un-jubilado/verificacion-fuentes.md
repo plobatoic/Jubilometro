@@ -10,3 +10,7 @@
 | 6 | Subida de 2027: 3,5 % provisional (IPC adelantado de noviembre); 1.580,58 × 1,035 = 1.635,90 | Guía de revalorización (verificada) | Cálculo propio | Cálculo propio |
 | 7 | 1.580,58 × 14 = 22.128,12 € al año; diferencia General − RETA = 674,05 € | — | Cálculo propio | Cálculo propio |
 | 8 | Trabajadores agrarios por cuenta ajena en el Régimen General (sistema especial) desde 2012 | Ley 28/2011 | Mismo dato que la guía de agrarios | Verificado en BOE |
+
+## 16/12/2026
+- Subida de 2027: 3,5 % confirmada (Real Decreto-ley 46/2026, BOE-A-2026-26373, BOE 16/12/2026, art. 2.1; IPC definitivo de noviembre 4,0 %, INE 15/12/2026). Ya no es provisional.
+- Pensión media de jubilación de 2027: 1.580,58 × 1,035 = 1.635,90 €/mes (cálculo propio sobre la media de noviembre de 2026; no es una cifra oficial).

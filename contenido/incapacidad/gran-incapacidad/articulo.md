@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "que es la gran invalidez incapacidad permanente"
 intencion: informativa
 fase_plan: F3 (artículo extra de incapacidad)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,7 +33,7 @@ fuentes_legales:
 
 # Gran incapacidad en 2026: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -66,7 +66,7 @@ Pensión del 100 % según el [artículo 18 de la Orden de 15 de abril de 1969](h
 
 Otras reglas que conviene saber ([Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)):
 
-- **Tope de pensión máxima** (3.359,60 euros al mes en 2026): se aplica **solo a la pensión, sin el complemento**. Con el complemento puedes cobrar más que la máxima.
+- **Tope de pensión máxima** (3.359,60 euros al mes en 2026; 3.481 euros desde el 1 de enero de 2027): se aplica **solo a la pensión, sin el complemento**. Con el complemento puedes cobrar más que la máxima.
 - **Revalorización**: la pensión y el complemento suben cada año por separado.
 - **Pensión mínima**: incluye las dos partes. Si la suma queda por debajo y cumples el límite de ingresos, se completa hasta:
 
@@ -76,6 +76,15 @@ Otras reglas que conviene saber ([Real Decreto 241/2026](https://www.boe.es/diar
 | Con cónyuge a cargo | 1.884,70 € | 26.385,80 € |
 | Sin cónyuge (unipersonal) | 1.404,30 € | 19.660,20 € |
 | Con cónyuge no a cargo | 1.333,00 € | 18.662,00 € |
+
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I), la mínima de la gran incapacidad es:
+
+<!-- tabla: Pensión mínima de gran incapacidad en 2027 (14 pagas) -->
+| Situación | Al mes | Al año |
+|---|---|---|
+| Con cónyuge a cargo | 2.152,00 € | 30.128,00 € |
+| Sin cónyuge (unipersonal) | 1.528,50 € | 21.399,00 € |
+| Con cónyuge no a cargo | 1.450,90 € | 20.312,60 € |
 
 ## Ejemplos
 
@@ -169,4 +178,4 @@ La pensión pasa a llamarse pensión de jubilación, pero no cambia ni la cuant�
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, el complemento de gran incapacidad ya no se descuenta de las prestaciones de dependencia en el grado III+ (Ley 4/2026). 1 de diciembre de 2026, apartado sobre cómo cambia la pensión con los años (hecho causante, revalorización por separado y paso a jubilación), ejemplo con la subida del 2,7 % y dos preguntas frecuentes nuevas. 29 de septiembre de 2026, primera versión; ese mismo día, suspensión de la pensión si se trabaja con alta (artículo 198.2).*
+*Historial de cambios: 16 de diciembre de 2026, mínima de gran incapacidad y pensión máxima de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 2 de diciembre de 2026, el complemento de gran incapacidad ya no se descuenta de las prestaciones de dependencia en el grado III+ (Ley 4/2026). 1 de diciembre de 2026, apartado sobre cómo cambia la pensión con los años (hecho causante, revalorización por separado y paso a jubilación), ejemplo con la subida del 2,7 % y dos preguntas frecuentes nuevas. 29 de septiembre de 2026, primera versión; ese mismo día, suspensión de la pensión si se trabaja con alta (artículo 198.2).*

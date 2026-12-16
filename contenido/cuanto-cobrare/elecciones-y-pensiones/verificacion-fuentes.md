@@ -32,3 +32,10 @@
 - Diputados y participación: resultados provisionales del Ministerio del Interior (https://resultados.29neleccionesgenerales.es/, «Totalizado 99,99 %», actualizado 03:12 del 30/11/2026), leídos el 1/12/2026: PP 132, PSOE 116, VOX 52, ERC 11, FA 10, EH Bildu 7, JxCat 5, Adelante Andalucía 4, Compromís-EUPV-Podem-ERPV 3, BNG 3, EAJ-PNV 3, CCa 2, UPN-PP 2; participación 79,52 %; mayoría absoluta 176. PP + Vox + UPN = 132 + 52 + 2 = 186. No se dan porcentajes de voto (las crónicas difieren en el del PSOE: 28,9 % y 29,2 %).
 - Sesión constitutiva de las Cámaras el 23 de diciembre a las 10:00: Real Decreto 806/2026, artículo 5 (BOE-A-2026-20742), leído en el BOE.
 - Citas y medidas del PP (108, 18, 177, 114) y de Vox (7, 95, 96): las mismas, ya comprobadas en los PDF, de la comparativa /elecciones/propuestas-pensiones-partidos/ y su verificación. Texto de partida: el de la otra conversación (revisión 1515 de WordPress, 1/12/2026), con las cifras de escaños vueltas a comprobar en la fuente oficial.
+
+## 16/12/2026
+- Subida 3,5 %: Real Decreto-ley 46/2026, BOE-A-2026-26373 (BOE 16/12/2026, aprobado el 15/12/2026), art. 2.1. IPC definitivo de noviembre 4,0 % (INE, 15/12/2026): media dic-2025 a nov-2026 = 42,2 / 12 = 3,52 % -> 3,5 %.
+- Mínima de jubilación con 65 años sin cónyuge (unidad económica unipersonal): 14.266,00 €/año (anexo I); mensual 14.266 / 14 = 1.019,00 €.
+- Pensión no contributiva: 10.045,00 €/año (art. 2.5); mensual 10.045 / 14 = 717,50 €.
+- Cifras de 2026 que se mantienen como 2026: 936,20 € y 628,80 € al mes.
+- Vigencia: disposición final tercera (entra en vigor el día de su publicación, efectos económicos desde el 1/1/2027). Aprobado por el Gobierno en funciones (Consejo de Ministros de 15/12/2026, según el preámbulo).

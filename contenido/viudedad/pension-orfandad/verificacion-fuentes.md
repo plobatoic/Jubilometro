@@ -16,3 +16,8 @@
 | 12 | Exención de IRPF de pensiones de orfandad de menores de 22 años o incapacitados para todo trabajo | Ley del IRPF, art. 7.h | Texto consolidado del BOE | Verificado en BOE |
 | 13 | Ejemplos (base 1.800 €): viudedad 52 % = 936; orfandad 20 % = 360; 70 % = 1.260 (total 1.980; orfandades 40 % ≤ 48 %); orfandad absoluta: 360 + 468 = 828 € cada uno | — | Cálculo propio | Cálculo propio |
 | 14 | Orfandad por violencia contra la mujer: mínimo mensual y prestación iguales al doble del SMI (2 × 1.221 = 2.442 € en 2026), importe conjunto si hay varios beneficiarios; no se extingue por adopción (art. 224) | Real Decreto-ley 31/2026, de 20 de octubre (BOE-A-2026-21872, BOE de 21/10/2026, en vigor ese día) | Texto oficial del BOE (21/10/2026) | Verificado |
+
+## 16/12/2026
+- Orfandad 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I): 4.366,60 €/año por beneficiario -> /14 = 311,90 €/mes; menor de 18 con discapacidad >= 65 %: 8.579,20 -> 612,80 €/mes; orfandad absoluta, incremento de 10.810,80 €/año -> 772,20 €/mes a repartir.
+- Orfandad por violencia contra la mujer: el decreto da el doble del SMI de 2027 (art. 2.3 y 2.9) y 36.008 €/año en el anexo I; no se incluye porque el SMI de 2027 no está en el decreto.
+- Cifras de 2026 se mantienen como 2026.

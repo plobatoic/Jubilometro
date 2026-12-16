@@ -33,3 +33,9 @@
 - Las cuantías de 2027 aún no están aprobadas (llegarán por real decreto-ley o real decreto, probablemente a finales de diciembre o más tarde, con el Gobierno en funciones tras las elecciones del 29/11/2026).
 - Cifras de 2026 recomprobadas en el Real Decreto 241/2026 (BOE-A-2026-6977), artículo 21: pensión no contributiva de 8.803,20 € al año y complemento de alquiler de 525 €. Cuentas de los ejemplos rehechas con Python (35 % = 3.081,12; 25 % = 2.200,80; límites de convivencia; Manuel 563,17 €/mes; Isabel 529,54 €/mes).
 - Ingresos que no cuentan: nuevo párrafo del artículo 363.1.d de la Ley General de la Seguridad Social (aplicable a la PNC de jubilación por el artículo 369.1): no son computables las indemnizaciones por responsabilidad civil por daños personales en la cuantía legal o judicialmente reconocida; sí lo son las cantidades de naturaleza salarial, prestacional, retributiva o de sustitución ordinaria de rentas y los rendimientos que produzcan las indemnizaciones una vez percibidas. Fuente: disposición final duodécima, apartado dos, de la Ley 4/2026, de 1 de octubre (BOE-A-2026-20528), en vigor desde el 23/10/2026; texto consolidado de la LGSS (actualizado el 25/11/2026, BOE-A-2015-11724).
+
+## 16/12/2026
+- Pensión no contributiva de jubilación e invalidez 2027: 10.045,00 €/año (Real Decreto-ley 46/2026, BOE-A-2026-26373, BOE 16/12/2026, art. 2.5). Mensual: 10.045 / 14 = 717,50 €.
+- Diferencia con 2026: 10.045,00 - 8.803,20 = 1.241,80 €/año; 10.045 / 8.803,20 = 1,1411 (+14,1 %).
+- Contributivas +3,5 %: art. 2.1 del mismo decreto (IPC definitivo de noviembre 4,0 %, INE 15/12/2026).
+- Las cuantías de 2026 de la guía (628,80 €, 157,20 €, 534,48 €, límites de convivencia) no cambian: el decreto no da el mínimo ni la cuantía para dos pensionistas de 2027.

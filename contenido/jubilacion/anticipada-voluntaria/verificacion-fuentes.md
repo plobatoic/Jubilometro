@@ -29,3 +29,7 @@
 ## 02/12/2026 · Esperanza de vida de 2025
 
 - INE, tabla 1415 (indicadores demográficos básicos), dato de 2025 publicado el 18/11/2026: a los 65 años, hombres 19,88 y mujeres 23,62 (2024: 19,87 y 23,64).
+
+## 16/12/2026
+- Mínima de jubilación a los 65 en 2027: 20.088,60 €/año con cónyuge a cargo; 14.266,00 €/año sin cónyuge (RDL 46/2026, BOE-A-2026-26373, anexo I). Mensual / 14: 1.434,90 y 1.019,00 €.
+- Se retira la frase «aún no están aprobadas». Las cifras de 2026 y los ejemplos de la guía se mantienen como 2026.

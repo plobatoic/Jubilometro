@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "cuanto cobras incapacidad permanente total"
 intencion: informativa
 fase_plan: F1 (artículo n.º 46)
-fecha_actualizacion: 2026-11-13
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Incapacidad permanente total en 2026: cuánto se cobra, requisitos, cómo trabajar con ella y la total cualificada
 
-*Actualizado el 13 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -72,6 +72,15 @@ La pensión es el **55 % de la base reguladora**, en 14 pagas. La base regulador
 | 65 años o más | 1.256,60 € | 936,20 € | 888,70 € |
 | Entre 60 y 64 años | 1.256,60 € | 875,90 € | 827,90 € |
 | Menos de 60 años, por enfermedad común | 690,20 € | 690,20 € | 684,30 € |
+
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I):
+
+<!-- tabla: Pensión mínima de incapacidad permanente total en 2027 (al mes, 14 pagas) -->
+| Edad y causa | Con cónyuge a cargo | Sin cónyuge | Con cónyuge no a cargo |
+|---|---|---|---|
+| 65 años o más | 1.434,90 € | 1.019 € | 967,30 € |
+| Entre 60 y 64 años | 1.434,90 € | 953,40 € | 901,10 € |
+| Menos de 60 años, por enfermedad común | 751,30 € | 751,30 € | 744,90 € |
 
 ## La total cualificada: el 75 % desde los 55 años
 
@@ -180,4 +189,4 @@ A los 67 años la pensión pasa a llamarse de jubilación, con la misma cuantía
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien declara la incapacidad y calcula la pensión. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 13 de noviembre de 2026, se incorpora la guía de la total cualificada (tabla del 55 % al 75 %, cómo se pide, aviso al INSS y pensión mínima). 20 de octubre de 2026, corrección de dos frases. 28 de septiembre de 2026, primera versión. 29 de septiembre de 2026: corregido el suelo de la total por enfermedad común, que desde 2019 es la pensión mínima de menores de 60 años con cónyuge no a cargo (684,30 euros al mes), y la cita del artículo 282.1 sobre el paro.*
+*Historial de cambios: 16 de diciembre de 2026, mínimas de la incapacidad permanente total de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 13 de noviembre de 2026, se incorpora la guía de la total cualificada (tabla del 55 % al 75 %, cómo se pide, aviso al INSS y pensión mínima). 20 de octubre de 2026, corrección de dos frases. 28 de septiembre de 2026, primera versión. 29 de septiembre de 2026: corregido el suelo de la total por enfermedad común, que desde 2019 es la pensión mínima de menores de 60 años con cónyuge no a cargo (684,30 euros al mes), y la cita del artículo 282.1 sobre el paro.*

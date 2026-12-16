@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pp pensiones 2026"
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-11-17
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,7 +31,7 @@ fuentes_legales:
 
 # El PP gana las elecciones del 29N: qué propone sobre las pensiones
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Con el programa oficial del partido y los resultados del Ministerio del Interior*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Con el programa oficial del partido y los resultados del Ministerio del Interior*
 
 > **Respuesta rápida**
 >
@@ -42,7 +42,7 @@ fuentes_legales:
 > - Un **Pacto de Estado por la Dependencia** y que el Estado cotice por quien deje de trabajar para cuidar a un familiar (medida 114).
 > - No habla de la edad de jubilación, de las pensiones mínimas ni de la viudedad.
 >
-> **Tu pensión no cambia de inmediato.** Un programa no cambia nada por sí solo, y la subida de enero de 2027 (3,5 %) la marca la ley.
+> **Tu pensión no cambia de inmediato.** Un programa no cambia nada por sí solo, y la subida de enero de 2027 (3,5 %) la marca la ley y ya está aprobada en el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373).
 
 ## Qué pasa ahora
 
@@ -88,7 +88,7 @@ Un «Pacto de Estado por la Dependencia», que el Estado pague el 50 % del gasto
 
 ### ¿Lo que propone el PP cambia ya mi pensión?
 
-No. Hace falta que el nuevo Gobierno o las Cortes aprueben una norma. La subida de enero de 2027, del 3,5 % con el IPC adelantado de noviembre, la marca el artículo 58 de la Ley General de la Seguridad Social, gobierne quien gobierne.
+No. Hace falta que el nuevo Gobierno o las Cortes aprueben una norma. La subida de enero de 2027, del 3,5 %, la marca el artículo 58 de la Ley General de la Seguridad Social, gobierne quien gobierne, y ya está aprobada en el Real Decreto-ley 46/2026 (BOE del 16 de diciembre de 2026).
 
 ### ¿Cuándo habrá Gobierno nuevo?
 
@@ -114,4 +114,4 @@ De la edad de jubilación, las pensiones mínimas ni la viudedad y la orfandad. 
 
 *Este artículo es informativo. No recoge opiniones políticas: solo lo que dice el programa oficial del partido que ganó, con su página. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, tras las elecciones, la comparativa de los siete partidos pasa a ser la guía del programa del PP, el partido ganador (la comparativa anterior se guarda en publicacion/fusionadas/elecciones/). 17 de noviembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, la subida del 3,5 % de enero de 2027 ya está aprobada (Real Decreto-ley 46/2026, BOE del 16/12). 2 de diciembre de 2026, tras las elecciones, la comparativa de los siete partidos pasa a ser la guía del programa del PP, el partido ganador (la comparativa anterior se guarda en publicacion/fusionadas/elecciones/). 17 de noviembre de 2026, primera versión.*

@@ -13,3 +13,10 @@
 | 9 | Otras mínimas (viudedad, IP absoluta, orfandad) | RD 241/2026, anexo I | Texto del BOE | Verificado en BOE |
 | 10 | Ejemplos (Rosa 236,20 €; Pedro 96,34 €; Antonio 306,60 €) | — | Cálculo propio con las reglas anteriores | Cálculo propio |
 | 11 | 997.826 pensiones de jubilación con complemento a mínimos a 1/10/2026, el 17,3 % de las de jubilación; 20,0 % de todas las pensiones | Seguridad Social, nota de pensiones de octubre de 2026 y archivo adjunto (hoja «Pensiones - mínimos») | Lectura del Excel oficial | Verificado en la estadística oficial (02/11/2026) |
+
+## 16/12/2026
+- Mínimas de jubilación 2027 (€/año): 65+ con cónyuge a cargo 20.088,60; sin cónyuge 14.266,00; cónyuge no a cargo 13.542,20; <65 sin cónyuge 13.347,60 y 12.615,40; gran incapacidad 30.128,00 / 21.399,00 / 20.312,60. RDL 46/2026, BOE-A-2026-26373, anexo I. Mensual = anual / 14: 1.434,90; 1.019,00; 967,30; 953,40; 901,10; 2.152,00; 1.528,50; 1.450,90.
+- Otras mínimas 2027 (anexo I): viudedad cargas 20.088,60 (1.434,90 €/mes); 65+ 14.266,00 (1.019,00); 60-64 13.347,60 (953,40); <60 10.810,80 (772,20); orfandad 4.366,60 (311,90). IP absoluta sin cónyuge 14.266,00 (1.019,00).
+- Límite de ingresos para mínimos: 9.773 €/año sin cónyuge a cargo y 11.399 € con cónyuge a cargo (anexo I).
+- PNC: 10.045,00 €/año (art. 2.5); 10.045 / 14 = 717,50 €/mes. El decreto no da la cuantía para dos beneficiarios ni el mínimo de 2027: no se actualizan 1.068,96 € ni 157,20 €.
+- Las cifras de 2026 se mantienen como cifras de 2026 (rigen hasta el 31/12/2026).

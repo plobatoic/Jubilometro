@@ -34,3 +34,8 @@
 - **Descuento del complemento de gran incapacidad en la dependencia**: Ley 39/2006, artículo 31 (BOE-A-2006-21990), texto consolidado: el apartado 1 mantiene el descuento (cita ya el complemento del artículo 196.4 de la LGSS) y el apartado 2, añadido por la Ley 4/2026, de 1 de octubre (BOE-A-2026-20528, art. 2.30), dice: «Lo dispuesto en el apartado anterior no será de aplicación a las personas que tengan reconocida la situación de Grado III+ de dependencia extrema.»
 - **Real Decreto-ley 36/2026, de 10 de noviembre** (BOE-A-2026-23605, BOE de 11/11/2026, en vigor el día siguiente), disposición final segunda, apartado cinco: nuevo artículo 14 del Real Decreto 1051/2013, que deduce las prestaciones del artículo 31 de la Ley 39/2006 y excluye de esa deducción a quien tenga el grado III+.
 - Se añade la excepción en la respuesta rápida, en el apartado «Gran incapacidad y dependencia» y en la pregunta frecuente sobre dependencia.
+
+## 16/12/2026
+- Mínima de gran incapacidad 2027 (Real Decreto-ley 46/2026, BOE-A-2026-26373, anexo I (€/año)): 30.128,00 / 21.399,00 / 20.312,60; mensual / 14 = 2.152,00 / 1.528,50 / 1.450,90.
+- Pensión máxima 2027: 3.481,00 €/mes (art. 1 del mismo decreto).
+- Cifras de 2026 se mantienen como 2026.

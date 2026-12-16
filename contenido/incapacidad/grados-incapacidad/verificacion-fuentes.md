@@ -20,3 +20,8 @@
 | 16 | Ejemplos (38.400 €; 880 € y 1.200 €; 1.600 €; complemento 1.240,98 € y total 2.840,98 €); ejemplo de carencia a los 51 años (7 años y 9 meses; 1,55 años en los últimos 10) | — | Cálculo propio | Cálculo propio |
 | 17 | Desde el 22-12-2024, suspensión del pago de la pensión absoluta o de gran incapacidad si el trabajo da lugar a alta en la Seguridad Social; reanudación al cesar; el complemento de gran incapacidad no se suspende | LGSS, art. 198.2 en la redacción de la Ley 7/2024 (BOE-A-2024-26694), disposición final decimotercera; vigencia del bloque 22-12-2024 | Texto consolidado del BOE y versiones del artículo | Verificado en BOE (29/09/2026) |
 | 18 | 1.062.509 pensiones de incapacidad permanente a 1/10/2026; media 1.255,34 €/mes (Régimen General 1.275,49 €; autónomos 976,30 €) | Seguridad Social, nota de pensiones de octubre de 2026 y archivo adjunto (hoja «Distrib - regím. Altas nuevas») | Lectura del Excel oficial | Verificado en la estadística oficial (02/11/2026) |
+
+## 16/12/2026
+- Mínimas de incapacidad permanente 2027 (Real Decreto-ley 46/2026, BOE-A-2026-26373, anexo I (€/año)): gran incapacidad 30.128,00 / 21.399,00 / 20.312,60; absoluta y total 65+ 20.088,60 / 14.266,00 / 13.542,20; total 60-64 20.088,60 / 13.347,60 / 12.615,40; total enfermedad común <60 10.518,20 / 10.518,20 / 10.428,60.
+- Mensual = anual / 14: 2.152,00 / 1.528,50 / 1.450,90; 1.434,90 / 1.019,00 / 967,30; 1.434,90 / 953,40 / 901,10; 751,30 / 751,30 / 744,90.
+- Cifras de 2026 se mantienen como 2026.

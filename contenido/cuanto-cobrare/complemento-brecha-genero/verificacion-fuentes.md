@@ -17,3 +17,8 @@
 ## 01/12/2026 · Nómina de noviembre de 2026
 
 - Cifras tomadas de la nota de la Seguridad Social del 27/11/2026 (https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026) y de su Excel «Pensiones 11_2026.xlsx», con las herramientas de herramientas/datos/ (CSV en publicacion/datos/*-2026-11.csv). Coinciden con la nota: jubilación Régimen General 1.738,9 €, autónomos 1.064,8 €; complemento de brecha 1.770.706 pensiones y 76,6 € de media.
+
+## 16/12/2026
+- Complemento 2027: 38,20 €/mes por hijo (RDL 46/2026, BOE-A-2026-26373, art. 2.2).
+- Tabla: 38,20 × 1, 2, 3, 4 = 38,20; 76,40; 114,60; 152,80 €/mes; × 14 = 534,80; 1.069,60; 1.604,40; 2.139,20 €/año. El máximo de cuatro hijos es el de la ley (art. 60 LGSS).
+- Importes de 2026 (36,90 €) se mantienen como 2026.

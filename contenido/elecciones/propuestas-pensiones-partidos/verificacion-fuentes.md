@@ -19,3 +19,6 @@
 
 - Por decisión del titular (2/12/2026: «solo dejar un artículo o un apartado para el ganador, el PP»), esta dirección deja de ser la comparativa de siete partidos y pasa a recoger solo el programa del PP. Las citas y páginas son las ya verificadas arriba (guía del PP, 17-19/11/2026). La comparativa anterior y su verificación están en publicacion/fusionadas/elecciones/propuestas-pensiones-partidos-comparativa/.
 - Resultados: Ministerio del Interior, provisionales al 99,99 % (PP 132, Vox 52, UPN 2; mayoría absoluta 176). Sesión constitutiva el 23/12: RD 806/2026, art. 5.
+
+## 16/12/2026
+- Subida de enero de 2027 del 3,5 %: Real Decreto-ley 46/2026, BOE-A-2026-26373 (BOE 16/12/2026), art. 2.1; IPC definitivo de noviembre 4,0 % (INE, 15/12/2026). Antes se indicaba como cifra con el IPC adelantado (4,1 %).

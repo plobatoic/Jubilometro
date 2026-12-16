@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pension minima contributiva 2026 españa"
 intencion: informativa
 fase_plan: F1 (artículo n.º 27)
-fecha_actualizacion: 2026-11-02
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,13 +31,15 @@ fuentes_legales:
 
 # Pensión mínima de jubilación en 2026: cuantías con y sin cónyuge a cargo y requisitos para cobrarla
 
-*Actualizado el 2 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
 > En 2026, la pensión mínima de jubilación a partir de los 65 años es de **1.256,60 euros al mes con cónyuge a cargo**, **936,20 euros si vives solo** y **888,70 euros con cónyuge que no está a cargo**, en 14 pagas.
 >
 > No es una pensión aparte: si tu pensión contributiva no llega a esa cifra, la Seguridad Social te paga la diferencia (el **complemento a mínimos**), siempre que **vivas en España** y tus otros ingresos no superen **9.442 euros al año** (11.013 euros si tienes cónyuge a cargo, sumando los de los dos). Desde 2013, ese complemento no puede ser mayor que la pensión no contributiva: 628,80 euros al mes, o 1.068,96 euros si tienes cónyuge a cargo.
+
+> **Desde el 1 de enero de 2027** rigen las cuantías nuevas del [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373): **1.434,90 euros al mes con cónyuge a cargo**, **1.019 euros si vives solo** y **967,30 euros con cónyuge no a cargo** (65 años o más, 14 pagas). El límite de otros ingresos pasa a **9.773 euros al año** (11.399 con cónyuge a cargo). Hasta el 31 de diciembre de 2026 siguen las de 2026.
 
 ## Cuantías de la pensión mínima de jubilación en 2026
 
@@ -51,6 +53,19 @@ Estas son las cuantías del [Real Decreto 241/2026](https://www.boe.es/diario_bo
 | 65 años o más, procedente de gran incapacidad | 1.884,70 €/mes · 26.385,80 €/año | 1.404,30 €/mes · 19.660,20 €/año | 1.333 €/mes · 18.662 €/año |
 
 La cuantía de **menos de 65 años** es la de quien se jubila anticipadamente: se aplica hasta que cumple los 65, y desde entonces pasa a la de 65 o más.
+
+## Cuantías de la pensión mínima de jubilación en 2027
+
+El [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I) fija las cuantías de 2027, con efectos desde el 1 de enero. Las mensuales son en 14 pagas:
+
+<!-- tabla: Pensión mínima de jubilación en 2027, al mes y al año -->
+| Situación | Con cónyuge a cargo | Sin cónyuge (vives solo) | Con cónyuge no a cargo |
+|---|---|---|---|
+| 65 años o más | 1.434,90 €/mes · 20.088,60 €/año | 1.019 €/mes · 14.266 €/año | 967,30 €/mes · 13.542,20 €/año |
+| Menos de 65 años | 1.434,90 €/mes · 20.088,60 €/año | 953,40 €/mes · 13.347,60 €/año | 901,10 €/mes · 12.615,40 €/año |
+| 65 años o más, procedente de gran incapacidad | 2.152 €/mes · 30.128 €/año | 1.528,50 €/mes · 21.399 €/año | 1.450,90 €/mes · 20.312,60 €/año |
+
+El complemento a mínimos de 2027 tiene como tope la no contributiva, que será de **717,50 euros al mes** (10.045 euros al año). El decreto no da la cifra de la no contributiva para dos beneficiarios, así que el tope con cónyuge a cargo de 2026 (1.068,96 euros) no se actualiza aquí.
 
 ### Qué significa cada situación
 
@@ -108,6 +123,19 @@ El mismo real decreto fija las mínimas de las demás pensiones contributivas. A
 | Orfandad (por persona) | 286,50 € |
 | Pensión no contributiva de jubilación o invalidez | 628,80 € |
 
+En 2027, según el mismo decreto, en euros al mes y en 14 pagas:
+
+<!-- tabla: Otras pensiones mínimas contributivas en 2027 (al mes, en 14 pagas) -->
+| Pensión | Cuantía mínima mensual |
+|---|---|
+| Viudedad con cargas familiares | 1.434,90 € |
+| Viudedad con 65 años o más, o con discapacidad del 65 % o más | 1.019 € |
+| Viudedad entre 60 y 64 años | 953,40 € |
+| Viudedad con menos de 60 años | 772,20 € |
+| Incapacidad permanente absoluta (sin cónyuge) | 1.019 € |
+| Orfandad (por persona) | 311,90 € |
+| Pensión no contributiva de jubilación o invalidez | 717,50 € |
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la pensión mínima de jubilación en 2026?
@@ -146,4 +174,4 @@ Tienes que comunicarlo a la Seguridad Social en el plazo de un mes. Si al final 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien reconoce tu pensión y sus complementos. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de noviembre de 2026, cuántas pensiones de jubilación cobran la mínima y enlace a los datos por provincia. 28 de septiembre de 2026, primera versión, con el tope del complemento para quien tiene cónyuge a cargo.*
+*Historial de cambios: 16 de diciembre de 2026, cuantías de las pensiones mínimas de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, cuántas pensiones de jubilación cobran la mínima y enlace a los datos por provincia. 28 de septiembre de 2026, primera versión, con el tope del complemento para quien tiene cónyuge a cargo.*

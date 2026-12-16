@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "qué es complemento brecha de género"
 intencion: informativa
 fase_plan: F2 (artículo n.º 29)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,7 +31,7 @@ fuentes_legales:
 
 # Complemento de brecha de género en 2026: 36,90 euros por hijo, quién lo cobra y cómo se pide
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -48,6 +48,16 @@ fuentes_legales:
 | 2 | 73,80 € | 1.033,20 € |
 | 3 | 110,70 € | 1.549,80 € |
 | 4 o más | 147,60 € | 2.066,40 € |
+
+**En 2027**, el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, artículo 2.2) fija el complemento en **38,20 euros al mes por hijo**, con efectos desde el 1 de enero de 2027:
+
+<!-- tabla: Importe del complemento de brecha de género en 2027 -->
+| Hijos | Al mes (14 pagas) | Al año |
+|---|---|---|
+| 1 | 38,20 € | 534,80 € |
+| 2 | 76,40 € | 1.069,60 € |
+| 3 | 114,60 € | 1.604,40 € |
+| 4 o más | 152,80 € | 2.139,20 € |
 
 El importe de 2026 lo fija el [artículo 12 del Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) y **sube cada año con la revalorización** de las pensiones. El límite de cuatro hijos está en el [artículo 60 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a60).
 
@@ -107,7 +117,7 @@ La ley lo mantiene **mientras la brecha de género de las pensiones de jubilaci�
 
 ### ¿Cuánto es el complemento de brecha de género en 2026?
 
-36,90 euros al mes por hijo, con un máximo de cuatro hijos (147,60 euros al mes), en 14 pagas. Sube cada año con la revalorización de las pensiones.
+36,90 euros al mes por hijo, con un máximo de cuatro hijos (147,60 euros al mes), en 14 pagas. En 2027 será de 38,20 euros por hijo (152,80 con cuatro). Sube cada año con la revalorización de las pensiones.
 
 ### ¿Lo pueden cobrar los hombres?
 
@@ -145,4 +155,4 @@ Si ya cobras una pensión de jubilación, incapacidad permanente o viudedad caus
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, requisitos de los padres más precisos. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, importe del complemento de 2027: 38,20 euros al mes por hijo (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, cifras de la nómina de noviembre de 2026 (Seguridad Social). 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, cuántas pensiones lo cobran y enlace a los datos por provincia. 20 de octubre de 2026, requisitos de los padres más precisos. 28 de septiembre de 2026, primera versión.*
