@@ -34,3 +34,7 @@
 - Seguridad Social, nota de 27/11/2026 (https://revista.seg-social.es/-/mas-de-10-6-millones-de-pensiones-contributivas%C2%A0subiran-el-3-5-por-ciento-y-las-minimas-y-no-contributivas-lo-haran-entre-el-8-8-y-el-14-2-en-2027): contributivas 3,5 % «a falta de confirmación definitiva»; mínimas y no contributivas, incluido el IMV, entre el 8,8 % y el 14,2 % (IMV 14,1 %); 774,5 € al año más para la pensión media de jubilación y 676 € para la media del sistema; 2,1 millones de mínimas, 475.000 PNC; real decreto-ley cuando se conozca el IPC definitivo.
 - Ejemplos: p × 1,035 y p × 0,035 × 14 (1.000 → 1.035 y 490; 1.450 → 1.500,75 y 710,50).
 - Pensión media de jubilación de noviembre de 2026: 1.580,58 € (Excel «Pensiones 11_2026.xlsx»; la nota redondea a 1.580,6).
+
+## 16/12/2026
+- Subida 3,5 %, máxima 3.481 €/mes (48.734 €/año), brecha de género 38,20 €/mes, PNC 10.045 €/año, mínimas (anexo I: 20.088,60 / 14.266,00 / 13.542,20 €/año jubilación 65 años): Real Decreto-ley 46/2026, BOE-A-2026-26373, BOE 16/12/2026, arts. 1-2 y anexo I. Mensuales = anual / 14.
+- IPC definitivo noviembre 2026: 4,0 % (INE, nota IPC1126, 15/12/2026). Media dic-2025 a nov-2026 = 42,2 / 12 = 3,52 %.
