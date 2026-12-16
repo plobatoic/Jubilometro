@@ -10,3 +10,8 @@
 | 6 | Pensiones mínimas 2026: 1.256,60 / 936,20 / 888,70 €/mes | RDL de revalorización 2026 | La Moncloa; CaixaBank | Verificado |
 | 7 | Ejemplos: 1.100 × 50 % = 550 €; complemento 386,20 €; 20 años → 61,40 % → 675,40 € | — | Cálculo propio | Cálculo propio |
 | 8 | Reglas específicas del tope con cónyuge a cargo | Art. 59 LGSS | No detallado en el artículo | Verificado en BOE (27/09/2026) |
+
+## 16/12/2026
+- Mínima de jubilación 65+ 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I, €/año): 20.088,60 / 14.266,00 / 13.542,20; mensual / 14: 1.434,90 / 1.019,00 / 967,30.
+- Límite de ingresos 2027: 9.773 € (sin cónyuge a cargo) y 11.399 € (con cónyuge a cargo).
+- Cifras de 2026 se mantienen como 2026.

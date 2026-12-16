@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "jubilacion transporte"
 intencion: informativa
 fase_plan: F2 (artículo n.º 39)
-fecha_actualizacion: 2026-09-28
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Pensión de viudedad y de jubilación a la vez: se pueden cobrar las dos, con qué límite y qué cambia al jubilarte
 
-*Actualizado el 28 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -48,7 +48,7 @@ Si las dos las paga la Seguridad Social, en la declaración de la renta cuentan 
 
 ## El límite: la pensión máxima para la suma
 
-La suma de todas tus pensiones públicas (Seguridad Social, Clases Pasivas y otras) no puede superar **3.359,60 euros al mes** en 2026 ([artículo 3 del Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)):
+La suma de todas tus pensiones públicas (Seguridad Social, Clases Pasivas y otras) no puede superar **3.359,60 euros al mes** en 2026 (**3.481 euros al mes** desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)) ([artículo 3 del Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)):
 
 - **Si ya cobrabas una pensión y en 2026 se te reconoce la otra**, la nueva se limita a la diferencia entre la que ya cobras (revalorizada) y 3.359,60 euros.
 - **Si las dos se causan a la vez**, se reducen las dos en proporción.
@@ -68,7 +68,7 @@ El porcentaje del **60 %** es para viudos y viudas de **65 años o más que no t
 
 Con dos pensiones, el complemento a mínimos solo existe si **la suma de las dos** es menor que la **mínima más alta** de las dos, y completa hasta esa cifra ([artículo 16 del Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)). Es decir: **no se completan las dos por separado**.
 
-**Ejemplo:** Rosario tiene 67 años, cobra 400 euros de viudedad y le reconocen 500 euros de jubilación. La suma, 900 euros, es menor que la mínima de 65 años o más sin cónyuge (936,20 euros). Si cumple el límite de ingresos, cobra un complemento de **36,20 euros** para llegar a 936,20 en total.
+**Ejemplo:** Rosario tiene 67 años, cobra 400 euros de viudedad y le reconocen 500 euros de jubilación. La suma, 900 euros, es menor que la mínima de 65 años o más sin cónyuge (936,20 euros en 2026; 1.019 en 2027). Si cumple el límite de ingresos, cobra un complemento de **36,20 euros** para llegar a 936,20 en total.
 
 ### Si cobrabas el 70 %
 
@@ -122,4 +122,4 @@ No. Con dos pensiones, el complemento a mínimos solo completa la suma de ambas 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, pensión máxima (3.481 €) y mínima (1.019 €) de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 28 de septiembre de 2026, primera versión.*

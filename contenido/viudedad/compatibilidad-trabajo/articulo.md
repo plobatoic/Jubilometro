@@ -14,7 +14,7 @@ palabras_clave_secundarias:
   - "pensión de viudedad y trabajo irpf"
 intencion: informativa
 fase_plan: F3 (artículo extra de viudedad)
-fecha_actualizacion: 2026-09-29
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -26,7 +26,7 @@ fuentes_legales:
 
 # Viudedad y trabajo en 2026: puedes trabajar cobrando la pensión, pero esto es lo que puede cambiar
 
-*Actualizado el 29 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -51,7 +51,7 @@ Los requisitos del 60 % y del 70 % están en [cuantía de la pensión de viudeda
 
 ## El complemento a mínimos, paso a paso
 
-Si tu viudedad está por debajo de la mínima (709,40 euros al mes con menos de 60 años, 875,90 entre 60 y 64 y 936,20 desde los 65 en 2026), la Seguridad Social la completa, pero solo si tus **otros ingresos** (trabajo, capital, actividades) no pasan de **9.442 euros al año**. Si los pasan, aún cobras la diferencia hasta que tu pensión más esos ingresos alcancen **9.442 euros más la mínima anual** ([artículo 9 del Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)).
+Si tu viudedad está por debajo de la mínima (709,40 euros al mes con menos de 60 años, 875,90 entre 60 y 64 y 936,20 desde los 65 en 2026; en 2027, 772,20, 953,40 y 1.019), la Seguridad Social la completa, pero solo si tus **otros ingresos** (trabajo, capital, actividades) no pasan de **9.442 euros al año** (9.773 en 2027). Si los pasan, aún cobras la diferencia hasta que tu pensión más esos ingresos alcancen **9.442 euros más la mínima anual** ([artículo 9 del Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977)).
 
 **Tienes que avisar**: si a lo largo del año tus ingresos superan el límite, debes comunicarlo al INSS **en un mes**. Si no, te reclamarán lo cobrado de más.
 
@@ -112,4 +112,4 @@ Si tu empresa te paga más de 1.500 euros al año y en total ingresas más de 15
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínimas de viudedad y límite de ingresos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 29 de septiembre de 2026, primera versión.*

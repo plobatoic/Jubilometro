@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "como se calcula la pension de jubilacion en 2027"
 intencion: informativa
 fase_plan: F1 (artículo n.º 22, pilar de Cuánto cobraré)
-fecha_actualizacion: 2026-11-13
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,7 +31,7 @@ fuentes_legales:
 
 # Cómo se calcula la pensión de jubilación en 2026: el nuevo sistema dual de base reguladora
 
-*Actualizado el 13 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -45,8 +45,8 @@ fuentes_legales:
 
 Con límites por arriba y por abajo:
 
-- **No puede superar la pensión máxima**: 3.359,60 euros al mes en 2026, 47.034,40 euros al año.
-- **Si queda por debajo de la pensión mínima**, puedes cobrar el complemento a mínimos si tus ingresos no superan el límite legal (9.442 euros al año en 2026 si no tienes cónyuge a cargo).
+- **No puede superar la pensión máxima**: 3.359,60 euros al mes en 2026, 47.034,40 euros al año (3.481 euros al mes y 48.734 al año desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)).
+- **Si queda por debajo de la pensión mínima**, puedes cobrar el complemento a mínimos si tus ingresos no superan el límite legal (9.442 euros al año en 2026 si no tienes cónyuge a cargo; 9.773 en 2027).
 - Se cobra en **14 pagas**: 12 mensualidades y 2 [pagas extra](/cuanto-cobrare/calendario-pago-pensiones/#las-pagas-extra-junio-y-noviembre), en junio y noviembre.
 
 ## Paso 1: la base reguladora con el sistema dual
@@ -139,7 +139,7 @@ En 2026, los meses 1 a 49 por encima de los 15 años suman un 0,21 % cada uno y 
 
 - **Jubilación anticipada**: la pensión se reduce con un coeficiente por cada mes de adelanto, entre un 2,81 % y un 21 % si es voluntaria (hasta 2 años) y hasta un 30 % si es involuntaria (hasta 4 años). Lo explicamos en [jubilación anticipada voluntaria](/jubilacion/anticipada-voluntaria/) y en [jubilación anticipada involuntaria](/jubilacion/anticipada-involuntaria/).
 - **Jubilación demorada**: si retrasas la jubilación después de tu edad ordinaria, ganas un 4 % por cada año completo, un pago único o una combinación de ambos. Está en [jubilación demorada](/jubilacion/demorada/).
-- **Complemento a mínimos**: si la pensión no llega a la mínima (en 2026, 1.256,60 euros al mes con cónyuge a cargo y 936,20 euros si vives solo, a partir de los 65 años) y tus ingresos no superan el límite, la Seguridad Social te paga la diferencia, con un tope.
+- **Complemento a mínimos**: si la pensión no llega a la mínima (en 2026, 1.256,60 euros al mes con cónyuge a cargo y 936,20 euros si vives solo, a partir de los 65 años; en 2027, 1.434,90 y 1.019 euros) y tus ingresos no superan el límite, la Seguridad Social te paga la diferencia, con un tope.
 - **Complemento para reducir la brecha de género**: una cantidad fija por hijo que se suma a la pensión de uno de los progenitores.
 - **Pensión máxima**: si el resultado supera 3.359,60 euros al mes, se cobra la máxima.
 
@@ -218,4 +218,4 @@ Si la subida de los dos últimos años supera la media de tu convenio y no se de
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien calcula y reconoce tu pensión. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 25 de noviembre de 2026, enlace a las tablas de datos propios. 13 de noviembre de 2026, se incorpora la guía de la base reguladora (bases de cotización, subidas de los dos últimos años, pluriempleo y paro). 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, pensión máxima, mínimas y límite de ingresos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 25 de noviembre de 2026, enlace a las tablas de datos propios. 13 de noviembre de 2026, se incorpora la guía de la base reguladora (bases de cotización, subidas de los dos últimos años, pluriempleo y paro). 28 de septiembre de 2026, primera versión.*

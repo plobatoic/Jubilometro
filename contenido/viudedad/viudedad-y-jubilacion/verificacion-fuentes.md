@@ -10,3 +10,8 @@
 | 6 | Mínima de 65+ sin cónyuge (jubilación y viudedad): 936,20 €/mes | RD 241/2026, anexo I | Texto del BOE | Verificado en BOE |
 | 7 | Un único pagador si ambas las paga la Seguridad Social (a efectos del art. 96 LIRPF) | Ley del IRPF, art. 96 (ficha de «Renta de los jubilados») | Texto del BOE | Verificado en BOE |
 | 8 | Ejemplos (Rosa 900 → 780 €; Rosario 900 → 936,20 €, complemento 36,20 €; Tomás 559,60 €; Manuela 2.000 €) | — | Cálculo propio | Cálculo propio |
+
+## 16/12/2026
+- Máxima 2027: 3.481,00 €/mes, 48.734,00 €/año (RDL 46/2026, BOE-A-2026-26373, art. 1).
+- Mínima de viudedad 65+ 2027: 14.266,00 / 14 = 1.019,00 €/mes (anexo I).
+- El ejemplo de Rosario sigue con las cifras de 2026. Cifras de 2026 se mantienen como 2026.

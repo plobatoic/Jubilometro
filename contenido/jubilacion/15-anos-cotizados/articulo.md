@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "cuánto cobro de jubilación con 15 años cotizados"
 intencion: informativa
 fase_plan: F2 (artículo n.º 19)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-16
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -30,7 +30,7 @@ fuentes_legales:
 
 # Jubilación con 15 años cotizados: cuánto se cobra y ejemplos
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -85,6 +85,15 @@ Pensiones mínimas de jubilación a partir de los 65 años en 2026 ([La Moncloa]
 | Sin cónyuge (hogar unipersonal) | 936,20 € | 13.106,80 € |
 | Con cónyuge no a cargo | 888,70 € | 12.441,80 € |
 
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I), y con un límite de otros ingresos de **9.773 euros al año** (11.399 con cónyuge a cargo):
+
+<!-- tabla: Pensión mínima de jubilación a partir de los 65 años en 2027 -->
+| Situación | Al mes (14 pagas) | Al año |
+|---|---|---|
+| Con cónyuge a cargo | 1.434,90 € | 20.088,60 € |
+| Sin cónyuge (hogar unipersonal) | 1.019 € | 14.266 € |
+| Con cónyuge no a cargo | 967,30 € | 13.542,20 € |
+
 ## Cómo mejorar una pensión de 15 años
 
 - **Cotizar más años**, aunque sea poco tiempo: cada mes suma un 0,19 % a tu porcentaje.
@@ -127,4 +136,4 @@ No. Para el periodo mínimo no se tiene en cuenta la parte proporcional de las p
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, cifra exacta en la meta. 30 de septiembre de 2026, la fuente oficial de las cuantías pasa a ser el Real Decreto 241/2026, que derogó el 39/2026 (las cifras no cambian). 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínima de jubilación y límite de ingresos de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de octubre de 2026, cifra exacta en la meta. 30 de septiembre de 2026, la fuente oficial de las cuantías pasa a ser el Real Decreto 241/2026, que derogó el 39/2026 (las cifras no cambian). 27 de septiembre de 2026, primera versión.*

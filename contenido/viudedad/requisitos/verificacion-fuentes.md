@@ -18,3 +18,7 @@
 | 14 | Parejas con hijos en común: dos años de convivencia sin inscripción (art. 221.2); DT 48.ª (plazo de doce meses) y rehabilitación de la DA 40.ª | Real Decreto-ley 31/2026, de 20 de octubre (BOE-A-2026-21872, BOE de 21/10/2026, en vigor ese día) | Texto oficial del BOE (21/10/2026) | Verificado |
 
 **20/11/2026 · Convalidación:** la Diputación Permanente del Congreso convalidó el 18/11/2026 el Real Decreto-ley 31/2026 (Resolución de 18 de noviembre de 2026, BOE-A-2026-24292, BOE n.º 289 de 20/11/2026). Leído en el texto del BOE. Verificado en BOE.
+
+## 16/12/2026
+- Mínimas de viudedad 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I, €/año): cargas 20.088,60; 65+ o discapacidad 65 % 14.266,00; 60-64 13.347,60; <60 10.810,80. Mensual / 14: 1.434,90; 1.019,00; 953,40; 772,20.
+- Cifras de 2026 se mantienen como 2026.

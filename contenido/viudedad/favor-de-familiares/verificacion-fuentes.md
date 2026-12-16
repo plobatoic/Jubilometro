@@ -18,3 +18,8 @@
 | 14 | Porcentaje de viudedad: 52 % | Mismo dato que en «Cuantía de la pensión de viudedad» | Texto del BOE | Verificado en BOE |
 | 15 | Derecho imprescriptible; efectos desde los tres meses anteriores a la solicitud | LGSS, art. 230 | Texto del BOE | Verificado en BOE |
 | 16 | Ejemplos: 20 % de 1.500 = 300 € → mínimo 651,90 €; 72 % de 1.200 = 864 € | — | Cálculo propio | Cálculo propio |
+
+## 16/12/2026
+- Mínimos 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I, €/año): por beneficiario 4.366,60; uno solo 65+ 10.540,60; uno solo <65 9.934,40; varios 4.366,60 cada uno + 6.444,20 a repartir. Mensual / 14: 311,90; 752,90; 709,60; 311,90 + 460,30.
+- Límite de ingresos para mínimos 2027: 9.773 €/año sin cónyuge a cargo (anexo I).
+- Cifras de 2026 se mantienen como 2026.

@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "que es pension en favor de familiares"
 intencion: informativa
 fase_plan: F3 (artículo n.º 44)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Pensión en favor de familiares en 2026: qué hijos, hermanos, nietos, padres o abuelos la cobran y cuánto es
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -76,7 +76,17 @@ Además, cada tipo de familiar tiene su requisito propio. Los hijos y hermanos d
 | Un solo beneficiario menor de 65 años, sin viudos ni huérfanos pensionistas | 9.126,60 € | 651,90 € |
 | Varios beneficiarios, sin viudos ni huérfanos pensionistas | 4.011 € cada uno + 5.920,60 € a repartir | 286,50 € + 422,90 € a repartir |
 
-Cuantías del [Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (anexo I). Para cobrar el mínimo, tus ingresos no pueden superar **9.442 euros al año** en 2026; lo explicamos en [complemento a mínimos](/cuanto-cobrare/complemento-a-minimos/).
+Cuantías del [Real Decreto 241/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (anexo I). Para cobrar el mínimo, tus ingresos no pueden superar **9.442 euros al año** en 2026 (**9.773** en 2027); lo explicamos en [complemento a mínimos](/cuanto-cobrare/complemento-a-minimos/).
+
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I):
+
+<!-- tabla: Pensiones mínimas en favor de familiares en 2027 (14 pagas) -->
+| Situación | Mínimo al año | Mínimo al mes |
+|---|---|---|
+| Por cada beneficiario | 4.366,60 € | 311,90 € |
+| Un solo beneficiario de 65 años o más, sin viudos ni huérfanos pensionistas | 10.540,60 € | 752,90 € |
+| Un solo beneficiario menor de 65 años, sin viudos ni huérfanos pensionistas | 9.934,40 € | 709,60 € |
+| Varios beneficiarios, sin viudos ni huérfanos pensionistas | 4.366,60 € cada uno + 6.444,20 € a repartir | 311,90 € + 460,30 € a repartir |
 
 ## Ejemplos
 
@@ -129,4 +139,4 @@ Para los nietos, hermanos, padres y abuelos, uno de los requisitos es no tener d
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, precisión en la respuesta rápida. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínimas de las pensiones en favor de familiares de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de octubre de 2026, precisión en la respuesta rápida. 29 de septiembre de 2026, primera versión.*

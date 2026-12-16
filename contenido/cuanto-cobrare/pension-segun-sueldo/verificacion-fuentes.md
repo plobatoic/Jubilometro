@@ -15,3 +15,7 @@
 | 11 | Tablas: pensión = base × 300 ÷ 350 × porcentaje (1.500 → 1.285,71; 2.000 → 1.714,29; 2.500 → 2.142,86; 3.000 → 2.571,43; 4.000 → 3.428,57, limitada a 3.359,60; 5.101,20 → 4.372,46); 25 años: × 0,7378; 15 años: × 0,5. Al año: base × 12 (1.285,71 × 14 = 17.999,94 por el redondeo mensual; se indica 18.000) | — | Cálculo propio | Cálculo propio |
 | 12 | Complemento a mínimos del ejemplo: 936,20 − 642,86 = 293,34; 936,20 − 857,14 = 79,06 | — | Cálculo propio | Cálculo propio |
 | 13 | Javier: (120 × 3.000 + 180 × 1.800) ÷ 350 = 1.954,29 (sistema nuevo: 687.600 ÷ 352,33 = 1.951,58, menor) | — | Cálculo propio | Cálculo propio |
+
+## 16/12/2026
+- 2027 (RDL 46/2026, BOE-A-2026-26373): mínima 65+ sin cónyuge 14.266,00 / 14 = 1.019,00 €/mes (anexo I); límite de ingresos 9.773 €/año (anexo I); máxima 3.481,00 €/mes (art. 1).
+- Las tablas y ejemplos (293,34 y 79,06 €) siguen siendo de 2026.

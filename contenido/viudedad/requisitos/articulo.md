@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pension de viudedad quien tiene derecho"
 intencion: informativa
 fase_plan: F1 (artículo n.º 37a)
-fecha_actualizacion: 2026-11-20
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Requisitos de la pensión de viudedad en 2026: quién puede cobrarla y qué tiene que haber cotizado el fallecido
 
-*Actualizado el 20 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -119,6 +119,16 @@ Si la pensión resultante es baja y cumples los requisitos de ingresos, la Segur
 | Entre 60 y 64 años | 875,90 € |
 | Menos de 60 años | 709,40 € |
 
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, anexo I), las mínimas mensuales son:
+
+<!-- tabla: Pensión mínima de viudedad en 2027 (al mes, 14 pagas) -->
+| Situación | Mínima mensual |
+|---|---|
+| Con cargas familiares | 1.434,90 € |
+| 65 años o más, o discapacidad del 65 % o más | 1.019 € |
+| Entre 60 y 64 años | 953,40 € |
+| Menos de 60 años | 772,20 € |
+
 Todas las cifras de la mínima y sus requisitos están en [pensión mínima de jubilación](/cuanto-cobrare/pension-minima/) (las de viudedad, en la misma tabla).
 
 <!-- calculadora-web:viudedad -->
@@ -183,4 +193,4 @@ No. Se cobra a cualquier edad. La edad solo influye en la pensión mínima y en 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien reconoce la pensión de viudedad. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20). 21 de octubre de 2026, el Real Decreto-ley 31/2026 ya está en el BOE: requisitos nuevos de las parejas con hijos en común y plazos para pedirla. 20 de octubre de 2026, aviso del real decreto-ley aprobado el 20 de octubre para parejas con hijos en común no inscritas (pendiente del BOE); redacción del aviso; meta más clara. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínimas de viudedad de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20). 21 de octubre de 2026, el Real Decreto-ley 31/2026 ya está en el BOE: requisitos nuevos de las parejas con hijos en común y plazos para pedirla. 20 de octubre de 2026, aviso del real decreto-ley aprobado el 20 de octubre para parejas con hijos en común no inscritas (pendiente del BOE); redacción del aviso; meta más clara. 28 de septiembre de 2026, primera versión.*

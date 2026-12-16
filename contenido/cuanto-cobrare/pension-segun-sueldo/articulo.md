@@ -9,7 +9,7 @@ palabra_clave_principal: cuánto cobraré de pensión según mi sueldo
 palabras_clave_secundarias:
 intencion: informativa
 fase_plan: F2 (artículo n.º 30)
-fecha_actualizacion: 2026-09-28
+fecha_actualizacion: 2026-12-16
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -21,7 +21,7 @@ fuentes_legales:
 
 # Cuánto cobraré de pensión si gano 1.500, 2.000 o 3.000 euros: tabla por sueldo y años cotizados
 
-*Actualizado el 28 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -69,6 +69,8 @@ Con menos años cotizados cobras solo un porcentaje de la base reguladora: el **
 | 5.101,20 € (máxima) | 2.186,23 € | 3.226 € | 3.359,60 € (máxima) |
 
 (\*) Por debajo de la **pensión mínima** de 2026 para mayores de 65 años sin cónyuge (936,20 euros al mes). Si tus otros ingresos no pasan de 9.442 euros al año, la Seguridad Social te paga la diferencia con el [complemento a mínimos](/cuanto-cobrare/complemento-a-minimos/): 293,34 euros al mes en el primer caso y 79,06 en el segundo.
+
+En 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026), la mínima de 65 años o más sin cónyuge será de 1.019 euros al mes, el límite de otros ingresos de 9.773 euros al año y la pensión máxima de 3.481 euros al mes. Las tablas de arriba son de 2026.
 
 <!-- calculadora-web:pension -->
 
@@ -129,4 +131,4 @@ No necesariamente. Cuenta la media de las bases de los últimos 25 años, así q
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 25 de noviembre de 2026, enlace a las tablas de datos propios. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 16 de diciembre de 2026, mínima, límite de ingresos y máxima de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 25 de noviembre de 2026, enlace a las tablas de datos propios. 28 de septiembre de 2026, primera versión.*
