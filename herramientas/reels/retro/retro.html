@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- Plantilla «dibujos retro» (Érase una vez… tu pensión). Misma interfaz que plantilla.html:
+     window.__init(datos), window.__frame(t), window.__eventos(). Todo dibujado aquí (CSS + SVG), sin material de terceros. -->
+<style>
+  @font-face { font-family: "Lobster"; src: url("fuentes/lobster.ttf"); }
+  @font-face { font-family: "Titan One"; src: url("fuentes/titan-one.ttf"); }
+  @font-face { font-family: "Fredoka"; src: url("fuentes/fredoka-600.ttf"); font-weight: 600; }
+  @font-face { font-family: "Fredoka"; src: url("fuentes/fredoka-700.ttf"); font-weight: 700; }
+  @font-face { font-family: "Caveat Brush"; src: url("fuentes/caveat-brush.ttf"); }
+  @font-face { font-family: "Patrick Hand"; src: url("fuentes/patrick-hand.ttf"); }
+  :root {
+    --tinta: #3b2618; --crema: #f7ead0; --papel: #f3e2bd; --naranja: #ec9a35; --naranja2: #f6c264;
+    --rojo: #c8402e; --azul: #2f5d9e; --marino: #1f3361; --verde: #2f8f7f; --oliva: #6c7a37; --amarillo: #ffd23f;
+    --tiza: #f4f1e6; --pizarra: #2f5a47;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  body { font-family: "Fredoka", sans-serif; color: var(--tinta); -webkit-font-smoothing: antialiased; }
+  #lienzo { position: absolute; inset: 0; overflow: hidden; }
+  #escenario { position: absolute; inset: 0; }
+  .escena { position: absolute; inset: 0; overflow: hidden; visibility: hidden; }
+  .escena > * { position: absolute; }
+  .escena .capa { position: absolute; inset: 0; }
+  .tv, .titulo, .personaje, .foto, .cartilla, .pizarra, .luna, .gancho, .camara { position: absolute; }
+
+  /* ---------- Fondos ---------- */
+  .fondo-salon { background: #e9973c; }
+  .fondo-salon::before { content: ""; position: absolute; inset: 0 0 34% 0;
+    background: radial-gradient(circle at 25% 25%, #f5bb62 0 13px, transparent 14px) 0 0 / 64px 64px,
+                radial-gradient(circle at 75% 75%, #f5bb62 0 13px, transparent 14px) 0 0 / 64px 64px, #e9973c; }
+  .fondo-salon::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 34%;
+    background: repeating-linear-gradient(90deg, #7a4f2c 0 176px, #6a4325 176px 180px), #7a4f2c; border-top: 14px solid #5a3820; }
+  .fondo-rayos { background: #f2a63c; }
+  .fondo-rayos .rayos { position: absolute; left: -900px; top: -360px; width: 2880px; height: 2880px; border-radius: 50%;
+    background: repeating-conic-gradient(from var(--rot, 0deg), #f0a136 0 7.5deg, #f8c766 7.5deg 15deg); }
+  .fondo-rayos .halo { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, rgba(255,240,200,.55), rgba(255,240,200,0) 55%); }
+  .fondo-papel { background: radial-gradient(circle at 25% 25%, #ecd3a0 0 6px, transparent 7px) 0 0 / 46px 46px, radial-gradient(circle at 75% 75%, #ecd3a0 0 6px, transparent 7px) 0 0 / 46px 46px, #f4e1b9; }
+  .fondo-aula { background: #a8d4bf; }
+  .fondo-aula::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%;
+    background: repeating-linear-gradient(90deg, #8a5a33 0 150px, #77492a 150px 154px), #8a5a33; border-top: 14px solid #5e3b1f; }
+  .fondo-noche { background: linear-gradient(#152448, #2b417a 70%, #3a5291); }
+  .fondo-noche::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 26%;
+    background: repeating-linear-gradient(90deg, #4a3322 0 150px, #3f2b1c 150px 154px), #4a3322; border-top: 14px solid #2f2015; }
+  .fondo-cuartel { background: #d8c296; }
+  .fondo-cuartel::before { content: ""; position: absolute; inset: 0 0 30% 0;
+    background: repeating-linear-gradient(0deg, transparent 0 58px, rgba(120,90,50,.35) 58px 62px),
+                repeating-linear-gradient(90deg, transparent 0 118px, rgba(120,90,50,.25) 118px 122px); }
+  .fondo-cuartel::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: #a98a5c; border-top: 12px solid #8a6d44; }
+  .estrella { position: absolute; color: #fff6cf; font-family: "Titan One"; }
+
+  /* ---------- Piezas ---------- */
+  .contorno { border: 8px solid var(--tinta); border-radius: 26px; box-shadow: 10px 12px 0 rgba(59,38,24,.35); }
+  .rotulo { font-family: "Titan One"; color: var(--crema); -webkit-text-stroke: 10px var(--tinta); paint-order: stroke fill; letter-spacing: 1px; text-shadow: 7px 8px 0 rgba(59,38,24,.45); }
+  .lobster { font-family: "Lobster"; color: var(--rojo); -webkit-text-stroke: 9px var(--crema); paint-order: stroke fill; text-shadow: 6px 7px 0 rgba(59,38,24,.5); }
+  .gancho { left: 40px; right: 40px; top: 250px; text-align: center; }
+  .gancho .l1 { font-family: "Titan One"; font-size: 92px; line-height: 1.05; color: #fff8e6; -webkit-text-stroke: 12px var(--tinta); paint-order: stroke fill; text-shadow: 8px 9px 0 rgba(59,38,24,.5); }
+  .gancho .l2 { font-family: "Lobster"; font-size: 92px; line-height: 1.05; color: var(--amarillo); -webkit-text-stroke: 11px var(--tinta); paint-order: stroke fill; text-shadow: 7px 8px 0 rgba(59,38,24,.5); margin-top: 10px; }
+
+  /* Tele retro */
+  .tv { width: 760px; height: 620px; }
+  .tv .antena { position: absolute; left: 50%; top: -150px; width: 10px; height: 170px; background: var(--tinta); border-radius: 5px; transform-origin: 50% 100%; }
+  .tv .antena.a { transform: rotate(-28deg); } .tv .antena.b { transform: rotate(26deg); }
+  .tv .antena::after { content: ""; position: absolute; top: -14px; left: -9px; width: 28px; height: 28px; border-radius: 50%; background: var(--rojo); border: 6px solid var(--tinta); }
+  .tv .caja { position: absolute; inset: 0; background: linear-gradient(#a8693a, #8b532b); border: 10px solid var(--tinta); border-radius: 46px; box-shadow: 14px 16px 0 rgba(59,38,24,.4); }
+  .tv .marco { position: absolute; left: 36px; top: 36px; width: 520px; height: 430px; background: #d9c7a3; border: 8px solid var(--tinta); border-radius: 40px; }
+  .tv .pantalla { position: absolute; left: 62px; top: 62px; width: 468px; height: 378px; border-radius: 52px / 46px; overflow: hidden; background: #26302c; border: 7px solid var(--tinta); }
+  .tv .pantalla .brillo { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.28), rgba(255,255,255,0) 45%), repeating-linear-gradient(0deg, rgba(0,0,0,.12) 0 2px, transparent 2px 5px); pointer-events: none; z-index: 5; }
+  .tv .pantalla .estatica { position: absolute; inset: 0; z-index: 4; opacity: 0; }
+  .tv .panel { position: absolute; right: 34px; top: 40px; width: 150px; height: 420px; }
+  .tv .boton { width: 92px; height: 92px; margin: 14px auto 26px; border-radius: 50%; background: #e2d3b2; border: 8px solid var(--tinta); position: relative; }
+  .tv .boton::after { content: ""; position: absolute; left: 34px; top: 6px; width: 10px; height: 32px; background: var(--tinta); border-radius: 5px; }
+  .tv .rejilla { width: 108px; height: 150px; margin: 0 auto; border: 6px solid var(--tinta); border-radius: 14px; background: repeating-linear-gradient(0deg, #6b3e1f 0 8px, #caa86f 8px 16px); }
+  .tv .placa { position: absolute; left: 140px; bottom: 34px; width: 310px; height: 76px; background: #efe2c4; border: 7px solid var(--tinta); border-radius: 14px;
+    font-family: "Titan One"; font-size: 40px; line-height: 62px; text-align: center; color: var(--tinta); letter-spacing: 3px; }
+  .tv .pata { position: absolute; bottom: -70px; width: 26px; height: 80px; background: var(--tinta); border-radius: 8px; }
+  .tv .pata.a { left: 120px; transform: rotate(10deg); } .tv .pata.b { right: 120px; transform: rotate(-10deg); }
+
+  /* Cartel de título (érase una vez) */
+  .titulo { width: 760px; height: 760px; }
+  .titulo > *, .cartilla > * { position: absolute; }
+  .titulo .disco { position: absolute; inset: 60px; border-radius: 50%; background: var(--crema); border: 12px solid var(--tinta); box-shadow: 14px 16px 0 rgba(59,38,24,.35); }
+  .titulo .disco::after { content: ""; position: absolute; inset: 22px; border-radius: 50%; border: 7px dashed var(--verde); }
+  .titulo .erase { position: absolute; left: -80px; right: -80px; top: 220px; text-align: center; font-size: 118px; line-height: 1; }
+  .titulo .cinta { position: absolute; left: 70px; right: 70px; top: 360px; height: 150px; background: var(--verde); border: 10px solid var(--tinta); border-radius: 16px;
+    font-family: "Titan One"; font-size: 80px; line-height: 128px; color: var(--crema); text-align: center; white-space: nowrap; box-shadow: 8px 10px 0 rgba(59,38,24,.35); }
+  .titulo .cap { position: absolute; left: 0; right: 0; top: 540px; text-align: center; font-family: "Fredoka"; font-weight: 700; font-size: 44px; color: var(--tinta); }
+
+  /* Pizarra */
+  .pizarra { width: 980px; height: 760px; background: radial-gradient(ellipse at 40% 30%, #3a6b55, #2a4f3e 70%); border: 26px solid #8a5a2e; border-radius: 18px;
+    box-shadow: inset 0 0 0 6px var(--tinta), 0 0 0 6px var(--tinta), 14px 16px 0 rgba(59,38,24,.35); }
+  .pizarra::after { content: ""; position: absolute; left: 60px; right: 60px; bottom: -26px; height: 18px; background: #6e4322; border-radius: 6px; }
+  .tiza { font-family: "Caveat Brush"; color: var(--tiza); text-shadow: 0 0 2px rgba(255,255,255,.5); }
+  .tiza.amarilla { color: #ffe27a; } .tiza.rosa { color: #ffb3ad; } .tiza.verde { color: #b9f2c9; }
+  .raya { position: absolute; height: 6px; background: rgba(244,241,230,.85); border-radius: 3px; }
+
+  /* Tarjetas, sellos, cintas */
+  .tarjeta { background: var(--crema); border: 9px solid var(--tinta); border-radius: 30px; box-shadow: 12px 14px 0 rgba(59,38,24,.35); padding: 34px 44px; }
+  .sello { font-family: "Titan One"; color: var(--rojo); border: 12px solid var(--rojo); border-radius: 22px; padding: 4px 30px; background: rgba(255,250,235,.25); letter-spacing: 2px; }
+  .cinta { font-family: "Titan One"; color: var(--crema); background: var(--rojo); border: 9px solid var(--tinta); border-radius: 18px; padding: 8px 40px; box-shadow: 9px 10px 0 rgba(59,38,24,.35); text-align: center; }
+  .cinta.verde { background: var(--verde); } .cinta.azul { background: var(--azul); } .cinta.amarilla { background: var(--amarillo); color: var(--tinta); }
+  .etiqueta { font-family: "Fredoka"; font-weight: 700; color: var(--tinta); background: #fff7e4; border: 7px solid var(--tinta); border-radius: 999px; padding: 6px 30px; box-shadow: 7px 8px 0 rgba(59,38,24,.3); }
+  .cifra { font-family: "Titan One"; line-height: 1; -webkit-text-stroke: 12px var(--tinta); paint-order: stroke fill; text-shadow: 8px 9px 0 rgba(59,38,24,.45); }
+  .cartilla { width: 460px; height: 600px; background: linear-gradient(135deg, #7d8a43, #5f6c2f); border: 10px solid var(--tinta); border-radius: 22px 34px 34px 22px; box-shadow: 14px 16px 0 rgba(59,38,24,.4); }
+  .cartilla::before { content: ""; position: absolute; left: 30px; top: 0; bottom: 0; width: 10px; background: rgba(59,38,24,.45); }
+  .cartilla .t { position: absolute; left: 50px; right: 20px; top: 330px; text-align: center; font-family: "Titan One"; font-size: 54px; line-height: 1.05; color: #f1e3b5; -webkit-text-stroke: 6px var(--tinta); paint-order: stroke fill; }
+  .cartilla .emblema { position: absolute; left: 50%; top: 80px; width: 190px; height: 190px; margin-left: -80px; border-radius: 50%; border: 9px solid #f1e3b5; display: grid; place-items: center; font-family: "Titan One"; font-size: 120px; color: #f1e3b5; }
+  .foto { background: #fbf4e3; border: 8px solid var(--tinta); padding: 22px 22px 90px; box-shadow: 12px 14px 0 rgba(59,38,24,.35); }
+  .foto .img { position: relative; width: 100%; height: 100%; overflow: hidden; border: 5px solid var(--tinta); filter: sepia(.75) contrast(.95) brightness(1.02); }
+  .foto .pie { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-family: "Caveat Brush"; font-size: 54px; color: #4a3020; }
+  .senal { width: 360px; height: 320px; }
+  .fila { display: flex; align-items: center; gap: 26px; font-family: "Fredoka"; font-weight: 700; font-size: 54px; line-height: 1.1; }
+  .fila .ic { flex: 0 0 92px; height: 92px; border-radius: 50%; border: 8px solid var(--tinta); display: grid; place-items: center; font-family: "Titan One"; font-size: 56px; color: #fff; }
+  .ic.si { background: var(--verde); } .ic.no { background: var(--rojo); }
+  .bocadillo { background: #fff; border: 9px solid var(--tinta); border-radius: 46px; padding: 26px 40px; box-shadow: 10px 12px 0 rgba(59,38,24,.3); }
+  .bocadillo::after { content: ""; position: absolute; left: 90px; bottom: -48px; width: 0; height: 0; border: 26px solid transparent; border-top: 40px solid var(--tinta); }
+  .luna { width: 190px; height: 190px; border-radius: 50%; background: #fff1b8; box-shadow: 0 0 60px 20px rgba(255,241,184,.35), inset -30px -10px 0 #f0dc8c; border: 7px solid #e8d48a; }
+
+  /* Personajes */
+  .personaje { width: 300px; height: 620px; transform-origin: 50% 100%; }
+  .personaje svg { width: 100%; height: 100%; overflow: visible; }
+
+  /* ---------- Capas globales ---------- */
+  #grano { position: absolute; inset: 0; pointer-events: none; opacity: .13; mix-blend-mode: multiply; z-index: 50; }
+  #vineta { position: absolute; inset: 0; pointer-events: none; z-index: 51; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(60,30,10,.42) 100%); }
+  #rayones { position: absolute; inset: 0; pointer-events: none; z-index: 52; }
+  #rayones i { position: absolute; top: 0; bottom: 0; width: 2px; background: rgba(255,248,230,.55); }
+  #parpadeo { position: absolute; inset: 0; pointer-events: none; z-index: 53; background: #fff3d6; opacity: 0; mix-blend-mode: soft-light; }
+  #iris { position: absolute; z-index: 40; border-radius: 50%; border: 16px solid var(--tinta); pointer-events: none; display: none; }
+
+  /* Subtítulos */
+  #subtitulos { position: absolute; left: 60px; right: 60px; top: 1290px; height: 160px; z-index: 60; display: flex; align-items: center; justify-content: center; text-align: center; }
+  #subtitulos .bloque { font-family: "Fredoka"; font-weight: 700; font-size: 70px; line-height: 1.08; text-transform: uppercase; color: #fffaf0;
+    -webkit-text-stroke: 13px var(--tinta); paint-order: stroke fill; text-shadow: 6px 7px 0 rgba(59,38,24,.55); letter-spacing: 1px; }
+  #subtitulos span { display: inline-block; transform-origin: 50% 70%; }
+  #subtitulos span.ahora { color: var(--amarillo); }
+  .fuente { left: 140px; right: 140px; top: 1468px; text-align: center; font-family: "Fredoka"; font-weight: 600; font-size: 25px; color: #fff7e6;
+    background: rgba(59,38,24,.78); border-radius: 14px; padding: 7px 16px; }
+  body.portada #subtitulos, body.portada #rayones { display: none; }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div id="escenario"></div>
+  <div id="iris"></div>
+  <canvas id="grano" width="540" height="960"></canvas>
+  <div id="vineta"></div>
+    <div id="parpadeo"></div>
+  <div id="subtitulos"></div>
+</div>
+<script>
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+  const salida = (x) => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+  const rebote = (x) => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+  const botecito = (x) => { x = clamp(x); const n = 7.5625, d = 2.75;
+    if (x < 1 / d) return n * x * x; if (x < 2 / d) return n * (x -= 1.5 / d) * x + 0.75; if (x < 2.5 / d) return n * (x -= 2.25 / d) * x + 0.9375; return n * (x -= 2.625 / d) * x + 0.984375; };
+  const fmt = (v, dec) => v.toLocaleString("es-ES", { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: "always" });
+  function azar(semilla) { let a = semilla >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  const ruidoF = (f, k) => azar(f * 7919 + k * 104729)();
+
+  let D = null, escenas = [], subt = null, personajes = [];
+
+  // ---------- Personaje dibujado (SVG). tipo: abuelo | soldado ; extra: gorro (de dormir) ----------
+  const COL = {
+    abuelo: { piel: "#f4c6a0", sombra: "#e2a57f", pelo: "#efebe4", bigote: "#efebe4", camisa: "#fbf5e8", manga: "#fbf5e8", chaleco: "#2f5d9e", pantalon: "#70492b", zapato: "#3b2618" },
+    soldado: { piel: "#f4c6a0", sombra: "#e2a57f", pelo: "#5a3a22", bigote: "#5a3a22", camisa: "#76843d", manga: "#76843d", chaleco: null, pantalon: "#66732f", zapato: "#2b1c10" },
+  };
+  function personajeSVG(tipo, extra) {
+    const c = COL[tipo] || COL.abuelo, T = "#3b2618", W = 6;
+    const brazo = (lado) => `
+      <g class="brazo${lado}" transform="translate(${lado === "I" ? 90 : 210},252)">
+        <rect x="-17" y="-12" width="34" height="98" rx="17" fill="${c.manga}" stroke="${T}" stroke-width="${W}"/>
+        <g class="ante${lado}" transform="translate(0,82)">
+          <rect x="-15" y="-6" width="30" height="80" rx="15" fill="${c.manga}" stroke="${T}" stroke-width="${W}"/>
+          <rect x="-16" y="56" width="32" height="14" rx="5" fill="${tipo === "soldado" ? "#5d6a2c" : "#e9e1cf"}" stroke="${T}" stroke-width="5"/>
+          <g class="mano${lado}" transform="translate(0,88)">
+            <g class="pulgar" style="display:none"><rect x="-8" y="-48" width="16" height="40" rx="8" fill="${c.piel}" stroke="${T}" stroke-width="5"/></g>
+            <rect class="dedo" x="-6" y="0" width="12" height="40" rx="6" fill="${c.piel}" stroke="${T}" stroke-width="5" style="display:none"/>
+            <circle r="20" fill="${c.piel}" stroke="${T}" stroke-width="${W}"/>
+            <path d="M${lado === "I" ? 8 : -8},-6 q${lado === "I" ? 14 : -14},2 ${lado === "I" ? 12 : -12},14" fill="none" stroke="${T}" stroke-width="4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>`;
+    const torso = tipo === "soldado"
+      ? `<path d="M84,236 Q150,214 216,236 L226,402 Q150,416 74,402 Z" fill="${c.camisa}" stroke="${T}" stroke-width="${W}"/>
+         <path d="M128,232 L150,262 L172,232" fill="none" stroke="${T}" stroke-width="5"/>
+         <rect x="98" y="280" width="40" height="34" rx="5" fill="#68753a" stroke="${T}" stroke-width="4"/>
+         <rect x="162" y="280" width="40" height="34" rx="5" fill="#68753a" stroke="${T}" stroke-width="4"/>
+         <circle cx="150" cy="300" r="5" fill="${T}"/><circle cx="150" cy="340" r="5" fill="${T}"/>
+         <rect x="78" y="372" width="144" height="22" fill="#4b3420" stroke="${T}" stroke-width="4"/><rect x="138" y="368" width="24" height="30" rx="3" fill="#d8b24a" stroke="${T}" stroke-width="4"/>`
+      : `<path d="M84,236 Q150,214 216,236 L226,402 Q150,416 74,402 Z" fill="${c.camisa}" stroke="${T}" stroke-width="${W}"/>
+         <path d="M84,236 Q110,226 132,226 L140,408 Q104,406 74,402 Z" fill="${c.chaleco}" stroke="${T}" stroke-width="${W}" stroke-linejoin="round"/>
+         <path d="M216,236 Q190,226 168,226 L160,408 Q196,406 226,402 Z" fill="${c.chaleco}" stroke="${T}" stroke-width="${W}" stroke-linejoin="round"/>
+         <path d="M132,226 L150,256 L168,226" fill="#fff" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+         <circle cx="133" cy="300" r="6" fill="#f0e2c0" stroke="${T}" stroke-width="3"/><circle cx="134" cy="346" r="6" fill="#f0e2c0" stroke="${T}" stroke-width="3"/>`;
+    const pelo = tipo === "soldado"
+      ? `<path d="M80,140 Q78,96 104,78 L110,118 Q96,126 92,150 Z" fill="${c.pelo}" stroke="${T}" stroke-width="5"/>
+         <path d="M220,140 Q222,96 196,78 L190,118 Q204,126 208,150 Z" fill="${c.pelo}" stroke="${T}" stroke-width="5"/>
+         <g class="gorra"><path d="M70,96 Q78,36 150,32 Q222,36 230,96 Z" fill="#6f7d38" stroke="${T}" stroke-width="${W}" stroke-linejoin="round"/>
+         <path d="M66,94 Q150,80 234,94 L240,110 Q150,96 60,110 Z" fill="#55612a" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+         <circle cx="150" cy="66" r="12" fill="#d8b24a" stroke="${T}" stroke-width="4"/></g>`
+      : `<path d="M78,150 Q60,120 84,104 Q80,86 102,86 Q104,112 98,136 Q92,150 82,156 Z" fill="${c.pelo}" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+         <path d="M222,150 Q240,120 216,104 Q220,86 198,86 Q196,112 202,136 Q208,150 218,156 Z" fill="${c.pelo}" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+         <ellipse cx="128" cy="92" rx="22" ry="11" fill="#fff" opacity=".55" transform="rotate(-18 128 92)"/>`;
+    const gafas = tipo === "abuelo"
+      ? `<g fill="rgba(255,255,255,.18)" stroke="${T}" stroke-width="6"><circle cx="122" cy="142" r="25"/><circle cx="178" cy="142" r="25"/></g><path d="M147,140 Q150,134 153,140" fill="none" stroke="${T}" stroke-width="5"/>
+         <path d="M97,140 L80,136 M203,140 L220,136" stroke="${T}" stroke-width="5"/>` : "";
+    const gorro = extra === "gorro"
+      ? `<g><path d="M78,106 Q96,24 170,22 Q236,30 262,96 Q268,120 250,128 Q238,74 206,66 Q228,96 222,112 Z" fill="#2f6fae" stroke="${T}" stroke-width="${W}" stroke-linejoin="round"/>
+         <path d="M120,60 Q170,40 214,62 M96,84 Q160,58 236,88" fill="none" stroke="#9cc3e8" stroke-width="9" stroke-linecap="round"/>
+         <path d="M72,112 Q150,82 228,112 L224,126 Q150,100 76,126 Z" fill="#f7ead0" stroke="${T}" stroke-width="5"/><circle cx="254" cy="128" r="18" fill="#f7ead0" stroke="${T}" stroke-width="5"/></g>` : "";
+    return `<svg viewBox="0 0 300 620">
+      <ellipse cx="150" cy="606" rx="120" ry="14" fill="rgba(59,38,24,.25)"/>
+      <g class="cuerpo">
+        <g class="piernas">
+          <rect x="100" y="392" width="44" height="196" rx="14" fill="${c.pantalon}" stroke="${T}" stroke-width="${W}"/>
+          <rect x="156" y="392" width="44" height="196" rx="14" fill="${c.pantalon}" stroke="${T}" stroke-width="${W}"/>
+          <ellipse cx="114" cy="594" rx="34" ry="15" fill="${c.zapato}" stroke="${T}" stroke-width="4"/>
+          <ellipse cx="186" cy="594" rx="34" ry="15" fill="${c.zapato}" stroke="${T}" stroke-width="4"/>
+        </g>
+        <g class="tronco">
+          ${torso}
+          <rect x="134" y="200" width="32" height="36" fill="${c.sombra}" stroke="${T}" stroke-width="5"/>
+          <g class="cabeza">
+            <circle cx="78" cy="150" r="16" fill="${c.piel}" stroke="${T}" stroke-width="${W}"/><circle cx="222" cy="150" r="16" fill="${c.piel}" stroke="${T}" stroke-width="${W}"/>
+            <ellipse cx="150" cy="140" rx="74" ry="76" fill="${c.piel}" stroke="${T}" stroke-width="${W}"/>
+            ${pelo}
+            <circle cx="104" cy="172" r="15" fill="#ec8f80" opacity=".45"/><circle cx="196" cy="172" r="15" fill="#ec8f80" opacity=".45"/>
+            <g class="ojos"><circle cx="122" cy="143" r="9" fill="${T}"/><circle cx="178" cy="143" r="9" fill="${T}"/><circle cx="125" cy="139" r="3" fill="#fff"/><circle cx="181" cy="139" r="3" fill="#fff"/></g>
+            <g class="parpados" style="display:none"><path d="M110,144 Q122,150 134,144" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/><path d="M166,144 Q178,150 190,144" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/></g>
+            <g class="feliz-ojos" style="display:none"><path d="M110,148 Q122,134 134,148" fill="none" stroke="${T}" stroke-width="6" stroke-linecap="round"/><path d="M166,148 Q178,134 190,148" fill="none" stroke="${T}" stroke-width="6" stroke-linecap="round"/></g>
+            ${gafas}
+            <g class="cejas"><path class="cejaI" d="M104,108 Q122,98 138,106" fill="none" stroke="${tipo === "abuelo" ? "#d9d3c8" : c.pelo}" stroke-width="10" stroke-linecap="round"/>
+              <path class="cejaD" d="M162,106 Q178,98 196,108" fill="none" stroke="${tipo === "abuelo" ? "#d9d3c8" : c.pelo}" stroke-width="10" stroke-linecap="round"/></g>
+            <ellipse cx="150" cy="166" rx="14" ry="12" fill="${c.sombra}" stroke="${T}" stroke-width="4"/>
+            <g class="bocas">
+              <path class="b-feliz" d="M128,196 Q150,218 172,196" fill="#8a2f25" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+              <path class="b-preocupado" d="M130,206 Q150,194 170,206" fill="none" stroke="${T}" stroke-width="6" stroke-linecap="round" style="display:none"/>
+              <g class="b-sorpresa" style="display:none"><ellipse cx="150" cy="210" rx="17" ry="20" fill="#4a1712" stroke="${T}" stroke-width="5"/><ellipse cx="150" cy="221" rx="9" ry="5" fill="#c9544a"/></g>
+              <path class="b-serio" d="M134,202 L166,202" stroke="${T}" stroke-width="6" stroke-linecap="round" style="display:none"/>
+            </g>
+            <path d="M116,186 Q132,170 150,180 Q168,170 184,186 Q176,198 160,192 Q150,198 140,192 Q124,198 116,186 Z" fill="${c.bigote}" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+            ${gorro}
+          </g>
+          ${brazo("I")}${brazo("D")}
+        </g>
+      </g>
+    </svg>`;
+  }
+  // Poses: ángulos (grados, sentido horario) de brazo y antebrazo, izquierdo (I, a la izquierda de la pantalla) y derecho (D)
+  const POSES = {
+    reposo:      { bi: 8, ai: -6, bd: -8, ad: 6, cab: 0 },
+    saluda:      { bi: 8, ai: -6, bd: -142, ad: -24, cab: -3, ola: "D" },
+    senala:      { bi: 8, ai: -6, bd: -95, ad: -4, cab: 3, dedo: "D" },
+    senalaIzq:   { bi: 95, ai: 4, bd: -8, ad: 6, cab: -3, dedo: "I" },
+    senalaArriba:{ bi: 8, ai: -6, bd: -168, ad: 6, cab: -2, dedo: "D" },
+    piensa:      { bi: 22, ai: -112, bd: 26, ad: 146, cab: 6 },
+    celebra:     { bi: 150, ai: 18, bd: -150, ad: -18, cab: 0, salto: 1 },
+    encoge:      { bi: 34, ai: 74, bd: -34, ad: -74, cab: -6 },
+    militar:     { bi: 6, ai: -4, bd: -150, ad: -72, cab: 0 },
+    pulgar:      { bi: 8, ai: -6, bd: -38, ad: -100, cab: 2, pulgar: 1 },
+  };
+  function construirPersonaje(el) {
+    const pasos = [{ t: -99, pose: el.dataset.pose || "reposo", cara: el.dataset.cara || "feliz" }];
+    el.querySelectorAll(":scope > i[data-t]").forEach((i) => pasos.push({ t: Number(i.dataset.t), pose: i.dataset.pose, cara: i.dataset.cara }));
+    el.innerHTML = personajeSVG(el.dataset.tipo || "abuelo", el.dataset.extra);
+    const q = (s) => el.querySelector(s);
+    pasos.sort((a, b) => a.t - b.t);
+    // completa pose/cara heredando la anterior
+    for (let k = 1; k < pasos.length; k++) { pasos[k].pose ||= pasos[k - 1].pose; pasos[k].cara ||= pasos[k - 1].cara; }
+    return { el, pasos, semilla: Number(el.dataset.semilla || 3), mira: el.dataset.mira === "izq" ? -1 : 1,
+      p: { bI: q(".brazoI"), aI: q(".anteI"), bD: q(".brazoD"), aD: q(".anteD"), cab: q(".cabeza"), tronco: q(".tronco"), cuerpo: q(".cuerpo"),
+           dI: q(".manoI .dedo"), dD: q(".manoD .dedo"), pD: q(".manoD .pulgar"), ojos: q(".ojos"), parp: q(".parpados"), fel: q(".feliz-ojos"), cejaI: q(".cejaI"), cejaD: q(".cejaD"),
+           bocas: { feliz: q(".b-feliz"), preocupado: q(".b-preocupado"), sorpresa: q(".b-sorpresa"), serio: q(".b-serio") } } };
+  }
+  function animarPersonaje(P, t) {
+    let k = 0; while (k + 1 < P.pasos.length && P.pasos[k + 1].t <= t) k++;
+    const act = P.pasos[k], ant = P.pasos[Math.max(0, k - 1)];
+    const m = k === 0 ? 1 : suave((t - act.t) / 0.3);
+    const A = POSES[act.pose] || POSES.reposo, B = POSES[ant.pose] || POSES.reposo;
+    const v = (n) => (B[n] ?? 0) + ((A[n] ?? 0) - (B[n] ?? 0)) * m;
+    const ola = A.ola && m > 0.5 ? 16 * Math.sin((t - act.t) * 9) : 0;
+    const resp = Math.sin(t * 2.2 + P.semilla);
+    P.p.bI.setAttribute("transform", `translate(90,${252 - (A === POSES.encoge ? 8 * m : 0)}) rotate(${v("bi") + (A.ola === "I" ? ola * 0.3 : 0) + 1.5 * resp})`);
+    P.p.aI.setAttribute("transform", `translate(0,82) rotate(${v("ai") + (A.ola === "I" ? ola : 0)})`);
+    P.p.bD.setAttribute("transform", `translate(210,${252 - (A === POSES.encoge ? 8 * m : 0)}) rotate(${v("bd") + (A.ola === "D" ? ola * 0.3 : 0) - 1.5 * resp})`);
+    P.p.aD.setAttribute("transform", `translate(0,82) rotate(${v("ad") + (A.ola === "D" ? ola : 0)})`);
+    P.p.dI.style.display = A.dedo === "I" && m > 0.5 ? "" : "none";
+    P.p.dD.style.display = A.dedo === "D" && m > 0.5 ? "" : "none";
+    P.p.pD.style.display = A.pulgar && m > 0.5 ? "" : "none";
+    if (A.pulgar) P.p.pD.setAttribute("transform", `rotate(${-(v("bd") + v("ad"))})`);
+    const cab = v("cab") + 2.2 * Math.sin(t * 1.3 + P.semilla);
+    P.p.cab.setAttribute("transform", `rotate(${cab} 150 218)`);
+    const salto = A.salto ? Math.abs(Math.sin((t - act.t) * 5.5)) * 26 * m : 0;
+    P.p.tronco.setAttribute("transform", `translate(0,${(1.6 * resp).toFixed(2)})`);
+    P.p.cuerpo.setAttribute("transform", `translate(0,${(-salto).toFixed(1)})`);
+    // cara
+    const cara = act.cara || "feliz";
+    for (const [n, b] of Object.entries(P.p.bocas)) b.style.display = n === cara || (cara === "contento" && n === "feliz") ? "" : "none";
+    const cejaY = cara === "sorpresa" ? -10 : cara === "preocupado" ? 2 : 0;
+    P.p.cejaI.setAttribute("transform", cara === "preocupado" ? "rotate(-12 121 106) translate(0,2)" : `translate(0,${cejaY})`);
+    P.p.cejaD.setAttribute("transform", cara === "preocupado" ? "rotate(12 179 106) translate(0,2)" : `translate(0,${cejaY})`);
+    // parpadeo cada ~3,4 s (y ojos felices al celebrar)
+    const fase = (t + P.semilla * 1.37) % 3.4, cierra = fase < 0.13;
+    const feliz = cara === "contento";
+    P.p.ojos.style.display = cierra || feliz ? "none" : "";
+    P.p.parp.style.display = cierra && !feliz ? "" : "none";
+    P.p.fel.style.display = feliz ? "" : "none";
+  }
+
+  // ---------- Tele: pone estática al encenderse ----------
+  function construirTele(el) {
+    const est = el.querySelector(".estatica");
+    if (est) { const cv = document.createElement("canvas"); cv.width = 117; cv.height = 95; cv.style.cssText = "width:100%;height:100%;image-rendering:pixelated"; est.appendChild(cv); el.__est = cv; }
+  }
+  function pintarEstatica(cv, f) {
+    const cx = cv.getContext("2d"), img = cx.createImageData(cv.width, cv.height), r = azar(f * 31 + 5);
+    for (let i = 0; i < img.data.length; i += 4) { const v = 40 + r() * 200; img.data[i] = v; img.data[i + 1] = v; img.data[i + 2] = v; img.data[i + 3] = 255; }
+    cx.putImageData(img, 0, 0);
+  }
+
+  // ---------- Efectos de sonido ----------
+  window.__eventos = () => {
+    const ev = [];
+    const tipo = { pop: "pop", cae: "pop", sello: "golpe", entraIzq: "swish", entraDer: "swish", tiza: "tic", brinca: "pop", tele: "brillo" };
+    for (const e of escenas) {
+      if (e.ini > 0) ev.push({ t: e.ini, tipo: (e.transicion || "iris") === "iris" ? "whoosh" : "swish" });
+      for (const o of e.elems) { if (o.t < 0.05) continue; if (tipo[o.a]) ev.push({ t: o.t, tipo: tipo[o.a] }); if (o.a === "zoomtv") ev.push({ t: o.t, tipo: "whoosh" }); }
+    }
+    ev.sort((a, b) => a.t - b.t);
+    return ev.filter((x, i) => i === 0 || x.t - ev[i - 1].t > 0.12);
+  };
+
+  window.__init = (datos) => {
+    D = datos;
+    const esc = document.getElementById("escenario");
+    esc.innerHTML = ""; personajes = [];
+    escenas = datos.escenas.map((e, n) => {
+      const div = document.createElement("div");
+      div.className = "escena " + (e.clase || "");
+      div.innerHTML = e.html;
+      esc.appendChild(div);
+      const pj = [...div.querySelectorAll(".personaje")].map(construirPersonaje);
+      personajes.push(...pj);
+      div.querySelectorAll(".tv").forEach(construirTele);
+      const elems = [...div.querySelectorAll("[data-a]")].map((el) => ({
+        el, t: el.dataset.t !== undefined ? Number(el.dataset.t) : e.ini, a: el.dataset.a, dur: Number(el.dataset.dur || 0.5),
+      }));
+      return { ...e, div, elems, pj, rayos: div.querySelector(".rayos"), estrellas: [...div.querySelectorAll(".estrella")], teles: [...div.querySelectorAll(".tv")] };
+    });
+    subt = document.getElementById("subtitulos");
+    document.body.classList.toggle("portada", !!datos.portada);
+    // grano de película: textura fija que se desplaza en cada fotograma
+    const g = document.getElementById("grano"), cx = g.getContext("2d"), img = cx.createImageData(g.width, g.height), r = azar(99);
+    for (let i = 0; i < img.data.length; i += 4) { const v = 90 + r() * 165; img.data[i] = v; img.data[i + 1] = v * 0.96; img.data[i + 2] = v * 0.9; img.data[i + 3] = 255; }
+    cx.putImageData(img, 0, 0);
+    g.style.width = "1300px"; g.style.height = "2300px";
+  };
+
+  function animar(o, t) {
+    const p = (t - o.t) / o.dur, el = o.el, base = el.dataset.base || "";
+    const tf = (s) => { el.style.transform = `${base} ${s}`; };
+    switch (o.a) {
+      case "sube": { const q = salida(p); el.style.opacity = q; tf(`translateY(${(1 - q) * 60}px)`); break; }
+      case "aparece": { el.style.opacity = suave(p); tf(""); break; }
+      case "pop": { const q = rebote(p); el.style.opacity = clamp(p * 3); tf(`scale(${0.4 + 0.6 * q})`); break; }
+      case "brinca": { const q = rebote(p); el.style.opacity = clamp(p * 3); tf(`scale(${0.4 + 0.6 * q}) rotate(${(1 - salida(p)) * -14}deg)`); break; }
+      case "cae": { const q = botecito(p); el.style.opacity = clamp(p * 5); tf(`translateY(${(1 - q) * -1100}px)`); break; }
+      case "sello": { const q = salida(p); el.style.opacity = clamp(p * 3); tf(`rotate(${el.dataset.giro || -10}deg) scale(${2.2 - 1.2 * q})`); break; }
+      case "entraIzq": { const q = rebote(p); el.style.opacity = clamp(p * 4); tf(`translateX(${(1 - q) * -900}px)`); break; }
+      case "entraDer": { const q = rebote(p); el.style.opacity = clamp(p * 4); tf(`translateX(${(1 - q) * 900}px)`); break; }
+      case "tiza": { const q = clamp(p); el.style.opacity = q > 0 ? 1 : 0; el.style.clipPath = `inset(-20px ${(1 - q) * 100}% -20px -20px)`; break; }
+      case "tacha": { el.style.setProperty("--p", salida(p)); el.style.opacity = p > 0 ? 1 : 0; break; }
+      case "cuenta": {
+        const desde = Number(el.dataset.desde || 0), hasta = Number(el.dataset.valor), dec = Number(el.dataset.dec || 0);
+        const q = salida(p);
+        el.textContent = (el.dataset.pre || "") + fmt(desde + (hasta - desde) * q, dec) + (el.dataset.suf || "");
+        el.style.opacity = p > 0 ? 1 : 0; tf(`scale(${1 + 0.12 * Math.sin(Math.PI * clamp(p))})`); break;
+      }
+      case "late": { el.style.opacity = clamp(p * 3); tf(`scale(${(0.5 + 0.5 * rebote(p)) * (1 + 0.03 * Math.sin((t - o.t) * 5))})`); break; }
+      case "tele": { // enciende la tele: estática y luego imagen
+        const tv = el.closest(".tv"), est = tv.querySelector(".estatica"), cont = tv.querySelector(".contenido");
+        const dt = t - o.t;
+        if (dt < 0) { est.style.opacity = 0; cont.style.opacity = 0; el.style.opacity = 1; break; }
+        est.style.opacity = dt < 0.45 ? 1 : clamp(1 - (dt - 0.45) / 0.2);
+        if (tv.__est && dt < 0.7) pintarEstatica(tv.__est, Math.round(t * 30));
+        cont.style.opacity = clamp((dt - 0.35) / 0.25);
+        cont.style.transform = `scaleY(${0.02 + 0.98 * salida((dt - 0.3) / 0.3)})`;
+        break;
+      }
+      case "zoomtv": { // cámara que entra en la pantalla de la tele
+        const q = suave(p);
+        const fx = Number(el.dataset.fx || 540), fy = Number(el.dataset.fy || 900), z = Number(el.dataset.z || 3.4);
+        el.style.transformOrigin = `${fx}px ${fy}px`;
+        el.style.transform = `scale(${1 + (z - 1) * q})`;
+        break;
+      }
+      case "fijo": el.style.opacity = 1; tf(""); break;
+    }
+  }
+
+  window.__frame = (t) => {
+    const total = D.duracion, f = Math.round(t * 30);
+    for (const e of escenas) {
+      const sig = escenas[escenas.indexOf(e) + 1];
+      const durTr = (x) => (x && (x.transicion || "iris") === "iris" ? 0.5 : x && x.transicion === "barrido" ? 0.4 : 0.001);
+      const visible = t >= e.ini && t <= e.fin + durTr(sig);
+      e.div.style.visibility = visible ? "visible" : "hidden";
+      e.div.style.zIndex = String(escenas.indexOf(e) + 1);
+      if (!visible) continue;
+      const tr = e.transicion || "iris", pe = e.ini <= 0 ? 1 : (t - e.ini) / durTr(e);
+      e.div.style.clipPath = "none"; e.div.style.transform = "";
+      if (tr === "iris" && pe < 1) e.div.style.clipPath = `circle(${(salida(pe) * 1150).toFixed(1)}px at 540px 820px)`;
+      if (tr === "barrido" && pe < 1) e.div.style.clipPath = `inset(0 0 0 ${(1 - salida(pe)) * 100}%)`;
+      // deriva de cámara suave
+      const deriva = 1 + 0.03 * clamp((t - Math.max(0, e.ini)) / Math.max(1, e.fin - e.ini));
+      const cam = e.div.querySelector(":scope > .camara");
+      if (cam && !cam.dataset.a) cam.style.transform = `scale(${deriva})`;
+      if (e.rayos) e.rayos.style.setProperty("--rot", `${(t * 9) % 360}deg`);
+      e.estrellas.forEach((s, i) => { s.style.opacity = 0.55 + 0.45 * Math.sin(t * 3 + i * 1.7); s.style.transform = `scale(${0.85 + 0.2 * Math.sin(t * 2.4 + i)})`; });
+      for (const o of e.elems) animar(o, t);
+      for (const P of e.pj) animarPersonaje(P, t);
+    }
+    // anillo del iris (borde oscuro del círculo que se abre)
+    const iris = document.getElementById("iris");
+    iris.style.display = "none";
+    for (const e of escenas) {
+      if ((e.transicion || "iris") !== "iris" || e.ini <= 0) continue;
+      const pe = (t - e.ini) / 0.5;
+      if (pe >= 0 && pe < 1) { const r = salida(pe) * 1150; iris.style.display = "block"; iris.style.width = iris.style.height = `${2 * r + 16}px`; iris.style.left = `${540 - r - 8}px`; iris.style.top = `${820 - r - 8}px`; iris.style.zIndex = String(escenas.indexOf(e) + 2); }
+    }
+    // película antigua: grano, rayones, parpadeo de luz
+    const g = document.getElementById("grano");
+    g.style.transform = `translate(${-Math.floor(ruidoF(f, 1) * 200)}px, ${-Math.floor(ruidoF(f, 2) * 360)}px)`;
+    document.getElementById("parpadeo").style.opacity = (ruidoF(f, 40) * 0.12).toFixed(3);
+
+    if (!D.subtitulos) return;
+    const s = D.subtitulos.find((b) => t >= b.ini && t < b.fin);
+    const clave = s ? s.ini : null;
+    if (subt.dataset.clave != String(clave)) {
+      subt.dataset.clave = String(clave);
+      subt.innerHTML = s ? `<div class="bloque">${s.palabras.map((w) => `<span>${w.texto}</span>`).join(" ")}</div>` : "";
+    }
+    if (s) {
+      const spans = subt.querySelectorAll("span");
+      s.palabras.forEach((w, i) => {
+        spans[i].className = t >= w.ini && (i === s.palabras.length - 1 || t < s.palabras[i + 1].ini) ? "ahora" : "";
+        spans[i].style.transform = t >= w.ini ? `scale(${(1 + 0.14 * Math.exp(-(t - w.ini) * 10)).toFixed(3)})` : "scale(0.94)";
+      });
+      const q = salida((t - s.ini) / 0.16);
+      subt.firstChild.style.opacity = q;
+      subt.firstChild.style.transform = `translateY(${(1 - q) * 14}px)`;
+    }
+  };
+</script>
+</body>
+</html>

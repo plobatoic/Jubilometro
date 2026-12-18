@@ -33,7 +33,14 @@ mkdirSync(tmp, { recursive: true });
 const vozWav = join(tmp, "voz.wav");
 const { tramos, duracion: durVoz } = procesarVoz(join(carpeta, "voz-original.mp3"), vozWav, { tempo: reel.tempo ?? 1, ...(reel.voz || {}) });
 const palabras = tokenizar(reel.guion);
-const { tiempos } = alinear(palabras, tramos);
+let { tiempos } = alinear(palabras, tramos);
+// «alineacion: "whisper"»: tiempos de cada palabra medidos con Whisper (más exactos que el reparto por tramos)
+if (reel.alineacion === "whisper") {
+  const salidaW = execFileSync("python3", [join(AQUI, "alinear_whisper.py"), vozWav], { input: JSON.stringify(palabras.map((p) => p.dicho || p.texto)), maxBuffer: 1 << 26, stdio: ["pipe", "pipe", "inherit"] }).toString();
+  const tw = JSON.parse(salidaW.trim().split("\n").at(-1));
+  const tramoDe = (t) => { let k = 0; tramos.forEach(([a], i) => { if (a <= t + 0.05) k = i; }); return k; };
+  tiempos = tiempos.map((w, i) => ({ ...w, ini: tw[i][0], fin: tw[i][1], tramo: tramoDe(tw[i][0]) }));
+}
 const duracion = +(tiempos.at(-1).fin + COLA).toFixed(3);
 
 const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ%]/g, "");
@@ -96,7 +103,7 @@ writeFileSync(join(carpeta, "tiempos.json"), JSON.stringify({ duracion, escenas:
 // ---------- 4. Fotogramas ----------
 const navegador = await chromium.launch();
 const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
-const plantilla = pathToFileURL(join(AQUI, "plantilla.html")).href;
+const plantilla = pathToFileURL(join(AQUI, reel.plantilla === "retro" ? "retro/retro.html" : "plantilla.html")).href; // «retro»: dibujos animados 2D (Érase una vez… tu pensión)
 const anim3d = reel.escenas.some((e) => e.animacion);
 const conFondo = reel.escenas.some((e) => e.fondo);
 const combinado = anim3d && conFondo; // muñeco presentador encima de vídeo real
