@@ -134,7 +134,7 @@
   #subtitulos { position: absolute; left: 60px; right: 60px; top: 1290px; height: 160px; z-index: 60; display: flex; align-items: center; justify-content: center; text-align: center; }
   #subtitulos .bloque { font-family: "Fredoka"; font-weight: 700; font-size: 70px; line-height: 1.08; text-transform: uppercase; color: #fffaf0;
     -webkit-text-stroke: 13px var(--tinta); paint-order: stroke fill; text-shadow: 6px 7px 0 rgba(59,38,24,.55); letter-spacing: 1px; }
-  #subtitulos span { display: inline-block; transform-origin: 50% 70%; }
+  #subtitulos span { display: inline-block; transform-origin: 50% 70%; margin: 0 9px; }
   #subtitulos span.ahora { color: var(--amarillo); }
   .fuente { left: 140px; right: 140px; top: 1468px; text-align: center; font-family: "Fredoka"; font-weight: 600; font-size: 25px; color: #fff7e6;
     background: rgba(59,38,24,.78); border-radius: 14px; padding: 7px 16px; }
@@ -448,7 +448,7 @@
       const spans = subt.querySelectorAll("span");
       s.palabras.forEach((w, i) => {
         spans[i].className = t >= w.ini && (i === s.palabras.length - 1 || t < s.palabras[i + 1].ini) ? "ahora" : "";
-        spans[i].style.transform = t >= w.ini ? `scale(${(1 + 0.14 * Math.exp(-(t - w.ini) * 10)).toFixed(3)})` : "scale(0.94)";
+        spans[i].style.transform = t >= w.ini ? `scale(${(1 + 0.07 * Math.exp(-(t - w.ini) * 10)).toFixed(3)})` : "scale(0.97)";
       });
       const q = salida((t - s.ini) / 0.16);
       subt.firstChild.style.opacity = q;

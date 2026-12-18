@@ -138,7 +138,7 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
         <svg style="left:330px;top:250px;width:420px;height:370px" viewBox="0 0 420 370" data-a="brinca" data-en="Ojo">
           <path d="M210,22 L398,344 L22,344 Z" fill="#ffd23f" stroke="#3b2618" stroke-width="20" stroke-linejoin="round"/>
           <text x="210" y="300" text-anchor="middle" font-family="Titan One" font-size="220" fill="#3b2618">!</text></svg>
-        <div class="tarjeta" style="left:50px;top:690px;width:720px">
+        <div class="tarjeta" style="left:50px;top:690px;width:720px" data-a="pop" data-en="solo sirve" data-dur="0.4">
           <div class="fila" data-a="sube" data-en="solo sirve"><div class="ic si">✓</div><div>Sirve para <b style="color:#2f8f7f">llegar</b> a los años</div></div>
           <div class="fila" style="margin-top:30px" data-a="sube" data-en="No sube"><div class="ic no">✗</div><div><b style="color:#c8402e">No sube</b> la pensión</div></div>
         </div>
@@ -154,7 +154,7 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
     { en: "Calcula", clase: "fondo-noche", transicion: "iris",
       html: `${ESTRELLAS}
         <div class="luna" style="left:860px;top:210px"></div>
-        <div class="cinta amarilla" style="left:90px;top:300px;font-size:76px" data-a="brinca" data-en="guárdatelo">${GUARDAR}Guárdatelo</div>
+        <div class="cinta amarilla" style="left:90px;top:300px;font-size:76px" data-a="brinca" data-en="Y ahora">${GUARDAR}Guárdatelo</div>
         ${tele("left:280px;top:600px", `
           <div style="position:absolute;inset:0;background:#f7ead0"></div>
           <div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-family:Fredoka;font-weight:700;font-size:44px;color:#3b2618">Calcula tu caso en</div>

@@ -49,3 +49,9 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 **10-12-2026 (tarde):** cola depurada: `cola.txt` vacía, sin `.lock`/`.comp`/`.hecho`, ningún bucle en marcha. El usuario ya tiene todos los reels; no hay nada pendiente. El guion de `s3/24-compensa-antes` tiene la tabla corregida («Compensa» / «También compensa»), pero el mp4 de `subir/2026-12/2026-12-24.mp4` sigue siendo el antiguo (el render dio TimeoutError). Solo hacer reels nuevos si el usuario los pide.
 
 **18-12-2026:** Facebook: los reels del 16, 17 y 18 se quedaron en 300-700 visualizaciones (no entraron en recomendaciones; página sin avisos ni restricciones). Instagram y TikTok van bien. Cambios solo en FB para el 19-22 dic: hora 10:00 → 19:45, textos con la cifra delante, 2 hashtags y una pregunta. Revisar el miércoles 23: visualizaciones, % de recomendaciones y retención media (antes 8-18 s). Lecciones: en FB funcionan los años cotizados y los casos con euros; la paga extra no funciona. Comentarios: Rosa parece mayor de 56 años → rejuvenecerla en los reels nuevos.
+
+### Estado 18-12-2026 (noche) · nuevo formato «dibujos retro»
+- Se alternan los reels de muñecos 3D con el formato **dibujos retro** «Érase una vez… tu pensión» (prototipo del usuario: tele TELE-JUBILO, pizarra, cartel con rayos, abuelo de chaleco azul). Motor: `herramientas/reels/retro/retro.html` (se activa con `plantilla: "retro"` en reel.mjs); fuentes OFL en `retro/fuentes/`.
+- En estos reels usar `alineacion: "whisper"` (render.mjs + `alinear_whisper.py`): el reparto por tramos se desfasaba hasta 2,5 s.
+- Hecho: `s5/06-mili-dibujos` (capítulo 2, la mili) → `subir/2026-12-nuevos/2026-12-25-mili-dibujos.mp4` (44,2 s, 9,19 MB, −14 LUFS). Sustituye al reel de muñecos de la mili (02-la-mili, sin renderizar). Pendiente de aprobación del usuario.
+- El cierre de todos los guiones va en dos párrafos: «Calcula tu caso en jubilómetro punto com.» / «Y guárdatelo.» (sin la «y» arrastrada).
