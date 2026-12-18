@@ -55,3 +55,11 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - En estos reels usar `alineacion: "whisper"` (render.mjs + `alinear_whisper.py`): el reparto por tramos se desfasaba hasta 2,5 s.
 - Hecho: `s5/06-mili-dibujos` (capítulo 2, la mili) → `subir/2026-12-nuevos/2026-12-25-mili-dibujos.mp4` (44,2 s, 9,19 MB, −14 LUFS). Sustituye al reel de muñecos de la mili (02-la-mili, sin renderizar). Pendiente de aprobación del usuario.
 - El cierre de todos los guiones va en dos párrafos: «Calcula tu caso en jubilómetro punto com.» / «Y guárdatelo.» (sin la «y» arrastrada).
+
+### Estado 18-12-2026 (madrugada) · reel 06 más inmersivo
+- El usuario pidió un principio mejor y un reel «muy inmersivo, no tan lejano». Se rehízo `s5/06-mili-dibujos` con **cámara**:
+  `<div class="camara" data-fx data-fy data-z data-deriva>` con claves `<i class="cam" data-en|data-t data-fx data-fy data-z data-dur>`
+  (el punto (fx,fy) del contenido queda en (540,820) de pantalla con zoom z). Lo de fuera de `.camara` queda fijo (textos, primer término).
+- Arranque: primer plano del abuelo + gancho fijo arriba → zoom a sus gafas → **flash** a un recuerdo en sepia (`clase: "… recuerdo"` + `.velo-recuerdo`) → vuelta al color con confeti.
+- Arreglos del motor retro: `.camara > *` ahora es absoluto (antes las tarjetas/rótulos se iban arriba) y el suelo de los fondos (`::before/::after`) queda detrás de los personajes.
+- `render.mjs --previa` acepta `PREVIA_PASO=0.5` para sacar un fotograma cada medio segundo (revisar movimientos de cámara).

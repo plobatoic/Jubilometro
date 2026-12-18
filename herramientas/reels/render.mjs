@@ -172,7 +172,9 @@ await cargar(datos);
 if (soloPrevia) {
   const dir = join(carpeta, ".previa");
   mkdirSync(dir, { recursive: true });
-  const momentos = escenas.map((e) => Math.min(e.fin - 0.25, duracion - 0.05));
+  // PREVIA_PASO=0.5 → un fotograma cada medio segundo (para revisar movimientos de cámara)
+  const paso = Number(process.env.PREVIA_PASO || 0);
+  const momentos = paso > 0 ? Array.from({ length: Math.floor(duracion / paso) }, (_, i) => +(i * paso).toFixed(2)) : escenas.map((e) => Math.min(e.fin - 0.25, duracion - 0.05));
   let fondos = anim3d ? await fotogramas3d(datos3d, momentos, dir, combinado) : [];
   if (combinado) {
     // Fondo de vídeo real en esos mismos instantes, con el presentador encima

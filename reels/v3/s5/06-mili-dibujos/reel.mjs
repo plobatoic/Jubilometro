@@ -56,119 +56,152 @@ Calcula tu caso en ${WEB}.
 
 Y ahora, antes de ir a la cama, guárdatelo.`,
   escenas: [
-    // 1 · Gancho: la tele del salón se enciende con el cartel y la cámara entra en la pantalla
+    // 1 · Gancho en primer plano: el abuelo mira a cámara; la cámara se le acerca y entra en sus gafas (recuerdo)
     { clase: "fondo-salon",
       html: `
-        <div class="camara" style="inset:0" data-a="zoomtv" data-en="hombre" data-dur="0.6" data-fx="464" data-fy="916" data-z="3.4">
-          <div style="position:absolute;left:30px;top:1180px;width:420px;height:110px;border-radius:50%;background:#2f8f7f;border:8px solid #3b2618"></div>
-          <div style="position:absolute;left:900px;top:930px;width:120px;height:160px;background:#c8402e;border:8px solid #3b2618;border-radius:10px 10px 30px 30px"></div>
-          <div style="position:absolute;left:925px;top:800px;width:70px;height:150px;background:#4f8a3a;border:7px solid #3b2618;border-radius:40px 40px 10px 10px"></div>
-          ${tele("left:160px;top:690px;transform:scale(0.9);transform-origin:50% 0", `
-            <div style="position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 55%, #f0a136 0 7.5deg, #f8c766 7.5deg 15deg)"></div>
-            ${titulo("left:50%;top:52%;transform:translate(-50%,-50%) scale(0.44)")}
-            <i data-a="tele" data-t="0.05"></i>`)}
-          <div class="gancho" data-a="fijo">
-            <div class="l1">¿Hiciste la mili?</div>
-            <div class="l2">Puede jubilarte<br>2 años antes</div>
-          </div>
+        <div class="camara" data-fx="540" data-fy="656" data-z="2.5" data-deriva="0.03">
+          ${pj("abuelo", "left:390px;top:560px;width:300px;height:620px", "reposo", "sorpresa", [["hombre", "senala", "feliz"]])}
+          <i class="cam" data-t="0" data-fy="662" data-z="2.9" data-dur="1.4"></i>
+          <i class="cam" data-en="hizo" data-fx="512" data-fy="703" data-z="5.6" data-dur="0.42"></i>
+        </div>
+        <div class="etiqueta" style="left:50%;top:150px;font-size:38px;white-space:nowrap" data-a="fijo" data-base="translateX(-50%)">Érase una vez… tu pensión</div>
+        <div class="gancho" style="top:235px" data-a="fijo">
+          <div class="l1">¿Hiciste la mili?</div>
+          <div class="l2">Puede jubilarte<br>2 años antes</div>
         </div>` },
-    // 2 · Cartel «Érase una vez… tu pensión» y la foto de la mili
-    { en: "la mili", clase: "fondo-rayos", transicion: "iris",
-      html: `${RAYOS}
-        ${titulo("left:160px;top:200px;transform:scale(0.82);transform-origin:50% 0")}
-        ${fotoMili("left:330px;top:800px;width:420px;height:480px", "Recuerdo de la mili", 'data-a="cae" data-en="Y gracias" data-dur="0.8" data-base="rotate(-4deg)"')}` },
-    // 3 · Se jubiló dos años antes
-    { en: "se jubiló", clase: "fondo-papel", transicion: "iris",
-      html: `${RAYOS}
-        <div class="rotulo" style="left:60px;right:60px;top:250px;text-align:center;font-size:100px;line-height:1.05" data-a="pop" data-en="se jubiló">¡Se jubiló</div>
-        <div class="cifra" style="left:20px;right:20px;top:370px;text-align:center;font-size:116px;color:#ffd23f" data-a="brinca" data-en="dos años">2 años antes!</div>
-        ${pj("abuelo", "left:400px;top:640px;width:280px;height:579px", "saluda", "feliz", [["jubiló", "celebra", "contento"]], "", 'data-a="entraDer" data-en="se jubiló" data-dur="0.5"')}` },
-    // 4 · Pizarra: 35 años para la anticipada voluntaria; él tenía 34
-    { en: "Para la", clase: "fondo-aula", transicion: "iris",
+    // 2 · Recuerdo en sepia: el soldado joven saluda; la cámara se aleja y aparece el cartel de la serie
+    { en: "la mili", clase: "fondo-cuartel recuerdo", transicion: "flash",
       html: `
-        <div class="pizarra" style="left:50px;top:250px">
-          <div class="tiza" style="position:absolute;left:60px;top:38px;font-size:58px" data-a="tiza" data-en="anticipada" data-dur="0.7">Jubilación anticipada voluntaria</div>
-          <div class="raya" style="left:60px;width:800px;top:128px" data-a="tiza" data-en="voluntaria" data-dur="0.4"></div>
-          <div class="tiza" style="position:absolute;left:70px;top:170px;font-size:60px" data-a="tiza" data-en="hacen falta" data-dur="0.5">Hacen falta:</div>
-          <div class="tiza amarilla" style="position:absolute;left:380px;top:140px;font-size:120px" data-a="tiza" data-en="35" data-dur="0.6">35 años</div>
-          <div class="tiza" style="position:absolute;left:70px;top:350px;font-size:60px" data-a="tiza" data-en="Él tenía" data-dur="0.45">Él tenía:</div>
-          <div class="tiza rosa" style="position:absolute;left:330px;top:318px;font-size:120px" data-a="tiza" data-en="34" data-dur="0.45">34</div>
-          <div class="tiza rosa" style="position:absolute;left:80px;top:500px;font-size:74px;transform:rotate(-4deg)" data-a="pop" data-en="34" data-dur="0.5" data-base="rotate(-4deg)">¡Le falta 1 año!</div>
+        <div class="camara" data-fx="540" data-fy="895" data-z="2.6" data-deriva="0">
+          ${pj("soldado", "left:390px;top:770px;width:300px;height:620px", "militar", "feliz")}
+          <i class="cam" data-en="la mili" data-fy="964" data-z="1.85" data-dur="1.9"></i>
         </div>
-        ${pj("abuelo", "left:770px;top:720px;width:250px;height:517px", "senalaIzq", "feliz", [["Él tenía", "piensa", "preocupado"]])}
-        ${FUENTE}` },
-    // 5 · La cartilla militar cuenta (hasta un año)
-    { en: "Pero la", clase: "fondo-rayos", transicion: "iris",
+        ${titulo("left:50%;top:105px;transform:translateX(-50%) scale(0.52);transform-origin:50% 0")}
+        <div class="tiza" style="position:absolute;left:560px;top:1120px;font-size:84px;color:#4a3020;text-shadow:none;transform:rotate(-6deg)" data-a="aparece" data-en="gracias" data-base="rotate(-6deg)">Mili, 1982</div>
+        <div class="velo-recuerdo"></div>` },
+    // 3 · Vuelta al color: ¡se jubiló dos años antes! (confeti y golpe de cámara)
+    { en: "se jubiló", clase: "fondo-papel", transicion: "flash",
       html: `${RAYOS}
-        <div class="etiqueta" style="left:90px;top:250px;font-size:44px" data-a="sube" data-en="o la">o la prestación social sustitutoria</div>
-        <div class="cartilla" style="left:110px;top:360px" data-a="entraIzq" data-en="Pero la" data-dur="0.6">
-          <div class="emblema">★</div><div class="t">CARTILLA<br>MILITAR</div>
+        <div class="camara" data-fx="540" data-fy="804" data-z="1.8" data-deriva="0.04">
+          ${pj("abuelo", "left:390px;top:620px;width:300px;height:620px", "celebra", "contento")}
+          <i class="cam" data-en="dos años" data-fy="800" data-z="2.0" data-dur="0.35"></i>
         </div>
-        <div class="sello" style="left:130px;top:860px;font-size:84px" data-a="sello" data-en="cuenta" data-giro="-12">¡CUENTA!</div>
-        <div class="cinta amarilla" style="left:110px;top:1040px;font-size:70px" data-a="pop" data-en="Hasta un año">Hasta 1 año</div>
-        ${pj("soldado", "left:660px;top:620px;width:300px;height:620px", "militar", "feliz", [], "", 'data-a="entraDer" data-en="Pero la" data-dur="0.6"')}` },
-    // 6 · 34 + 1 = 35 → se jubiló hasta dos años antes, con recorte
-    { en: "Con ella", clase: "fondo-papel", transicion: "iris",
+        <div class="confeti" style="left:540px;top:980px" data-a="confeti" data-en="jubiló"></div>
+        <div class="rotulo" style="left:40px;right:40px;top:175px;text-align:center;font-size:104px;line-height:1.05" data-a="pop" data-en="se jubiló">¡Se jubiló</div>
+        <div class="cifra" style="left:20px;right:20px;top:295px;text-align:center;font-size:122px;color:#ffd23f" data-a="brinca" data-en="dos años">2 años antes!</div>` },
+    // 4 · Pizarra: la cámara sigue a la tiza (35 años → 34 → le falta un año); el abuelo, en primer término
+    { en: "Para la", clase: "fondo-aula", transicion: "barrido",
       html: `
-        <div class="tarjeta" style="left:60px;top:270px;width:960px;height:300px" data-a="pop" data-en="Con ella">
-          <div class="cifra" style="position:absolute;left:60px;top:70px;font-size:150px;color:#f7ead0">34</div>
-          <div style="position:absolute;left:290px;top:50px;text-align:center" data-a="pop" data-en="llegó">
-            <div class="cifra" style="font-size:150px;color:#2f8f7f">+1</div>
-            <div class="etiqueta" style="position:relative;margin-top:6px;font-size:34px;padding:2px 22px">la mili</div>
+        <div class="camara" data-fx="500" data-fy="830" data-z="1.15" data-deriva="0">
+          <div class="pizarra" style="left:50px;top:250px">
+            <div class="tiza" style="position:absolute;left:60px;top:38px;font-size:58px" data-a="tiza" data-en="anticipada" data-dur="0.7">Jubilación anticipada voluntaria</div>
+            <div class="raya" style="left:60px;width:800px;top:128px" data-a="tiza" data-en="voluntaria" data-dur="0.4"></div>
+            <div class="tiza" style="position:absolute;left:70px;top:170px;font-size:60px" data-a="tiza" data-en="hacen falta" data-dur="0.5">Hacen falta:</div>
+            <div class="tiza amarilla" style="position:absolute;left:380px;top:140px;font-size:120px" data-a="tiza" data-en="35" data-dur="0.6">35 años</div>
+            <div class="tiza" style="position:absolute;left:70px;top:350px;font-size:60px" data-a="tiza" data-en="Él tenía" data-dur="0.45">Él tenía:</div>
+            <div class="tiza rosa" style="position:absolute;left:330px;top:318px;font-size:120px" data-a="tiza" data-en="34" data-dur="0.45">34</div>
+            <div class="tiza rosa" style="position:absolute;left:80px;top:500px;font-size:78px;transform:rotate(-4deg)" data-a="pop" data-en="34" data-dur="0.5" data-base="rotate(-4deg)">¡Le falta 1 año!</div>
           </div>
-          <div class="cifra" style="position:absolute;left:540px;top:70px;font-size:150px;color:#ffd23f" data-a="brinca" data-en="35">= 35</div>
+          <i class="cam" data-en="hacen falta" data-fx="520" data-fy="760" data-z="1.3" data-dur="0.7"></i>
+          <i class="cam" data-en="Él tenía" data-fx="370" data-fy="800" data-z="1.5" data-dur="0.55"></i>
+          <i class="cam" data-en="34" data-fx="540" data-fy="1000" data-z="1.0" data-dur="0.8"></i>
         </div>
-        <div class="cinta" style="left:60px;top:680px;font-size:60px" data-a="pop" data-en="Y se">Hasta 2 años antes</div>
-        <div class="etiqueta" style="left:90px;top:820px;font-size:48px" data-a="sube" data-en="con recorte">con recorte en la pensión</div>
-        ${pj("abuelo", "left:740px;top:720px;width:250px;height:517px", "reposo", "feliz", [["Y se", "celebra", "contento"], ["con recorte", "pulgar", "feliz"]])}
+        ${pj("abuelo", "left:690px;top:780px;width:420px;height:868px", "senalaIzq", "feliz", [["Él tenía", "piensa", "preocupado"]])}
         ${FUENTE}` },
-    // 7 · Despido por causas económicas: 33 años, y la mili también suma
-    { en: "Si te", clase: "fondo-salon", transicion: "iris",
-      html: `
-        <div class="tarjeta" style="left:60px;top:260px;width:960px;height:430px" data-a="pop" data-en="Si te">
-          <div style="position:absolute;left:40px;right:40px;top:30px;text-align:center;font-family:Fredoka;font-weight:700;font-size:58px;line-height:1.1">¿Te despiden por causas económicas?</div>
-          <div class="cifra" style="position:absolute;left:0;right:0;top:200px;text-align:center;font-size:170px;color:#ffd23f" data-a="brinca" data-en="bastan">33 años</div>
+    // 5 · La cartilla militar: primer plano, sello «¡CUENTA!» con sacudida y la cámara se abre al soldado
+    { en: "Pero la", clase: "fondo-rayos", transicion: "flash",
+      html: `${RAYOS}
+        <div class="camara" data-fx="340" data-fy="760" data-z="1.5" data-deriva="0">
+          <div class="cartilla" style="left:110px;top:420px" data-a="entraIzq" data-en="Pero la" data-dur="0.5">
+            <div class="emblema">★</div><div class="t">CARTILLA<br>MILITAR</div>
+          </div>
+          <div class="sello" style="left:130px;top:925px;font-size:84px" data-a="sello" data-en="cuenta" data-giro="-12">¡CUENTA!</div>
+          ${pj("soldado", "left:640px;top:560px;width:340px;height:703px", "militar", "feliz")}
+          <i class="cam" data-en="hasta" data-fx="540" data-fy="800" data-z="1.0" data-dur="0.8"></i>
         </div>
-        <div class="cinta verde" style="left:360px;top:790px;font-size:56px" data-a="pop" data-en="también suma">+ la mili ✓</div>
-        ${pj("abuelo", "left:70px;top:720px;width:250px;height:517px", "encoge", "sorpresa", [["bastan", "senala", "feliz"], ["también suma", "pulgar", "contento"]])}
-        ${FUENTE}` },
-    // 8 · Ojo: solo para llegar a los años, no sube la pensión
-    { en: "Ojo", clase: "fondo-papel", transicion: "iris",
+        <div class="etiqueta" style="left:50%;top:190px;font-size:44px;white-space:nowrap" data-a="sube" data-en="o la" data-base="translateX(-50%)">o la prestación social sustitutoria</div>
+        <div class="cinta amarilla" style="left:50%;top:1110px;font-size:72px;white-space:nowrap" data-a="pop" data-en="un año" data-base="translateX(-50%)">Hasta 1 año</div>` },
+    // 6 · 34 + 1 = 35: la cámara recorre la suma y se abre; entra el abuelo celebrando
+    { en: "Con ella", clase: "fondo-papel", transicion: "barrido",
       html: `
-        <svg style="left:330px;top:250px;width:420px;height:370px" viewBox="0 0 420 370" data-a="brinca" data-en="Ojo">
+        <div class="camara" data-fx="330" data-fy="520" data-z="1.5" data-deriva="0">
+          <div class="tarjeta" style="left:30px;top:300px;width:930px;height:300px" data-a="pop" data-en="Con ella">
+            <div class="cifra" style="position:absolute;left:60px;top:70px;font-size:150px;color:#f7ead0">34</div>
+            <div style="position:absolute;left:290px;top:50px;text-align:center" data-a="pop" data-en="llegó">
+              <div class="cifra" style="font-size:150px;color:#2f8f7f">+1</div>
+              <div class="etiqueta" style="position:relative;margin-top:6px;font-size:34px;padding:2px 22px">la mili</div>
+            </div>
+            <div class="cifra" style="position:absolute;left:540px;top:70px;font-size:150px;color:#ffd23f" data-a="brinca" data-en="35">= 35</div>
+          </div>
+          <i class="cam" data-en="los" data-fx="610" data-fy="520" data-z="1.38" data-dur="0.5"></i>
+          <i class="cam" data-en="Y se" data-fx="540" data-fy="930" data-z="1.0" data-dur="0.9"></i>
+        </div>
+        <div class="cinta" style="left:50px;top:700px;font-size:62px" data-a="pop" data-en="se jubiló">Hasta 2 años antes</div>
+        <div class="etiqueta" style="left:60px;top:850px;font-size:48px" data-a="sube" data-en="con recorte">con recorte en la pensión</div>
+        ${pj("abuelo", "left:730px;top:760px;width:380px;height:785px", "celebra", "contento", [["con recorte", "pulgar", "feliz"]], "", 'data-a="entraDer" data-en="Y se" data-dur="0.6"')}
+        ${FUENTE}` },
+    // 7 · Despido: primer plano del abuelo preocupado → la tarjeta → zoom al 33 → «+ la mili»
+    { en: "Si te", clase: "fondo-salon", transicion: "flash",
+      html: `
+        <div class="camara" data-fx="850" data-fy="1040" data-z="2.2" data-deriva="0">
+          <div class="tarjeta" style="left:60px;top:220px;width:870px;height:430px" data-a="pop" data-en="por causas">
+            <div style="position:absolute;left:40px;right:40px;top:30px;text-align:center;font-family:Fredoka;font-weight:700;font-size:58px;line-height:1.1">¿Te despiden por causas económicas?</div>
+            <div class="cifra" style="position:absolute;left:0;right:0;top:200px;text-align:center;font-size:170px;color:#ffd23f" data-a="brinca" data-en="bastan">33 años</div>
+          </div>
+          ${pj("abuelo", "left:700px;top:900px;width:300px;height:620px", "encoge", "preocupado", [["bastan", "senala", "sorpresa"], ["también suma", "pulgar", "contento"]])}
+          <i class="cam" data-en="por causas" data-fx="540" data-fy="810" data-z="1.05" data-dur="0.75"></i>
+          <i class="cam" data-en="bastan" data-fx="540" data-fy="560" data-z="1.45" data-dur="0.45"></i>
+          <i class="cam" data-en="Y la mili" data-fx="540" data-fy="810" data-z="1.05" data-dur="0.7"></i>
+        </div>
+        <div class="cinta verde" style="left:50%;top:790px;font-size:58px;white-space:nowrap" data-a="pop" data-en="también suma" data-base="translateX(-50%)">+ la mili ✓</div>
+        ${FUENTE}` },
+    // 8 · «Ojo»: primer plano serio del abuelo y la cámara se abre a la letra pequeña
+    { en: "Ojo", clase: "fondo-papel", transicion: "flash",
+      html: `
+        <div class="camara" data-fx="925" data-fy="770" data-z="2.3" data-deriva="0">
+          <div class="tarjeta" style="left:40px;top:690px;width:640px" data-a="pop" data-en="solo sirve" data-dur="0.4">
+            <div class="fila" data-a="sube" data-en="solo sirve"><div class="ic si">✓</div><div>Sirve para <b style="color:#2f8f7f">llegar</b> a los años</div></div>
+            <div class="fila" style="margin-top:30px" data-a="sube" data-en="No sube"><div class="ic no">✗</div><div><b style="color:#c8402e">No sube</b> la pensión</div></div>
+          </div>
+          ${pj("abuelo", "left:760px;top:600px;width:330px;height:682px", "senalaArriba", "serio", [["No sube", "senalaArriba", "preocupado"]])}
+          <i class="cam" data-en="solo sirve" data-fx="560" data-fy="840" data-z="1.0" data-dur="0.8"></i>
+        </div>
+        <svg style="position:absolute;left:390px;top:170px;width:300px;height:264px" viewBox="0 0 420 370" data-a="brinca" data-en="Ojo">
           <path d="M210,22 L398,344 L22,344 Z" fill="#ffd23f" stroke="#3b2618" stroke-width="20" stroke-linejoin="round"/>
           <text x="210" y="300" text-anchor="middle" font-family="Titan One" font-size="220" fill="#3b2618">!</text></svg>
-        <div class="tarjeta" style="left:50px;top:690px;width:720px" data-a="pop" data-en="solo sirve" data-dur="0.4">
-          <div class="fila" data-a="sube" data-en="solo sirve"><div class="ic si">✓</div><div>Sirve para <b style="color:#2f8f7f">llegar</b> a los años</div></div>
-          <div class="fila" style="margin-top:30px" data-a="sube" data-en="No sube"><div class="ic no">✗</div><div><b style="color:#c8402e">No sube</b> la pensión</div></div>
-        </div>
-        ${pj("abuelo", "left:790px;top:740px;width:240px;height:496px", "senalaArriba", "serio", [["No sube", "senalaArriba", "preocupado"]])}
         ${FUENTE}` },
-    // 9 · Pregunta para comentarios
-    { en: "Dónde", clase: "fondo-rayos", transicion: "iris",
+    // 9 · Pregunta: cae la foto y la cámara baja al bocadillo
+    { en: "Dónde", clase: "fondo-rayos", transicion: "flash",
       html: `${RAYOS}
-        ${fotoMili("left:310px;top:240px;width:460px;height:560px", "¿Y la tuya?", 'data-a="cae" data-en="Dónde" data-dur="0.8" data-base="rotate(3deg)"')}
-        <div class="rotulo" style="left:40px;right:40px;top:880px;text-align:center;font-size:96px;line-height:1.05" data-a="pop" data-en="Dónde">¿Dónde hiciste<br>tú la mili?</div>
-        <div class="bocadillo" style="left:210px;top:1105px;font-family:Fredoka;font-weight:700;font-size:46px" data-a="pop" data-en="Cuéntamelo">Cuéntamelo en comentarios</div>` },
-    // 10 · Cierre de noche: la tele con la web y «guárdatelo»
-    { en: "Calcula", clase: "fondo-noche", transicion: "iris",
+        <div class="camara" data-fx="540" data-fy="560" data-z="1.15" data-deriva="0">
+          <div class="rotulo" style="left:30px;right:30px;top:60px;text-align:center;font-size:96px;line-height:1.05" data-a="pop" data-en="Dónde">¿Dónde hiciste<br>tú la mili?</div>
+          ${fotoMili("left:330px;top:320px;width:420px;height:470px", "¿Y la tuya?", 'data-a="cae" data-en="Dónde" data-dur="0.8" data-base="rotate(3deg)"')}
+          <div class="bocadillo" style="left:190px;top:1000px;font-family:Fredoka;font-weight:700;font-size:48px" data-a="pop" data-en="Cuéntamelo">Cuéntamelo en comentarios</div>
+          <i class="cam" data-en="Cuéntamelo" data-fx="540" data-fy="790" data-z="1.0" data-dur="0.6"></i>
+        </div>` },
+    // 10 · Cierre de noche: empieza dentro de la pantalla (la web) y se abre al abuelo con gorro y «guárdatelo»
+    { en: "Calcula", clase: "fondo-noche", transicion: "flash",
       html: `${ESTRELLAS}
         <div class="luna" style="left:860px;top:210px"></div>
-        <div class="cinta amarilla" style="left:90px;top:300px;font-size:76px" data-a="brinca" data-en="Y ahora">${GUARDAR}Guárdatelo</div>
-        ${tele("left:280px;top:600px", `
-          <div style="position:absolute;inset:0;background:#f7ead0"></div>
-          <div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-family:Fredoka;font-weight:700;font-size:44px;color:#3b2618">Calcula tu caso en</div>
-          <div style="position:absolute;left:0;right:0;top:150px;text-align:center;font-family:'Titan One';font-size:44px;color:#c8402e">jubilometro.com</div>
-          <div style="position:absolute;left:0;right:0;top:250px;text-align:center;font-family:Lobster;font-size:46px;color:#2f8f7f">…y buenas noches</div>
-          <i data-a="tele" data-en="Calcula"></i>`)}
-        ${pj("abuelo", "left:30px;top:760px;width:230px;height:476px", "senala", "feliz", [["Y ahora", "saluda", "contento"]], "gorro")}
+        <div class="camara" data-fx="603" data-fy="760" data-z="2.05" data-deriva="0">
+          ${tele("left:300px;top:560px", `
+            <div style="position:absolute;inset:0;background:#f7ead0"></div>
+            <div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-family:Fredoka;font-weight:700;font-size:44px;color:#3b2618">Calcula tu caso en</div>
+            <div style="position:absolute;left:0;right:0;top:150px;text-align:center;font-family:'Titan One';font-size:44px;color:#c8402e">jubilometro.com</div>
+            <div style="position:absolute;left:0;right:0;top:250px;text-align:center;font-family:Lobster;font-size:46px;color:#2f8f7f">…y buenas noches</div>
+            <i data-a="tele" data-en="Calcula"></i>`)}
+          <i class="cam" data-en="Y ahora" data-fx="540" data-fy="820" data-z="1.0" data-dur="1.0"></i>
+        </div>
+        <div class="cinta amarilla" style="left:50%;top:235px;font-size:76px;white-space:nowrap" data-a="brinca" data-en="Y ahora" data-base="translateX(-50%)">${GUARDAR}Guárdatelo</div>
+        ${pj("abuelo", "left:-10px;top:760px;width:340px;height:703px", "senala", "feliz", [["antes", "saluda", "contento"]], "gorro", 'data-a="entraIzq" data-en="Y ahora" data-dur="0.6"')}
         <div class="fuente" data-a="aparece">LGSS, arts. 207 y 208 · Calcula tu caso en jubilometro.com</div>` },
   ],
   portada: `
     <div class="escena fondo-rayos" style="visibility:visible">${RAYOS}
-      <div class="etiqueta" style="left:50%;top:250px;font-size:40px;white-space:nowrap" data-a="fijo" data-base="translateX(-50%)">Érase una vez… tu pensión · Cap. 2</div>
-      <div class="rotulo" style="left:40px;right:40px;top:330px;text-align:center;font-size:150px;line-height:1.0" data-a="fijo">¿Hiciste<br>la mili?</div>
-      <div class="lobster" style="left:40px;right:40px;top:660px;text-align:center;font-size:104px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:11px #3b2618" data-a="fijo">Puede jubilarte<br>2 años antes</div>
-      ${fotoMili("left:320px;top:920px;width:440px;height:520px", "Recuerdo de la mili", 'data-a="fijo" data-base="rotate(-3deg)"')}
+      <div class="etiqueta" style="left:50%;top:230px;font-size:40px;white-space:nowrap" data-a="fijo" data-base="translateX(-50%)">Érase una vez… tu pensión · Cap. 2</div>
+      <div class="rotulo" style="left:40px;right:40px;top:310px;text-align:center;font-size:150px;line-height:1.0" data-a="fijo">¿Hiciste<br>la mili?</div>
+      <div class="lobster" style="left:40px;right:40px;top:640px;text-align:center;font-size:104px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:11px #3b2618" data-a="fijo">Puede jubilarte<br>2 años antes</div>
+      ${pj("abuelo", "left:300px;top:880px;width:620px;height:1281px", "pulgar", "contento")}
+      ${fotoMili("left:40px;top:1020px;width:300px;height:340px", "1982", 'data-a="fijo" data-base="rotate(-6deg)"')}
     </div>`,
 };

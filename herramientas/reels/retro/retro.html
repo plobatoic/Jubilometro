@@ -22,7 +22,10 @@
   #lienzo { position: absolute; inset: 0; overflow: hidden; }
   #escenario { position: absolute; inset: 0; }
   .escena { position: absolute; inset: 0; overflow: hidden; visibility: hidden; }
-  .escena > * { position: absolute; }
+  .escena > *, .camara > * { position: absolute; }
+  /* el suelo/pared (pseudo-elementos del fondo) siempre por detrás del contenido */
+  .escena::before, .escena::after { z-index: 0; }
+  :where(.escena) > * { z-index: 1; }
   .escena .capa { position: absolute; inset: 0; }
   .tv, .titulo, .personaje, .foto, .cartilla, .pizarra, .luna, .gancho, .camara { position: absolute; }
 
@@ -127,6 +130,14 @@
   #vineta { position: absolute; inset: 0; pointer-events: none; z-index: 51; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(60,30,10,.42) 100%); }
   #rayones { position: absolute; inset: 0; pointer-events: none; z-index: 52; }
   #rayones i { position: absolute; top: 0; bottom: 0; width: 2px; background: rgba(255,248,230,.55); }
+  #flash { position: absolute; inset: 0; z-index: 45; background: #fffaf0; opacity: 0; pointer-events: none; }
+  #polvo { position: absolute; inset: 0; z-index: 49; pointer-events: none; mix-blend-mode: screen; }
+  #polvo i { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle, rgba(255,245,215,.9), rgba(255,245,215,0) 70%); }
+  .camara { inset: 0; transform-origin: 0 0; }
+  .velo-recuerdo { position: absolute; inset: 0; z-index: 30; pointer-events: none; background: radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 45%, rgba(45,22,6,.6) 100%); }
+  .escena.recuerdo { filter: sepia(.85) saturate(.95) contrast(1.05) brightness(1.03); }
+  .confeti { width: 10px; height: 10px; z-index: 25; }
+  .confeti span { position: absolute; left: 0; top: 0; width: 20px; height: 32px; border: 3px solid #3b2618; border-radius: 4px; }
   #parpadeo { position: absolute; inset: 0; pointer-events: none; z-index: 53; background: #fff3d6; opacity: 0; mix-blend-mode: soft-light; }
   #iris { position: absolute; z-index: 40; border-radius: 50%; border: 16px solid var(--tinta); pointer-events: none; display: none; }
 
@@ -147,6 +158,8 @@
   <div id="iris"></div>
   <canvas id="grano" width="540" height="960"></canvas>
   <div id="vineta"></div>
+    <div id="flash"></div>
+    <div id="polvo"></div>
     <div id="parpadeo"></div>
   <div id="subtitulos"></div>
 </div>
@@ -325,9 +338,10 @@
   // ---------- Efectos de sonido ----------
   window.__eventos = () => {
     const ev = [];
-    const tipo = { pop: "pop", cae: "pop", sello: "golpe", entraIzq: "swish", entraDer: "swish", tiza: "tic", brinca: "pop", tele: "brillo" };
+    const tipo = { confeti: "brillo", pop: "pop", cae: "pop", sello: "golpe", entraIzq: "swish", entraDer: "swish", tiza: "tic", brinca: "pop", tele: "brillo" };
     for (const e of escenas) {
-      if (e.ini > 0) ev.push({ t: e.ini, tipo: (e.transicion || "iris") === "iris" ? "whoosh" : "swish" });
+      if (e.ini > 0) ev.push({ t: e.ini, tipo: ["iris", "flash"].includes(e.transicion || "iris") ? "whoosh" : "swish" });
+      for (const k of e.camara ? e.camara.claves : []) if (k.dur <= 0.5 && k.t > 0.05) ev.push({ t: k.t, tipo: "swish" });
       for (const o of e.elems) { if (o.t < 0.05) continue; if (tipo[o.a]) ev.push({ t: o.t, tipo: tipo[o.a] }); if (o.a === "zoomtv") ev.push({ t: o.t, tipo: "whoosh" }); }
     }
     ev.sort((a, b) => a.t - b.t);
@@ -349,7 +363,19 @@
       const elems = [...div.querySelectorAll("[data-a]")].map((el) => ({
         el, t: el.dataset.t !== undefined ? Number(el.dataset.t) : e.ini, a: el.dataset.a, dur: Number(el.dataset.dur || 0.5),
       }));
-      return { ...e, div, elems, pj, rayos: div.querySelector(".rayos"), estrellas: [...div.querySelectorAll(".estrella")], teles: [...div.querySelectorAll(".tv")] };
+      const cam = div.querySelector(":scope > .camara");
+      const camara = cam ? { el: cam, x: Number(cam.dataset.fx || 540), y: Number(cam.dataset.fy || 820), z: Number(cam.dataset.z || 1), deriva: Number(cam.dataset.deriva ?? 0.03),
+        claves: [...cam.querySelectorAll(":scope > i.cam")].map((k) => ({ t: Number(k.dataset.t ?? e.ini), x: Number(k.dataset.fx ?? NaN), y: Number(k.dataset.fy ?? NaN), z: Number(k.dataset.z ?? NaN), dur: Number(k.dataset.dur || 0.9) })).sort((a, b) => a.t - b.t) } : null;
+      const golpes = elems.filter((o) => ["sello", "brinca", "cae", "confeti"].includes(o.a) && o.t > 0.05).map((o) => ({ t: o.a === "cae" ? o.t + o.dur * 0.36 : o.t, fuerte: o.a === "sello" || o.a === "cae" }));
+      div.querySelectorAll(".confeti").forEach((c, k) => {
+        const r = azar(77 + k * 13 + n * 101), cols = ["#c8402e", "#ffd23f", "#2f8f7f", "#2f5d9e", "#f7ead0", "#ec9a35"];
+        c.__p = []; let h = "";
+        for (let i = 0; i < 46; i++) { const ang = -Math.PI / 2 + (r() - 0.5) * 2.3, v = 900 + r() * 900;
+          c.__p.push({ vx: Math.cos(ang) * v, vy: Math.sin(ang) * v, g: r() * 720, f: 4 + r() * 8, e: 0.6 + r() * 0.7 });
+          h += `<span style="background:${cols[i % cols.length]}"></span>`; }
+        c.innerHTML = h;
+      });
+      return { ...e, div, elems, pj, camara, golpes, rayos: div.querySelector(".rayos"), estrellas: [...div.querySelectorAll(".estrella")], teles: [...div.querySelectorAll(".tv")] };
     });
     subt = document.getElementById("subtitulos");
     document.body.classList.toggle("portada", !!datos.portada);
@@ -358,6 +384,8 @@
     for (let i = 0; i < img.data.length; i += 4) { const v = 90 + r() * 165; img.data[i] = v; img.data[i + 1] = v * 0.96; img.data[i + 2] = v * 0.9; img.data[i + 3] = 255; }
     cx.putImageData(img, 0, 0);
     g.style.width = "1300px"; g.style.height = "2300px";
+    const pv = document.getElementById("polvo"); pv.innerHTML = ""; const rp = azar(5);
+    window.__polvo = Array.from({ length: 22 }, () => { const i = document.createElement("i"); pv.appendChild(i); return { el: i, x: rp() * 1080, y: rp() * 1920, v: 12 + rp() * 30, f: rp() * 6, s: 0.5 + rp() * 1.6 }; });
   };
 
   function animar(o, t) {
@@ -398,6 +426,15 @@
         el.style.transform = `scale(${1 + (z - 1) * q})`;
         break;
       }
+      case "confeti": {
+        const dt = t - o.t;
+        el.querySelectorAll("span").forEach((sp, i) => { const q = el.__p[i];
+          if (dt < 0 || dt > 2.6) { sp.style.opacity = 0; return; }
+          const x = q.vx * dt * (1 - dt * 0.25), y = q.vy * dt + 1500 * dt * dt;
+          sp.style.opacity = clamp((2.6 - dt) / 0.6);
+          sp.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${(q.g * dt).toFixed(1)}deg) scaleY(${Math.cos(dt * q.f).toFixed(2)}) scale(${q.e})`; });
+        break;
+      }
       case "fijo": el.style.opacity = 1; tf(""); break;
     }
   }
@@ -406,7 +443,7 @@
     const total = D.duracion, f = Math.round(t * 30);
     for (const e of escenas) {
       const sig = escenas[escenas.indexOf(e) + 1];
-      const durTr = (x) => (x && (x.transicion || "iris") === "iris" ? 0.5 : x && x.transicion === "barrido" ? 0.4 : 0.001);
+      const durTr = (x) => (!x ? 0.001 : (x.transicion || "iris") === "iris" ? 0.5 : x.transicion === "barrido" ? 0.4 : x.transicion === "flash" ? 0.45 : 0.001);
       const visible = t >= e.ini && t <= e.fin + durTr(sig);
       e.div.style.visibility = visible ? "visible" : "hidden";
       e.div.style.zIndex = String(escenas.indexOf(e) + 1);
@@ -415,10 +452,22 @@
       e.div.style.clipPath = "none"; e.div.style.transform = "";
       if (tr === "iris" && pe < 1) e.div.style.clipPath = `circle(${(salida(pe) * 1150).toFixed(1)}px at 540px 820px)`;
       if (tr === "barrido" && pe < 1) e.div.style.clipPath = `inset(0 0 0 ${(1 - salida(pe)) * 100}%)`;
+      if (tr === "flash" && pe < 1) e.div.style.clipPath = pe < 0.18 ? "inset(0 0 100% 0)" : "none";
+      if (e.div.classList.contains("recuerdo")) e.div.style.transform = `translate(${((ruidoF(f, 3) - 0.5) * 5).toFixed(1)}px, ${((ruidoF(f, 4) - 0.5) * 5).toFixed(1)}px)`;
       // deriva de cámara suave
-      const deriva = 1 + 0.03 * clamp((t - Math.max(0, e.ini)) / Math.max(1, e.fin - e.ini));
-      const cam = e.div.querySelector(":scope > .camara");
-      if (cam && !cam.dataset.a) cam.style.transform = `scale(${deriva})`;
+      const C = e.camara;
+      if (C && !C.el.dataset.a) {
+        let x = C.x, y = C.y, z = C.z;
+        for (const k of C.claves) { const q = suave((t - k.t) / k.dur); if (q <= 0) break; if (!isNaN(k.x)) x += (k.x - x) * q; if (!isNaN(k.y)) y += (k.y - y) * q; if (!isNaN(k.z)) z += (k.z - z) * q; }
+        const t0 = Math.max(0, e.ini);
+        z *= 1 + C.deriva * clamp((t - t0) / Math.max(1, e.fin - t0));
+        x += 7 * Math.sin(t * 0.8 + e.ini); y += 6 * Math.cos(t * 0.63 + e.ini);
+        let punch = 0, sx = 0, sy = 0;
+        for (const g of e.golpes) { const d = t - g.t; if (d < 0 || d > 0.8) continue; punch += (g.fuerte ? 0.05 : 0.03) * Math.exp(-d * 8);
+          if (g.fuerte) { const a = 16 * Math.exp(-d * 10); sx += a * Math.sin(d * 90); sy += a * Math.cos(d * 75); } }
+        z *= 1 + punch;
+        C.el.style.transform = `translate(${(540 - x * z + sx).toFixed(1)}px, ${(820 - y * z + sy).toFixed(1)}px) scale(${z.toFixed(4)})`;
+      }
       if (e.rayos) e.rayos.style.setProperty("--rot", `${(t * 9) % 360}deg`);
       e.estrellas.forEach((s, i) => { s.style.opacity = 0.55 + 0.45 * Math.sin(t * 3 + i * 1.7); s.style.transform = `scale(${0.85 + 0.2 * Math.sin(t * 2.4 + i)})`; });
       for (const o of e.elems) animar(o, t);
@@ -432,6 +481,11 @@
       const pe = (t - e.ini) / 0.5;
       if (pe >= 0 && pe < 1) { const r = salida(pe) * 1150; iris.style.display = "block"; iris.style.width = iris.style.height = `${2 * r + 16}px`; iris.style.left = `${540 - r - 8}px`; iris.style.top = `${820 - r - 8}px`; iris.style.zIndex = String(escenas.indexOf(e) + 2); }
     }
+    let fl = 0;
+    for (const e of escenas) { if (e.transicion !== "flash" || e.ini <= 0) continue; const d = t - e.ini; if (d >= 0 && d < 0.6) fl = Math.max(fl, d < 0.08 ? d / 0.08 : 1 - (d - 0.08) / 0.52); }
+    document.getElementById("flash").style.opacity = (0.9 * clamp(fl)).toFixed(3);
+    for (const m of window.__polvo || []) { const y = ((m.y - t * m.v) % 1920 + 1920) % 1920;
+      m.el.style.transform = `translate(${(m.x + 40 * Math.sin(t * 0.5 + m.f)).toFixed(1)}px, ${y.toFixed(1)}px) scale(${m.s})`; m.el.style.opacity = (0.25 + 0.25 * Math.sin(t * 1.3 + m.f)).toFixed(2); }
     // película antigua: grano, rayones, parpadeo de luz
     const g = document.getElementById("grano");
     g.style.transform = `translate(${-Math.floor(ruidoF(f, 1) * 200)}px, ${-Math.floor(ruidoF(f, 2) * 360)}px)`;
