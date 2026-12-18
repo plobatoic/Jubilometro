@@ -17,7 +17,9 @@ Si te corresponde y no lo tienes, pídelo a la Seguridad Social.
 
 ¿Lo cobras tú? Cuéntamelo en comentarios.
 
-Calcula tu caso en ${WEB}. Y guárdatelo.`,
+Calcula tu caso en ${WEB}.
+
+Y guárdatelo.`,
   escenas: [
     { clase: "arriba",
       animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "senala", cara: "contenta", acciones: [{ en: "casi uno de cada tres", pose: "senalaArriba", cara: "sorpresa" }] } } },

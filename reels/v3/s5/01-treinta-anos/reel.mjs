@@ -15,7 +15,9 @@ Con una base de 1.500 euros: 1.278 al mes este año, y 1.263 desde enero.
 
 ¿Cuántos años llevas tú? Cuéntamelo en comentarios.
 
-Calcula tu caso en ${WEB}. Y guárdatelo.`,
+Calcula tu caso en ${WEB}.
+
+Y guárdatelo.`,
   escenas: [
     { clase: "arriba",
       animacion: { set: "salon", camara: CAM.abierta, actores: { luis: { pos: [-0.4, 0.5], giro: 28, pose: "senala", cara: "contenta", acciones: [{ en: "Cobras el 85", pose: "encoge", cara: "preocupada" }, { en: "todavía menos", pose: "piensa", cara: "sorpresa" }] } } },

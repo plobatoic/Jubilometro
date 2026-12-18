@@ -17,7 +17,9 @@ Ojo: no vale para una segunda vivienda. Y la plusvalía municipal sí se paga.
 
 ¿Venderías tu casa al jubilarte? Cuéntamelo en comentarios.
 
-Calcula tu caso en ${WEB}. Y guárdatelo.`,
+Calcula tu caso en ${WEB}.
+
+Y guárdatelo.`,
   escenas: [
     { clase: "arriba",
       animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "contenta", acciones: [{ en: "Porque tiene", pose: "celebra", cara: "feliz" }] } }, atrezo: [{ tipo: "carpeta", pos: [0.8, 1.38, -0.95], giro: -8, texto: "Escritura de venta" }] },

@@ -19,7 +19,9 @@ Y llega sola, sin pedir nada, con la pensión de enero.
 
 ¿Cuánto te sube a ti? Cuéntamelo en comentarios.
 
-Calcula tu caso en ${WEB}. Y guárdatelo.`,
+Calcula tu caso en ${WEB}.
+
+Y guárdatelo.`,
   escenas: [
     { clase: "arriba",
       animacion: { set: "salon", camara: CAM.final, actores: { luis: { pos: [-0.75, 0.6], giro: 8, pose: "movilEnsena", cara: "contenta" }, rosa: { pos: [0.95, 0.3], giro: -10, pose: "piensa", cara: "contenta", acciones: [{ en: "son 178", pose: "brazosArriba", cara: "sorpresa" }] } } },
