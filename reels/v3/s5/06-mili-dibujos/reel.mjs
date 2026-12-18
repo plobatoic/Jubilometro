@@ -2,10 +2,17 @@
 // Fuente: LGSS arts. 207.1 y 208.1 (el servicio militar obligatorio o la prestación social sustitutoria
 // se computan, con el límite de un año, a los exclusivos efectos de acreditar el periodo mínimo de cotización).
 import { WEB } from "../../comun.mjs";
+import * as D from "../../../../herramientas/reels/retro/decorados.mjs";
 
 const FUENTE = `<div class="fuente" data-a="aparece">Fuente: Ley General de la Seguridad Social, arts. 207 y 208 (BOE)</div>`;
 const pj = (tipo, estilo, pose, cara, pasos = [], extra = "", a = "") =>
   `<div class="personaje" data-tipo="${tipo}" data-extra="${extra}" data-pose="${pose}" data-cara="${cara}" ${a} style="${estilo}">${pasos.map(([en, p, c]) => `<i data-en="${en}"${p ? ` data-pose="${p}"` : ""}${c ? ` data-cara="${c}"` : ""}></i>`).join("")}</div>`;
+const GANCHO = `
+        <div class="etiqueta" style="left:50%;top:150px;font-size:38px;white-space:nowrap" data-a="fijo" data-base="translateX(-50%)">Érase una vez… tu pensión</div>
+        <div class="gancho" style="top:235px" data-a="fijo">
+          <div class="l1">¿Hiciste la mili?</div>
+          <div class="l2">Puede jubilarte<br>2 años antes</div>
+        </div>`;
 const RAYOS = `<div class="rayos"></div><div class="halo"></div>`;
 const GUARDAR = `<svg viewBox="0 0 24 24" width="62" height="62" style="vertical-align:-10px;margin-right:14px" fill="#c8402e" stroke="#3b2618" stroke-width="2.2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>`;
 const ESTRELLAS = [[90, 260, 40], [300, 380, 28], [560, 250, 34], [700, 420, 24], [980, 560, 30], [60, 620, 26], [470, 470, 22], [930, 220, 26]]
@@ -56,43 +63,67 @@ Calcula tu caso en ${WEB}.
 
 Y ahora, antes de ir a la cama, guárdatelo.`,
   escenas: [
-    // 1 · Gancho en primer plano: el abuelo mira a cámara; la cámara se le acerca y entra en sus gafas (recuerdo)
+    // 1a · Cabecera de la serie: la tele del salón se enciende con el cartel y la cámara se mete en la pantalla
     { clase: "fondo-salon",
       html: `
-        <div class="camara" data-fx="540" data-fy="656" data-z="2.5" data-deriva="0.03">
+        <div class="camara" data-fx="540" data-fy="905" data-z="1.0" data-deriva="0">
+          ${D.cuadro(20, 600, 150, 120, "boda", -3)}
+          ${D.lampara(905, 640, 0.95)}
+          ${D.alfombra(150, 1300, 780, 150)}
+          ${D.planta(-30, 990, 0.95)}
+          ${tele("left:160px;top:640px", `
+            <div style="position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 55%, #f0a136 0 7.5deg, #f8c766 7.5deg 15deg)"></div>
+            ${titulo("left:50%;top:52%;transform:translate(-50%,-50%) scale(0.44)")}
+            <i data-a="tele" data-t="0.05"></i>`)}
+          <i class="cam" data-t="0" data-z="1.12" data-dur="0.7"></i>
+          <i class="cam" data-en="vez" data-fx="463" data-fy="855" data-z="2.9" data-dur="0.5"></i>
+        </div>
+        ${GANCHO}` },
+    // 1b · Primer plano del abuelo (con su foto de la mili en la pared); la cámara entra en sus gafas
+    { en: "hombre", clase: "fondo-salon", transicion: "corte",
+      html: `
+        <div class="camara" data-fx="540" data-fy="660" data-z="2.6" data-deriva="0">
+          ${D.cuadro(300, 600, 175, 140, "sepia", -4)}
+          ${D.reloj(640, 610, 0.75)}
           ${pj("abuelo", "left:390px;top:560px;width:300px;height:620px", "reposo", "sorpresa", [["hombre", "senala", "feliz"]])}
-          <i class="cam" data-t="0" data-fy="662" data-z="2.9" data-dur="1.4"></i>
+          <i class="cam" data-en="hombre" data-fy="662" data-z="2.9" data-dur="0.5"></i>
           <i class="cam" data-en="hizo" data-fx="512" data-fy="703" data-z="5.6" data-dur="0.42"></i>
         </div>
-        <div class="etiqueta" style="left:50%;top:150px;font-size:38px;white-space:nowrap" data-a="fijo" data-base="translateX(-50%)">Érase una vez… tu pensión</div>
-        <div class="gancho" style="top:235px" data-a="fijo">
-          <div class="l1">¿Hiciste la mili?</div>
-          <div class="l2">Puede jubilarte<br>2 años antes</div>
-        </div>` },
-    // 2 · Recuerdo en sepia: el soldado joven saluda; la cámara se aleja y aparece el cartel de la serie
+        ${GANCHO}` },
+    // 2 · Recuerdo en sepia en el cuartel: el soldado joven saluda; la cámara se aleja y aparece el cartel de la serie
     { en: "la mili", clase: "fondo-cuartel recuerdo", transicion: "flash",
       html: `
         <div class="camara" data-fx="540" data-fy="895" data-z="2.6" data-deriva="0">
+          ${D.taquilla(70, 700, 0.95)}
+          ${D.litera(690, 810, 0.85)}
+          ${D.cartel(650, 650, 230, "CUARTEL", "#f7ead0", 40, 2)}
           ${pj("soldado", "left:390px;top:770px;width:300px;height:620px", "militar", "feliz")}
           <i class="cam" data-en="la mili" data-fy="964" data-z="1.85" data-dur="1.9"></i>
         </div>
         ${titulo("left:50%;top:105px;transform:translateX(-50%) scale(0.52);transform-origin:50% 0")}
         <div class="tiza" style="position:absolute;left:560px;top:1120px;font-size:84px;color:#4a3020;text-shadow:none;transform:rotate(-6deg)" data-a="aparece" data-en="gracias" data-base="rotate(-6deg)">Mili, 1982</div>
         <div class="velo-recuerdo"></div>` },
-    // 3 · Vuelta al color: ¡se jubiló dos años antes! (confeti y golpe de cámara)
-    { en: "se jubiló", clase: "fondo-papel", transicion: "flash",
-      html: `${RAYOS}
+    // 3 · Vuelta al color: fiesta de jubilación (banderines, globos, tarta, confeti)
+    { en: "se jubiló", clase: "fondo-fiesta", transicion: "flash",
+      html: `
         <div class="camara" data-fx="540" data-fy="804" data-z="1.8" data-deriva="0.04">
+          ${D.banderines(150, 560, 930, 560, 11)}
+          ${D.globo(250, 690, "#c8402e", 0.95)}${D.globo(330, 760, "#ffd23f", 0.8)}
+          ${D.globo(720, 700, "#2f5d9e", 0.95)}${D.globo(650, 770, "#2f8f7f", 0.8)}
+          ${D.mesita(650, 965, 0.8, "tarta")}
           ${pj("abuelo", "left:390px;top:620px;width:300px;height:620px", "celebra", "contento")}
           <i class="cam" data-en="dos años" data-fy="800" data-z="2.0" data-dur="0.35"></i>
         </div>
         <div class="confeti" style="left:540px;top:980px" data-a="confeti" data-en="jubiló"></div>
         <div class="rotulo" style="left:40px;right:40px;top:175px;text-align:center;font-size:104px;line-height:1.05" data-a="pop" data-en="se jubiló">¡Se jubiló</div>
         <div class="cifra" style="left:20px;right:20px;top:295px;text-align:center;font-size:122px;color:#ffd23f" data-a="brinca" data-en="dos años">2 años antes!</div>` },
-    // 4 · Pizarra: la cámara sigue a la tiza (35 años → 34 → le falta un año); el abuelo, en primer término
+    // 4 · Aula: la cámara sigue a la tiza (35 años → 34 → le falta un año); el abuelo, en primer término
     { en: "Para la", clase: "fondo-aula", transicion: "barrido",
       html: `
         <div class="camara" data-fx="500" data-fy="830" data-z="1.15" data-deriva="0">
+          ${D.reloj(850, 105, 0.75)}
+          ${D.cartel(130, 110, 300, "CLASE DE PENSIONES", "#ffd23f", 30, -2)}
+          ${D.globoTerraqueo(40, 1050, 1)}
           <div class="pizarra" style="left:50px;top:250px">
             <div class="tiza" style="position:absolute;left:60px;top:38px;font-size:58px" data-a="tiza" data-en="anticipada" data-dur="0.7">Jubilación anticipada voluntaria</div>
             <div class="raya" style="left:60px;width:800px;top:128px" data-a="tiza" data-en="voluntaria" data-dur="0.4"></div>
@@ -108,10 +139,13 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
         </div>
         ${pj("abuelo", "left:690px;top:780px;width:420px;height:868px", "senalaIzq", "feliz", [["Él tenía", "piensa", "preocupado"]])}
         ${FUENTE}` },
-    // 5 · La cartilla militar: primer plano, sello «¡CUENTA!» con sacudida y la cámara se abre al soldado
-    { en: "Pero la", clase: "fondo-rayos", transicion: "flash",
-      html: `${RAYOS}
+    // 5 · En el cuartel: la cartilla militar sobre la mesa, sello «¡CUENTA!» y la cámara se abre al soldado
+    { en: "Pero la", clase: "fondo-cuartel", transicion: "flash",
+      html: `
         <div class="camara" data-fx="340" data-fy="760" data-z="1.5" data-deriva="0">
+          ${D.banderines(-40, 300, 1120, 300, 13)}
+          ${D.taquilla(800, 600, 0.95)}
+          ${D.escritorio(-60, 900, 1.15)}
           <div class="cartilla" style="left:110px;top:420px" data-a="entraIzq" data-en="Pero la" data-dur="0.5">
             <div class="emblema">★</div><div class="t">CARTILLA<br>MILITAR</div>
           </div>
@@ -121,10 +155,13 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
         </div>
         <div class="etiqueta" style="left:50%;top:190px;font-size:44px;white-space:nowrap" data-a="sube" data-en="o la" data-base="translateX(-50%)">o la prestación social sustitutoria</div>
         <div class="cinta amarilla" style="left:50%;top:1110px;font-size:72px;white-space:nowrap" data-a="pop" data-en="un año" data-base="translateX(-50%)">Hasta 1 año</div>` },
-    // 6 · 34 + 1 = 35: la cámara recorre la suma y se abre; entra el abuelo celebrando
-    { en: "Con ella", clase: "fondo-papel", transicion: "barrido",
+    // 6 · En la oficina: 34 + 1 = 35; la cámara recorre la suma y se abre; entra el abuelo celebrando
+    { en: "Con ella", clase: "fondo-oficina", transicion: "barrido",
       html: `
         <div class="camara" data-fx="330" data-fy="520" data-z="1.5" data-deriva="0">
+          ${D.calendario(70, 115, "ENERO", "1", 0.9)}
+          ${D.reloj(860, 120, 0.8)}
+          ${D.escritorio(-30, 1050, 0.95)}
           <div class="tarjeta" style="left:30px;top:300px;width:930px;height:300px" data-a="pop" data-en="Con ella">
             <div class="cifra" style="position:absolute;left:60px;top:70px;font-size:150px;color:#f7ead0">34</div>
             <div style="position:absolute;left:290px;top:50px;text-align:center" data-a="pop" data-en="llegó">
@@ -140,10 +177,14 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
         <div class="etiqueta" style="left:60px;top:850px;font-size:48px" data-a="sube" data-en="con recorte">con recorte en la pensión</div>
         ${pj("abuelo", "left:730px;top:760px;width:380px;height:785px", "celebra", "contento", [["con recorte", "pulgar", "feliz"]], "", 'data-a="entraDer" data-en="Y se" data-dur="0.6"')}
         ${FUENTE}` },
-    // 7 · Despido: primer plano del abuelo preocupado → la tarjeta → zoom al 33 → «+ la mili»
+    // 7 · Salón: primer plano del abuelo preocupado (la carta en la mesita) → la tarjeta → zoom al 33 → «+ la mili»
     { en: "Si te", clase: "fondo-salon", transicion: "flash",
       html: `
         <div class="camara" data-fx="850" data-fy="1040" data-z="2.2" data-deriva="0">
+          ${D.cuadro(610, 770, 160, 128, "flores", 3)}
+          ${D.lampara(960, 720, 0.85)}
+          ${D.sofa(20, 1010, 0.95, "#2f8f7f")}
+          ${D.mesita(470, 1100, 0.85, "carta")}
           <div class="tarjeta" style="left:60px;top:220px;width:870px;height:430px" data-a="pop" data-en="por causas">
             <div style="position:absolute;left:40px;right:40px;top:30px;text-align:center;font-family:Fredoka;font-weight:700;font-size:58px;line-height:1.1">¿Te despiden por causas económicas?</div>
             <div class="cifra" style="position:absolute;left:0;right:0;top:200px;text-align:center;font-size:170px;color:#ffd23f" data-a="brinca" data-en="bastan">33 años</div>
@@ -155,10 +196,14 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
         </div>
         <div class="cinta verde" style="left:50%;top:790px;font-size:58px;white-space:nowrap" data-a="pop" data-en="también suma" data-base="translateX(-50%)">+ la mili ✓</div>
         ${FUENTE}` },
-    // 8 · «Ojo»: primer plano serio del abuelo y la cámara se abre a la letra pequeña
-    { en: "Ojo", clase: "fondo-papel", transicion: "flash",
+    // 8 · «Ojo» en la oficina: primer plano serio del abuelo y la cámara se abre a la letra pequeña
+    { en: "Ojo", clase: "fondo-oficina", transicion: "flash",
       html: `
         <div class="camara" data-fx="925" data-fy="770" data-z="2.3" data-deriva="0">
+          ${D.reloj(700, 420, 0.75)}
+          ${D.calendario(1000, 440, "ENERO", "1", 0.75)}
+          ${D.archivador(40, 980, 0.8)}
+          ${D.planta(480, 1020, 0.85)}
           <div class="tarjeta" style="left:40px;top:690px;width:640px" data-a="pop" data-en="solo sirve" data-dur="0.4">
             <div class="fila" data-a="sube" data-en="solo sirve"><div class="ic si">✓</div><div>Sirve para <b style="color:#2f8f7f">llegar</b> a los años</div></div>
             <div class="fila" style="margin-top:30px" data-a="sube" data-en="No sube"><div class="ic no">✗</div><div><b style="color:#c8402e">No sube</b> la pensión</div></div>
@@ -170,20 +215,29 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
           <path d="M210,22 L398,344 L22,344 Z" fill="#ffd23f" stroke="#3b2618" stroke-width="20" stroke-linejoin="round"/>
           <text x="210" y="300" text-anchor="middle" font-family="Titan One" font-size="220" fill="#3b2618">!</text></svg>
         ${FUENTE}` },
-    // 9 · Pregunta: cae la foto y la cámara baja al bocadillo
-    { en: "Dónde", clase: "fondo-rayos", transicion: "flash",
-      html: `${RAYOS}
+    // 9 · Pregunta: pared de recuerdos del salón; cae la foto de la mili y la cámara baja al bocadillo
+    { en: "Dónde", clase: "fondo-salon", transicion: "flash",
+      html: `
         <div class="camara" data-fx="540" data-fy="560" data-z="1.15" data-deriva="0">
+          ${D.cuadro(70, 380, 200, 160, "boda", -4)}
+          ${D.cuadro(830, 390, 190, 152, "paisaje", 3)}
+          ${D.cuadro(90, 640, 170, 136, "flores", 2)}
+          ${D.cuadro(840, 650, 170, 136, "sepia", -3)}
+          ${D.sofa(250, 1100, 1.05, "#c8402e")}
           <div class="rotulo" style="left:30px;right:30px;top:60px;text-align:center;font-size:96px;line-height:1.05" data-a="pop" data-en="Dónde">¿Dónde hiciste<br>tú la mili?</div>
           ${fotoMili("left:330px;top:320px;width:420px;height:470px", "¿Y la tuya?", 'data-a="cae" data-en="Dónde" data-dur="0.8" data-base="rotate(3deg)"')}
           <div class="bocadillo" style="left:190px;top:1000px;font-family:Fredoka;font-weight:700;font-size:48px" data-a="pop" data-en="Cuéntamelo">Cuéntamelo en comentarios</div>
           <i class="cam" data-en="Cuéntamelo" data-fx="540" data-fy="790" data-z="1.0" data-dur="0.6"></i>
         </div>` },
-    // 10 · Cierre de noche: empieza dentro de la pantalla (la web) y se abre al abuelo con gorro y «guárdatelo»
-    { en: "Calcula", clase: "fondo-noche", transicion: "flash",
-      html: `${ESTRELLAS}
-        <div class="luna" style="left:860px;top:210px"></div>
+    // 10 · Cierre en el salón de noche: empieza dentro de la pantalla (la web) y se abre a la ventana, la luna y el abuelo con gorro
+    { en: "Calcula", clase: "fondo-dormitorio", transicion: "flash",
+      html: `
+        ${D.ventana(700, 110, 330, 418, true)}
+        <div class="luna" style="left:790px;top:165px;transform:scale(.42);transform-origin:0 0"></div>
+        ${D.estrellasEn(800, 270, 130, 220, 6, 11)}
+        ${D.cuadro(70, 430, 170, 136, "boda", -3)}
         <div class="camara" data-fx="603" data-fy="760" data-z="2.05" data-deriva="0">
+          ${D.alfombra(230, 1240, 800, 150, "#2f5d9e")}
           ${tele("left:300px;top:560px", `
             <div style="position:absolute;inset:0;background:#f7ead0"></div>
             <div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-family:Fredoka;font-weight:700;font-size:44px;color:#3b2618">Calcula tu caso en</div>
@@ -192,7 +246,7 @@ Y ahora, antes de ir a la cama, guárdatelo.`,
             <i data-a="tele" data-en="Calcula"></i>`)}
           <i class="cam" data-en="Y ahora" data-fx="540" data-fy="820" data-z="1.0" data-dur="1.0"></i>
         </div>
-        <div class="cinta amarilla" style="left:50%;top:235px;font-size:76px;white-space:nowrap" data-a="brinca" data-en="Y ahora" data-base="translateX(-50%)">${GUARDAR}Guárdatelo</div>
+        <div class="cinta amarilla" style="left:50px;top:235px;font-size:76px;white-space:nowrap" data-a="brinca" data-en="Y ahora">${GUARDAR}Guárdatelo</div>
         ${pj("abuelo", "left:-10px;top:760px;width:340px;height:703px", "senala", "feliz", [["antes", "saluda", "contento"]], "gorro", 'data-a="entraIzq" data-en="Y ahora" data-dur="0.6"')}
         <div class="fuente" data-a="aparece">LGSS, arts. 207 y 208 · Calcula tu caso en jubilometro.com</div>` },
   ],

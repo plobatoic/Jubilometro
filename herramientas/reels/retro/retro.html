@@ -53,6 +53,17 @@
                 repeating-linear-gradient(90deg, transparent 0 118px, rgba(120,90,50,.25) 118px 122px); }
   .fondo-cuartel::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: #a98a5c; border-top: 12px solid #8a6d44; }
   .estrella { position: absolute; color: #fff6cf; font-family: "Titan One"; }
+  /* Fondos con contexto (pared + suelo) */
+  .fondo-oficina { background: repeating-linear-gradient(90deg, #cfe0c8 0 60px, #c4d8bd 60px 120px); }
+  .fondo-oficina::before { content: ""; position: absolute; left: 0; right: 0; top: 52%; height: 14%; background: #8fb08a; border-top: 10px solid #5e7d5a; }
+  .fondo-oficina::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 34%; border-top: 14px solid #5a4a3a;
+    background: conic-gradient(#d8cdb8 25%, #b8aa90 0 50%, #d8cdb8 0 75%, #b8aa90 0) 0 0 / 120px 120px; }
+  .fondo-fiesta { background: repeating-linear-gradient(90deg, #f6cdbd 0 70px, #f1bfae 70px 140px); }
+  .fondo-fiesta::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%;
+    background: repeating-linear-gradient(90deg, #8a5a33 0 150px, #77492a 150px 154px), #8a5a33; border-top: 14px solid #5e3b1f; }
+  .fondo-dormitorio { background: radial-gradient(circle at 25% 25%, #34447a 0 9px, transparent 10px) 0 0 / 70px 70px, radial-gradient(circle at 75% 75%, #34447a 0 9px, transparent 10px) 0 0 / 70px 70px, #283766; }
+  .fondo-dormitorio::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 28%;
+    background: repeating-linear-gradient(90deg, #4a3322 0 150px, #3f2b1c 150px 154px), #4a3322; border-top: 14px solid #2f2015; }
 
   /* ---------- Piezas ---------- */
   .contorno { border: 8px solid var(--tinta); border-radius: 26px; box-shadow: 10px 12px 0 rgba(59,38,24,.35); }
