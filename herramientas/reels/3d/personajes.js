@@ -23,7 +23,7 @@ const esfera = (r, m, ws = 32, hs = 24) => sombra(new THREE.Mesh(new THREE.Spher
 const capsula = (r, l, m) => sombra(new THREE.Mesh(new THREE.CapsuleGeometry(r, l, 10, 24), m));
 
 export const REPARTO = {
-  rosa: { tipo: "mujer", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#ece8e1", ropa: "#c9524b", ropa2: "#34445f", cuello: "#fbf6ee", zapato: "#4a2f25", gafas: "#8a5a3a", iris: "#5b7a99", bolsa: false },
+  rosa: { tipo: "mujer", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#7b5a43", ropa: "#c9524b", ropa2: "#34445f", cuello: "#fbf6ee", zapato: "#4a2f25", gafas: "#8a5a3a", iris: "#5b7a99", bolsa: false },
   luis: { tipo: "hombre", piel: "#e8b993", mejillas: "#e59a82", pelo: "#d6d2cb", ropa: "#c99a3e", ropa2: "#4a5568", cuello: "#eef3fa", zapato: "#2f2a28", gafas: "#2f3540", iris: "#6b4a2e", bigote: true },
 };
 
