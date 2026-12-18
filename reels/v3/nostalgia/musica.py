@@ -194,6 +194,24 @@ for e in ev["eventos"]:
     elif tipo == "pop":
         n = int(.12 * SR); tt = np.arange(n) / SR
         pon(fx, np.sin(2 * np.pi * (300 + 900 * tt / tt[-1]) * tt) * np.exp(-tt * 30) * .3, t)
+    elif tipo == "tic":            # contador de años pasando: tictac de cartón que se acelera
+        n = int(.025 * SR); tt = np.arange(n) / SR
+        golpe = (paso_bajo(ruido(n), .6) * .5 + np.sin(2 * np.pi * 1800 * tt) * .5) * np.exp(-tt * 260)
+        tc = t
+        for j in range(16):
+            pon(fx, golpe * (.16 if j % 2 else .12), tc); tc += max(.055, .13 - j * .006)
+    elif tipo == "paso":           # salto de dibujo: «boing» al despegar y golpecito al caer
+        n = int(.28 * SR); tt = np.arange(n) / SR
+        f = 180 + 520 * (tt / tt[-1]) ** .7 + 25 * np.sin(2 * np.pi * 18 * tt)
+        pon(fx, np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, .01, .12) * .1, t - .3)
+        m = int(.08 * SR); tm = np.arange(m) / SR
+        pon(fx, np.sin(2 * np.pi * (110 + 80 * np.exp(-tm * 40)) * tm) * np.exp(-tm * 35) * .32, t)
+    elif tipo == "impresora":      # impresora matricial de la caja de ahorros
+        for a, dur in [(0, .55), (.75, .4)]:
+            n = int(dur * SR); tt = np.arange(n) / SR
+            x = paso_bajo(ruido(n), .7) * ((np.sin(2 * np.pi * 52 * tt) > .2).astype(float) * .8 + .2)
+            x += np.sign(np.sin(2 * np.pi * 105 * tt)) * .08
+            pon(fx, x * env(n, .01, .04) * .07, t + a)
 
 # ---------- mezcla ----------
 voz = carga(os.path.join(d, "voz.mp3"))

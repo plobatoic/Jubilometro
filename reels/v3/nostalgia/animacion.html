@@ -7,6 +7,8 @@
   @font-face { font-family: "Shrikhand"; src: url("fuentes/Shrikhand.ttf"); }
   @font-face { font-family: "Fredoka"; src: url("fuentes/Fredoka.ttf"); font-weight: 300 700; }
   @font-face { font-family: "Caveat"; src: url("fuentes/Caveat.ttf"); font-weight: 400 700; }
+  @font-face { font-family: "VT323"; src: url("fuentes/VT323.ttf"); }
+  @font-face { font-family: "CourierPrime"; src: url("fuentes/CourierPrime.ttf"); }
   html, body { margin: 0; padding: 0; background: #000; }
   #lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
   svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
@@ -14,136 +16,173 @@
   .fr { font-family: "Fredoka"; font-weight: 700; }
   .fm { font-family: "Fredoka"; font-weight: 500; }
   .ti { font-family: "Caveat"; font-weight: 700; }
-  #subs { position: absolute; left: 40px; right: 40px; top: 1300px; height: 200px; display: flex; align-items: center; justify-content: center;
-          flex-wrap: wrap; gap: 0 22px; font-family: "Fredoka"; font-weight: 700; font-size: 84px; line-height: 1.02; text-transform: uppercase;
-          color: #fff; -webkit-text-stroke: 14px #1b120c; paint-order: stroke fill; text-align: center; letter-spacing: 1px; }
-  #subs span.on { color: #ffd23f; }
+  .tt { font-family: "VT323"; }
+  .cp { font-family: "CourierPrime"; }
 </style>
 </head>
 <body>
 <div id="lienzo">
 <svg id="svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <filter id="hervor" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.018" numOctaves="1" seed="1" result="r"/>
-      <feDisplacementMap in="SourceGraphic" in2="r" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    <!-- aspecto de dibujo de los 80: líneas que tiemblan, imagen algo blanda, color de película -->
+    <filter id="viejo" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+      <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.022" numOctaves="1" seed="1" result="r"/>
+      <feDisplacementMap in="SourceGraphic" in2="r" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.8" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="0.93 0.06 0.02 0 0.025  0.03 0.9 0.04 0 0.015  0.02 0.05 0.8 0 0  0 0 0 1 0"/>
     </filter>
     <filter id="papel" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
-      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.25  0 0 0 0 0.15  0 0 0 0.10 0"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.25  0 0 0 0 0.15  0 0 0 0.13 0"/>
       <feComposite in2="SourceGraphic" operator="in"/>
     </filter>
-    <filter id="acuarela" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.012" numOctaves="3" seed="9" result="n"/>
-      <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.22 -0.05"/>
+    <filter id="gouache" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="3" seed="12" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 0.97  0 0 0 0 0.9  0 0 0 0.35 -0.1"/>
     </filter>
-    <filter id="tiza"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="1" seed="3" result="n"/>
-      <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.2 1.7" result="m"/>
-      <feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
-    <pattern id="rayas" width="1080" height="4" patternUnits="userSpaceOnUse"><rect width="1080" height="2" fill="#000" opacity="0.16"/></pattern>
-    <radialGradient id="vineta" cx="50%" cy="48%" r="75%"><stop offset="62%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
-    <radialGradient id="brillo" cx="30%" cy="25%" r="80%"><stop offset="0%" stop-color="#fff" stop-opacity="0.22"/><stop offset="45%" stop-color="#fff" stop-opacity="0.04"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="rayas" width="960" height="4" patternUnits="userSpaceOnUse"><rect width="960" height="2" fill="#000" opacity="0.2"/></pattern>
+    <linearGradient id="bandaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a10" stop-opacity="0"/><stop offset=".3" stop-color="#2a1a10" stop-opacity=".42"/><stop offset=".75" stop-color="#2a1a10" stop-opacity=".42"/><stop offset="1" stop-color="#2a1a10" stop-opacity="0"/></linearGradient>
+    <radialGradient id="vineta" cx="50%" cy="50%" r="72%"><stop offset="58%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.62"/></radialGradient>
+    <linearGradient id="reflejo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <pattern id="papelpintado" width="120" height="120" patternUnits="userSpaceOnUse">
       <rect width="120" height="120" fill="#e9b15a"/>
       <circle cx="30" cy="30" r="26" fill="#d9903b"/><circle cx="30" cy="30" r="14" fill="#a85a26"/>
       <circle cx="90" cy="90" r="26" fill="#d9903b"/><circle cx="90" cy="90" r="14" fill="#a85a26"/>
       <circle cx="90" cy="30" r="8" fill="#f4cf88"/><circle cx="30" cy="90" r="8" fill="#f4cf88"/>
     </pattern>
+    <pattern id="papelpintado2" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#eedcb3"/><path d="M30 8 q8 14 0 22 q-8 -8 0 -22 z M30 52 q8 -14 0 -22 q-8 8 0 22 z" fill="#c9a26a" opacity=".7"/>
+      <circle cx="0" cy="30" r="5" fill="#b9564a" opacity=".55"/><circle cx="60" cy="30" r="5" fill="#b9564a" opacity=".55"/>
+    </pattern>
     <pattern id="madera" width="300" height="40" patternUnits="userSpaceOnUse">
       <rect width="300" height="40" fill="#7a4a26"/><path d="M0 12 Q75 6 150 13 T300 11" stroke="#653b1d" stroke-width="3" fill="none"/>
       <path d="M0 30 Q90 25 170 31 T300 28" stroke="#8c5a31" stroke-width="2" fill="none"/>
     </pattern>
-    <pattern id="azulejo" width="90" height="90" patternUnits="userSpaceOnUse">
-      <rect width="90" height="90" fill="#f6ead0"/><rect x="3" y="3" width="84" height="84" fill="none" stroke="#d7c39b" stroke-width="3"/>
-      <circle cx="45" cy="45" r="16" fill="none" stroke="#3e8d8a" stroke-width="5"/><circle cx="45" cy="45" r="5" fill="#d9903b"/>
-    </pattern>
-    <pattern id="rejilla" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="3.2" fill="#3a2414"/></pattern>
-    <clipPath id="recorte"><rect id="recorteR" x="0" y="0" width="1080" height="1920" rx="0"/></clipPath>
+    <pattern id="rejilla" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="3.6" fill="#3a2414"/></pattern>
+    <pattern id="cuadros" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#5b6d8e"/><rect width="12" height="12" fill="#3e4c68"/><rect x="12" y="12" width="12" height="12" fill="#3e4c68"/><path d="M0 6h24M6 0v24" stroke="#b9564a" stroke-width="2"/></pattern>
+    <pattern id="ruidoTV" width="200" height="200" patternUnits="userSpaceOnUse"><rect width="200" height="200" fill="#777"/><rect width="200" height="200" filter="url(#papel)"/></pattern>
+    <clipPath id="clipPantalla"><rect x="0" y="0" width="960" height="720" rx="38"/></clipPath>
   </defs>
 
-  <!-- ====== SALA (años 80) ====== -->
+  <!-- ====== SALA (coordenadas con la tele a pantalla completa) ====== -->
   <g id="sala">
-    <rect width="1080" height="1920" fill="url(#papelpintado)"/>
-    <rect width="1080" height="1920" fill="#3b1d08" opacity="0.18"/>
-    <rect x="0" y="1290" width="1080" height="630" fill="#8a5a33"/>
-    <rect x="0" y="1290" width="1080" height="16" fill="#5d3a1f"/>
-    <path d="M0 1500 L1080 1460 M0 1650 L1080 1620 M0 1800 L1080 1780" stroke="#6e4426" stroke-width="4"/>
-    <ellipse cx="540" cy="1560" rx="520" ry="120" fill="#3e8d8a" stroke="#2a1a10" stroke-width="6"/>
-    <ellipse cx="540" cy="1560" rx="440" ry="90" fill="none" stroke="#fff3d6" stroke-width="8" stroke-dasharray="26 18"/>
-    <path d="M-20 1700 Q540 1630 1100 1700 L1100 1940 L-20 1940 Z" fill="#a8482a" stroke="#2a1a10" stroke-width="8"/>
-    <path d="M360 1668 Q370 1800 350 1940 M720 1668 Q710 1800 730 1940" stroke="#2a1a10" stroke-width="6" fill="none"/>
-    <path d="M40 1730 Q540 1680 1040 1730" stroke="#c9653f" stroke-width="10" fill="none"/>
-    <!-- lámpara de pie -->
-    <g stroke="#2a1a10" stroke-width="6">
-      <line x1="985" y1="520" x2="985" y2="1330"/><ellipse cx="985" cy="1335" rx="60" ry="14" fill="#3a2414"/>
-      <path d="M915 520 L1055 520 L1025 400 L945 400 Z" fill="#f2d39a"/>
+    <rect x="-900" y="-1000" width="2880" height="2500" fill="url(#papelpintado)"/>
+    <rect x="-900" y="-1000" width="2880" height="2500" fill="#3b1d08" opacity="0.16"/>
+    <rect x="-900" y="1420" width="2880" height="1500" fill="#8a5a33"/>
+    <rect x="-900" y="1420" width="2880" height="18" fill="#5d3a1f"/>
+    <path d="M-900 1560 L1980 1530 M-900 1720 L1980 1700 M-900 1900 L1980 1890" stroke="#6e4426" stroke-width="5"/>
+    <g stroke="#2a1a10" stroke-width="7">
+      <rect x="-420" y="-380" width="300" height="220" fill="#c79a52"/><rect x="-400" y="-360" width="260" height="180" fill="#9cc7c9"/>
+      <path d="M-400 -220 q60 -70 120 -20 q50 -50 120 10 v50 h-240 z" fill="#5b8b4a" stroke-width="4"/>
+      <circle cx="1250" cy="-330" r="110" fill="#fbf3e2"/><circle cx="1250" cy="-330" r="92" fill="none" stroke-width="4"/>
+      <path id="agujas" d="M1250 -330 L1250 -400 M1250 -330 L1300 -330" stroke-width="9" stroke-linecap="round"/>
     </g>
-    <!-- planta -->
-    <g stroke="#2a1a10" stroke-width="6">
-      <path d="M75 1180 q-40 -120 10 -230 M95 1180 q30 -140 -10 -250 M85 1180 q-80 -60 -70 -170" fill="none" stroke="#3f7a3a" stroke-width="18" stroke-linecap="round"/>
-      <path d="M40 1180 h100 l-15 110 h-70 z" fill="#c2552e"/>
+    <g stroke="#2a1a10" stroke-width="7">
+      <line x1="1290" y1="350" x2="1290" y2="1440"/><ellipse cx="1290" cy="1445" rx="80" ry="18" fill="#3a2414"/>
+      <path d="M1195 350 L1385 350 L1345 190 L1235 190 Z" fill="#f2d39a"/>
+      <path d="M-215 1250 q-50 -160 14 -300 M-190 1250 q40 -180 -12 -320 M-200 1250 q-100 -80 -90 -220" fill="none" stroke="#3f7a3a" stroke-width="22" stroke-linecap="round"/>
+      <path d="M-260 1250 h130 l-20 150 h-90 z" fill="#c2552e"/>
     </g>
-    <!-- mueble y tele -->
-    <rect x="120" y="1180" width="840" height="150" rx="10" fill="url(#madera)" stroke="#2a1a10" stroke-width="7"/>
-    <rect x="150" y="1215" width="370" height="90" rx="6" fill="#6b3f1f" stroke="#2a1a10" stroke-width="5"/>
-    <rect x="560" y="1215" width="370" height="90" rx="6" fill="#6b3f1f" stroke="#2a1a10" stroke-width="5"/>
-    <circle cx="335" cy="1260" r="9" fill="#e6c15a" stroke="#2a1a10" stroke-width="4"/><circle cx="745" cy="1260" r="9" fill="#e6c15a" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="-70" y="1245" width="1220" height="190" rx="12" fill="url(#madera)" stroke="#2a1a10" stroke-width="8"/>
+    <rect x="-30" y="1285" width="530" height="115" rx="8" fill="#6b3f1f" stroke="#2a1a10" stroke-width="6"/>
+    <rect x="580" y="1285" width="530" height="115" rx="8" fill="#6b3f1f" stroke="#2a1a10" stroke-width="6"/>
+    <circle cx="235" cy="1342" r="11" fill="#e6c15a" stroke="#2a1a10" stroke-width="4"/><circle cx="845" cy="1342" r="11" fill="#e6c15a" stroke="#2a1a10" stroke-width="4"/>
     <g id="tele">
-      <rect x="150" y="470" width="780" height="710" rx="46" fill="url(#madera)" stroke="#2a1a10" stroke-width="8"/>
-      <rect x="180" y="510" width="580" height="500" rx="36" fill="#d8c7a6" stroke="#2a1a10" stroke-width="6"/>
-      <rect x="780" y="520" width="120" height="620" rx="16" fill="#cbb58a" stroke="#2a1a10" stroke-width="5"/>
-      <circle cx="840" cy="590" r="34" fill="#3a2414" stroke="#2a1a10" stroke-width="5"/><rect x="836" y="560" width="8" height="30" fill="#e6c15a"/>
-      <circle cx="840" cy="690" r="26" fill="#3a2414" stroke="#2a1a10" stroke-width="5"/><rect x="837" y="668" width="6" height="22" fill="#e6c15a"/>
-      <rect x="800" y="760" width="80" height="330" rx="10" fill="url(#rejilla)" stroke="#2a1a10" stroke-width="4"/>
-      <circle cx="840" cy="1120" r="7" id="piloto" fill="#5a1a10"/>
-      <rect x="185" y="1035" width="570" height="105" rx="10" fill="#cbb58a" stroke="#2a1a10" stroke-width="5"/>
-      <g class="fr" font-size="40" fill="#3a2414"><text x="470" y="1102" text-anchor="middle" letter-spacing="10">TELE-JUBILO</text></g>
-      <!-- pantalla apagada (la imagen va en la capa de dibujos) -->
-      <rect id="pantallaOff" x="190" y="560" width="560" height="420" rx="40" fill="#2f3a36"/>
-      <!-- tapete de ganchillo, jarrón y antena -->
-      <path d="M300 472 q30 26 60 0 q30 26 60 0 q30 26 60 0 q30 26 60 0 q30 26 60 0 q30 26 60 0 q30 26 60 0 L720 462 L300 462 Z" fill="#fbf3e2" stroke="#2a1a10" stroke-width="4"/>
-      <g stroke="#2a1a10" stroke-width="6">
-        <line x1="470" y1="462" x2="360" y2="250"/><line x1="490" y1="462" x2="640" y2="260"/>
-        <circle cx="360" cy="250" r="9" fill="#e6c15a"/><circle cx="640" cy="260" r="9" fill="#e6c15a"/>
-        <path d="M430 462 q0 -40 50 -40 q50 0 50 40 z" fill="#3a2414"/>
-        <path d="M640 462 l-15 -80 h60 l-15 80 z" fill="#3e8d8a"/>
-        <circle cx="655" cy="350" r="22" fill="#c2552e"/><circle cx="635" cy="330" r="14" fill="#f0a23b"/>
+      <g stroke="#2a1a10" stroke-width="8">
+        <line x1="520" y1="228" x2="330" y2="-120"/><line x1="560" y1="228" x2="790" y2="-110"/>
+        <circle cx="330" cy="-120" r="13" fill="#e6c15a"/><circle cx="790" cy="-110" r="13" fill="#e6c15a"/>
+        <path d="M470 232 q0 -55 70 -55 q70 0 70 55 z" fill="#3a2414"/>
+      </g>
+      <rect x="20" y="228" width="1040" height="1022" rx="54" fill="url(#madera)" stroke="#2a1a10" stroke-width="9"/>
+      <rect x="46" y="258" width="988" height="774" rx="46" fill="#d8c7a6" stroke="#2a1a10" stroke-width="7"/>
+      <rect x="54" y="279" width="972" height="732" rx="42" fill="#1c1c1a"/>
+      <rect x="60" y="1048" width="960" height="180" rx="22" fill="#cbb58a" stroke="#2a1a10" stroke-width="6"/>
+      <rect x="84" y="1080" width="330" height="70" rx="10" fill="#d8c7a6" stroke="#2a1a10" stroke-width="5"/>
+      <text x="249" y="1130" class="fr" font-size="38" fill="#3a2414" text-anchor="middle" letter-spacing="8">TELE-JUBILO</text>
+      <rect x="440" y="1072" width="330" height="132" rx="12" fill="url(#rejilla)" stroke="#2a1a10" stroke-width="5"/>
+      <circle cx="850" cy="1138" r="48" fill="#3a2414" stroke="#2a1a10" stroke-width="6"/><rect x="845" y="1094" width="10" height="40" fill="#e6c15a"/>
+      <circle cx="968" cy="1138" r="38" fill="#3a2414" stroke="#2a1a10" stroke-width="6"/><rect x="964" y="1104" width="8" height="32" fill="#e6c15a"/>
+      <circle id="piloto" cx="395" cy="1187" r="9" fill="#5a1a10" stroke="#2a1a10" stroke-width="3"/>
+      <path d="M330 232 q30 30 60 0 q30 30 60 0 q30 30 60 0 q30 30 60 0 q30 30 60 0 q30 30 60 0 q30 30 60 0 L750 222 L330 222 Z" fill="#fbf3e2" stroke="#2a1a10" stroke-width="5"/>
+      <g stroke="#2a1a10" stroke-width="7">
+        <path d="M800 228 l-18 -95 h70 l-18 95 z" fill="#3e8d8a"/>
+        <circle cx="817" cy="105" r="26" fill="#c2552e"/><circle cx="795" cy="82" r="17" fill="#f0a23b"/>
       </g>
     </g>
-    <rect id="nocheSala" width="1080" height="1920" fill="#0b1640" opacity="0"/>
-    <!-- gancho escrito (primer segundo) -->
-    <g id="gancho">
-      <g class="sh" text-anchor="middle">
-        <text x="540" y="215" font-size="84" fill="#5a2a0e" transform="translate(7 7)">30 años cotizados</text>
-        <text x="540" y="215" font-size="84" fill="#fff3d6" stroke="#2a1a10" stroke-width="5" paint-order="stroke">30 años cotizados</text>
-        <text x="540" y="340" font-size="88" fill="#5a2a0e" transform="translate(7 7)">¿y cobras el 100 %?</text>
-        <text x="540" y="340" font-size="88" fill="#ffd23f" stroke="#2a1a10" stroke-width="5" paint-order="stroke">¿y cobras el 100 %?</text>
-      </g>
+    <ellipse cx="540" cy="1640" rx="600" ry="130" fill="#3e8d8a" stroke="#2a1a10" stroke-width="7"/>
+    <ellipse cx="540" cy="1640" rx="510" ry="96" fill="none" stroke="#fff3d6" stroke-width="9" stroke-dasharray="28 20"/>
+    <g stroke="#2a1a10" stroke-width="6">
+      <path d="M800 1600 q-10 -40 40 -42 l70 0 q30 4 26 36 q-4 30 -40 30 l-60 0 q-34 0 -36 -24 z" fill="url(#cuadros)"/>
+      <path d="M900 1640 q-10 -40 40 -42 l70 0 q30 4 26 36 q-4 30 -40 30 l-60 0 q-34 0 -36 -24 z" fill="url(#cuadros)"/>
     </g>
-    <!-- cierre en la sala -->
-    <g id="salaCierre" opacity="0">
-      <g class="sh" text-anchor="middle">
-        <text x="540" y="300" font-size="130" fill="#5a2a0e" transform="translate(8 8)">¡Guárdatelo!</text>
-        <text x="540" y="300" font-size="130" fill="#ffd23f" stroke="#2a1a10" stroke-width="6" paint-order="stroke">¡Guárdatelo!</text>
-      </g>
-      <g class="fr" text-anchor="middle"><text x="540" y="1440" font-size="64" fill="#fff3d6" stroke="#2a1a10" stroke-width="10" paint-order="stroke">jubilometro.com</text></g>
-      <g class="fm" text-anchor="middle"><rect x="100" y="1488" width="880" height="50" rx="25" fill="#2a1a10" opacity=".6"/><text x="540" y="1523" font-size="28" fill="#fff3d6" stroke="#2a1a10" stroke-width="6" paint-order="stroke">Fuente: Ley General de la Seguridad Social, art. 210 y DT 9.ª (BOE)</text></g>
-    </g>
+    <rect id="nocheSala" x="-900" y="-1000" width="2880" height="3200" fill="#0b1640" opacity="0"/>
   </g>
 
-  <!-- ====== DIBUJOS ANIMADOS (lo que sale por la tele) ====== -->
-  <g id="tv" clip-path="url(#recorte)">
-    <g id="carton">
-      <g id="dibujo" filter="url(#hervor)"></g>
+  <!-- ====== LO QUE SALE POR LA TELE (960 × 720, 4:3) ====== -->
+  <g id="pantalla">
+    <g clip-path="url(#clipPantalla)">
+      <rect width="960" height="720" fill="#111"/>
+      <g id="dibujo" filter="url(#viejo)"></g>
+      <g id="teletexto"></g>
+      <g id="subtt"></g>
+      <rect id="banda" x="0" y="0" width="960" height="0" fill="url(#ruidoTV)" opacity=".75"/>
+      <rect width="960" height="720" fill="url(#rayas)"/>
+      <rect width="960" height="720" fill="url(#vineta)"/>
+      <rect id="apagada" width="960" height="720" fill="#2f3a36"/>
+      <rect id="linea" x="0" y="358" width="960" height="4" fill="#f4f8ff" opacity="0"/>
+      <rect id="destello" width="960" height="720" fill="#fff" opacity="0"/>
+      <path d="M40 30 L420 30 L250 300 L40 360 Z" fill="url(#reflejo)" opacity=".8"/>
+      <path d="M860 60 q40 20 60 70" stroke="#fff" stroke-opacity=".18" stroke-width="10" fill="none" stroke-linecap="round"/>
     </g>
-    <rect width="1080" height="1920" fill="url(#rayas)"/>
-    <rect width="1080" height="1920" fill="url(#vineta)"/>
-    <rect id="destello" width="1080" height="1920" fill="#fff" opacity="0"/>
+    <rect x="0" y="0" width="960" height="720" rx="38" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="16"/>
   </g>
-  <!-- reflejo del cristal mientras la tele se ve pequeña -->
-  <rect id="cristal" x="190" y="560" width="560" height="420" rx="40" fill="url(#brillo)"/>
+
+  <!-- ====== PRIMER PLANO: el sofá con padre e hijo viendo la tele (parallax) ====== -->
+  <g id="primerPlano">
+    <g id="padre">
+      <path d="M296 1770 Q300 1688 430 1676 Q560 1688 566 1770 Z" fill="#7a5232" stroke="#2a1a10" stroke-width="7"/>
+      <path d="M392 1680 L430 1722 L468 1680" fill="none" stroke="#2a1a10" stroke-width="6"/>
+      <rect x="398" y="1640" width="64" height="56" fill="#d79c78" stroke="#2a1a10" stroke-width="6"/>
+      <circle cx="344" cy="1606" r="22" fill="#f0c09a" stroke="#2a1a10" stroke-width="6"/>
+      <circle cx="516" cy="1606" r="22" fill="#d79c78" stroke="#2a1a10" stroke-width="6"/>
+      <ellipse cx="430" cy="1598" rx="88" ry="96" fill="#3a2a1e" stroke="#2a1a10" stroke-width="7"/>
+      <path d="M372 1540 q50 -40 110 -6 M366 1584 q60 -30 128 2 M376 1630 q54 -20 110 4" stroke="#5a4232" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="nino">
+      <path d="M606 1770 Q610 1712 700 1704 Q790 1712 794 1770 Z" fill="#c0392b" stroke="#2a1a10" stroke-width="7"/>
+      <path d="M612 1740 Q700 1726 790 1740 M609 1758 Q700 1744 792 1758" stroke="#fff3d6" stroke-width="7" fill="none"/>
+      <rect x="680" y="1684" width="40" height="30" fill="#d79c78" stroke="#2a1a10" stroke-width="5"/>
+      <circle cx="634" cy="1658" r="19" fill="#f0c09a" stroke="#2a1a10" stroke-width="5"/>
+      <circle cx="766" cy="1658" r="19" fill="#d79c78" stroke="#2a1a10" stroke-width="5"/>
+      <ellipse cx="700" cy="1650" rx="64" ry="66" fill="#6b4423" stroke="#2a1a10" stroke-width="6"/>
+      <path d="M690 1588 q4 -44 46 -42 q-30 12 -28 44 z" fill="#6b4423" stroke="#2a1a10" stroke-width="5"/>
+      <path d="M660 1612 q40 -26 82 0 M656 1652 q44 -20 90 2" stroke="#8a5a32" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+    <path d="M-60 1770 Q540 1700 1140 1770 L1140 2100 L-60 2100 Z" fill="#a8482a" stroke="#2a1a10" stroke-width="9"/>
+    <path d="M360 1736 Q372 1880 350 2100 M720 1736 Q708 1880 730 2100" stroke="#2a1a10" stroke-width="7" fill="none"/>
+    <path d="M40 1798 Q540 1748 1040 1798" stroke="#c9653f" stroke-width="12" fill="none"/>
+    <g transform="translate(150 1748)"><path d="M86 -8 L86 0 A11 11 0 0 1 81.8 26.0 A11 11 0 0 1 69.6 49.4 A11 11 0 0 1 50.5 68.0 A11 11 0 0 1 26.6 79.9 A11 11 0 0 1 0.0 84.0 A11 11 0 0 1 -26.6 79.9 A11 11 0 0 1 -50.5 68.0 A11 11 0 0 1 -69.6 49.4 A11 11 0 0 1 -81.8 26.0 A11 11 0 0 1 -86.0 0.0 L-86 -8 Z" fill="#fbf6ea" stroke="#2a1a10" stroke-width="5"/>
+      <path d="M-56 14 Q0 70 56 14 M-30 22 Q0 52 30 22" fill="none" stroke="#d8cdb5" stroke-width="6"/>$<circle cx="-60" cy="40" r="4" fill="#d8cdb5"/><circle cx="-40" cy="40" r="4" fill="#d8cdb5"/><circle cx="-20" cy="40" r="4" fill="#d8cdb5"/><circle cx="0" cy="40" r="4" fill="#d8cdb5"/><circle cx="20" cy="40" r="4" fill="#d8cdb5"/><circle cx="40" cy="40" r="4" fill="#d8cdb5"/><circle cx="60" cy="40" r="4" fill="#d8cdb5"/></g>
+    <g transform="translate(935 1750)"><path d="M86 -8 L86 0 A11 11 0 0 1 81.8 26.0 A11 11 0 0 1 69.6 49.4 A11 11 0 0 1 50.5 68.0 A11 11 0 0 1 26.6 79.9 A11 11 0 0 1 0.0 84.0 A11 11 0 0 1 -26.6 79.9 A11 11 0 0 1 -50.5 68.0 A11 11 0 0 1 -69.6 49.4 A11 11 0 0 1 -81.8 26.0 A11 11 0 0 1 -86.0 0.0 L-86 -8 Z" fill="#fbf6ea" stroke="#2a1a10" stroke-width="5"/>
+      <path d="M-56 14 Q0 70 56 14 M-30 22 Q0 52 30 22" fill="none" stroke="#d8cdb5" stroke-width="6"/>$<circle cx="-60" cy="40" r="4" fill="#d8cdb5"/><circle cx="-40" cy="40" r="4" fill="#d8cdb5"/><circle cx="-20" cy="40" r="4" fill="#d8cdb5"/><circle cx="0" cy="40" r="4" fill="#d8cdb5"/><circle cx="20" cy="40" r="4" fill="#d8cdb5"/><circle cx="40" cy="40" r="4" fill="#d8cdb5"/><circle cx="60" cy="40" r="4" fill="#d8cdb5"/></g>
+  </g>
+
+  <!-- ====== RÓTULO de arriba: empieza siendo el gancho y va cambiando con cada dato ====== -->
+  <rect id="bandaRotulo" x="0" y="60" width="1080" height="280" fill="url(#bandaGrad)" opacity="0"/>
+  <g id="rotulo" class="sh" text-anchor="middle">
+    <g id="rot1"><text class="sombra" x="0" y="0" font-size="84" fill="#5a2a0e" transform="translate(7 7)"></text><text class="cara" x="0" y="0" font-size="84" fill="#fff3d6" stroke="#2a1a10" stroke-width="6" paint-order="stroke"></text></g>
+    <g id="rot2"><text class="sombra" x="0" y="0" font-size="88" fill="#5a2a0e" transform="translate(7 7)"></text><text class="cara" x="0" y="0" font-size="88" fill="#ffd23f" stroke="#2a1a10" stroke-width="6" paint-order="stroke"></text></g>
+  </g>
+  <g id="salaCierre" opacity="0">
+    <g class="sh" text-anchor="middle">
+      <text x="540" y="290" font-size="130" fill="#5a2a0e" transform="translate(8 8)">¡Guárdatelo!</text>
+      <text x="540" y="290" font-size="130" fill="#ffd23f" stroke="#2a1a10" stroke-width="6" paint-order="stroke">¡Guárdatelo!</text>
+    </g>
+    <g class="fr" text-anchor="middle"><text x="540" y="410" font-size="66" fill="#fff3d6" stroke="#2a1a10" stroke-width="11" paint-order="stroke">jubilometro.com</text></g>
+    <g class="fm" text-anchor="middle"><rect x="100" y="1104" width="880" height="52" rx="26" fill="#2a1a10" opacity=".78"/><text x="540" y="1140" font-size="28" fill="#fff3d6">Fuente: Ley General de la Seguridad Social, art. 210 y DT 9.ª (BOE)</text></g>
+  </g>
+  <text id="medidor" class="tt" font-size="60" x="-2000" y="-2000">x</text>
 </svg>
-<div id="subs"></div>
 </div>
 
 <script>
@@ -156,16 +195,25 @@ const ease = (k) => (k = clamp(k), k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2,
 const outBack = (k) => { k = clamp(k); const c = 1.9; return 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
 const prog = (t, a, d) => clamp((t - a) / d);
 const dos = (t) => Math.floor(t * 12) / 12;            // animación «a doses», como los dibujos de antes
-const INK = "#2a1a10";
+const azar = (i) => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+const mezclaColor = (a, b, k) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); const A = h(a), B = h(b);
+  return "#" + A.map((v, i) => Math.round(lerp(v, B[i], k)).toString(16).padStart(2, "0")).join(""); };
+const INK = "#3b2416";
+function el(tag, at, padre) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (padre) padre.appendChild(e); return e; }
+// los botones de la tele (el SVG de arriba no interpreta ${...})
+{
+  const tele = $("tele"), g = el("g", { stroke: "#2a1a10", "stroke-width": 4 }, tele);
+  for (let i = 0; i < 4; i++) el("rect", { x: 110 + i * 72, y: 1168, width: 56, height: 34, rx: 6, fill: "#e9dcc0" }, g);
+  tele.appendChild($("piloto"));
+}
 
 // ---------- datos de la voz ----------
 let D = window.DATOS || { dur: 40, fichas: [] };
-const VOFF = 1.45;                                   // la voz entra con el zoom a la tele
-const FIN_EXTRA = 3.4;                               // segundos tras la voz
-function pars() { const n = Math.max(...D.fichas.map(f => f.p)) + 1; return [...Array(n)].map((_, p) => D.fichas.filter(f => f.p === p)); }
+const VOFF = 1.45, FIN_EXTRA = 3.4;
 let P = [];
+function pars() { const n = Math.max(...D.fichas.map(f => f.p)) + 1; return [...Array(n)].map((_, p) => D.fichas.filter(f => f.p === p)); }
 function ini(p) { return VOFF + P[p][0].t0; }
-function en(p, pal, n = 0) {                          // momento en que se dice una palabra del párrafo p
+function en(p, pal, n = 0) {
   const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9ñ]/g, "");
   const hits = P[p].filter(f => norm(f.txt).startsWith(norm(pal)));
   const f = hits[Math.min(n, hits.length - 1)];
@@ -174,45 +222,48 @@ function en(p, pal, n = 0) {                          // momento en que se dice 
 }
 function hablando(t) { const v = t - VOFF; return D.fichas.some(f => v >= f.t0 - .02 && v <= f.t1 + .04); }
 
-// ---------- dibujo de Luis (2D, tinta gruesa) ----------
-function el(tag, at, padre) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (padre) padre.appendChild(e); return e; }
-function brazo(padre, lado) {
+// ---------- Luis, dibujado como en los 80 (tinta marrón y sombras pintadas) ----------
+const PIEL = "#f0c09a", PIEL_S = "#d79c78";
+function brazo(padre) {
   const g = el("g", {}, padre);
   el("rect", { x: -24, y: -8, width: 48, height: 128, rx: 24, fill: "#fbf6ea", stroke: INK, "stroke-width": 6 }, g);
+  el("rect", { x: 4, y: 0, width: 16, height: 112, rx: 8, fill: "#e2d8c4" }, g);
   const fo = el("g", { transform: "translate(0 112)" }, g);
   el("rect", { x: -21, y: -10, width: 42, height: 116, rx: 21, fill: "#fbf6ea", stroke: INK, "stroke-width": 6 }, fo);
   const mano = el("g", { transform: "translate(0 112)" }, fo);
-  el("circle", { cx: 0, cy: 0, r: 27, fill: "#f2c29b", stroke: INK, "stroke-width": 6 }, mano);
-  const pulgar = el("rect", { x: -9, y: -52, width: 18, height: 40, rx: 9, fill: "#f2c29b", stroke: INK, "stroke-width": 5, opacity: 0 }, mano);
+  el("circle", { cx: 0, cy: 0, r: 27, fill: PIEL, stroke: INK, "stroke-width": 6 }, mano);
+  el("path", { d: "M6 -20 a24 24 0 0 1 0 40 a26 26 0 0 0 0 -40 z", fill: PIEL_S }, mano);
+  const pulgar = el("rect", { x: -9, y: -52, width: 18, height: 40, rx: 9, fill: PIEL, stroke: INK, "stroke-width": 5, opacity: 0 }, mano);
   return { g, fo, mano, pulgar };
 }
 function luis(padre, extra = {}) {
   const raiz = el("g", {}, padre);
   const cuerpo = el("g", {}, raiz);
-  // piernas y zapatos
-  el("rect", { x: -70, y: -240, width: 62, height: 230, rx: 14, fill: "#7a5232", stroke: INK, "stroke-width": 6 }, cuerpo);
-  el("rect", { x: 8, y: -240, width: 62, height: 230, rx: 14, fill: "#7a5232", stroke: INK, "stroke-width": 6 }, cuerpo);
-  el("ellipse", { cx: -48, cy: -8, rx: 52, ry: 22, fill: "#4a2c17", stroke: INK, "stroke-width": 6 }, cuerpo);
-  el("ellipse", { cx: 48, cy: -8, rx: 52, ry: 22, fill: "#4a2c17", stroke: INK, "stroke-width": 6 }, cuerpo);
-  // brazo de atrás (izquierda de la pantalla)
-  const bI = brazo(cuerpo, -1);
-  // tronco: camisa + chaleco
+  const piernas = el("g", {}, cuerpo);
+  const pI = el("g", {}, piernas), pD = el("g", {}, piernas);
+  for (const [g, x] of [[pI, -39], [pD, 39]]) {
+    el("rect", { x: x - 31, y: -240, width: 62, height: 230, rx: 14, fill: "#7a5232", stroke: INK, "stroke-width": 6 }, g);
+    el("rect", { x: x + 8, y: -232, width: 16, height: 214, rx: 6, fill: "#634127" }, g);
+    el("ellipse", { cx: x - 9, cy: -8, rx: 52, ry: 22, fill: "#4a2c17", stroke: INK, "stroke-width": 6 }, g);
+  }
+  const bI = brazo(cuerpo);
   el("path", { d: "M-100 -440 Q-112 -330 -96 -220 Q0 -196 96 -220 Q112 -330 100 -440 Q0 -470 -100 -440 Z", fill: "#fbf6ea", stroke: INK, "stroke-width": 6 }, cuerpo);
   el("path", { d: "M-100 -440 Q-112 -330 -96 -220 Q-40 -206 -8 -208 L-8 -330 L-40 -452 Q-80 -450 -100 -440 Z", fill: "#2c5fa8", stroke: INK, "stroke-width": 6 }, cuerpo);
   el("path", { d: "M100 -440 Q112 -330 96 -220 Q40 -206 8 -208 L8 -330 L40 -452 Q80 -450 100 -440 Z", fill: "#2c5fa8", stroke: INK, "stroke-width": 6 }, cuerpo);
+  el("path", { d: "M62 -436 Q98 -330 84 -226 Q60 -214 40 -212 Q70 -320 48 -446 Z", fill: "#21477f" }, cuerpo);
   for (const y of [-300, -262, -226]) el("circle", { cx: 16, cy: y, r: 6, fill: "#e6c15a", stroke: INK, "stroke-width": 3 }, cuerpo);
   el("path", { d: "M-34 -452 L0 -410 L34 -452", fill: "none", stroke: INK, "stroke-width": 6 }, cuerpo);
-  // brazo de delante (derecha de la pantalla)
-  const bD = brazo(cuerpo, 1);
-  // cabeza
+  const bD = brazo(cuerpo);
   const cab = el("g", { transform: "translate(0 -585)" }, cuerpo);
-  el("rect", { x: -30, y: 100, width: 60, height: 50, fill: "#f2c29b", stroke: INK, "stroke-width": 6 }, cab);
-  el("circle", { cx: -122, cy: 0, r: 30, fill: "#f2c29b", stroke: INK, "stroke-width": 6 }, cab);
-  el("circle", { cx: 122, cy: 0, r: 30, fill: "#f2c29b", stroke: INK, "stroke-width": 6 }, cab);
-  el("ellipse", { cx: 0, cy: 0, rx: 125, ry: 130, fill: "#f2c29b", stroke: INK, "stroke-width": 7 }, cab);
-  el("path", { d: "M-128 -10 q-10 -70 40 -96 q-30 50 -6 100 z", fill: "#d9d4cc", stroke: INK, "stroke-width": 5 }, cab);
-  el("path", { d: "M128 -10 q10 -70 -40 -96 q30 50 6 100 z", fill: "#d9d4cc", stroke: INK, "stroke-width": 5 }, cab);
-  el("ellipse", { cx: -40, cy: -92, rx: 34, ry: 14, fill: "#fff", opacity: .55, transform: "rotate(-18 -40 -92)" }, cab);
+  el("rect", { x: -30, y: 100, width: 60, height: 50, fill: PIEL_S, stroke: INK, "stroke-width": 6 }, cab);
+  el("circle", { cx: -122, cy: 0, r: 30, fill: PIEL, stroke: INK, "stroke-width": 6 }, cab);
+  el("circle", { cx: 122, cy: 0, r: 30, fill: PIEL_S, stroke: INK, "stroke-width": 6 }, cab);
+  el("ellipse", { cx: 0, cy: 0, rx: 125, ry: 130, fill: PIEL, stroke: INK, "stroke-width": 7 }, cab);
+  el("path", { d: "M60 -112 Q132 -60 122 30 Q108 104 30 128 Q96 70 92 -10 Q88 -70 60 -112 Z", fill: PIEL_S, opacity: .85 }, cab);
+  const peloI = el("path", { d: "M-128 -10 q-10 -70 40 -96 q-30 50 -6 100 z", fill: "#d9d4cc", stroke: INK, "stroke-width": 5 }, cab);
+  const peloD = el("path", { d: "M128 -10 q10 -70 -40 -96 q30 50 6 100 z", fill: "#d9d4cc", stroke: INK, "stroke-width": 5 }, cab);
+  const brilloCalva = el("ellipse", { cx: -40, cy: -92, rx: 34, ry: 14, fill: "#fff", opacity: .55, transform: "rotate(-18 -40 -92)" }, cab);
+  const peloArriba = el("path", { d: "M-130 -10 Q-140 -150 0 -146 Q140 -150 130 -10 Q120 -70 60 -90 Q20 -70 -10 -96 Q-60 -70 -130 -10 Z", fill: "#3a2a1e", stroke: INK, "stroke-width": 6, opacity: 0 }, cab);
   if (extra.gorro) {
     const go = el("g", {}, cab);
     el("path", { d: "M-130 -50 Q-20 -210 150 -170 Q190 -120 170 -40 Q60 -95 -130 -50 Z", fill: "#3e8d8a", stroke: INK, "stroke-width": 6 }, go);
@@ -223,25 +274,26 @@ function luis(padre, extra = {}) {
   const cejaD = el("path", { d: "M15 -60 q30 -16 60 0", fill: "none", stroke: "#8f8a82", "stroke-width": 12, "stroke-linecap": "round" }, cab);
   const ojoI = el("ellipse", { cx: -45, cy: -14, rx: 10, ry: 13, fill: INK }, cab);
   const ojoD = el("ellipse", { cx: 45, cy: -14, rx: 10, ry: 13, fill: INK }, cab);
-  el("circle", { cx: -45, cy: -14, r: 38, fill: "#fff", "fill-opacity": .18, stroke: INK, "stroke-width": 7 }, cab);
-  el("circle", { cx: 45, cy: -14, r: 38, fill: "#fff", "fill-opacity": .18, stroke: INK, "stroke-width": 7 }, cab);
-  el("path", { d: "M-8 -16 q8 -8 16 0", fill: "none", stroke: INK, "stroke-width": 6 }, cab);
+  const gafas = el("g", {}, cab);
+  el("circle", { cx: -45, cy: -14, r: 38, fill: "#fff", "fill-opacity": .18, stroke: INK, "stroke-width": 7 }, gafas);
+  el("circle", { cx: 45, cy: -14, r: 38, fill: "#fff", "fill-opacity": .18, stroke: INK, "stroke-width": 7 }, gafas);
+  el("path", { d: "M-8 -16 q8 -8 16 0", fill: "none", stroke: INK, "stroke-width": 6 }, gafas);
   el("ellipse", { cx: 0, cy: 28, rx: 24, ry: 20, fill: "#e6a57d", stroke: INK, "stroke-width": 5 }, cab);
   const boca = el("path", { d: "", fill: "#7a2a1e", stroke: INK, "stroke-width": 6, "stroke-linejoin": "round" }, cab);
-  el("path", { d: "M-70 56 Q-36 34 0 50 Q36 34 70 56 Q40 76 0 64 Q-40 76 -70 56 Z", fill: "#bdb7ae", stroke: INK, "stroke-width": 5 }, cab);
-  if (extra.puntero) {
-    el("line", { x1: 0, y1: 0, x2: 0, y2: -230, stroke: "#9c6a3c", "stroke-width": 12, "stroke-linecap": "round" }, bD.mano);
-    el("line", { x1: 0, y1: 0, x2: 0, y2: -230, stroke: INK, "stroke-width": 3, opacity: .4 }, bD.mano);
-  }
+  const bigote = el("path", { d: "M-70 56 Q-36 34 0 50 Q36 34 70 56 Q40 76 0 64 Q-40 76 -70 56 Z", fill: "#bdb7ae", stroke: INK, "stroke-width": 5 }, cab);
   if (extra.vela) {
     const v = el("g", {}, bI.mano);
     el("ellipse", { cx: 0, cy: -16, rx: 46, ry: 12, fill: "#e6c15a", stroke: INK, "stroke-width": 5 }, v);
     el("rect", { x: -13, y: -90, width: 26, height: 72, fill: "#fff3d6", stroke: INK, "stroke-width": 5 }, v);
     el("path", { d: "M0 -128 q16 18 0 34 q-16 -16 0 -34 z", fill: "#ffb53b", stroke: INK, "stroke-width": 4 }, v);
   }
-  return { raiz, cuerpo, cab, bI, bD, boca, ojoI, ojoD, cejaI, cejaD, x: 0, y: 0, s: 1 };
+  if (extra.carta) {
+    const c = el("g", { transform: "rotate(-20)" }, bD.mano);
+    el("rect", { x: -60, y: -110, width: 120, height: 80, rx: 6, fill: "#fbf6ea", stroke: INK, "stroke-width": 6 }, c);
+    el("path", { d: "M-60 -110 L0 -64 L60 -110", fill: "none", stroke: INK, "stroke-width": 5 }, c);
+  }
+  return { raiz, cuerpo, cab, bI, bD, boca, ojoI, ojoD, cejaI, cejaD, pI, pD, peloI, peloD, peloArriba, brilloCalva, bigote, gafas };
 }
-// poses: [hombro, codo] de cada brazo, en grados hacia fuera
 const POSES = {
   reposo: { i: [8, 4], d: [8, 4] },
   senala: { i: [8, 4], d: [128, 18] },
@@ -252,7 +304,9 @@ const POSES = {
   piensa: { i: [8, 4], d: [22, 148] },
   saluda: { i: [8, 4], d: [118, 40] },
   brazosArriba: { i: [150, 10], d: [150, 10] },
+  salto: { i: [70, 30], d: [70, 30] },
   vela: { i: [30, 100], d: [8, 4] },
+  carta: { i: [8, 4], d: [70, 60] },
 };
 const CARAS = {
   contenta: { boca: "M-36 62 Q0 104 36 62 Z", ceja: 0 },
@@ -262,22 +316,22 @@ const CARAS = {
   bostezo: { boca: "M-26 74 a26 34 0 1 0 52 0 a26 34 0 1 0 -52 0 Z", ceja: 6 },
 };
 function poneLuis(L, t, cfg) {
-  // cfg: { x, y, s, poses: [[t, pose]], caras: [[t, cara]], mirar, flip }
   const tt = dos(t);
   let a = cfg.poses[0][1], b = a, k = 1;
   for (let i = 0; i < cfg.poses.length; i++) if (tt >= cfg.poses[i][0]) { a = i ? cfg.poses[i - 1][1] : cfg.poses[i][1]; b = cfg.poses[i][1]; k = ease((tt - cfg.poses[i][0]) / .25); }
   const pa = POSES[a], pb = POSES[b];
   const ang = (lado, j) => lerp(pa[lado][j], pb[lado][j], k);
-  let wig = 0;
-  if (b === "saluda") wig = Math.sin(tt * 14) * 18;
-  const bob = Math.sin(tt * 3.2) * 5;
-  L.raiz.setAttribute("transform", `translate(${cfg.x} ${cfg.y + bob}) scale(${cfg.s * (cfg.flip ? -1 : 1)} ${cfg.s})`);
+  const wig = b === "saluda" ? Math.sin(tt * 14) * 18 : 0;
+  const bob = cfg.quieto ? 0 : Math.sin(tt * 3.2) * 5;
+  const sx = (cfg.s || 1) * (cfg.flip ? -1 : 1);
+  L.raiz.setAttribute("transform", `translate(${cfg.x} ${cfg.y + bob * (cfg.s || 1)}) scale(${sx} ${cfg.s || 1})`);
   L.bI.g.setAttribute("transform", `translate(-104 -430) rotate(${ang("i", 0)})`);
   L.bI.fo.setAttribute("transform", `translate(0 112) rotate(${ang("i", 1)})`);
   L.bD.g.setAttribute("transform", `translate(104 -430) rotate(${-ang("d", 0)})`);
   L.bD.fo.setAttribute("transform", `translate(0 112) rotate(${-ang("d", 1) - wig})`);
   L.bD.pulgar.setAttribute("opacity", pb.pulgar && k > .5 ? 1 : 0);
-  // cara
+  const paso = cfg.anda ? Math.sin(tt * 10) * 14 : 0;
+  L.pI.setAttribute("transform", `rotate(${paso} -39 -240)`); L.pD.setAttribute("transform", `rotate(${-paso} 39 -240)`);
   let cara = cfg.caras[0][1];
   for (const [tc, c] of cfg.caras) if (tt >= tc) cara = c;
   const C = CARAS[cara];
@@ -286,355 +340,461 @@ function poneLuis(L, t, cfg) {
   L.boca.setAttribute("d", d);
   L.cejaI.setAttribute("transform", `rotate(${C.ceja} -45 -60)`);
   L.cejaD.setAttribute("transform", `rotate(${-C.ceja} 45 -60)`);
-  const parpadeo = (t % 3.7) < .12 ? .15 : 1;
-  L.ojoI.setAttribute("transform", `translate(0 ${-14 * (1 - parpadeo)}) scale(1 ${parpadeo})`);
-  L.ojoD.setAttribute("transform", `translate(0 ${-14 * (1 - parpadeo)}) scale(1 ${parpadeo})`);
+  const parpadeo = ((t + (cfg.x || 0) * .01) % 3.7) < .12 ? .15 : 1;
+  for (const o of [L.ojoI, L.ojoD]) o.setAttribute("transform", `translate(0 ${-14 * (1 - parpadeo)}) scale(1 ${parpadeo})`);
   L.cab.setAttribute("transform", `translate(0 -585) rotate(${(cfg.ladeo || 0) + Math.sin(tt * 2.1) * 2})`);
+  const e = cfg.edad === undefined ? 1 : cfg.edad;     // 0 = joven, 1 = jubilado
+  const pelo = mezclaColor("#3a2a1e", "#d9d4cc", e);
+  L.peloI.setAttribute("fill", pelo); L.peloD.setAttribute("fill", pelo);
+  L.bigote.setAttribute("fill", mezclaColor("#3a2a1e", "#bdb7ae", e));
+  L.peloArriba.setAttribute("opacity", clamp(1.6 - e * 2.2)); L.peloArriba.setAttribute("fill", pelo);
+  L.brilloCalva.setAttribute("opacity", .55 * clamp(e * 2 - .8));
+  L.gafas.setAttribute("opacity", clamp(e * 2.5 - 1.2));
 }
 
-// ---------- escenas ----------
+// ---------- escenas (en coordenadas de la pantalla, 960 × 720) ----------
 const dibujo = $("dibujo");
 const ESC = {};
 function capa(id, html) { const g = el("g", { id, opacity: 0 }, dibujo); g.innerHTML = html; ESC[id] = g; return g; }
 function rayosSol(cx, cy, n, c1, c2) {
-  let s = `<rect width="1080" height="1920" fill="${c1}"/>`;
-  for (let i = 0; i < n; i++) { const a0 = (i / n) * Math.PI * 2, a1 = ((i + .5) / n) * Math.PI * 2, R = 2400;
+  let s = `<rect width="960" height="720" fill="${c1}"/>`;
+  for (let i = 0; i < n; i++) { const a0 = (i / n) * Math.PI * 2, a1 = ((i + .5) / n) * Math.PI * 2, R = 1600;
     s += `<path d="M${cx} ${cy} L${cx + R * Math.cos(a0)} ${cy + R * Math.sin(a0)} L${cx + R * Math.cos(a1)} ${cy + R * Math.sin(a1)} Z" fill="${c2}"/>`; }
   return s;
 }
-const fondoPapel = `<rect width="1080" height="1920" fill="#000" filter="url(#papel)" opacity=".9"/><rect width="1080" height="1920" filter="url(#acuarela)"/>`;
-const fuente = `<g class="fm" text-anchor="middle"><rect x="120" y="1536" width="840" height="54" rx="27" fill="#2a1a10" opacity=".55"/>
-  <text x="540" y="1573" font-size="28" fill="#fff3d6">Fuente: Ley General de la Seguridad Social, art. 210 y DT 9.ª (BOE)</text></g>`;
+const textura = `<rect width="960" height="720" fill="#000" filter="url(#papel)"/><rect width="960" height="720" filter="url(#gouache)"/>`;
 function texto(x, y, s, txt, cls, color, extra = "") {
   return `<g class="${cls}" text-anchor="middle" ${extra}><text x="${x}" y="${y}" font-size="${s}" fill="#5a2a0e" transform="translate(${s * .07} ${s * .07})">${txt}</text>
   <text x="${x}" y="${y}" font-size="${s}" fill="${color}" stroke="${INK}" stroke-width="${Math.max(4, s * .05)}" paint-order="stroke">${txt}</text></g>`;
 }
-
-// carta de ajuste inventada (no es la de ninguna cadena)
-capa("carta", `<rect width="1080" height="1920" fill="#8f8f8f"/>
-  ${[...Array(12)].map((_, i) => `<rect x="${i * 90}" y="0" width="90" height="1920" fill="${i % 2 ? '#7d7d7d' : '#9b9b9b'}"/>`).join("")}
-  ${["#f4f4f4", "#e6d23c", "#3cc6d2", "#3cc84a", "#c83cba", "#d23c3c", "#3c46d2", "#141414"].map((c, i) => `<rect x="${170 + i * 92.5}" y="760" width="92.5" height="200" fill="${c}"/>`).join("")}
-  <circle cx="540" cy="960" r="330" fill="none" stroke="#f4f4f4" stroke-width="14"/>
-  <rect x="300" y="610" width="480" height="110" fill="#141414"/><text x="540" y="688" class="fr" font-size="62" fill="#f4f4f4" text-anchor="middle" letter-spacing="8">TELE-JUBILO</text>
-  ${[...Array(9)].map((_, i) => `<rect x="${250 + i * 64}" y="1000" width="32" height="150" fill="#141414"/>`).join("")}
-  <rect x="340" y="1180" width="400" height="80" fill="#141414"/><text x="540" y="1236" class="fr" font-size="44" fill="#f4f4f4" text-anchor="middle">CANAL 1 · 1985</text>`);
-
-// 0a · cabecera «Érase una vez…»
-capa("cabecera", rayosSol(540, 960, 28, "#f29d38", "#f6b756") + fondoPapel + `
-  <g id="estrellas">${[[200, 640], [880, 700], [160, 1250], [920, 1220], [540, 560]].map(([x, y], i) => `<path class="estrella" data-i="${i}" transform="translate(${x} ${y})" d="M0 -34 L9 -10 L34 -8 L14 8 L21 34 L0 19 L-21 34 L-14 8 L-34 -8 L-9 -10 Z" fill="#fff3d6" stroke="${INK}" stroke-width="5"/>`).join("")}</g>
-  <circle cx="540" cy="960" r="330" fill="#fff3d6" stroke="${INK}" stroke-width="10"/>
-  <circle cx="540" cy="960" r="300" fill="none" stroke="#3e8d8a" stroke-width="10" stroke-dasharray="20 16"/>
-  ${texto(540, 905, 100, "Érase una vez…", "sh", "#c2552e")}
-  <g transform="rotate(-4 540 1010)"><rect x="210" y="955" width="660" height="125" rx="22" fill="#3e8d8a" stroke="${INK}" stroke-width="8"/>
-  <text x="540" y="1048" class="fr" font-size="96" fill="#fff3d6" text-anchor="middle" stroke="${INK}" stroke-width="6" paint-order="stroke">TU PENSIÓN</text></g>
-  <text x="540" y="1150" class="fm" font-size="36" fill="#5a2a0e" text-anchor="middle">Capítulo 1 · Los 30 años cotizados</text>`);
-
-// 0b · Luis sueña con el 100 %
-const cocina = capa("cocina", `<rect width="1080" height="1920" fill="url(#azulejo)"/><rect y="0" width="1080" height="860" fill="#f4dfb4"/>
-  <rect y="845" width="1080" height="30" fill="#c2552e" stroke="${INK}" stroke-width="5"/>
-  <rect x="640" y="150" width="330" height="300" fill="#bfe3ef" stroke="${INK}" stroke-width="8"/>
-  <path d="M805 150 V450 M640 300 H970" stroke="${INK}" stroke-width="6"/>
-  <path d="M620 140 q40 160 0 330 h70 q-30 -170 0 -330 z M990 140 q-40 160 0 330 h-70 q30 -170 0 -330 z" fill="#e0703a" stroke="${INK}" stroke-width="6"/>
-  <rect x="0" y="1260" width="1080" height="660" fill="#c99b62"/><rect y="1250" width="1080" height="16" fill="#8a5a33"/>
-  ${fondoPapel}
-  <g id="burbuja"><circle cx="420" cy="770" r="22" fill="#fff" stroke="${INK}" stroke-width="6"/><circle cx="470" cy="690" r="34" fill="#fff" stroke="${INK}" stroke-width="6"/>
-    <path d="M520 600 C420 600 420 420 560 420 C580 300 800 300 830 400 C980 380 1010 560 900 600 C920 700 720 720 700 650 C640 700 520 690 520 600 Z" fill="#fff" stroke="${INK}" stroke-width="8"/>
-    ${texto(715, 580, 150, "100 %", "sh", "#e6b52a")}
-    <path d="M590 430 l10 -30 l10 30 l30 10 l-30 10 l-10 30 l-10 -30 l-30 -10 z M870 470 l8 -22 l8 22 l22 8 l-22 8 l-8 22 l-8 -22 l-22 -8 z" fill="#ffd23f" stroke="${INK}" stroke-width="4"/></g>
-  <g id="sello" opacity="0" transform="translate(720 540) rotate(-10)"><rect x="-250" y="-120" width="500" height="240" rx="20" fill="#fff3d6" stroke="#c0392b" stroke-width="16"/>
-    <text x="0" y="62" class="sh" font-size="170" fill="#c0392b" text-anchor="middle">85 %</text></g>
-  <g id="menos" opacity="0"><rect x="560" y="730" width="440" height="110" rx="20" fill="#2c5fa8" stroke="${INK}" stroke-width="7"/>
-    <text x="780" y="805" class="fr" font-size="52" fill="#fff3d6" text-anchor="middle">en 2027… ¡menos!</text>
-    <path d="M960 690 v-0 l0 0" /></g>`);
-const L1 = luis(cocina);
-
-// 1 · pizarra: la escala
-function pizarra(id) {
-  return capa(id, `<rect width="1080" height="1920" fill="#bcd6b4"/><rect y="1180" width="1080" height="740" fill="#9a6b3f"/>
-  <rect x="50" y="210" width="980" height="900" rx="18" fill="#9c6a3c" stroke="${INK}" stroke-width="9"/>
-  <rect x="82" y="242" width="916" height="836" rx="8" fill="#2f5d46" stroke="${INK}" stroke-width="6"/>
-  <rect x="82" y="242" width="916" height="836" fill="#fff" opacity=".05" filter="url(#acuarela)"/>
-  <rect x="120" y="1092" width="840" height="22" fill="#7a4a26" stroke="${INK}" stroke-width="5"/>
-  <rect x="200" y="1078" width="50" height="16" rx="6" fill="#fbf6ea"/><rect x="290" y="1080" width="34" height="14" rx="6" fill="#ffd23f"/>
-  ${fondoPapel}<g id="${id}T" filter="url(#tiza)"></g>${fuente}`);
-}
-const piz1 = pizarra("pizarra1");
-const piz1T = $("pizarra1T");
-piz1T.innerHTML = `<g class="ti" fill="#f4f1e6" font-size="74" text-anchor="middle"><text x="540" y="345">Años cotizados → tu pensión</text></g>
-  <path d="M170 372 q370 -18 740 0" stroke="#f4f1e6" stroke-width="6" fill="none"/>
-  ${[["15 años", "50 %", 500], ["20 años", "62,38 %", 640], ["25 años", "73,78 %", 780]].map(([a, b, y], i) => `
-  <g class="fila" data-i="${i}" clip-path="url(#cf${i})"><text x="170" y="${y}" class="ti" font-size="96" fill="#f4f1e6">${a}</text>
-  <text x="540" y="${y}" class="ti" font-size="96" fill="#f4f1e6" opacity=".6">···</text>
-  <text x="920" y="${y}" class="ti" font-size="104" fill="${i ? '#f4f1e6' : '#ffd23f'}" text-anchor="end">${b}</text></g>`).join("")}
-  <g id="sumaFlecha"><text x="170" y="925" class="ti" font-size="80" fill="#ffd23f">+ cada mes, suma</text>
-  <path d="M640 905 Q740 905 860 835" stroke="#ffd23f" stroke-width="10" fill="none" stroke-linecap="round"/>
-  <path d="M812 826 l50 8 l-18 46" stroke="#ffd23f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <text x="540" y="1050" class="ti" font-size="50" fill="#f4f1e6" text-anchor="middle" opacity=".8">(si te jubilas en 2026)</text>`;
 const defs = document.querySelector("defs");
-for (let i = 0; i < 3; i++) el("clipPath", { id: "cf" + i }, defs).appendChild(el("rect", { id: "cfr" + i, x: 120, y: 380 + i * 140, width: 0, height: 150 }));
-const L2 = luis(piz1, { puntero: true });
 
-// 2 · pizarra: 85,18 %
-const piz2 = pizarra("pizarra2");
-$("pizarra2T").innerHTML = `<text x="540" y="400" class="ti" font-size="120" fill="#f4f1e6" text-anchor="middle">30 años</text>
-  <text x="540" y="470" class="ti" font-size="64" fill="#f4f1e6" text-anchor="middle" opacity=".85">jubilándote en 2026</text>
-  <text id="cuenta" x="540" y="760" class="ti" font-size="250" fill="#ffd23f" text-anchor="middle">0 %</text>
-  <path id="subraya" d="M250 810 q290 -30 580 0" stroke="#ffd23f" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="620" stroke-dashoffset="620"/>
-  <g id="aunNo" opacity="0"><text x="560" y="930" class="ti" font-size="64" fill="#f4f1e6" text-anchor="middle">(el 100 %, con 36 años y medio)</text></g>`;
-const L3 = luis(piz2);
+capa("carta", `<rect width="960" height="720" fill="#8f8f8f"/>
+  ${[...Array(17)].map((_, i) => `<line x1="${i * 60}" y1="0" x2="${i * 60}" y2="720" stroke="#e8e8e8" stroke-width="3"/>`).join("")}
+  ${[...Array(13)].map((_, i) => `<line x1="0" y1="${i * 60}" x2="960" y2="${i * 60}" stroke="#e8e8e8" stroke-width="3"/>`).join("")}
+  <circle cx="480" cy="360" r="300" fill="#6d6d6d" stroke="#f4f4f4" stroke-width="10"/>
+  ${["#f4f4f4", "#e6d23c", "#3cc6d2", "#3cc84a", "#c83cba", "#d23c3c", "#3c46d2", "#141414"].map((c, i) => `<rect x="${200 + i * 70}" y="250" width="70" height="150" fill="${c}"/>`).join("")}
+  <rect x="290" y="150" width="380" height="80" fill="#141414"/><text x="480" y="208" class="fr" font-size="48" fill="#f4f4f4" text-anchor="middle" letter-spacing="6">TELE-JUBILO</text>
+  ${[...Array(10)].map((_, i) => `<rect x="${220 + i * 52}" y="420" width="26" height="110" fill="#141414"/>`).join("")}
+  <rect x="320" y="550" width="320" height="60" fill="#141414"/><text x="480" y="592" class="fr" font-size="34" fill="#f4f4f4" text-anchor="middle">CANAL 1 · 1985</text>`);
 
-// 3 · calendario de taco
-const cal = capa("calendario", `<rect width="1080" height="1920" fill="url(#papelpintado)"/><rect width="1080" height="1920" fill="#fff3d6" opacity=".35"/>
-  <rect y="1260" width="1080" height="660" fill="#8a5a33"/>${fondoPapel}
-  <g transform="translate(140 0)"><line x1="540" y1="190" x2="540" y2="260" stroke="${INK}" stroke-width="6"/><circle cx="540" cy="186" r="12" fill="#e6c15a" stroke="${INK}" stroke-width="5"/>
-  <rect x="270" y="250" width="540" height="640" rx="16" fill="#3e8d8a" stroke="${INK}" stroke-width="8"/>
-  <g id="hojaEnero"><rect x="300" y="350" width="480" height="510" fill="#fffaf0" stroke="${INK}" stroke-width="6"/>
-    <rect x="300" y="350" width="480" height="110" fill="#c0392b" stroke="${INK}" stroke-width="6"/>
-    <text x="540" y="430" class="fr" font-size="64" fill="#fff3d6" text-anchor="middle">ENERO 2027</text>
-    <text x="540" y="760" class="sh" font-size="290" fill="#c0392b" text-anchor="middle">1</text></g>
-  <g id="hojaDic"><rect x="300" y="350" width="480" height="510" fill="#fffaf0" stroke="${INK}" stroke-width="6"/>
-    <rect x="300" y="350" width="480" height="110" fill="#2c5fa8" stroke="${INK}" stroke-width="6"/>
-    <text x="540" y="430" class="fr" font-size="56" fill="#fff3d6" text-anchor="middle">DICIEMBRE 2026</text>
-    <text x="540" y="760" class="sh" font-size="290" fill="#2c5fa8" text-anchor="middle">31</text></g>
-  <rect x="330" y="300" width="20" height="70" rx="10" fill="#bdb7ae" stroke="${INK}" stroke-width="5"/><rect x="730" y="300" width="20" height="70" rx="10" fill="#bdb7ae" stroke="${INK}" stroke-width="5"/></g>
-  <g id="tarjeta2027" opacity="0"><g transform="rotate(-3 680 1040)"><rect x="370" y="930" width="640" height="230" rx="26" fill="#fff3d6" stroke="#c0392b" stroke-width="12"/>
-    <text x="690" y="1008" class="fr" font-size="46" fill="#5a2a0e" text-anchor="middle">Con 30 años, desde 2027:</text>
-    <text x="690" y="1126" class="sh" font-size="112" fill="#c0392b" text-anchor="middle">84,20 %</text></g>
-    <g transform="rotate(6 195 682)"><rect x="80" y="640" width="230" height="84" rx="14" fill="#fbf6ea" stroke="${INK}" stroke-width="5"/>
-    <text x="195" y="697" class="fr" font-size="42" fill="#7d7d7d" text-anchor="middle" text-decoration="line-through">85,18 %</text></g></g>
-  ${fuente}`);
-const L4 = luis(cal);
+capa("cabecera", rayosSol(480, 340, 26, "#ef9a3a", "#f5b65a") + textura + `
+  ${[[110, 120], [850, 140], [120, 560], [850, 560], [480, 60]].map(([x, y], i) => `<path class="estrella" data-x="${x}" data-y="${y}" data-i="${i}" d="M0 -30 L8 -9 L30 -7 L12 7 L18 30 L0 17 L-18 30 L-12 7 L-30 -7 L-8 -9 Z" fill="#fff3d6" stroke="${INK}" stroke-width="5"/>`).join("")}
+  <circle cx="480" cy="340" r="262" fill="#fff3d6" stroke="${INK}" stroke-width="9"/>
+  <circle cx="480" cy="340" r="236" fill="none" stroke="#3e8d8a" stroke-width="9" stroke-dasharray="18 14"/>
+  ${texto(480, 310, 78, "Érase una vez…", "sh", "#c2552e")}
+  <g transform="rotate(-4 480 390)"><rect x="200" y="345" width="560" height="104" rx="20" fill="#3e8d8a" stroke="${INK}" stroke-width="8"/>
+  <text x="480" y="424" class="fr" font-size="80" fill="#fff3d6" text-anchor="middle" stroke="${INK}" stroke-width="6" paint-order="stroke">TU PENSIÓN</text></g>
+  <text x="480" y="505" class="fm" font-size="32" fill="#5a2a0e" text-anchor="middle">Capítulo 1 · Los 30 años cotizados</text>`);
 
-// 4 · euros: la cartilla
-function monedas(x, y, n) { let s = ""; for (let i = 0; i < n; i++) s += `<ellipse cx="${x}" cy="${y - i * 22}" rx="62" ry="20" fill="#e6b52a" stroke="${INK}" stroke-width="5"/>`; return s + `<text x="${x}" y="${y - (n - 1) * 22 + 12}" class="sh" font-size="34" fill="#a5740f" text-anchor="middle">€</text>`; }
-const eur = capa("euros", rayosSol(540, 1900, 30, "#e9b15a", "#efc27a") + fondoPapel + `
-  <g id="cabeceraCartilla"><rect x="110" y="190" width="860" height="150" rx="24" fill="#2c5fa8" stroke="${INK}" stroke-width="8"/>
-  <text x="540" y="252" class="fm" font-size="44" fill="#fff3d6" text-anchor="middle">Base reguladora</text>
-  <text x="540" y="318" class="sh" font-size="66" fill="#fff3d6" text-anchor="middle">1.500 €</text></g>
-  <g id="filaA" opacity="0"><rect x="110" y="390" width="860" height="250" rx="24" fill="#fffaf0" stroke="${INK}" stroke-width="7"/>
-    <text x="160" y="470" class="fr" font-size="52" fill="#5a2a0e">Jubilado en 2026</text>
-    <text x="160" y="590" class="sh" font-size="112" fill="#2e8b57">1.278 €</text><text x="575" y="590" class="fm" font-size="44" fill="#5a2a0e">/mes</text>
-    ${monedas(850, 600, 6)}</g>
-  <g id="filaB" opacity="0"><rect x="110" y="680" width="860" height="250" rx="24" fill="#fffaf0" stroke="${INK}" stroke-width="7"/>
-    <text x="160" y="760" class="fr" font-size="52" fill="#5a2a0e">Jubilado en 2027</text>
-    <text x="160" y="880" class="sh" font-size="112" fill="#c0392b">1.263 €</text><text x="575" y="880" class="fm" font-size="44" fill="#5a2a0e">/mes</text>
-    ${monedas(850, 890, 5)}</g>
-  <g id="dif" opacity="0" transform="translate(800 990) rotate(-8)"><circle r="96" fill="#c0392b" stroke="${INK}" stroke-width="7"/>
-    <text y="-6" class="sh" font-size="56" fill="#fff3d6" text-anchor="middle">–15 €</text><text y="40" class="fr" font-size="32" fill="#fff3d6" text-anchor="middle">al mes</text></g>
-  ${fuente}`);
-const L5 = luis(eur);
+const anos = capa("anos", `<g id="espiral"></g>${textura}
+  <g id="hojasVuelan"></g>
+  <g transform="translate(480 120)"><rect x="-230" y="-80" width="460" height="150" rx="20" fill="#2a1a10" stroke="${INK}" stroke-width="7"/>
+   <rect x="-210" y="-62" width="200" height="114" rx="10" fill="#fbf3e2"/><rect x="10" y="-62" width="200" height="114" rx="10" fill="#fbf3e2"/>
+   <line x1="-210" y1="-5" x2="210" y2="-5" stroke="#2a1a10" stroke-width="4"/>
+   <text id="contador" x="0" y="40" class="sh" font-size="108" fill="#c2552e" text-anchor="middle" letter-spacing="40">01</text>
+   <text x="0" y="110" class="fr" font-size="34" fill="#fff3d6" text-anchor="middle" stroke="${INK}" stroke-width="7" paint-order="stroke">AÑOS COTIZADOS</text></g>
+  <text id="anio" x="800" y="470" class="cp" font-size="44" fill="#fff3d6" text-anchor="middle" stroke="${INK}" stroke-width="6" paint-order="stroke">1996</text>`);
+{
+  const esp = $("espiral");
+  let s = `<rect x="-600" y="-600" width="2160" height="1920" fill="#2f6f8f"/>`;
+  for (let i = 0; i < 24; i++) { const a0 = (i / 24) * Math.PI * 2, a1 = ((i + .5) / 24) * Math.PI * 2;
+    s += `<path d="M0 0 Q${900 * Math.cos(a0 + .6)} ${900 * Math.sin(a0 + .6)} ${1500 * Math.cos(a0)} ${1500 * Math.sin(a0)} L${1500 * Math.cos(a1)} ${1500 * Math.sin(a1)} Q${900 * Math.cos(a1 + .6)} ${900 * Math.sin(a1 + .6)} 0 0 Z" fill="#3f8aa8"/>`; }
+  esp.innerHTML = s;
+  const hv = $("hojasVuelan");
+  for (let i = 0; i < 9; i++) el("rect", { class: "hojaV", "data-i": i, x: -34, y: -42, width: 68, height: 84, rx: 6, fill: "#fbf3e2", stroke: INK, "stroke-width": 5 }, hv);
+}
+const L0 = luis(anos);
 
-// 5 · Luis a cámara: ¿dudas?
-const dud = capa("dudas", rayosSol(540, 1300, 26, "#3e8d8a", "#4fa29e") + fondoPapel + `
-  <g id="bocadillo"><path d="M140 250 H940 Q990 250 990 300 V610 Q990 660 940 660 H640 L560 760 L580 660 H140 Q90 660 90 610 V300 Q90 250 140 250 Z" fill="#fff3d6" stroke="${INK}" stroke-width="9"/>
-  <text x="540" y="410" class="sh" font-size="92" fill="#c2552e" text-anchor="middle">¿Dudas con</text>
-  <text x="540" y="520" class="sh" font-size="92" fill="#c2552e" text-anchor="middle">tu caso?</text>
-  <text x="540" y="610" class="fr" font-size="48" fill="#5a2a0e" text-anchor="middle">Déjalas en los comentarios</text></g>
-  <g id="flechaCom" transform="translate(910 1180)"><circle r="70" fill="#ffd23f" stroke="${INK}" stroke-width="7"/><path d="M0 -36 V30 M-28 4 L0 34 L28 4" stroke="${INK}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`);
-const L6 = luis(dud);
+const cam = capa("camilla", `<rect width="960" height="720" fill="url(#papelpintado2)"/><rect y="0" width="960" height="720" fill="#fff3d6" opacity=".25"/>
+  <rect y="430" width="960" height="290" fill="#b98b58"/><rect y="420" width="960" height="18" fill="#7a5232" stroke="${INK}" stroke-width="4"/>
+  <g stroke="${INK}" stroke-width="6"><rect x="60" y="60" width="190" height="150" fill="#c79a52"/><rect x="76" y="76" width="158" height="118" fill="#9cc7c9"/>
+   <path d="M76 160 q40 -50 80 -10 q30 -30 78 4 v40 h-158 z" fill="#5b8b4a" stroke-width="3"/></g>
+  <g stroke="${INK}" stroke-width="6"><rect x="760" y="40" width="120" height="240" rx="14" fill="url(#madera)"/><circle cx="820" cy="110" r="44" fill="#fbf3e2"/>
+   <path d="M820 110 V80 M820 110 H842" stroke-width="5"/><g id="pendulo"><line x1="820" y1="160" x2="820" y2="240" stroke-width="5"/><circle cx="820" cy="246" r="16" fill="#e6c15a"/></g></g>
+  ${textura}
+  <g id="sueno"><circle cx="420" cy="300" r="14" fill="#fff" stroke="${INK}" stroke-width="5"/><circle cx="460" cy="250" r="22" fill="#fff" stroke="${INK}" stroke-width="5"/>
+    <path d="M500 200 C420 200 430 70 540 76 C560 10 740 10 760 70 C880 60 900 200 820 220 C830 290 660 300 640 250 C590 290 500 280 500 200 Z" fill="#fff" stroke="${INK}" stroke-width="7"/>
+    ${texto(668, 196, 104, "100 %", "sh", "#e6b52a")}
+    <path d="M560 90 l8 -24 l8 24 l24 8 l-24 8 l-8 24 l-8 -24 l-24 -8 z M790 110 l7 -18 l7 18 l18 7 l-18 7 l-7 18 l-7 -18 l-18 -7 z" fill="#ffd23f" stroke="${INK}" stroke-width="4"/></g>
+  <g id="sello" opacity="0"><rect x="-190" y="-86" width="380" height="172" rx="18" fill="#fff3d6" stroke="#c0392b" stroke-width="14"/>
+    <text x="0" y="46" class="sh" font-size="128" fill="#c0392b" text-anchor="middle">85 %</text></g>
+  <g id="menos" opacity="0"><rect x="-170" y="-46" width="340" height="92" rx="16" fill="#2c5fa8" stroke="${INK}" stroke-width="6"/>
+    <text x="0" y="16" class="fr" font-size="42" fill="#fff3d6" text-anchor="middle">en 2027… ¡menos!</text></g>
+  <g id="luisCamilla"></g>
+  <g stroke="${INK}" stroke-width="6">
+    <ellipse cx="260" cy="610" rx="210" ry="30" fill="#e8a03a" opacity=".55" stroke="none"/>
+    <path d="M60 470 Q60 640 40 700 L480 700 Q460 640 460 470 Z" fill="#8e2f3a"/>
+    <path d="M70 520 Q260 560 450 520 M64 600 Q260 640 456 600" stroke="#b9564a" stroke-width="8" fill="none"/>
+    <path d="M40 700 L480 700" stroke-width="5"/>${[...Array(22)].map((_, i) => `<line x1="${48 + i * 20}" y1="700" x2="${48 + i * 20}" y2="714" stroke="#e6c15a" stroke-width="4"/>`).join("")}
+    <ellipse cx="260" cy="470" rx="205" ry="34" fill="#a63b46"/>
+    <path d="M330 458 h44 v-34 a22 10 0 0 0 -44 0 z" fill="#fbf6ea"/><path d="M374 432 q22 4 0 20" fill="none" stroke-width="5"/>
+  </g>`);
+const L1 = luis($("luisCamilla"));
 
-// 6 · noche: «y ahora, a la cama… ¡guárdatelo!»
-const noche = capa("noche", `<rect width="1080" height="1920" fill="#16245a"/><rect width="1080" height="1920" fill="#000" filter="url(#papel)" opacity=".8"/>
-  ${[...Array(26)].map((_, i) => `<circle class="titila" data-i="${i}" cx="${(i * 137) % 1040 + 20}" cy="${(i * 263) % 1150 + 60}" r="${3 + (i % 3) * 2}" fill="#fff3d6"/>`).join("")}
-  <circle cx="820" cy="300" r="120" fill="#fff3d6" stroke="${INK}" stroke-width="7"/><circle cx="770" cy="270" r="120" fill="#16245a"/>
-  <rect y="1250" width="1080" height="670" fill="#2a2a5a"/>
-  <g id="cartel"><line x1="300" y1="1240" x2="300" y2="980" stroke="${INK}" stroke-width="12"/><rect x="40" y="840" width="520" height="150" rx="16" fill="url(#madera)" stroke="${INK}" stroke-width="7"/>
-  <text x="300" y="935" class="fr" font-size="56" fill="#fff3d6" text-anchor="middle">jubilometro.com</text></g>
-  <g id="guarda" opacity="0"><g transform="translate(540 420)"><path d="M-110 -170 H110 V170 L0 90 L-110 170 Z" fill="#ffd23f" stroke="${INK}" stroke-width="10"/>
-    <path d="M-60 -40 l40 40 l80 -90" stroke="${INK}" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
-    ${texto(540, 740, 120, "¡Guárdatelo!", "sh", "#ffd23f")}</g>`);
-const L7 = luis(noche, { gorro: true, vela: true });
+const esc = capa("escalera", `<rect width="960" height="720" fill="#a9d6e3"/><rect y="0" width="960" height="300" fill="#f4e3bf" opacity=".35"/>
+  <circle cx="110" cy="120" r="62" fill="#fbd46a" stroke="${INK}" stroke-width="6"/>
+  <path d="M0 470 Q160 380 330 440 Q520 370 700 430 Q840 390 960 420 V720 H0 Z" fill="#7fae8a" stroke="${INK}" stroke-width="6"/>
+  <path d="M0 520 Q200 470 420 520 Q660 470 960 510 V720 H0 Z" fill="#5f9466" stroke="${INK}" stroke-width="6"/>
+  ${textura}
+  <g id="peldanos"></g>
+  <g id="meta"><rect x="740" y="200" width="170" height="400" fill="#fff3d6" fill-opacity=".45" stroke="${INK}" stroke-width="6" stroke-dasharray="20 14"/>
+    <line x1="825" y1="200" x2="825" y2="112" stroke="${INK}" stroke-width="6"/>
+    <path d="M825 114 L890 134 L825 154 Z" fill="#c0392b" stroke="${INK}" stroke-width="5"/>
+    <text x="825" y="262" class="sh" font-size="44" fill="#2e8b57" text-anchor="middle" stroke="${INK}" stroke-width="4" paint-order="stroke">100 %</text>
+    <g id="notaMeta" opacity="0"><text x="825" y="334" class="fr" font-size="38" fill="#2a1a10" text-anchor="middle">36 años</text>
+    <text x="825" y="378" class="fr" font-size="38" fill="#2a1a10" text-anchor="middle">y medio</text></g></g>
+  <g id="cifraEsc" opacity="0"><rect x="30" y="58" width="440" height="150" rx="22" fill="#fff3d6" stroke="${INK}" stroke-width="7"/>
+    <text x="250" y="100" class="fr" font-size="30" fill="#5a2a0e" text-anchor="middle">30 años · jubilándote en 2026</text>
+    <text id="cuenta" x="250" y="184" class="sh" font-size="84" fill="#2e8b57" text-anchor="middle">0 %</text></g>
+  <g id="luisEsc"></g>`);
+const ESCALON = [["15 años", "50 %"], ["20 años", "62,38 %"], ["25 años", "73,78 %"], ["30 años", "85,18 %"]];
+const PCT = [50, 62.38, 73.78, 85.18];
+const TOPE = (i) => 600 - PCT[i] * 4, XE = (i) => 40 + i * 170;   // la altura de cada escalón es su porcentaje
+{
+  const pg = $("peldanos");
+  ESCALON.forEach(([a, b], i) => {
+    const g = el("g", { class: "peldano", "data-i": i }, pg);
+    g.innerHTML = `<rect x="${XE(i)}" y="${TOPE(i)}" width="170" height="${600 - TOPE(i)}" fill="${["#e1ad72", "#d99f62", "#d19255", "#c9854a"][i]}" stroke="${INK}" stroke-width="6"/>
+      <rect x="${XE(i)}" y="${TOPE(i)}" width="170" height="16" fill="#f0c88e" stroke="${INK}" stroke-width="4"/>
+      <g class="etq" opacity="0"><text x="${XE(i) + 85}" y="${TOPE(i) + 56}" class="fr" font-size="28" fill="#3a2414" text-anchor="middle">${a}</text>
+      <text x="${XE(i) + 85}" y="${TOPE(i) + 102}" class="sh" font-size="${i === 0 ? 42 : 34}" fill="${i === 3 ? '#2e8b57' : '#fff3d6'}" text-anchor="middle" stroke="${INK}" stroke-width="5" paint-order="stroke">${b}</text></g>`;
+  });
+}
+const L2 = luis($("luisEsc"));
 
-// 7 · FIN
-capa("fin", rayosSol(540, 960, 28, "#3e8d8a", "#4fa29e") + fondoPapel + `
-  <circle cx="540" cy="960" r="320" fill="#fff3d6" stroke="${INK}" stroke-width="10"/>
-  ${texto(540, 1010, 210, "Fin", "sh", "#f29d38")}
-  <text x="540" y="1120" class="fm" font-size="40" fill="#5a2a0e" text-anchor="middle">Continuará… ¿La mili cuenta?</text>
-  <text x="540" y="790" class="fr" font-size="38" fill="#3e8d8a" text-anchor="middle">jubilometro.com</text>`);
+const cal = capa("calendario", `<rect width="960" height="720" fill="url(#papelpintado2)"/><rect width="960" height="720" fill="#fff3d6" opacity=".2"/>
+  <rect y="600" width="960" height="120" fill="#b98b58"/>${textura}
+  <line x1="430" y1="20" x2="430" y2="60" stroke="${INK}" stroke-width="5"/><circle cx="430" cy="18" r="10" fill="#e6c15a" stroke="${INK}" stroke-width="4"/>
+  <rect x="290" y="52" width="280" height="390" rx="14" fill="#3e8d8a" stroke="${INK}" stroke-width="7"/>
+  <g id="hojaEnero"><rect x="310" y="110" width="240" height="310" fill="#fffaf0" stroke="${INK}" stroke-width="5"/>
+    <rect x="310" y="110" width="240" height="64" fill="#c0392b" stroke="${INK}" stroke-width="5"/>
+    <text x="430" y="155" class="fr" font-size="36" fill="#fff3d6" text-anchor="middle">ENERO 2027</text>
+    <text x="430" y="370" class="sh" font-size="180" fill="#c0392b" text-anchor="middle">1</text></g>
+  <g id="hojaDic"><rect x="310" y="110" width="240" height="310" fill="#fffaf0" stroke="${INK}" stroke-width="5"/>
+    <rect x="310" y="110" width="240" height="64" fill="#2c5fa8" stroke="${INK}" stroke-width="5"/>
+    <text x="430" y="155" class="fr" font-size="30" fill="#fff3d6" text-anchor="middle">DICIEMBRE 2026</text>
+    <text x="430" y="370" class="sh" font-size="180" fill="#2c5fa8" text-anchor="middle">31</text></g>
+  <rect x="330" y="84" width="16" height="50" rx="8" fill="#bdb7ae" stroke="${INK}" stroke-width="4"/><rect x="514" y="84" width="16" height="50" rx="8" fill="#bdb7ae" stroke="${INK}" stroke-width="4"/>
+  <g id="tachado" opacity="0" transform="rotate(-6 130 230)"><rect x="30" y="190" width="200" height="74" rx="12" fill="#fbf6ea" stroke="${INK}" stroke-width="5"/>
+    <text x="130" y="242" class="fr" font-size="40" fill="#7d7d7d" text-anchor="middle" text-decoration="line-through">85,18 %</text></g>
+  <g id="tarjeta2027" opacity="0"><g transform="rotate(-2 430 520)"><rect x="120" y="455" width="620" height="130" rx="20" fill="#fff3d6" stroke="#c0392b" stroke-width="10"/>
+    <text x="300" y="512" class="fr" font-size="30" fill="#5a2a0e" text-anchor="middle">Con 30 años,</text><text x="300" y="550" class="fr" font-size="30" fill="#5a2a0e" text-anchor="middle">desde 2027:</text>
+    <text x="580" y="552" class="sh" font-size="80" fill="#c0392b" text-anchor="middle">84,20 %</text></g></g>
+  <g id="luisCal"></g>`);
+const L3 = luis($("luisCal"));
+
+const lib = capa("libreta", `<rect width="960" height="720" fill="#9fb7a4"/><rect y="0" width="960" height="70" fill="#7d9884"/>
+  <rect y="560" width="960" height="160" fill="url(#madera)"/><rect y="552" width="960" height="16" fill="#5a3518" stroke="${INK}" stroke-width="4"/>
+  ${textura}
+  <g transform="rotate(-1.5 470 320)">
+   <rect x="70" y="58" width="790" height="486" rx="10" fill="#f6efd8" stroke="${INK}" stroke-width="7"/>
+   <rect x="70" y="58" width="790" height="62" rx="10" fill="#2c5fa8" stroke="${INK}" stroke-width="7"/>
+   <text x="465" y="100" class="fr" font-size="32" fill="#fff3d6" text-anchor="middle" letter-spacing="2">LIBRETA · PENSIÓN DE JUBILACIÓN</text>
+   ${[...Array(9)].map((_, i) => `<line x1="90" y1="${170 + i * 44}" x2="840" y2="${170 + i * 44}" stroke="#b7c9d9" stroke-width="2"/>`).join("")}
+   <line x1="520" y1="128" x2="520" y2="530" stroke="#d8a7a7" stroke-width="2"/><line x1="700" y1="128" x2="700" y2="530" stroke="#d8a7a7" stroke-width="2"/>
+   <text x="96" y="158" class="cp" font-size="24" fill="#6d7f90">CONCEPTO</text><text x="690" y="158" class="cp" font-size="24" fill="#6d7f90" text-anchor="end">EUROS</text><text x="836" y="158" class="cp" font-size="24" fill="#6d7f90" text-anchor="end">PESETAS</text>
+   <g class="cp" font-size="34" fill="#2a2a5a">
+    <text id="l1a" x="96" y="222"></text><text id="l1b" x="690" y="222" text-anchor="end"></text><text id="l1c" x="836" y="222" text-anchor="end" font-size="28" fill="#6d5a8a"></text>
+    <text id="l2a" x="96" y="310"></text><text id="l2b" x="690" y="310" text-anchor="end" fill="#2e7a4e"></text><text id="l2c" x="836" y="310" text-anchor="end" font-size="28" fill="#6d5a8a"></text>
+    <text id="l3a" x="96" y="398"></text><text id="l3b" x="690" y="398" text-anchor="end" fill="#b0312a"></text><text id="l3c" x="836" y="398" text-anchor="end" font-size="28" fill="#6d5a8a"></text>
+   </g>
+   <g id="selloLib" opacity="0" transform="translate(300 476) rotate(-8)"><rect x="-150" y="-44" width="300" height="88" rx="12" fill="none" stroke="#c0392b" stroke-width="9"/>
+    <text x="0" y="18" class="sh" font-size="50" fill="#c0392b" text-anchor="middle">–15 €/mes</text></g>
+  </g>
+  <g id="luisLib"></g>`);
+const L4 = luis($("luisLib"));
+
+const con = capa("consultorio", `<rect width="960" height="720" fill="#1f2f6b"/>
+  ${[...Array(14)].map((_, i) => `<path transform="translate(${(i * 173) % 940 + 10} ${(i * 97) % 380 + 130}) scale(${.5 + (i % 3) * .25})" d="M0 -30 L8 -9 L30 -7 L12 7 L18 30 L0 17 L-18 30 L-12 7 L-30 -7 L-8 -9 Z" fill="#f2c84b" opacity=".85"/>`).join("")}
+  <path d="M0 0 H130 Q90 360 120 720 H0 Z M960 0 H830 Q870 360 840 720 H960 Z" fill="#a8282f" stroke="${INK}" stroke-width="6"/>
+  <path d="M40 0 Q20 360 50 720 M90 0 Q70 360 96 720 M920 0 Q940 360 910 720 M870 0 Q890 360 864 720" stroke="#7d1a20" stroke-width="6" fill="none"/>
+  <rect y="600" width="960" height="120" fill="#6b4a2a"/>${textura}
+  <g transform="translate(480 66)"><rect x="-260" y="-44" width="520" height="88" rx="14" fill="#2a1a10" stroke="#e6c15a" stroke-width="6"/>
+   <text x="0" y="20" class="fr" font-size="54" fill="#ffd23f" text-anchor="middle" letter-spacing="10">CONSULTORIO</text>
+   ${[...Array(16)].map((_, i) => `<circle class="bombilla" data-i="${i}" cx="${-245 + i * 32.6}" cy="-54" r="8" fill="#fff3a0"/>`).join("")}</g>
+  <g id="bocadillo"><path d="M470 140 H900 Q930 140 930 170 V410 Q930 440 900 440 H560 L470 500 L500 440 H470 Q440 440 440 410 V170 Q440 140 470 140 Z" fill="#fff3d6" stroke="${INK}" stroke-width="8"/>
+   <text x="685" y="232" class="sh" font-size="58" fill="#c2552e" text-anchor="middle">¿Dudas con</text>
+   <text x="685" y="310" class="sh" font-size="58" fill="#c2552e" text-anchor="middle">tu caso?</text>
+   <text x="685" y="388" class="fr" font-size="30" fill="#5a2a0e" text-anchor="middle">Déjalas en los comentarios</text></g>
+  <g id="flechaCom"><circle r="44" fill="#ffd23f" stroke="${INK}" stroke-width="6"/><path d="M0 -22 V20 M-18 2 L0 22 L18 2" stroke="${INK}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="luisCon"></g>`);
+const L5 = luis($("luisCon"), { carta: true });
+
+const noc = capa("noche", `<rect width="960" height="720" fill="#16245a"/><rect width="960" height="720" fill="#000" filter="url(#papel)"/>
+  ${[...Array(24)].map((_, i) => `<circle class="titila" data-i="${i}" cx="${(i * 137) % 930 + 15}" cy="${(i * 211) % 430 + 20}" r="${3 + (i % 3) * 2}" fill="#fff3d6"/>`).join("")}
+  <circle cx="820" cy="120" r="84" fill="#fff3d6" stroke="${INK}" stroke-width="6"/><circle cx="784" cy="100" r="84" fill="#16245a"/>
+  <path d="M0 560 Q240 520 480 560 Q720 600 960 550 V720 H0 Z" fill="#2a2a5a" stroke="${INK}" stroke-width="5"/>
+  <g><line x1="210" y1="590" x2="210" y2="480" stroke="${INK}" stroke-width="10"/><rect x="40" y="410" width="340" height="96" rx="14" fill="url(#madera)" stroke="${INK}" stroke-width="6"/>
+   <text x="210" y="472" class="fr" font-size="40" fill="#fff3d6" text-anchor="middle">jubilometro.com</text></g>
+  <g id="guarda" opacity="0"><g transform="translate(380 150)"><path d="M-70 -110 H70 V110 L0 60 L-70 110 Z" fill="#ffd23f" stroke="${INK}" stroke-width="8"/>
+    <path d="M-38 -24 l26 26 l52 -58" stroke="${INK}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    ${texto(380, 350, 84, "¡Guárdatelo!", "sh", "#ffd23f")}</g>
+  <g id="luisNoche"></g>`);
+const L6 = luis($("luisNoche"), { gorro: true, vela: true });
+
+capa("fin", rayosSol(480, 340, 26, "#3e8d8a", "#4fa29e") + textura + `
+  <circle cx="480" cy="340" r="250" fill="#fff3d6" stroke="${INK}" stroke-width="9"/>
+  ${texto(480, 390, 170, "Fin", "sh", "#ef9a3a")}
+  <text x="480" y="200" class="fr" font-size="32" fill="#3e8d8a" text-anchor="middle">jubilometro.com</text>
+  <text x="480" y="470" class="fm" font-size="32" fill="#5a2a0e" text-anchor="middle">Continuará… ¿La mili cuenta?</text>`);
+
+$("teletexto").innerHTML = `<rect x="0" y="0" width="960" height="46" fill="#000"/>
+  <text x="54" y="34" class="tt" font-size="34" fill="#ffd23f">P210</text>
+  <text x="140" y="34" class="tt" font-size="34" fill="#fff">Fuente: LGSS art. 210 y DT 9.ª (BOE)</text>
+  <text x="906" y="34" class="tt" font-size="34" fill="#3cd2e0" text-anchor="end">TELE-JUBILO</text>`;
 
 // ---------- línea de tiempo ----------
-let ESCENAS = [], T_FIN = 0;
+let ESCENAS = [], T_FIN = 0, SALTOS = [];
 function prepara() {
   P = pars();
   const finVoz = VOFF + D.dur;
   ESCENAS = [
     ["carta", 0.55, 1.15],
-    ["cabecera", 1.15, en(0, "Creía") - .15],
-    ["cocina", en(0, "Creía") - .15, ini(1) - .15],
-    ["pizarra1", ini(1) - .15, ini(2) - .15],
-    ["pizarra2", ini(2) - .15, ini(3) - .15],
+    ["cabecera", 1.15, en(0, "30") - .1],
+    ["anos", en(0, "30") - .1, en(0, "Creía") - .15],
+    ["camilla", en(0, "Creía") - .15, ini(1) - .15],
+    ["escalera", ini(1) - .15, ini(3) - .15],
     ["calendario", ini(3) - .15, ini(4) - .15],
-    ["euros", ini(4) - .15, ini(5) - .15],
-    ["dudas", ini(5) - .15, ini(6) - .15],
+    ["libreta", ini(4) - .15, ini(5) - .15],
+    ["consultorio", ini(5) - .15, ini(6) - .15],
     ["noche", ini(6) - .15, finVoz + .5],
     ["fin", finVoz + .5, 999],
   ];
+  SALTOS = [[ini(1) + .05, 0], [en(1, "cada") - .1, 1], [en(1, "suma") - .15, 2], [en(2, "30") - .2, 3]];
   T_FIN = finVoz + FIN_EXTRA;
+  prepRotulo();
   window.DURACION = T_FIN;
   window.EVENTOS = [
     { t: 0.32, tipo: "clic" }, { t: 0.36, tipo: "estatica" }, { t: 1.15, tipo: "sintonia" },
-    { t: en(0, "Pero"), tipo: "sello" }, { t: en(0, "todavía"), tipo: "bajada" },
-    { t: ini(1) + .1, tipo: "tiza" }, { t: en(1, "cada"), tipo: "tiza" },
-    { t: en(2, "85"), tipo: "campana" }, { t: en(3, "2027"), tipo: "hoja" }, { t: en(3, "84"), tipo: "sello" },
-    { t: en(4, "1.278"), tipo: "monedas" }, { t: en(4, "1.263"), tipo: "monedas" },
+    { t: en(0, "30") - .05, tipo: "tic" },
+    { t: en(0, "Creía"), tipo: "pop" }, { t: en(0, "Pero"), tipo: "sello" }, { t: en(0, "todavía"), tipo: "bajada" },
+    ...SALTOS.map(([t]) => ({ t: t + .3, tipo: "paso" })),
+    { t: en(2, "85"), tipo: "campana" }, { t: en(3, "2027") - .1, tipo: "hoja" }, { t: en(3, "con") - .1, tipo: "sello" },
+    { t: ini(4) + .1, tipo: "impresora" }, { t: en(4, "1.278") - .1, tipo: "impresora" }, { t: en(4, "1.263") - .1, tipo: "impresora" },
+    { t: en(4, "1.263") + 1.0, tipo: "sello" },
     { t: ini(5), tipo: "pop" }, { t: en(6, "guárdatelo"), tipo: "campana" }, { t: finVoz + .5, tipo: "final" },
   ];
 }
 
-function iris(g, t, a) {             // cortinilla circular de entrada
+function iris(g, t, a) {
   const k = ease(prog(t, a, .4));
   if (k >= 1) { g.removeAttribute("clip-path"); return; }
   let cp = $("iris_" + g.id);
-  if (!cp) { cp = el("clipPath", { id: "iris_" + g.id }, defs); el("circle", { cx: 540, cy: 900, r: 0 }, cp); }
-  cp.firstChild.setAttribute("r", 1200 * k);
+  if (!cp) { cp = el("clipPath", { id: "iris_" + g.id }, defs); el("circle", { cx: 480, cy: 330, r: 0 }, cp); }
+  cp.firstChild.setAttribute("r", 640 * k);
   g.setAttribute("clip-path", `url(#iris_${g.id})`);
 }
+// ---------- padre e hijo en el sofá ----------
+function cabezas(t, tt) {
+  const fuerte = t < 2.6 || t > T_FIN - 3.2;                  // la sintonía suena fuerte: el niño la baila
+  const bote = fuerte ? Math.abs(Math.sin(tt * Math.PI * 132 / 60)) * 10 : Math.sin(tt * 2.3) * 2;
+  const tp = en(0, "Pero"), giro = (t > tp && t < tp + 1.4) ? -14 * Math.sin(Math.PI * prog(t, tp, 1.4)) : 0;
+  $("nino").setAttribute("transform", `translate(0 ${-bote}) rotate(${giro + (fuerte ? Math.sin(tt * 6.9) * 5 : 0)} 700 1720)`);
+  const asiente = t > en(2, "85") && t < en(2, "85") + .9 ? Math.sin(prog(t, en(2, "85"), .9) * Math.PI * 3) * 4 : 0;
+  $("padre").setAttribute("transform", `rotate(${asiente + Math.sin(tt * 1.3) * 1.2} 430 1700)`);
+}
+
+// ---------- rótulo de arriba ----------
+let ROT1 = [], ROT2 = [];
+const CREMA = "#fff3d6", AMARILLO = "#ffd23f", ROJO = "#ff6f5e";
+function prepRotulo() {
+  const E = Object.fromEntries(ESCENAS.map(([id, a]) => [id, a]));
+  const S = SALTOS.map(([ts]) => ts + .3);
+  ROT1 = [[0, "30 años cotizados", CREMA], [en(0, "todavía") - .05, "Y desde enero…", CREMA], [S[0], "Años cotizados", CREMA],
+    [en(2, "si"), "Jubilándote en 2026", CREMA], [E.calendario, "Pero desde 2027…", CREMA], [E.libreta, "Con base de 1.500 €", CREMA],
+    [E.consultorio, "¿Dudas con tu caso?", CREMA], [E.noche, "Calcula el tuyo en", CREMA], [en(6, "ahora"), "Antes de ir a la cama…", CREMA]];
+  ROT2 = [[0, "¿y cobras el 100 %?", AMARILLO], [en(0, "Pero"), "Cobra el 85 %", ROJO], [en(0, "todavía") - .05, "¡todavía menos!", ROJO],
+    [S[0], "15 años = 50 %", AMARILLO], [S[1], "20 años = 62,38 %", AMARILLO], [S[2], "25 años = 73,78 %", AMARILLO], [S[3], "30 años = 85,18 %", AMARILLO],
+    [E.calendario, "baja el porcentaje", ROJO], [en(3, "con") - .1, "30 años = 84,20 %", ROJO],
+    [E.libreta, "¿cuánto cobras?", AMARILLO], [en(4, "1.278") - .1, "2026: 1.278 €/mes", AMARILLO], [en(4, "1.263") - .1, "2027: 1.263 €/mes", ROJO],
+    [en(4, "1.263") + 1.0, "–15 € al mes", ROJO], [E.consultorio, "Déjalas en comentarios", AMARILLO], [E.noche, "jubilometro.com", AMARILLO],
+    [en(6, "ahora"), "", AMARILLO], [en(6, "guárdatelo") - .1, "¡Guárdatelo!", AMARILLO]];
+}
+function linea(g, lista, t, y) {
+  let e = lista[0];
+  for (const x of lista) if (t >= x[0]) e = x;
+  const [t0, txt, color] = e, cara = g.querySelector(".cara"), sombra = g.querySelector(".sombra");
+  if (cara.textContent !== txt) { cara.textContent = txt; sombra.textContent = txt; g.dataset.ancho = txt ? cara.getComputedTextLength() : 1; }
+  cara.setAttribute("fill", color);
+  const encaja = Math.min(1, 1010 / +g.dataset.ancho);
+  const pop = t0 > 0 ? outBack(prog(dos(t), t0, .25)) : 1;
+  g.setAttribute("transform", `translate(540 ${y}) scale(${encaja * lerp(.4, 1, pop)})`);
+  g.setAttribute("opacity", clamp(pop * 3));
+}
+function rotulo(t, z) {
+  linea($("rot1"), ROT1, t, lerp(215, 178, z));
+  linea($("rot2"), ROT2, t, lerp(340, 288, z));
+  $("rotulo").setAttribute("opacity", 1 - clamp((t - (T_FIN - 2.6)) / .3));
+  $("bandaRotulo").setAttribute("opacity", z);
+}
+
+function escribe(id, txt, t, a, cps = 26) { $(id).textContent = txt.slice(0, Math.max(0, Math.floor((t - a) * cps))); }
 
 function pinta(t) {
   const tt = dos(t);
-  // capa de dibujos: escena activa (y la anterior debajo durante la cortinilla)
   let activa = -1;
   ESCENAS.forEach(([id, a, b], i) => { if (t >= a && t < b) activa = i; });
   ESCENAS.forEach(([id, a, b], i) => {
     const g = ESC[id];
-    const vis = i === activa || (i === activa - 1 && t < ESCENAS[activa][1] + .4);
+    const vis = i === activa || (activa > 0 && i === activa - 1 && t < ESCENAS[activa][1] + .4);
     g.setAttribute("opacity", vis ? 1 : 0);
     g.style.display = vis ? "" : "none";
-    if (i === activa && i > 1 && id !== "fin") { dibujo.appendChild(g); iris(g, t, a); } else if (i === activa) dibujo.appendChild(g);
+    if (i === activa) { dibujo.appendChild(g); if (i > 2 && id !== "fin") iris(g, t, a); }
   });
   $("turb").setAttribute("seed", 1 + Math.floor(t * 8) % 5);
+  const fi = Math.floor(t * 12);
+  dibujo.setAttribute("transform", `translate(${(azar(fi) - .5) * 3} ${(azar(fi + 99) - .5) * 3})`);
+  let banda = 0;
+  ESCENAS.forEach(([id, a], i) => { if (i > 1 && t >= a && t < a + .12) banda = 1; });
+  $("banda").setAttribute("height", banda ? 26 + azar(fi) * 20 : 0);
+  $("banda").setAttribute("y", 120 + azar(fi + 7) * 420);
 
-  // tele: encendido
-  $("pantallaOff").setAttribute("opacity", t < .55 ? 1 : 0);
+  $("apagada").setAttribute("opacity", t < .55 ? 1 : 0);
   $("piloto").setAttribute("fill", t < .32 ? "#5a1a10" : "#ff3b2b");
-  let linea = 0;
-  if (t >= .32 && t < .55) { linea = prog(t, .32, .23); }
-  // zoom a la pantalla y vuelta al final
-  const zIn = ease(prog(t, 1.2, .75));
-  const zOut = ease(prog(t, T_FIN - 2.6, .8));
-  const z = zIn * (1 - zOut);
-  const R = lerp(1, 1080 / 560, z);
-  const sc = [470, 770], dst = [lerp(470, 540, z), lerp(770, 960, z)];
-  $("sala").setAttribute("transform", `translate(${dst[0]} ${dst[1]}) scale(${R}) translate(${-sc[0]} ${-sc[1]})`);
-  const C = (560 / 1080) * R;
-  $("carton").setAttribute("transform", `translate(${dst[0]} ${dst[1]}) scale(${C}) translate(-540 -960)`);
-  const ext = ease(prog(t, 1.7, .35)) * (1 - ease(prog(t, T_FIN - 2.75, .25)));
-  const w = 560 * R, h = lerp(420 * R, 1920, ext);
-  const rr = $("recorteR");
-  rr.setAttribute("x", dst[0] - w / 2); rr.setAttribute("y", dst[1] - h / 2 + (t < .55 ? 0 : 0));
-  rr.setAttribute("width", w); rr.setAttribute("height", t < .55 ? (linea ? 6 + 0 * h : 0) : h);
-  if (t >= .32 && t < .55) { rr.setAttribute("height", lerp(4, 420 * R, linea * linea)); rr.setAttribute("y", dst[1] - lerp(4, 420 * R, linea * linea) / 2); }
-  rr.setAttribute("rx", lerp(40 * R, 0, ext));
-  $("destello").setAttribute("opacity", t >= .32 && t < .6 ? .85 * (1 - prog(t, .4, .2)) : 0);
-  $("cristal").setAttribute("opacity", 1 - clamp(z * 3));
-  $("cristal").setAttribute("transform", $("sala").getAttribute("transform"));
-  $("gancho").setAttribute("opacity", 1 - clamp((t - 1.2) / .3));
-  $("salaCierre").setAttribute("opacity", ease(prog(t, T_FIN - 2.0, .35)));
-  $("nocheSala").setAttribute("opacity", 0.35 * ease(prog(t, T_FIN - 2.6, .6)));
+  if (t >= .32 && t < .55) { const k = prog(t, .32, .23); const h = lerp(4, 720, k * k); $("linea").setAttribute("opacity", 1); $("linea").setAttribute("y", 360 - h / 2); $("linea").setAttribute("height", h); }
+  else $("linea").setAttribute("opacity", 0);
+  $("destello").setAttribute("opacity", t >= .5 && t < .75 ? .7 * (1 - prog(t, .5, .25)) : 0);
 
-  // ---- detalles de cada escena ----
-  // cabecera
-  document.querySelectorAll(".estrella").forEach((s) => { const i = +s.dataset.i; const k = 1 + .25 * Math.sin(tt * 6 + i); s.setAttribute("transform", s.getAttribute("transform").replace(/ scale\([^)]*\)/, "") + ` scale(${k})`); });
-  // cocina
-  if (activa === 2) {
+  const z = ease(prog(t, 1.2, .75)) * (1 - ease(prog(t, T_FIN - 2.6, .8)));
+  // cámara: de la sala entera a la tele grande; el sofá (primer plano) se mueve con parallax
+  const s = lerp(.62, 1.08, z), Yc = lerp(760, 853, z);
+  const camara = `translate(540 ${Yc}) scale(${s}) translate(-540 -760)`;
+  $("sala").setAttribute("transform", camara);
+  $("pantalla").setAttribute("transform", camara + " translate(60 285)");
+  $("primerPlano").setAttribute("transform", `translate(540 ${lerp(760, 614, z)}) scale(${lerp(.62, 1, z)}) translate(-540 -760)`);
+  $("primerPlano").style.filter = `brightness(${1 - .3 * ease(prog(t, T_FIN - 2.6, .6))})`;
+  $("agujas").setAttribute("transform", `rotate(${tt * 30} 1250 -330)`);
+  cabezas(t, tt);
+  rotulo(t, z);
+  $("salaCierre").setAttribute("opacity", ease(prog(t, T_FIN - 2.0, .35)));
+  $("nocheSala").setAttribute("opacity", 0.3 * ease(prog(t, T_FIN - 2.6, .6)));
+  const nombre = activa >= 0 ? ESCENAS[activa][0] : "";
+  $("teletexto").setAttribute("opacity", ["escalera", "calendario", "libreta"].includes(nombre) ? 1 : 0);
+
+  document.querySelectorAll(".estrella").forEach((e) => { const i = +e.dataset.i; e.setAttribute("transform", `translate(${e.dataset.x} ${e.dataset.y}) scale(${1 + .25 * Math.sin(tt * 6 + i)}) rotate(${tt * 40 + i * 20})`); });
+  if (nombre === "anos") {
+    const a = ESCENAS[activa][1], d = (ESCENAS[activa][2] - a) * .8;
+    const k = clamp((tt - a) / d);
+    $("espiral").setAttribute("transform", `translate(480 400) rotate(${tt * 160})`);
+    $("contador").textContent = String(Math.max(1, Math.round(1 + 29 * k))).padStart(2, "0");
+    $("anio").textContent = String(1996 + Math.round(30 * k));
+    document.querySelectorAll(".hojaV").forEach((h) => { const i = +h.dataset.i; const kk = ((tt * .9 + i / 9) % 1);
+      const ang = i * 2.1; h.setAttribute("transform", `translate(${480 + Math.cos(ang) * kk * 620} ${400 + Math.sin(ang) * kk * 420}) rotate(${kk * 400 + i * 40}) scale(${.4 + kk})`); });
+    poneLuis(L0, t, { x: 480, y: 700, s: .5, edad: k, poses: [[0, "reposo"]], caras: [[0, "contenta"]], anda: true, habla: false });
+  }
+  if (nombre === "camilla") {
     const tp = en(0, "Pero"), tm = en(0, "todavía");
-    poneLuis(L1, t, { x: 290, y: 1275, s: .95, habla: true, poses: [[0, "piensa"], [tp, "encoge"]], caras: [[0, "contenta"], [tp, "sorpresa"], [tm, "preocupada"]] });
+    $("pendulo").setAttribute("transform", `rotate(${Math.sin(tt * 4) * 14} 820 160)`);
+    poneLuis(L1, t, { x: 250, y: 690, s: .6, habla: true, quieto: true, poses: [[0, "piensa"], [tp, "encoge"]], caras: [[0, "contenta"], [tp, "sorpresa"], [tm, "preocupada"]] });
     const kb = prog(t, tp - .05, .2);
-    $("burbuja").setAttribute("transform", `translate(700 560) scale(${1 + kb * .25}) translate(-700 -560)`);
-    $("burbuja").setAttribute("opacity", 1 - kb);
+    $("sueno").setAttribute("transform", `translate(660 180) scale(${1 + kb * .25}) translate(-660 -180)`);
+    $("sueno").setAttribute("opacity", 1 - kb);
     const ks = outBack(prog(t, tp, .3));
     $("sello").setAttribute("opacity", ks > 0 ? 1 : 0);
-    $("sello").setAttribute("transform", `translate(720 540) rotate(-10) scale(${lerp(2.2, 1, ks)})`);
+    $("sello").setAttribute("transform", `translate(670 190) rotate(-10) scale(${lerp(2.2, 1, ks)})`);
     const km = outBack(prog(t, tm, .3));
     $("menos").setAttribute("opacity", clamp(km * 3));
-    $("menos").setAttribute("transform", `translate(780 785) scale(${km}) translate(-780 -785)`);
+    $("menos").setAttribute("transform", `translate(700 360) scale(${km})`);
   }
-  // pizarra 1
-  if (activa === 3) {
-    const tiempos = [ini(1) + .25, en(1, "cada") - .1, en(1, "cada") + .5];
-    for (let i = 0; i < 3; i++) $("cfr" + i).setAttribute("width", 860 * ease(prog(tt, tiempos[i], .55)));
-    const kf = prog(tt, en(1, "suma") - .2, .4);
-    $("sumaFlecha").setAttribute("opacity", kf > 0 ? 1 : 0);
-    $("sumaFlecha").setAttribute("clip-path", "");
-    $("sumaFlecha").style.clipPath = `inset(0 ${100 - kf * 100}% 0 0)`;
-    poneLuis(L2, t, { x: 905, y: 1300, s: .6, habla: true, poses: [[0, "senala"], [en(1, "cada"), "senalaArriba"]], caras: [[0, "contenta"]], ladeo: -4 });
-  }
-  // pizarra 2
-  if (activa === 4) {
+  if (nombre === "escalera") {
+    let pos = { x: 125, y: 660 }, en_aire = false;
+    for (const [ts, i] of SALTOS) {
+      const dest = { x: XE(i) + 85, y: TOPE(i) + 4 };
+      if (tt >= ts + .35) { pos = dest; }
+      else if (tt >= ts) { const k = (tt - ts) / .35; pos = { x: lerp(pos.x, dest.x, k), y: lerp(pos.y, dest.y, k) - Math.sin(Math.PI * k) * 70 }; en_aire = true; break; }
+    }
+    document.querySelectorAll(".peldano").forEach((g) => { const i = +g.dataset.i; const ts = SALTOS[i][0] + .3;
+      g.querySelector(".etq").setAttribute("opacity", clamp((tt - ts) / .2)); });
     const t85 = en(2, "85");
     const kc = ease(prog(t, t85 - .1, 1.0));
+    $("cifraEsc").setAttribute("opacity", clamp((t - t85 + .3) / .2));
     $("cuenta").textContent = (85.18 * kc).toFixed(2).replace(".", ",") + " %";
-    $("subraya").setAttribute("stroke-dashoffset", 620 * (1 - ease(prog(t, t85 + 1.0, .4))));
-    $("aunNo").setAttribute("opacity", ease(prog(t, en(2, "si") , .4)));
-    poneLuis(L3, t, { x: 170, y: 1330, s: .5, habla: true, poses: [[0, "reposo"], [t85 + .9, "pulgar"]], caras: [[0, "neutra"], [t85 + .9, "contenta"]] });
+    $("notaMeta").setAttribute("opacity", ease(prog(t, en(2, "si"), .4)));
+    poneLuis(L2, t, { x: pos.x, y: pos.y, s: .28, habla: true, poses: [[0, "reposo"], [SALTOS[0][0], "salto"], [SALTOS[0][0] + .4, "senalaArriba"], [SALTOS[1][0], "salto"], [SALTOS[2][0] + .4, "senalaArriba"], [SALTOS[3][0], "salto"], [SALTOS[3][0] + .45, "pulgar"], [en(2, "si"), "senalaArriba"]],
+      caras: [[0, "contenta"], [en(2, "si"), "sorpresa"], [en(2, "si") + .8, "contenta"]], ladeo: tt > en(2, "si") ? -12 : 0, quieto: en_aire });
   }
-  // calendario
-  if (activa === 5) {
-    const th = en(3, "2027") - .1, t84 = en(3, "84");
+  if (nombre === "calendario") {
+    const th = en(3, "2027") - .1, tc = en(3, "con") - .1;
     const kh = prog(t, th, .7);
-    $("hojaDic").setAttribute("transform", `translate(${kh * 420} ${kh * kh * 900}) rotate(${kh * 50} 540 350)`);
+    $("hojaDic").setAttribute("transform", `translate(${kh * 380} ${kh * kh * 640}) rotate(${kh * 55} 430 110)`);
     $("hojaDic").setAttribute("opacity", kh < 1 ? 1 : 0);
-    const kt = outBack(prog(t, en(3, "con") - .1, .35));
+    const kt = outBack(prog(t, tc, .35));
     $("tarjeta2027").setAttribute("opacity", clamp(kt * 3));
-    $("tarjeta2027").setAttribute("transform", `translate(690 1040) scale(${kt}) translate(-690 -1040)`);
-    poneLuis(L4, t, { x: 170, y: 1250, s: .58, habla: true, poses: [[0, "senalaIzq"], [th, "encoge"]], caras: [[0, "neutra"], [th, "sorpresa"], [t84, "preocupada"]], flip: true });
+    $("tarjeta2027").setAttribute("transform", `translate(430 520) scale(${kt}) translate(-430 -520)`);
+    $("tachado").setAttribute("opacity", clamp((t - tc - .3) / .2));
+    poneLuis(L3, t, { x: 800, y: 600, s: .44, habla: true, poses: [[0, "senalaIzq"], [th, "encoge"]], caras: [[0, "neutra"], [th, "sorpresa"], [tc, "preocupada"]], flip: true });
   }
-  // euros
-  if (activa === 6) {
-    const ta = en(4, "1.278") - .1, tb = en(4, "1.263") - .1;
-    const ka = outBack(prog(t, ta, .35)), kb2 = outBack(prog(t, tb, .35)), kd = outBack(prog(t, tb + .9, .35));
-    $("filaA").setAttribute("opacity", clamp(ka * 3)); $("filaA").setAttribute("transform", `translate(540 515) scale(${ka}) translate(-540 -515)`);
-    $("filaB").setAttribute("opacity", clamp(kb2 * 3)); $("filaB").setAttribute("transform", `translate(540 805) scale(${kb2}) translate(-540 -805)`);
-    $("dif").setAttribute("opacity", clamp(kd * 3)); $("dif").setAttribute("transform", `translate(800 1000) rotate(-8) scale(${kd})`);
-    poneLuis(L5, t, { x: 250, y: 1290, s: .48, habla: true, poses: [[0, "senalaArriba"], [tb, "piensa"]], caras: [[0, "contenta"], [tb, "neutra"]] });
+  if (nombre === "libreta") {
+    const ta = ini(4) + .1, tb = en(4, "1.278") - .1, tc = en(4, "1.263") - .1;
+    escribe("l1a", "BASE REGULADORA", t, ta); escribe("l1b", "1.500,00", t, ta + .5); escribe("l1c", "249.579", t, ta + .8);
+    escribe("l2a", "PENSIÓN 2026", t, tb); escribe("l2b", "1.278,00", t, tb + .45); escribe("l2c", "212.641", t, tb + .75);
+    escribe("l3a", "PENSIÓN 2027", t, tc); escribe("l3b", "1.263,00", t, tc + .45); escribe("l3c", "210.146", t, tc + .75);
+    const ks = outBack(prog(t, tc + 1.1, .3));
+    $("selloLib").setAttribute("opacity", ks > 0 ? 1 : 0);
+    $("selloLib").setAttribute("transform", `translate(300 476) rotate(-8) scale(${lerp(2, 1, ks)})`);
+    poneLuis(L4, t, { x: 900, y: 640, s: .3, habla: true, poses: [[0, "senalaIzq"], [tc, "piensa"]], caras: [[0, "contenta"], [tc, "neutra"]], flip: true });
   }
-  // dudas
-  if (activa === 7) {
+  if (nombre === "consultorio") {
     const k = outBack(prog(t, ini(5), .35));
-    $("bocadillo").setAttribute("transform", `translate(540 700) scale(${k}) translate(-540 -700)`);
-    $("flechaCom").setAttribute("transform", `translate(920 ${1190 + Math.sin(tt * 8) * 18})`);
-    poneLuis(L6, t, { x: 470, y: 1900, s: 1.5, habla: true, poses: [[0, "saluda"], [en(5, "Déjalas"), "senala"]], caras: [[0, "contenta"]] });
+    $("bocadillo").setAttribute("transform", `translate(685 300) scale(${k}) translate(-685 -300)`);
+    $("flechaCom").setAttribute("transform", `translate(870 ${520 + Math.sin(tt * 8) * 14})`);
+    document.querySelectorAll(".bombilla").forEach((b) => b.setAttribute("opacity", (Math.floor(tt * 6) + +b.dataset.i) % 2 ? 1 : .35));
+    poneLuis(L5, t, { x: 250, y: 640, s: .55, habla: true, poses: [[0, "carta"], [en(5, "Déjalas"), "saluda"]], caras: [[0, "contenta"]] });
   }
-  // noche
-  if (activa === 8 || activa === 9) {
+  if (nombre === "noche" || nombre === "fin") {
     const tg = en(6, "guárdatelo") - .15;
     const kg = outBack(prog(t, tg, .4));
     $("guarda").setAttribute("opacity", clamp(kg * 3));
-    $("guarda").setAttribute("transform", `translate(540 560) scale(${kg}) translate(-540 -560)`);
-    document.querySelectorAll(".titila").forEach((s) => s.setAttribute("opacity", .4 + .6 * Math.abs(Math.sin(tt * 2 + +s.dataset.i))));
-    poneLuis(L7, t, { x: 820, y: 1290, s: .62, habla: true, poses: [[0, "vela"]], caras: [[0, "contenta"], [en(6, "ahora"), "bostezo"], [tg, "contenta"]] });
+    $("guarda").setAttribute("transform", `translate(380 250) scale(${kg}) translate(-380 -250)`);
+    document.querySelectorAll(".titila").forEach((e) => e.setAttribute("opacity", .4 + .6 * Math.abs(Math.sin(tt * 2 + +e.dataset.i))));
+    poneLuis(L6, t, { x: 805, y: 610, s: .46, habla: true, poses: [[0, "vela"]], caras: [[0, "contenta"], [en(6, "ahora"), "bostezo"], [tg, "contenta"]] });
   }
 
-  // subtítulos (solo con la tele a pantalla completa)
-  subs(t, ext > .9);
+  subs(t, z > .999);
 }
 
-// ---------- subtítulos ----------
+// ---------- subtítulos de teletexto ----------
 let GRUPOS = [];
 function hazGrupos() {
   GRUPOS = [];
   let g = [];
   const cierra = () => { if (g.length) GRUPOS.push(g); g = []; };
-  D.fichas.forEach((f, i) => {
+  D.fichas.forEach((f) => {
     const largo = g.map(x => x.txt).join(" ").length;
-    if (g.length && (g[0].p !== f.p || g.length >= 3 || largo + f.txt.length > 16)) cierra();
+    if (g.length && (g[0].p !== f.p || g.length >= 4 || largo + f.txt.length > 22)) cierra();
     g.push(f);
     if (/[.,:?!…]$/.test(f.txt)) cierra();
   });
   cierra();
 }
-function limpia(s) { return s.replace(/^[¿¡]/, (m) => m).replace(/[.,:]$/, ""); }
+const anchoCache = {};
+function ancho(txt) { if (!(txt in anchoCache)) { const m = $("medidor"); m.textContent = txt; anchoCache[txt] = m.getComputedTextLength(); } return anchoCache[txt]; }
+function limpia(s) { return s.replace(/[.,:]$/, ""); }
+let ultimo = "";
 function subs(t, visible) {
-  const box = $("subs");
+  const box = $("subtt");
   const v = t - VOFF;
-  if (!visible) { box.innerHTML = ""; return; }
   let gi = -1;
-  GRUPOS.forEach((g, i) => { if (v >= g[0].t0 - .05) gi = i; });
-  if (gi < 0) { box.innerHTML = ""; return; }
-  const g = GRUPOS[gi];
-  const fin = gi + 1 < GRUPOS.length ? GRUPOS[gi + 1][0].t0 - .05 : g[g.length - 1].t1 + .6;
-  if (v > g[g.length - 1].t1 + .6 && v < fin) { box.innerHTML = ""; return; }
-  box.innerHTML = g.map((f) => `<span class="${v >= f.t0 - .03 && v <= (f.t1 + .08) ? "on" : ""}">${limpia(f.txt)}</span>`).join(" ");
+  if (visible) GRUPOS.forEach((g, i) => { if (v >= g[0].t0 - .05) gi = i; });
+  let g = gi >= 0 ? GRUPOS[gi] : null;
+  if (g && v > g[g.length - 1].t1 + .6) g = null;
+  const clave = g ? gi + ":" + g.map((f) => (v >= f.t0 - .03 && v <= f.t1 + .08) ? 1 : 0).join("") : "";
+  if (clave === ultimo) return;
+  ultimo = clave;
+  box.innerHTML = "";
+  if (!g) return;
+  const palabras = g.map((f) => limpia(f.txt));
+  const esp = ancho("x") * .9, w = palabras.reduce((s, p) => s + ancho(p), 0) + esp * (palabras.length - 1);
+  let x = 480 - w / 2;
+  const y = 662;
+  el("rect", { x: x - 18, y: y - 52, width: w + 36, height: 66, fill: "#000" }, box);
+  palabras.forEach((p, i) => {
+    const f = g[i], on = v >= f.t0 - .03 && v <= f.t1 + .08;
+    const tx = el("text", { x, y, class: "tt", "font-size": 60, fill: on ? "#ffd23f" : "#ffffff" }, box);
+    tx.textContent = p;
+    x += ancho(p) + esp;
+  });
 }
 
 window.inicia = (datos) => { if (datos) D = datos; prepara(); hazGrupos(); pinta(0); return { duracion: T_FIN, eventos: window.EVENTOS, escenas: ESCENAS }; };
