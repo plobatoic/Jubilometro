@@ -48,6 +48,9 @@ export const REPARTO = {
   // lana = color del gorro de lana (`gorro: "lana"`); delantal = color del delantal (siempre puesto).
   encarna: { tipo: "mujer", peinado: "rizos", piel: "#efc29f", mejillas: "#ec9584", pelo: "#7a3328", ropa: "#8e2f4f", ropa2: "#3f4152", cuello: "#fbf6ee", zapato: "#3a2a24", gafas: "#b8923a", iris: "#4a3222", bufanda: "#e9b949", lana: "#2a9d8f" },
   ramon: { tipo: "hombre", piel: "#e2a987", mejillas: "#dc8a74", pelo: "#5b524a", peinado: "corto", ropa: "#2f4a6e", ropa2: "#6b4a33", cuello: "#f4efe4", zapato: "#2a211c", gafas: null, iris: "#3b2a1e", bigote: true, gorro: "lana", lana: "#c24b43", bufanda: "#3f7a5a" },
+  // 20-12-2026 (30 años cotizados): Andrés (carpintero, compañero de Luis, mono azul y mandil de cuero) y Nieves (vecina del huerto, melena blanca).
+  andres: { tipo: "hombre", piel: "#e4ad88", mejillas: "#de8f78", pelo: "#bdb7ae", peinado: "corto", ropa: "#3d6fa3", ropa2: "#2f5a88", cuello: "#3d6fa3", zapato: "#3a2a20", gafas: null, iris: "#3b2a1e", bigote: false, delantal: "#8a5a34" },
+  nieves: { tipo: "mujer", peinado: "melena", piel: "#f1c4a2", mejillas: "#ee9783", pelo: "#ece8e1", ropa: "#6f9a4a", ropa2: "#5a4636", cuello: "#fbf6ee", zapato: "#5a4636", gafas: "#3a6a8a", iris: "#4a6a8a" },
   lola: { tipo: "mujer", peinado: "coleta", piel: "#e6b28e", mejillas: "#e18c78", pelo: "#2e1d14", ropa: "#e07a5f", ropa2: "#3d405b", cuello: "#ffffff", zapato: "#3d405b", gafas: null, iris: "#3b2a1e", goma: "#f2cc8f", delantal: "#f4f1de" },
   pilar: { tipo: "mujer", peinado: "melena", piel: "#ecc1a0", mejillas: "#e8968a", pelo: "#5b5550", ropa: "#2f3a5c", ropa2: "#262a33", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#7a2f3a", iris: "#3b2a1e" },
 };

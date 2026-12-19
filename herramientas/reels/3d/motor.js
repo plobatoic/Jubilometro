@@ -10,7 +10,8 @@ import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara, REPART
 import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello, cuartel, plato, parque, muroAnios, arcoMeta, confeti, senalAviso, fotoMili, cajaDespido,
   playa, sillaPlaya, cajaFuerte, hucha, moneda, estacion, tren, panelSalidas, maleta, ventanilla, pantallaTurno, solicitud,
   calle, cartelVenta, llaves, notaria, sacoDinero, dni, pueblo, prohibido, letrero, cajaCarton, piso, anios,
-  nochevieja, invierno, mercado, feria, churreria, copaCava, periodico, pizarraPie, carritoCompra, mazoFeria, medidorFuerza, cajeroAutomatico, sillaBar, velador } from "./escenarios.js";
+  nochevieja, invierno, mercado, feria, churreria, copaCava, periodico, pizarraPie, carritoCompra, mazoFeria, medidorFuerza, cajeroAutomatico, sillaBar, velador,
+  taller, huerto, cocina, manometro, plantasCrecen, regadera, tarta, balanza } from "./escenarios.js";
 
 const W = 1080, H = 1920;
 const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
@@ -33,6 +34,8 @@ const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60
   invierno: { x: 960, crear: invierno, fondo: "#dfe7ef", sol: 2.0, colorSol: "#eef3ff" },
   mercado: { x: 1020, crear: mercado, fondo: "#f1e6cc" }, feria: { x: 1080, crear: feria, fondo: "#cfe5f5" },
   churreria: { x: 1140, crear: churreria, fondo: "#cfe6d8" },
+  // 20-12-2026 (30 años cotizados): carpintería, huerto y cocina
+  taller: { x: 1200, crear: taller, fondo: "#ece3d0" }, huerto: { x: 1260, crear: huerto, fondo: "#cfe5f5" }, cocina: { x: 1320, crear: cocina, fondo: "#f3e2b8" },
   real: { x: 180, crear: () => { const g = new THREE.Group(); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo); return g; }, fondo: null } };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -76,7 +79,7 @@ window.__init3d = (datos) => {
     const props = (a.atrezo || []).map((p) => {
       let obj;
       if (p.tipo === "movil") obj = movil();
-      else if (p.tipo === "calendarioPared") obj = calendarioPared(p.de, p.a);
+      else if (p.tipo === "calendarioPared") obj = calendarioPared(p.de, p.a, p.pie);
       else if (p.tipo === "bocadillo") obj = bocadillo(p.texto || "?", p.color);
       else if (p.tipo === "monedas") obj = lluviaMonedas(p.n || 40, p.semilla || 3);
       else if (p.tipo === "carpeta") obj = carpeta(p.texto, p.marca, p.colorMarca);
@@ -112,6 +115,11 @@ window.__init3d = (datos) => {
       else if (p.tipo === "cajero") obj = cajeroAutomatico();
       else if (p.tipo === "sillaBar") obj = sillaBar();
       else if (p.tipo === "velador") obj = velador();
+      else if (p.tipo === "manometro") obj = manometro(p.inicial ?? 100);
+      else if (p.tipo === "plantas") obj = plantasCrecen(p.filas || []);
+      else if (p.tipo === "regadera") obj = regadera();
+      else if (p.tipo === "tarta") obj = tarta(p.texto);
+      else if (p.tipo === "balanza") obj = balanza(p.izq, p.der);
       obj.visible = false;
       if (p.pos) obj.position.set(ox + p.pos[0], p.pos[1], p.pos[2]);
       if (p.giro) obj.rotation.y = (p.giro * Math.PI) / 180;
@@ -327,6 +335,21 @@ window.__frame3d = (t) => {
       o.userData.estrella.lookAt(cam.position);
     } else if (p.tipo === "cajero") {
       o.visible = true; o.userData.actualizar(p.t !== undefined ? t - p.t : -1);
+    } else if (p.tipo === "manometro") {
+      o.visible = true; o.userData.actualizar(t, p.valores || []);
+    } else if (p.tipo === "plantas") {
+      o.visible = true; o.userData.actualizar(t);
+    } else if (p.tipo === "tarta") {
+      o.visible = true; o.userData.actualizar(t);
+    } else if (p.tipo === "balanza") {
+      o.visible = true; o.userData.actualizar(t, p.izq?.t, p.der?.t);
+    } else if (p.tipo === "regadera" && p.quien) {
+      if (p.hasta?.t !== undefined && t >= p.hasta.t) { o.visible = false; continue; }
+      o.visible = true; actores[p.quien].bD.mano.getWorldPosition(tmp);
+      o.position.copy(tmp).add(v3(p.desplaza || [0, -0.55, 0.05])); o.rotation.set(0, ((p.giro || 0) * Math.PI) / 180, -(p.inclina ?? 0.45));
+      o.scale.setScalar(p.escala || 1);
+    } else if (p.tipo === "regadera") {
+      o.visible = true;
     } else if (p.tipo === "carrito" || p.tipo === "sillaBar" || p.tipo === "velador") {
       o.visible = true;
     } else if (p.tipo === "sello") {
