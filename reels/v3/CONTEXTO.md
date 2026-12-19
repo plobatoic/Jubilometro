@@ -78,7 +78,14 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Regla para los próximos: si el titular del gancho ocupa 3 líneas, revisar en la previa que la cifra no pise la cara (subir `mira` de la cámara o acortar el titular).
 - Siguen pendientes en 3D: 03-plus-hijos, 04-vender-casa, 05-subida-enero (uno a uno, con aprobación). Reel 01-treinta-anos: el usuario quiere algún cambio «de la voz», sin concretar.
 - **19-12-2026 (tarde) · 03-plus-hijos APROBADO por el usuario** (versión 2992a50) → `subir/2026-12-nuevos/2026-12-26-plus-hijos.mp4` (41,8 s, 9,3 MB, −14,3 LUFS, pico −1,0). Todo nuevo respecto a la mili: familia en la playa (Carmen, Manolo y 4 niños con monedas de 38,20 €), hucha de cerdito en una cámara acorazada, estación con tren y panel de salidas, ventanilla de la Seguridad Social con Elena, cierre al atardecer. Música «b». Guion recortado para bajar de 45 s (fuera el ejemplo de 2 hijos y «Si te corresponde»; el nombre del complemento queda en pantalla). Whisper small oye «viudad», medium oye «viudedad»: la voz está bien.
-- Siguiente: 04-vender-casa (con decorados y muñecos distintos a la mili y al plus por hijos), luego 05-subida-enero.
+- **19-12-2026 (noche) · 04-vender-casa hecho, PENDIENTE de aprobación** (versión de este commit) → `subir/2026-12-nuevos/2026-12-27-vender-casa.mp4` (37,7 s, 9,2 MB, −14,3 LUFS, pico −1,4). Todo nuevo respecto a la mili y el plus por hijos:
+  - Gancho en la calle con el cartel «SE VENDE» que pasa a «VENDIDO» y las llaves en la mano.
+  - Notaría con Pilar: «habría pagado 40.280 €» con un saco de dinero, y el DNI de 67 años.
+  - Piso vacío de mudanza con los tres calendarios que se marcan.
+  - Pueblo con la «2ª vivienda» prohibida y el ayuntamiento con el recibo de la plusvalía.
+  - Pregunta sentado en una caja de mudanza; cierre al atardecer con Javi y Marta, la pareja joven que compra.
+  - Música «a». Guion recortado a 95 palabras para bajar de 45 s.
+- Siguiente (si el usuario aprueba 04): 05-subida-enero, otra vez con decorados y muñecos nuevos.
 
 ### Motor 3D: lo que hay (19-12-2026)
 - **Decorados** (`animacion.set`): `salon`, `oficina`, `cuartel` (patio con muro, puerta «CUARTEL», garita, banderín que ondea, barracón), `plato` (plató de tele marino con foco y luces; `tono: [fondo, suelo, aro]` para recolorearlo), `parque` (césped, camino, banco, árboles, farola, ciudad al fondo). Todos en `herramientas/reels/3d/escenarios.js`.
