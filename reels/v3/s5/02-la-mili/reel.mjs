@@ -2,15 +2,17 @@
 import { cta, BASE, WEB } from "../../comun.mjs";
 // 19-12-2026 (v2): misma voz, todo lo visual nuevo para que no se parezca a los reels anteriores:
 // cuartel con un sargento, plató de televisión con el muro de los años, parque con Paco (compañero de mili de Luis).
+// 19-12-2026: encuadres calculados proyectando muñecos y atrezo con la cámara (nada cortado, nada bajo los textos)
 const C = {
-  gancho: { desde: { pos: [0.6, 2.4, 14.6], mira: [0.35, 3.65, 0] }, hasta: { pos: [0.45, 2.4, 13.6], mira: [0.3, 3.6, 0] } },
-  sargento: { desde: { pos: [2.1, 2.6, 11.2], mira: [-0.25, 3.15, 0] }, hasta: { pos: [1.6, 2.5, 10.2], mira: [-0.3, 3.1, 0] } },
-  muro: { desde: { pos: [-0.1, 2.6, 13.6], mira: [0.05, 2.95, 0] }, hasta: { pos: [0.0, 2.5, 12.6], mira: [0.1, 2.9, 0] } },
-  hueco: { desde: { pos: [1.2, 2.9, 11.4], mira: [0.65, 2.75, 0] }, hasta: { pos: [1.0, 2.8, 10.4], mira: [0.6, 2.7, 0] } },
-  meta: { desde: { pos: [-0.6, 2.3, 14.0], mira: [0.55, 3.45, 0] }, hasta: { pos: [0.1, 2.2, 13.0], mira: [0.75, 3.4, 0] } },
-  aviso: { desde: { pos: [0.2, 2.7, 12.4], mira: [0.25, 3.2, 0] }, hasta: { pos: [0.3, 2.6, 11.4], mira: [0.25, 3.15, 0] } },
-  banco: { desde: { pos: [0.0, 2.4, 11.4], mira: [0.0, 2.85, -0.8] }, hasta: { pos: [0.0, 2.3, 10.4], mira: [0.0, 2.8, -0.8] } },
-  final: { desde: { pos: [0.15, 2.8, 13.8], mira: [0, 3.6, 0] }, hasta: { pos: [0.1, 2.8, 13.0], mira: [0, 3.55, 0] } },
+  gancho: { desde: { pos: [0.45, 3.65, 16.0], mira: [0.5, 3.55, 0.3] }, hasta: { pos: [0.2, 3.6, 15.0], mira: [0.4, 3.5, 0.3] } },
+  muro: { desde: { pos: [-0.75, 3.65, 14.9], mira: [-0.1, 2.95, 0.0] }, hasta: { pos: [-1.0, 3.6, 13.9], mira: [-0.2, 2.9, 0.0] } },
+  sargento: { desde: { pos: [1.25, 2.65, 12.8], mira: [-0.1, 2.75, 0.0] }, hasta: { pos: [1.0, 2.6, 11.8], mira: [-0.2, 2.7, 0.0] } },
+  hueco: { desde: { pos: [-0.75, 2.45, 13.8], mira: [0.1, 2.45, 0.0] }, hasta: { pos: [-1.0, 2.4, 12.8], mira: [-0.0, 2.4, 0.0] } },
+  meta: { desde: { pos: [1.15, 1.85, 16.6], mira: [1.0, 3.75, 0.4] }, hasta: { pos: [0.9, 1.8, 15.6], mira: [0.9, 3.7, 0.4] } },
+  muroRojo: { desde: { pos: [-0.75, 3.65, 14.1], mira: [-0.0, 2.65, 0.0] }, hasta: { pos: [-1.0, 3.6, 13.1], mira: [-0.1, 2.6, 0.0] } },
+  aviso: { desde: { pos: [-0.55, 2.85, 14.2], mira: [0.3, 2.85, 0.4] }, hasta: { pos: [-0.8, 2.8, 13.2], mira: [0.2, 2.8, 0.4] } },
+  banco: { desde: { pos: [0.35, 3.65, 11.7], mira: [0.2, 2.95, -0.6] }, hasta: { pos: [0.1, 3.6, 10.7], mira: [0.1, 2.9, -0.6] } },
+  final: { desde: { pos: [1.45, 3.65, 16.5], mira: [-0.0, 3.75, 0.3] }, hasta: { pos: [1.2, 3.6, 15.5], mira: [-0.1, 3.7, 0.3] } },
 };
 
 export default {
@@ -56,8 +58,8 @@ Y guárdatelo.`,
     // 3 · Cuartel: el sargento lo anuncia a voces
     { en: "Y aquí viene", clase: "arriba", transicion: "latigo",
       animacion: { set: "cuartel", camara: C.sargento, actores: {
-        sargento: { pos: [0.2, 0.6], giro: 12, pose: "firmes", cara: "seria", acciones: [{ en: "la mili cuenta", pose: "senalaArriba", cara: "grita" }, { en: "Hasta un año", pose: "pulgar", cara: "contenta" }] },
-        luis: { pos: [-1.5, -0.4], giro: 20, pose: "saludoMilitar", cara: "contenta", gorro: "cuartelera", acciones: [{ en: "Hasta un año", pose: "celebra", cara: "feliz" }] } } },
+        sargento: { pos: [0.25, 0.6], giro: 12, pose: "firmes", cara: "seria", acciones: [{ en: "la mili cuenta", pose: "senalaArriba", cara: "grita" }, { en: "Hasta un año", pose: "pulgar", cara: "contenta" }] },
+        luis: { pos: [-0.95, -0.7], giro: 20, pose: "saludoMilitar", cara: "contenta", gorro: "cuartelera", acciones: [{ en: "Hasta un año", pose: "celebra", cara: "feliz" }] } } },
       html: `
         <div class="kicker">Lo que casi nadie sabe</div>
         <div class="titular relieve" data-a="golpe3d">La mili <span class="verde">cuenta</span></div>
@@ -79,7 +81,7 @@ Y guárdatelo.`,
         <div class="titular s relieve" data-en="con recorte" data-a="sube">con recorte en la pensión</div>` },
     // 6 · Plató (tono rojo): despido con la caja de cartón; muro de 33 y la mili también encaja
     { en: "Si te despiden", clase: "arriba", transicion: "latigo",
-      animacion: { set: "plato", tono: ["#2e1018", "#3d1620", "#e05a6a"], camara: C.muro, actores: { luis: { pos: [-1.0, 0.9], giro: 25, pose: "caja", cara: "preocupada", acciones: [{ en: "la mili también suma", cara: "contenta" }] } },
+      animacion: { set: "plato", tono: ["#2e1018", "#3d1620", "#e05a6a"], camara: C.muroRojo, actores: { luis: { pos: [-1.0, 0.9], giro: 25, pose: "caja", cara: "preocupada", acciones: [{ en: "la mili también suma", cara: "contenta" }] } },
         atrezo: [{ tipo: "caja", quien: "luis" }, { tipo: "muro", pos: [0.4, 0, -0.7], escala: 1.15, total: 33, llenos: 32, llenar: { en: "bastan 33" }, durLlenar: 1.2, mili: { en: "la mili también suma" } }] },
       html: `
         <div class="kicker">Si te despiden</div>
