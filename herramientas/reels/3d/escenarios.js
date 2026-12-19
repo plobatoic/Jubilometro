@@ -932,9 +932,375 @@ export function pantallaTurno(de = "A-037", a = "A-038") {
 }
 
 // Solicitud en papel (en la mano): «SOLICITUD · Complemento por hijos» con casillas
-export function solicitud(sub = "Complemento por hijos") {
+export function solicitud(sub = "Complemento por hijos", titulo = "SOLICITUD", color = "#1f5fa8") {
   const g = new THREE.Group();
-  const L = lienzo(420, 560, (ctx, w, h) => { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = "#1f5fa8"; ctx.fillRect(0, 0, w, 90); ctx.fillStyle = "#ffffff"; ctx.font = `900 52px ${FUENTE}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("SOLICITUD", w / 2, 48); ctx.fillStyle = "#14213d"; ctx.font = `800 32px ${FUENTE}`; ctx.fillText(sub, w / 2, 130); ctx.textAlign = "left"; for (let k = 0; k < 4; k++) { const y = 190 + k * 80; ctx.strokeStyle = "#14213d"; ctx.lineWidth = 4; ctx.strokeRect(36, y, 40, 40); ctx.fillStyle = "#c9ced4"; ctx.fillRect(96, y + 14, 270, 12); if (k < 3) { ctx.strokeStyle = "#2fa36b"; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(42, y + 20); ctx.lineTo(54, y + 34); ctx.lineTo(72, y + 6); ctx.stroke(); } } });
+  const L = lienzo(420, 560, (ctx, w, h) => { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = color; ctx.fillRect(0, 0, w, 90); ctx.fillStyle = "#ffffff"; ctx.font = `900 ${titulo.length > 10 ? 40 : 52}px ${FUENTE}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(titulo, w / 2, 48); ctx.fillStyle = "#14213d"; ctx.font = `800 32px ${FUENTE}`; ctx.fillText(sub, w / 2, 130); ctx.textAlign = "left"; for (let k = 0; k < 4; k++) { const y = 190 + k * 80; ctx.strokeStyle = "#14213d"; ctx.lineWidth = 4; ctx.strokeRect(36, y, 40, 40); ctx.fillStyle = "#c9ced4"; ctx.fillRect(96, y + 14, 270, 12); if (k < 3) { ctx.strokeStyle = "#2fa36b"; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(42, y + 20); ctx.lineTo(54, y + 34); ctx.lineTo(72, y + 6); ctx.stroke(); } } });
   const hoja = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.8, 0.01), [mat("#ffffff"), mat("#ffffff"), mat("#ffffff"), mat("#ffffff"), new THREE.MeshStandardMaterial({ map: L.tex, roughness: 0.8 }), mat("#f4f1ea")]); hoja.castShadow = true; g.add(hoja);
+  return g;
+}
+
+// =====================================================================================================
+// 19-12-2026 · Vender casa con más de 65: calle con el piso en venta, notaría, plaza de pueblo y piso de mudanza.
+// Atrezo: cartel «SE VENDE» que pasa a «VENDIDO», llaves, saco de dinero, DNI, tres calendarios de «años»,
+// señal de prohibido, letrero, caja de cartón y recibo (solicitud con otro título).
+// =====================================================================================================
+function cieloCalle(atardecer) {
+  return lienzo(2048, 1024, (ctx, w, h) => {
+    const gr = ctx.createLinearGradient(0, 0, 0, h);
+    if (atardecer) { gr.addColorStop(0, "#41558f"); gr.addColorStop(0.5, "#e9897a"); gr.addColorStop(1, "#ffd59a"); }
+    else { gr.addColorStop(0, "#6aa9e0"); gr.addColorStop(0.6, "#c4e0f5"); gr.addColorStop(1, "#eef6fb"); }
+    ctx.fillStyle = gr; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = atardecer ? "rgba(255,206,186,0.75)" : "rgba(255,255,255,0.9)";
+    for (const [x, y, s] of [[280, 240, 70], [360, 220, 90], [450, 250, 60], [1220, 170, 80], [1310, 150, 100], [1400, 185, 70], [1760, 300, 55], [1820, 288, 70]]) { ctx.beginPath(); ctx.arc(x, y, s, 0, 7); ctx.fill(); }
+  });
+}
+const estuco = (base, s, rep = 4) => { const t = texRuido(base, 512, 512, 16000, s, ["120,100,80", "255,255,255"], 0.06); t.tex.wrapS = t.tex.wrapT = THREE.RepeatWrapping; t.tex.repeat.set(rep, rep); return new THREE.MeshStandardMaterial({ map: t.tex, roughness: 0.92 }); };
+const hierroForja = () => mat("#23262b", 0.45, { metalness: 0.6 });
+
+// ---------- Calle: edificio de tres plantas con portal, balcones de forja, reja, farola y árbol ----------
+export function calle() {
+  const g = new THREE.Group(), r = azar(71), ZF = -3.6;
+  const bald = lienzo(512, 512, (ctx, w, h) => { ctx.fillStyle = "#bdb5a8"; ctx.fillRect(0, 0, w, h); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { const x = i * 128, y = j * 128; ctx.fillStyle = "#d6cfc3"; ctx.fillRect(x + 3, y + 3, 122, 122); ctx.fillStyle = "#c4bcaf"; for (let a = 0; a < 4; a++) for (let b = 0; b < 4; b++) { ctx.beginPath(); ctx.arc(x + 16 + a * 32, y + 16 + b * 32, 9, 0, 7); ctx.fill(); } } });
+  bald.tex.wrapS = bald.tex.wrapT = THREE.RepeatWrapping; bald.tex.repeat.set(30, 3.5);
+  const acera = new THREE.Mesh(new THREE.PlaneGeometry(60, 7), new THREE.MeshStandardMaterial({ map: bald.tex, roughness: 0.85 })); acera.rotation.x = -Math.PI / 2; acera.position.z = -0.1; acera.receiveShadow = true; g.add(acera);
+  const bord = caja(60, 0.22, 0.3, mat("#9a9890", 0.8), 0.03); bord.position.set(0, -0.1, 3.4); g.add(bord);
+  const asf = texRuido("#55585e", 512, 512, 18000, 73, ["20,20,20", "200,200,200"], 0.12); asf.tex.wrapS = asf.tex.wrapT = THREE.RepeatWrapping; asf.tex.repeat.set(20, 8);
+  const calz = new THREE.Mesh(new THREE.PlaneGeometry(60, 24), new THREE.MeshStandardMaterial({ map: asf.tex, roughness: 0.95 })); calz.rotation.x = -Math.PI / 2; calz.position.set(0, -0.2, 15.5); calz.receiveShadow = true; g.add(calz);
+  for (let z = 4.2; z < 11; z += 0.9) { const fr = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 0.45), mat("#f4f4f0", 0.7)); fr.rotation.x = -Math.PI / 2; fr.position.set(0, -0.19, z); g.add(fr); }
+  // Fachadas: la del piso (crema) y las vecinas (azul y teja)
+  const crema = estuco("#efdcb8", 5), blancoP = mat("#f4efe4", 0.7);
+  for (const [x0, x1, m, alto] of [[-14, -4, estuco("#a9c0cf", 3), 9.2], [-4, 4, crema, 10], [4, 14, estuco("#d98a63", 7), 9.2]]) {
+    const ancho = x1 - x0, cx = (x0 + x1) / 2;
+    const muro = caja(ancho, alto, 0.4, m, 0.01); muro.position.set(cx, alto / 2, ZF - 0.2); g.add(muro);
+    const zoc = caja(ancho, 0.9, 0.5, mat("#8f8b84", 0.85), 0.02); zoc.position.set(cx, 0.45, ZF - 0.15); g.add(zoc);
+    for (const y of [3.05, 6.15]) { const imp = caja(ancho, 0.16, 0.55, blancoP, 0.02); imp.position.set(cx, y, ZF - 0.12); g.add(imp); }
+    const corn = caja(ancho + 0.1, 0.35, 0.8, blancoP, 0.03); corn.position.set(cx, alto, ZF); g.add(corn);
+  }
+  // Portal de madera con cristales y número
+  const madera = mat("#6b3f24", 0.55), laton = mat("#d9b45a", 0.3, { metalness: 0.8 });
+  const portal = new THREE.Group(); portal.position.set(-1.5, 0, ZF); g.add(portal);
+  const marco = caja(1.9, 2.95, 0.2, mat("#e9e2d3", 0.7), 0.03); marco.position.set(0, 1.475, 0.05); portal.add(marco);
+  for (const s of [-1, 1]) {
+    const hoja = caja(0.74, 2.6, 0.12, madera, 0.03); hoja.position.set(0.38 * s, 1.32, 0.16); portal.add(hoja);
+    const cr = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.95), mat("#2b3c50", 0.15, { metalness: 0.3 })); cr.position.set(0.38 * s, 1.8, 0.225); portal.add(cr);
+    const cuar = caja(0.5, 0.6, 0.04, mat("#5a321c", 0.6), 0.02); cuar.position.set(0.38 * s, 0.62, 0.23); portal.add(cuar);
+    const pomo = esferaS(0.05, laton); pomo.position.set(0.1 * s, 1.25, 0.25); portal.add(pomo);
+  }
+  const num = rotulo("12", { w: 256, h: 256, fondo: "#1f5fa8", color: "#ffffff", tam: 170, borde: "#ffffff" });
+  const pn = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.34), new THREE.MeshStandardMaterial({ map: num.tex, roughness: 0.5 })); pn.position.set(0, 2.78, 0.16); portal.add(pn);
+  const aplique = esferaS(0.12, new THREE.MeshStandardMaterial({ color: "#fff4d0", emissive: "#ffe39a", emissiveIntensity: 0.5 })); aplique.position.set(1.15, 2.5, 0.25); portal.add(aplique);
+  // Ventanas bajas con reja
+  const ventanaBaja = (x) => {
+    const v = new THREE.Group(); v.position.set(x, 0, ZF); g.add(v);
+    const hueco = caja(1.4, 1.7, 0.1, mat("#2b3c50", 0.2, { metalness: 0.3 }), 0.01); hueco.position.set(0, 1.85, 0.02); v.add(hueco);
+    const visillo = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 0.8), mat("#f4efe4", 0.9)); visillo.position.set(0, 1.45, 0.08); v.add(visillo);
+    const alf = caja(1.6, 0.1, 0.3, blancoP, 0.02); alf.position.set(0, 0.97, 0.12); v.add(alf);
+    const hi = hierroForja();
+    for (let k = 0; k < 7; k++) { const b = cilindro(0.018, 0.018, 1.75, hi, 6); b.position.set(-0.6 + k * 0.2, 1.88, 0.24); v.add(b); }
+    for (const y of [1.05, 2.72]) { const tr = caja(1.45, 0.05, 0.05, hi, 0.01); tr.position.set(0, y, 0.24); v.add(tr); }
+  };
+  ventanaBaja(1.5); ventanaBaja(-5.4); ventanaBaja(5.6);
+  // Balcones de forja con persiana verde y macetas de geranios
+  const pers = lienzo(128, 256, (ctx, w, h) => { ctx.fillStyle = "#3f7a5a"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = "rgba(0,0,0,0.25)"; for (let y = 0; y < h; y += 10) ctx.fillRect(0, y, w, 3); });
+  const mPers = new THREE.MeshStandardMaterial({ map: pers.tex, roughness: 0.7 });
+  const balcon = (x, y, macetas) => {
+    const b = new THREE.Group(); b.position.set(x, y, ZF); g.add(b);
+    const pu = caja(1.2, 2.3, 0.08, mat("#2b3c50", 0.2, { metalness: 0.3 }), 0.01); pu.position.set(0, 1.25, 0.02); b.add(pu);
+    const pe = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1.0), mPers); pe.position.set(0, 1.9, 0.07); b.add(pe);
+    const din = caja(1.4, 0.12, 0.14, blancoP, 0.02); din.position.set(0, 2.45, 0.05); b.add(din);
+    const losa = caja(1.9, 0.14, 0.7, mat("#e9e2d3", 0.7), 0.02); losa.position.set(0, 0.07, 0.35); b.add(losa);
+    const hi = hierroForja();
+    const pas = caja(1.9, 0.06, 0.06, hi, 0.01); pas.position.set(0, 1.05, 0.68); b.add(pas);
+    for (let k = 0; k <= 12; k++) { const bb = cilindro(0.014, 0.014, 0.9, hi, 6); bb.position.set(-0.93 + k * 0.155, 0.6, 0.68); b.add(bb); }
+    for (const s of [-1, 1]) for (let k = 0; k < 3; k++) { const bb = cilindro(0.014, 0.014, 0.9, hi, 6); bb.position.set(0.93 * s, 0.6, 0.14 + k * 0.18); b.add(bb); }
+    if (macetas) for (const s of [-0.6, 0.55]) { const mac = cilindro(0.13, 0.1, 0.22, mat("#b8643c", 0.7), 14); mac.position.set(s, 0.25, 0.45); b.add(mac); for (let k = 0; k < 6; k++) { const fl = esferaS(0.06, mat(k % 2 ? "#e0414f" : "#3f8a3a", 0.7)); fl.position.set(s + (r() - 0.5) * 0.22, 0.42 + r() * 0.12, 0.45 + (r() - 0.5) * 0.15); b.add(fl); } }
+  };
+  for (const y of [3.13, 6.23]) { balcon(-1.6, y, y < 4); balcon(1.6, y, y > 4); for (const x of [-6.2, -9.6, 6.2, 9.6]) balcon(x, y, false); }
+  // Panadería en la casa de al lado
+  const pan = rotulo("PANADERÍA", { fondo: "#7a3b22", color: "#ffe2a8", tam: 120 });
+  const pp = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 0.5), new THREE.MeshStandardMaterial({ map: pan.tex, roughness: 0.6 })); pp.position.set(8.4, 2.75, ZF + 0.02); g.add(pp);
+  // Farola fernandina y árbol en su alcorque
+  const negro = mat("#1f2328", 0.4, { metalness: 0.6 });
+  const far = new THREE.Group(); far.position.set(-2.9, 0, -2.2); g.add(far);
+  const bas = cilindro(0.16, 0.22, 0.6, negro, 14); bas.position.y = 0.3; far.add(bas);
+  const fus = cilindro(0.07, 0.1, 3.6, negro, 12); fus.position.y = 2.3; far.add(fus);
+  const farol = cilindro(0.3, 0.16, 0.6, new THREE.MeshStandardMaterial({ color: "#fff4d0", emissive: "#ffe39a", emissiveIntensity: 0.4, roughness: 0.3 }), 6); farol.position.y = 4.45; far.add(farol);
+  const tapa = new THREE.Mesh(new THREE.ConeGeometry(0.38, 0.3, 6), negro); tapa.position.y = 4.9; far.add(tapa);
+  const arb = arbol(azar(77), 3.4); arb.position.set(3.3, 0, -2.3); g.add(arb);
+  const alc = caja(1.2, 0.08, 1.2, mat("#6b5a48", 0.95), 0.02); alc.position.set(3.3, 0.02, -2.3); g.add(alc);
+  // Cielo (día / atardecer)
+  const dia = cieloCalle(false), tarde = cieloCalle(true);
+  const mCielo = new THREE.MeshBasicMaterial({ map: dia.tex, fog: false });
+  const cielo = new THREE.Mesh(new THREE.PlaneGeometry(90, 40), mCielo); cielo.position.set(0, 14, -30); g.add(cielo);
+  g.add(new THREE.HemisphereLight("#fff6e0", "#c9bfae", 0.25));
+  const tardeLuz = new THREE.PointLight("#ff9a5a", 0, 30, 1.2); tardeLuz.position.set(4, 6, 6); g.add(tardeLuz);
+  g.userData.tonoBase = ["dia"];
+  g.userData.tono = (modo) => { const t = modo === "atardecer"; mCielo.map = t ? tarde.tex : dia.tex; crema.color.set(t ? "#ffd2b0" : "#ffffff"); tardeLuz.intensity = t ? 26 : 0; };
+  return g;
+}
+
+// Cartel «SE VENDE» colgado; userData.actualizar(dt): con dt >= 0 se le pega una banda roja de «VENDIDO»
+export function cartelVenta() {
+  const g = new THREE.Group();
+  let ult = -1;
+  const L = lienzo(1024, 560, (ctx, w, h, k = 0) => {
+    ctx.fillStyle = "#ffd93b"; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = "#d62828"; ctx.lineWidth = 22; ctx.strokeRect(18, 18, w - 36, h - 36);
+    ctx.fillStyle = "#d62828"; ctx.font = `900 210px ${FUENTE}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("SE VENDE", w / 2, h * 0.42);
+    ctx.fillStyle = "#14213d"; ctx.font = `800 64px ${FUENTE}`; ctx.fillText("Razón: portería", w / 2, h * 0.78);
+    if (k > 0) {
+      ctx.save(); ctx.translate(w / 2, h / 2); ctx.rotate(-0.22); const s = 0.6 + 0.4 * k; ctx.scale(s, s); ctx.globalAlpha = Math.min(1, k * 1.5);
+      ctx.fillStyle = "#1f9d6b"; ctx.fillRect(-560, -105, 1120, 210); ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 12; ctx.strokeRect(-545, -90, 1090, 180);
+      ctx.fillStyle = "#ffffff"; ctx.font = `900 170px ${FUENTE}`; ctx.fillText("VENDIDO", 0, 10); ctx.restore();
+    }
+  });
+  const pl = caja(1.6, 0.88, 0.03, [mat("#ffd93b"), mat("#ffd93b"), mat("#ffd93b"), mat("#ffd93b"), new THREE.MeshStandardMaterial({ map: L.tex, roughness: 0.6 }), mat("#e9c62a")], 0.01); g.add(pl);
+  for (const s of [-1, 1]) { const cu = cilindro(0.008, 0.008, 0.5, mat("#3a3f46", 0.6), 5); cu.position.set(0.7 * s, 0.6, -0.02); cu.rotation.z = 0.25 * s; g.add(cu); }
+  g.userData.actualizar = (dt) => { const k = dt < 0 ? 0 : Math.round(Math.min(1, dt / 0.35) * 12) / 12; if (k !== ult) { ult = k; L.redibujar(k); } };
+  return g;
+}
+
+// Llavero con dos llaves doradas y etiqueta «PISO» (va en la mano derecha)
+export function llaves() {
+  const g = new THREE.Group(), oro = mat("#e2b84a", 0.25, { metalness: 0.85 }), plata = mat("#c9ced4", 0.25, { metalness: 0.85 });
+  const aro = new THREE.Mesh(new THREE.TorusGeometry(0.09, 0.012, 8, 24), plata); g.add(aro);
+  for (const [a, l] of [[-0.35, 0.34], [0.3, 0.28]]) {
+    const ll = new THREE.Group(); ll.rotation.z = a; g.add(ll);
+    const ojo = new THREE.Mesh(new THREE.TorusGeometry(0.06, 0.022, 8, 20), oro); ojo.position.y = -0.14; ll.add(ojo);
+    const cana = cilindro(0.022, 0.022, l, oro, 8); cana.position.y = -0.2 - l / 2; ll.add(cana);
+    for (let k = 0; k < 3; k++) { const d = caja(0.06, 0.035, 0.02, oro, 0.005); d.position.set(0.04, -0.28 - l + 0.1 + k * 0.06, 0); ll.add(d); }
+  }
+  const et = rotulo("PISO", { w: 256, h: 128, fondo: "#e05a4a", color: "#ffffff", tam: 90 });
+  const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.13), new THREE.MeshStandardMaterial({ map: et.tex, roughness: 0.6, side: THREE.DoubleSide })); tag.position.set(0, 0.17, 0); g.add(tag);
+  return g;
+}
+
+// ---------- Notaría: suelo de madera, pared verde con zócalo, librería de leyes, mesa con lámpara de banquero ----------
+function lomos(semilla) {
+  const r = azar(semilla);
+  return lienzo(1024, 160, (ctx, w, h) => {
+    ctx.fillStyle = "#2a1a10"; ctx.fillRect(0, 0, w, h);
+    for (let x = 0; x < w; ) { const an = 22 + r() * 22, al = h * (0.72 + r() * 0.26); const c = ["#6b1f2a", "#1f3a5f", "#2f5a3a", "#7a5a2a", "#3a2a4a", "#8a2f2a"][(r() * 6) | 0];
+      ctx.fillStyle = c; ctx.fillRect(x, h - al, an - 2, al); ctx.fillStyle = "#d9b45a"; ctx.fillRect(x + 2, h - al + 12, an - 6, 4); ctx.fillRect(x + 2, h - 22, an - 6, 4); ctx.fillRect(x + an / 2 - 5, h - al + 30, 8, 14); x += an; if (r() < 0.06) x += 30; }
+  });
+}
+export function notaria() {
+  const g = new THREE.Group(), ZP = -3.4;
+  const md = texMadera(1024, 1024, 10, "#7a4e2d"); md.tex.wrapS = md.tex.wrapT = THREE.RepeatWrapping; md.tex.repeat.set(4, 4);
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 30), new THREE.MeshStandardMaterial({ map: md.tex, roughness: 0.45 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo);
+  const alf = lienzo(1024, 640, (ctx, w, h) => { ctx.fillStyle = "#6b1f2a"; ctx.fillRect(0, 0, w, h); ctx.strokeStyle = "#d9b45a"; ctx.lineWidth = 16; ctx.strokeRect(36, 36, w - 72, h - 72); ctx.strokeStyle = "#1f3a5f"; ctx.lineWidth = 30; ctx.strokeRect(80, 80, w - 160, h - 160); ctx.fillStyle = "#d9b45a"; ctx.beginPath(); ctx.ellipse(w / 2, h / 2, 170, 110, 0, 0, 7); ctx.fill(); ctx.fillStyle = "#6b1f2a"; ctx.beginPath(); ctx.ellipse(w / 2, h / 2, 120, 70, 0, 0, 7); ctx.fill(); });
+  const al = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 4), new THREE.MeshStandardMaterial({ map: alf.tex, roughness: 0.95 })); al.rotation.x = -Math.PI / 2; al.position.set(0, 0.006, 0.4); al.receiveShadow = true; g.add(al);
+  const pared = new THREE.Mesh(new THREE.PlaneGeometry(30, 14), mat("#2f4f43", 0.9)); pared.position.set(0, 7, ZP); pared.receiveShadow = true; g.add(pared);
+  const zocM = new THREE.MeshStandardMaterial({ map: texMadera(512, 512, 6, "#5a341d").tex, roughness: 0.5 });
+  const zoc = caja(30, 1.2, 0.1, zocM, 0.01); zoc.position.set(0, 0.6, ZP + 0.05); g.add(zoc);
+  const dorado = mat("#c9a35a", 0.35, { metalness: 0.5 });
+  const mol = caja(30, 0.08, 0.14, dorado, 0.01); mol.position.set(0, 1.22, ZP + 0.07); g.add(mol);
+  // Librería
+  const mLib = mat("#4a2a16", 0.55), lib = new THREE.Group(); lib.position.set(0, 0, ZP + 0.35); g.add(lib);
+  for (const x of [-2.9, 2.9]) { const lat = caja(0.14, 4.7, 0.62, mLib, 0.02); lat.position.set(x, 2.35, 0); lib.add(lat); }
+  const fondoL = caja(5.8, 4.7, 0.05, mat("#2a1a10", 0.8), 0.01); fondoL.position.set(0, 2.35, -0.28); lib.add(fondoL);
+  for (const y of [1.1, 1.95, 2.8, 3.65, 4.6]) { const es = caja(5.7, 0.08, 0.6, mLib, 0.01); es.position.set(0, y, 0); lib.add(es); }
+  [1.15, 2.0, 2.85, 3.7].forEach((y, i) => { const fila = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 0.78), new THREE.MeshStandardMaterial({ map: lomos(101 + i * 7).tex, roughness: 0.6 })); fila.position.set(0, y + 0.4, 0.05); lib.add(fila); });
+  for (const x of [-2.1, -0.7, 0.7, 2.1]) { const pu = caja(1.32, 0.95, 0.06, mLib, 0.02); pu.position.set(x, 0.55, 0.3); lib.add(pu); const ti = esferaS(0.035, dorado); ti.position.set(x + (x < 0 ? 0.5 : -0.5), 0.6, 0.35); lib.add(ti); }
+  // Cuadros a los lados y reloj de pie
+  for (const x of [-4.1, 4.1]) { const mc = caja(1.1, 1.4, 0.08, dorado, 0.02); mc.position.set(x, 3.0, ZP + 0.05); g.add(mc); const lam = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 1.2), new THREE.MeshStandardMaterial({ map: texFoto(x < 0 ? 4 : 5).tex, roughness: 0.6 })); lam.position.set(x, 3.0, ZP + 0.1); g.add(lam); }
+  const rel = new THREE.Group(); rel.position.set(-4.3, 0, ZP + 0.4); g.add(rel);
+  const cajR = caja(0.8, 3.4, 0.5, mat("#5a321c", 0.45), 0.04); cajR.position.y = 1.7; rel.add(cajR);
+  const esf = new THREE.Mesh(new THREE.CircleGeometry(0.3, 32), mat("#f4ecd8", 0.5)); esf.position.set(0, 2.8, 0.26); rel.add(esf);
+  const pend = cilindro(0.1, 0.1, 0.03, dorado, 24); pend.rotation.x = Math.PI / 2; pend.position.set(0, 1.3, 0.26); rel.add(pend);
+  const pl = planta(azar(19)); pl.position.set(4.2, 0, -2.4); pl.scale.setScalar(1.3); g.add(pl);
+  // Sillón de la notaria, mesa de despacho y lo que hay encima
+  const sillon = new THREE.Group(); sillon.position.set(0.35, 0, -2.55); g.add(sillon);
+  const cuero = mat("#5a2e1c", 0.45);
+  const resp = caja(1.3, 1.8, 0.3, cuero, 0.12); resp.position.set(0, 1.9, -0.1); sillon.add(resp);
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const bt = esferaS(0.035, mat("#3a1a0e", 0.4)); bt.position.set(-0.4 + i * 0.4, 1.5 + j * 0.4, 0.06); sillon.add(bt); }
+  const mesa = new THREE.Group(); mesa.position.set(0, 0, -1.2); g.add(mesa);
+  const mM = mat("#5a321c", 0.4);
+  const tab = caja(3.8, 0.1, 1.4, mM, 0.03); tab.position.y = 1.32; mesa.add(tab);
+  const tapete = new THREE.Mesh(new THREE.PlaneGeometry(3.3, 1.0), mat("#2f5a3a", 0.75)); tapete.rotation.x = -Math.PI / 2; tapete.position.set(0, 1.375, 0); mesa.add(tapete);
+  const fal = caja(3.7, 1.2, 0.08, mM, 0.02); fal.position.set(0, 0.68, 0.62); mesa.add(fal);
+  for (const x of [-1.2, 0, 1.2]) { const cu = caja(1.0, 0.8, 0.04, mat("#6b3f24", 0.45), 0.02); cu.position.set(x, 0.68, 0.67); mesa.add(cu); }
+  for (const x of [-1.8, 1.8]) { const pa = caja(0.16, 1.27, 1.3, mM, 0.02); pa.position.set(x, 0.635, 0); mesa.add(pa); }
+  const placa = rotulo("NOTARÍA", { w: 768, h: 160, fondo: "#c9a35a", color: "#2a1a10", tam: 110 });
+  const pla = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 0.24), new THREE.MeshStandardMaterial({ map: placa.tex, roughness: 0.3, metalness: 0.4 })); pla.position.set(0, 1.0, 0.7); mesa.add(pla);
+  // Lámpara de banquero
+  const lamp = new THREE.Group(); lamp.position.set(-1.35, 1.37, -0.25); mesa.add(lamp);
+  const pie = cilindro(0.16, 0.18, 0.06, dorado, 20); pie.position.y = 0.03; lamp.add(pie);
+  const vara = cilindro(0.025, 0.025, 0.5, dorado, 8); vara.position.y = 0.3; lamp.add(vara);
+  const pant = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.7, 24, 1, false, 0, Math.PI), new THREE.MeshStandardMaterial({ color: "#1f6b4a", roughness: 0.2, emissive: "#0f5a3a", emissiveIntensity: 0.4, side: THREE.DoubleSide }))); pant.rotation.z = Math.PI / 2; pant.rotation.y = Math.PI / 2; pant.position.y = 0.6; lamp.add(pant);
+  const bomb = new THREE.PointLight("#ffdca0", 3, 4, 1.5); bomb.position.y = 0.45; lamp.add(bomb);
+  // Escritura de compraventa, estilográfica y tintero
+  const escr = lienzo(512, 640, (ctx, w, h) => { ctx.fillStyle = "#fbf7ee"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = "#14213d"; ctx.font = `900 46px ${FUENTE}`; ctx.textAlign = "center"; ctx.fillText("ESCRITURA DE", w / 2, 80); ctx.fillText("COMPRAVENTA", w / 2, 134); ctx.fillStyle = "#c9ced4"; for (let y = 190; y < h - 120; y += 34) ctx.fillRect(50, y, w - 100 - ((y * 7) % 90), 10); ctx.strokeStyle = "#1f5fa8"; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(300, h - 70); ctx.bezierCurveTo(330, h - 120, 360, h - 30, 400, h - 80); ctx.bezierCurveTo(420, h - 100, 440, h - 60, 470, h - 75); ctx.stroke(); });
+  const papel = caja(0.75, 0.05, 0.95, [mat("#fbf7ee"), mat("#fbf7ee"), new THREE.MeshStandardMaterial({ map: escr.tex, roughness: 0.8 }), mat("#fbf7ee"), mat("#fbf7ee"), mat("#fbf7ee")], 0.005); papel.position.set(0.45, 1.4, 0.05); papel.rotation.y = -0.12; mesa.add(papel);
+  const pluma = cilindro(0.025, 0.02, 0.42, mat("#14213d", 0.2, { metalness: 0.4 }), 10); pluma.rotation.z = Math.PI / 2; pluma.rotation.y = 0.5; pluma.position.set(1.05, 1.4, 0.2); mesa.add(pluma);
+  const tint = cilindro(0.1, 0.12, 0.14, mat("#1d2a3a", 0.1, { metalness: 0.2 }), 16); tint.position.set(1.4, 1.44, -0.3); mesa.add(tint);
+  const luz = new THREE.PointLight("#ffd9a0", 6, 16, 1.4); luz.position.set(0, 5, 2.5); g.add(luz);
+  return g;
+}
+
+// Saco de dinero con «€» (sale con un bote)
+export function sacoDinero() {
+  const g = new THREE.Group(), tela = mat("#d9c28f", 0.95);
+  const cuerpo = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.55, 32, 24), tela)); cuerpo.scale.set(1, 0.95, 0.85); cuerpo.position.y = 0.5; g.add(cuerpo);
+  const cuello = cilindro(0.16, 0.24, 0.25, tela, 16); cuello.position.y = 1.05; g.add(cuello);
+  const boca = sombra(new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.28, 16, 1, true), tela)); boca.rotation.x = Math.PI; boca.position.y = 1.26; g.add(boca);
+  const cuerda = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.03, 8, 24), mat("#8a5a2a", 0.8)); cuerda.rotation.x = Math.PI / 2; cuerda.position.y = 1.0; g.add(cuerda);
+  const eu = lienzo(256, 256, (ctx, w, h) => { ctx.fillStyle = "#1f9d6b"; ctx.font = `900 200px ${FUENTE}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("€", w / 2, h / 2 + 10); });
+  const sim = new THREE.Mesh(new THREE.PlaneGeometry(0.55, 0.55), new THREE.MeshStandardMaterial({ map: eu.tex, transparent: true, roughness: 0.8 })); sim.position.set(0, 0.5, 0.48); g.add(sim);
+  for (let k = 0; k < 5; k++) { const mo = cilindro(0.11, 0.11, 0.03, mat("#f2c14e", 0.3, { metalness: 0.7 }), 20); mo.position.set(-0.55 + k * 0.28, 0.015 + (k % 2) * 0.03, 0.55 + (k % 3) * 0.08); g.add(mo); }
+  return g;
+}
+
+// DNI de cartón grande con la cara de Luis y «67 años» (en la mano)
+export function dni() {
+  const g = new THREE.Group();
+  const L = lienzo(860, 540, (ctx, w, h) => {
+    ctx.fillStyle = "#e9f1f7"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = "#1f5fa8"; ctx.fillRect(0, 0, w, 96);
+    ctx.fillStyle = "#ffffff"; ctx.font = `900 64px ${FUENTE}`; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillText("DNI", 40, 50);
+    ctx.fillStyle = "#cfe0ee"; ctx.fillRect(40, 130, 250, 320);
+    ctx.fillStyle = "#c99a3e"; ctx.beginPath(); ctx.ellipse(165, 450, 110, 90, 0, Math.PI, 0); ctx.fill();
+    ctx.fillStyle = "#e8b993"; ctx.beginPath(); ctx.arc(165, 270, 80, 0, 7); ctx.fill();
+    ctx.fillStyle = "#d6d2cb"; ctx.beginPath(); ctx.arc(95, 262, 26, 0, 7); ctx.arc(235, 262, 26, 0, 7); ctx.fill(); ctx.fillRect(140, 318, 50, 12);
+    ctx.strokeStyle = "#2f3540"; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(135, 262, 22, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.arc(195, 262, 22, 0, 7); ctx.stroke();
+    ctx.fillStyle = "#14213d"; ctx.font = `800 40px ${FUENTE}`; ctx.fillText("LUIS", 330, 160); ctx.fillStyle = "#8a9aaa"; ctx.font = `700 30px ${FUENTE}`; ctx.fillText("Nacimiento: 1959", 330, 214);
+    ctx.fillStyle = "#c9ced4"; ctx.fillRect(330, 250, 380, 14); ctx.fillRect(330, 290, 300, 14);
+    ctx.fillStyle = "#1f9d6b"; redondeado(ctx, 330, 340, 470, 150, 28); ctx.fill(); ctx.fillStyle = "#ffffff"; ctx.font = `900 92px ${FUENTE}`; ctx.fillText("67 años", 360, 420);
+  });
+  const tarj = caja(0.86, 0.54, 0.02, [mat("#e9f1f7"), mat("#e9f1f7"), mat("#e9f1f7"), mat("#e9f1f7"), new THREE.MeshStandardMaterial({ map: L.tex, roughness: 0.5 }), mat("#cfe0ee")], 0.03); g.add(tarj);
+  return g;
+}
+
+// ---------- Plaza de pueblo: casas encaladas con teja, ayuntamiento con soportales, campanario y fuente ----------
+export function pueblo() {
+  const g = new THREE.Group(), r = azar(83), ZF = -3.8;
+  const emp = lienzo(512, 512, (ctx, w, h) => { ctx.fillStyle = "#857d70"; ctx.fillRect(0, 0, w, h); const rr = azar(85); for (let y = 0; y < h; y += 32) for (let x = -((y / 32) % 2) * 20; x < w; x += 40) { const c = new THREE.Color("#c9bfae").multiplyScalar(0.8 + rr() * 0.3); ctx.fillStyle = c.getStyle(); ctx.beginPath(); ctx.ellipse(x + 20, y + 16, 17, 13, rr(), 0, 7); ctx.fill(); } });
+  emp.tex.wrapS = emp.tex.wrapT = THREE.RepeatWrapping; emp.tex.repeat.set(24, 12);
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(60, 30), new THREE.MeshStandardMaterial({ map: emp.tex, roughness: 0.9 })); suelo.rotation.x = -Math.PI / 2; suelo.position.z = 8; suelo.receiveShadow = true; g.add(suelo);
+  const teja = lienzo(256, 256, (ctx, w, h) => { ctx.fillStyle = "#a8502e"; ctx.fillRect(0, 0, w, h); for (let y = 0; y < h; y += 32) { for (let x = 0; x < w; x += 32) { ctx.fillStyle = (y / 32) % 2 ? "rgba(90,30,10,0.35)" : "rgba(230,140,90,0.35)"; ctx.beginPath(); ctx.arc(x + 16, y + 32, 16, Math.PI, 0); ctx.fill(); } ctx.fillStyle = "rgba(60,20,5,0.35)"; ctx.fillRect(0, y + 30, w, 3); } });
+  teja.tex.wrapS = teja.tex.wrapT = THREE.RepeatWrapping; teja.tex.repeat.set(3, 2);
+  const mTeja = new THREE.MeshStandardMaterial({ map: teja.tex, roughness: 0.8 });
+  const blanco = estuco("#f6f2ea", 87, 3), hi = hierroForja();
+  const casa = (x, ancho, alto, cPuerta, cZoc, z = ZF) => {
+    const c = new THREE.Group(); c.position.set(x, 0, z); g.add(c);
+    const cu = caja(ancho, alto, 3, blanco, 0.03); cu.position.set(0, alto / 2, -1.5); c.add(cu);
+    const zo = caja(ancho + 0.02, 0.6, 3.02, mat(cZoc, 0.8), 0.02); zo.position.set(0, 0.3, -1.5); c.add(zo);
+    for (const s of [-1, 1]) { const ag = caja(ancho + 0.3, 0.12, 1.75, mTeja, 0.02); ag.position.set(0, alto + 0.42, -1.5 + s * 0.78); ag.rotation.x = s * 0.5; c.add(ag); }
+    const pu = caja(0.95, 2.1, 0.1, mat(cPuerta, 0.5), 0.02); pu.position.set(-ancho * 0.22, 1.05, 0.02); c.add(pu);
+    const ve = new THREE.Group(); ve.position.set(ancho * 0.22, 1.9, 0); c.add(ve);
+    const hu = caja(0.9, 1.1, 0.08, mat("#2b3c50", 0.2, { metalness: 0.3 }), 0.01); hu.position.z = 0.02; ve.add(hu);
+    const ma = caja(1.05, 1.25, 0.06, mat(cPuerta, 0.5), 0.02); ma.position.z = -0.01; ve.add(ma);
+    for (let k = 0; k < 5; k++) { const b = cilindro(0.015, 0.015, 1.15, hi, 6); b.position.set(-0.36 + k * 0.18, 0, 0.16); ve.add(b); }
+    // Macetas azules colgadas con geranios
+    for (let k = 0; k < 3; k++) { const mx = -ancho * 0.36 + k * (ancho * 0.36), my = alto - 0.75; const mac = cilindro(0.12, 0.09, 0.2, mat("#2f6fdb", 0.5), 14); mac.position.set(mx, my, 0.14); c.add(mac); for (let j = 0; j < 5; j++) { const fl = esferaS(0.055, mat(j % 2 ? "#e0414f" : "#3f8a3a", 0.7)); fl.position.set(mx + (r() - 0.5) * 0.2, my + 0.14 + r() * 0.1, 0.16 + (r() - 0.5) * 0.12); c.add(fl); } }
+    return c;
+  };
+  casa(-4.6, 3.4, 3.6, "#2f6b4a", "#d9a441"); casa(-1.1, 3.2, 4.0, "#1f5fa8", "#d9a441"); casa(2.4, 3.4, 3.5, "#8a3b2a", "#2f6fdb");
+  // Ayuntamiento con soportales, balcón y espadaña con reloj
+  const ay = new THREE.Group(); ay.position.set(7.2, 0, ZF); g.add(ay);
+  const ocre = estuco("#e8c98f", 89, 3), piedra = mat("#cdbfa6", 0.85);
+  const cuerpo = caja(5.2, 6.4, 3.4, ocre, 0.03); cuerpo.position.set(0, 3.2, -1.7); ay.add(cuerpo);
+  for (const x of [-2.4, -0.8, 0.8, 2.4]) { const col = cilindro(0.18, 0.2, 3.3, piedra, 14); col.position.set(x, 1.65, 0.85); ay.add(col); }
+  const viga = caja(5.3, 0.7, 1.8, ocre, 0.02); viga.position.set(0, 3.65, 0.1); ay.add(viga);
+  const techoS = caja(5.2, 0.1, 1.8, piedra, 0.01); techoS.position.set(0, 3.28, 0.1); ay.add(techoS);
+  const fondoS = caja(5.0, 3.3, 0.1, mat("#d9c39a", 0.9), 0.01); fondoS.position.set(0, 1.65, -0.75); ay.add(fondoS);
+  for (const x of [-1.6, 0, 1.6]) { const pu = caja(0.9, 2.1, 0.08, mat("#5a321c", 0.5), 0.02); pu.position.set(x, 1.05, -0.68); ay.add(pu); }
+  const rotA = rotulo("AYUNTAMIENTO", { fondo: "#f6efe0", color: "#7a3b22", tam: 100, borde: "#7a3b22" });
+  const ra = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 0.62), new THREE.MeshStandardMaterial({ map: rotA.tex, roughness: 0.6 })); ra.position.set(0, 3.65, 1.01); ay.add(ra);
+  for (const x of [-1.6, 0, 1.6]) { const vb = caja(0.9, 1.6, 0.08, mat("#2b3c50", 0.2, { metalness: 0.3 }), 0.01); vb.position.set(x, 5.1, 0.02); ay.add(vb); const lo = caja(1.2, 0.1, 0.5, piedra, 0.02); lo.position.set(x, 4.32, 0.25); ay.add(lo); const ba = caja(1.2, 0.05, 0.05, hi, 0.01); ba.position.set(x, 5.0, 0.48); ay.add(ba); for (let k = 0; k < 7; k++) { const b = cilindro(0.012, 0.012, 0.65, hi, 6); b.position.set(x - 0.54 + k * 0.18, 4.67, 0.48); ay.add(b); } }
+  const esp = caja(2.0, 2.0, 0.5, ocre, 0.02); esp.position.set(0, 7.4, -0.2); ay.add(esp);
+  const reloj = new THREE.Mesh(new THREE.CircleGeometry(0.55, 40), new THREE.MeshStandardMaterial({ map: (() => { const l = lienzo(256, 256, (ctx, w, h) => { ctx.fillStyle = "#fbf7ee"; ctx.beginPath(); ctx.arc(w / 2, h / 2, w / 2, 0, 7); ctx.fill(); ctx.strokeStyle = "#14213d"; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(w / 2, h / 2, w / 2 - 6, 0, 7); ctx.stroke(); ctx.lineCap = "round"; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(w / 2, h / 2); ctx.lineTo(w / 2, 50); ctx.stroke(); ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(w / 2, h / 2); ctx.lineTo(w / 2 + 60, h / 2 + 20); ctx.stroke(); }); return l.tex; })(), roughness: 0.5 })); reloj.position.set(0, 7.4, 0.06); ay.add(reloj);
+  const arco = new THREE.Mesh(new THREE.TorusGeometry(0.45, 0.12, 8, 20, Math.PI), ocre); arco.position.set(0, 8.4, -0.2); ay.add(arco);
+  const camp = esferaS(0.22, mat("#b88a3a", 0.3, { metalness: 0.7 })); camp.scale.set(1, 1.2, 1); camp.position.set(0, 8.55, -0.2); ay.add(camp);
+  // Campanario de ladrillo con nido de cigüeña al fondo
+  const torre = new THREE.Group(); torre.position.set(-2.6, 0, -11); g.add(torre);
+  const lad = caja(2.2, 11, 2.2, mat("#c98a5a", 0.9), 0.02); lad.position.y = 5.5; torre.add(lad);
+  const cuerpoC = caja(2.0, 1.8, 2.0, mat("#d9a070", 0.85), 0.02); cuerpoC.position.y = 11.9; torre.add(cuerpoC);
+  const hueco = caja(1.0, 1.2, 2.05, mat("#2a1a10", 0.9), 0.01); hueco.position.y = 11.9; torre.add(hueco);
+  const nido = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.6, 0.45, 16), mat("#7a5a3a", 1)); nido.position.y = 13.05; torre.add(nido);
+  const cig = esferaS(0.32, mat("#ffffff", 0.6)); cig.scale.set(1.3, 0.8, 0.8); cig.position.set(0, 13.45, 0); torre.add(cig);
+  // Fuente de piedra y farol
+  const fu = new THREE.Group(); fu.position.set(-3.6, 0, -0.6); g.add(fu);
+  const pila = cilindro(1.0, 1.05, 0.6, piedra, 28); pila.position.y = 0.3; fu.add(pila);
+  const agua = new THREE.Mesh(new THREE.CircleGeometry(0.92, 28), mat("#5aa6d6", 0.1, { metalness: 0.2 })); agua.rotation.x = -Math.PI / 2; agua.position.y = 0.58; fu.add(agua);
+  const pil = cilindro(0.14, 0.18, 1.3, piedra, 12); pil.position.y = 1.1; fu.add(pil);
+  const taza = cilindro(0.42, 0.2, 0.18, piedra, 20); taza.position.y = 1.8; fu.add(taza);
+  g.add(cieloLejano("montes"));
+  g.add(new THREE.HemisphereLight("#fff6e0", "#cdbfa6", 0.25));
+  return g;
+}
+
+// Señal de prohibido (círculo rojo con barra), que sale con un bote
+export function prohibido() {
+  const g = new THREE.Group(), rojo = mat("#d62828", 0.4);
+  const fondoP = new THREE.Mesh(new THREE.CircleGeometry(0.62, 40), new THREE.MeshStandardMaterial({ color: "#ffffff", transparent: true, opacity: 0.35, roughness: 0.5 })); g.add(fondoP);
+  const aro = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.62, 0.1, 14, 48), rojo)); g.add(aro);
+  const barra = caja(1.22, 0.18, 0.1, rojo, 0.04); barra.rotation.z = -Math.PI / 4; g.add(barra);
+  return g;
+}
+
+// Letrero sencillo (placa con texto y marco). opts: texto, fondo, color, ancho, alto
+export function letrero(texto = "2ª VIVIENDA", { fondo = "#14213d", color = "#ffffff", ancho = 1.8, alto = 0.5, borde = null } = {}) {
+  const g = new THREE.Group();
+  const l = rotulo(texto, { w: 1024, h: Math.round((1024 * alto) / ancho), fondo, color, borde, tam: Math.round(1024 * alto / ancho * 0.6) });
+  const marco = caja(ancho + 0.1, alto + 0.1, 0.06, mat("#2b2f36", 0.5), 0.02); g.add(marco);
+  const cara = new THREE.Mesh(new THREE.PlaneGeometry(ancho, alto), new THREE.MeshStandardMaterial({ map: l.tex, roughness: 0.5 })); cara.position.z = 0.035; g.add(cara);
+  return g;
+}
+
+// Caja de mudanza de cartón con cinta y etiqueta escrita a rotulador
+export function cajaCarton(texto = "LIBROS", w = 0.9, h = 0.65, d = 0.7) {
+  const g = new THREE.Group();
+  const et = lienzo(512, 256, (ctx, cw, ch) => { ctx.fillStyle = "#c8a06a"; ctx.fillRect(0, 0, cw, ch); ctx.fillStyle = "rgba(255,255,255,0.15)"; ctx.fillRect(0, 0, cw, 8); ctx.fillStyle = "#1d1a18"; ctx.font = `italic 900 96px ${FUENTE}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(texto, cw / 2, ch / 2 + 6); ctx.strokeStyle = "#1d1a18"; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(cw * 0.22, ch * 0.78); ctx.lineTo(cw * 0.78, ch * 0.78); ctx.stroke(); });
+  const carton = mat("#c8a06a", 0.9), frente = new THREE.MeshStandardMaterial({ map: et.tex, roughness: 0.9 });
+  const cu = caja(w, h, d, [carton, carton, carton, carton, frente, carton], 0.015); cu.position.y = h / 2; g.add(cu);
+  const cinta = new THREE.Mesh(new THREE.PlaneGeometry(0.16, d + 0.01), mat("#a8824e", 0.4)); cinta.rotation.x = -Math.PI / 2; cinta.position.set(0, h + 0.002, 0); g.add(cinta);
+  const cinta2 = new THREE.Mesh(new THREE.PlaneGeometry(0.16, 0.18), mat("#a8824e", 0.4)); cinta2.position.set(0, h - 0.09, d / 2 + 0.002); g.add(cinta2);
+  return g;
+}
+
+// ---------- Piso de mudanza: parqué de damero, paredes blancas con marcas de cuadros, balconera y cajas ----------
+export function piso() {
+  const g = new THREE.Group(), ZP = -3.4;
+  const par = lienzo(512, 512, (ctx, w, h) => { const rr = azar(93); const u = 128; for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { const hor = (i + j) % 2 === 0; for (let k = 0; k < 4; k++) { const c = new THREE.Color("#d2a878").multiplyScalar(0.86 + rr() * 0.2); ctx.fillStyle = c.getStyle(); if (hor) ctx.fillRect(i * u, j * u + k * 32, u, 31); else ctx.fillRect(i * u + k * 32, j * u, 31, u); } } ctx.fillStyle = "rgba(90,60,30,0.08)"; for (let k = 0; k < 3000; k++) ctx.fillRect(rr() * w, rr() * h, 2, 1); });
+  par.tex.wrapS = par.tex.wrapT = THREE.RepeatWrapping; par.tex.repeat.set(12, 8);
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(30, 20), new THREE.MeshStandardMaterial({ map: par.tex, roughness: 0.4 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo);
+  const pared = new THREE.Mesh(new THREE.PlaneGeometry(30, 14), mat("#e3ebe0", 0.92)); pared.position.set(0, 7, ZP); pared.receiveShadow = true; g.add(pared);
+  const rod = caja(30, 0.16, 0.04, mat("#ffffff", 0.5), 0.01); rod.position.set(0, 0.08, ZP + 0.02); g.add(rod);
+  // Marcas de los cuadros que ya no están, y un clavo
+  for (const [x, y, w, h] of [[-2.2, 2.9, 1.0, 1.3], [-0.9, 3.2, 0.7, 0.9], [-3.6, 2.6, 0.8, 0.6]]) { const mk = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat("#eef3ec", 0.95)); mk.position.set(x, y, ZP + 0.005); g.add(mk); const cl = esferaS(0.025, mat("#6b6b6b", 0.4, { metalness: 0.6 })); cl.position.set(x, y + h / 2 + 0.08, ZP + 0.02); g.add(cl); }
+  // Balconera con vistas a la ciudad
+  const vista = lienzo(512, 1024, (ctx, w, h) => { const gr = ctx.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, "#8ec1ea"); gr.addColorStop(1, "#e7f2fa"); ctx.fillStyle = gr; ctx.fillRect(0, 0, w, h); const rr = azar(95); for (let x = -20; x < w; ) { const an = 70 + rr() * 90, al = 260 + rr() * 380; ctx.fillStyle = ["#d9c8b0", "#c9a98a", "#e6dccb", "#b8c4d0"][(rr() * 4) | 0]; ctx.fillRect(x, h - al, an, al); ctx.fillStyle = "rgba(60,80,110,0.45)"; for (let yy = h - al + 20; yy < h - 20; yy += 40) for (let xx = x + 10; xx < x + an - 18; xx += 26) ctx.fillRect(xx, yy, 14, 22); x += an + 6; } });
+  const bal = new THREE.Group(); bal.position.set(1.9, 0, ZP); g.add(bal);
+  const cr = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 2.9), new THREE.MeshBasicMaterial({ map: vista.tex })); cr.position.set(0, 1.55, 0.01); bal.add(cr);
+  const bl = mat("#ffffff", 0.45);
+  for (const x of [-0.95, 0, 0.95]) { const p = caja(0.1, 3.0, 0.12, bl, 0.01); p.position.set(x, 1.55, 0.05); bal.add(p); }
+  for (const y of [0.05, 3.05, 1.7]) { const tr = caja(2.0, 0.1, 0.12, bl, 0.01); tr.position.set(0, y, 0.05); bal.add(tr); }
+  const cajon = caja(2.2, 0.35, 0.3, bl, 0.02); cajon.position.set(0, 3.3, 0.12); bal.add(cajon);
+  const barra = cilindro(0.025, 0.025, 2.8, mat("#b8b8b8", 0.3, { metalness: 0.7 }), 8); barra.rotation.z = Math.PI / 2; barra.position.set(0, 3.6, 0.25); bal.add(barra);
+  // Cajas de la mudanza, alfombra enrollada, cuadro apoyado, planta y bombilla colgando
+  const pilas = [[-2.0, -2.5, [["LIBROS", 0.9, 0.65, 0.7], ["COCINA", 0.85, 0.6, 0.65], ["FRÁGIL", 0.7, 0.5, 0.55]]], [3.3, -2.4, [["FOTOS", 0.8, 0.6, 0.65], ["ROPA", 0.75, 0.55, 0.6]]]];
+  for (const [x, z, cs] of pilas) { let y = 0; cs.forEach(([t, w, h, d], k) => { const c = cajaCarton(t, w, h, d); c.position.set(x + (k % 2 ? 0.06 : -0.04), y, z); c.rotation.y = (k % 2 ? 0.08 : -0.06); g.add(c); y += h; }); }
+  const cu = new THREE.Group(); cu.position.set(-0.4, 0, ZP + 0.3); cu.rotation.x = -0.15; g.add(cu);
+  const mc = caja(1.0, 0.8, 0.06, mat("#b98a5a", 0.5), 0.02); mc.position.y = 0.42; cu.add(mc);
+  const lam = new THREE.Mesh(new THREE.PlaneGeometry(0.84, 0.64), new THREE.MeshStandardMaterial({ map: texFoto(6).tex, roughness: 0.6 })); lam.position.set(0, 0.42, 0.035); cu.add(lam);
+  const pl = planta(azar(97)); pl.position.set(-3.4, 0, -2.2); pl.scale.setScalar(1.15); g.add(pl);
+  const luz = new THREE.PointLight("#fff1d6", 7, 16, 1.4); luz.position.set(0.5, 5, 2); g.add(luz);
+  return g;
+}
+
+// Tres calendarios en la pared («AÑO 1, 2, 3»): están desde el principio y con dt >= 0 se marcan con ✓ uno tras otro, con un bote
+export function anios() {
+  const g = new THREE.Group(), hojas = [];
+  for (let k = 0; k < 3; k++) {
+    const dib = (marca) => lienzo(300, 360, (ctx, w, h) => { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = marca ? "#e05a4a" : "#9aa3ad"; ctx.fillRect(0, 0, w, 90); ctx.fillStyle = "#ffffff"; ctx.font = `900 64px ${FUENTE}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("AÑO", w / 2, 48); ctx.fillStyle = marca ? "#14213d" : "#8a94a0"; ctx.font = `900 190px ${FUENTE}`; ctx.fillText(String(k + 1), w / 2, 220);
+      if (marca) { ctx.fillStyle = "#1f9d6b"; ctx.beginPath(); ctx.arc(w - 62, h - 62, 48, 0, 7); ctx.fill(); ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 14; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.beginPath(); ctx.moveTo(w - 86, h - 62); ctx.lineTo(w - 68, h - 44); ctx.lineTo(w - 38, h - 80); ctx.stroke(); } });
+    const sin = dib(false), con = dib(true);
+    const cara = new THREE.MeshStandardMaterial({ map: sin.tex, roughness: 0.6 });
+    const hoja = new THREE.Group(); hoja.position.x = (k - 1) * 0.95; hoja.rotation.z = 0.05 * (k - 1); g.add(hoja);
+    const p = caja(0.8, 0.96, 0.03, [mat("#ffffff"), mat("#ffffff"), mat("#ffffff"), mat("#ffffff"), cara, mat("#ffffff")], 0.01); hoja.add(p);
+    for (const s of [-1, 1]) { const an = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.012, 8, 16), mat("#9aa3ad", 0.3, { metalness: 0.7 })); an.position.set(0.18 * s, 0.48, 0.02); hoja.add(an); }
+    hojas.push({ hoja, cara, sin, con });
+  }
+  g.userData.actualizar = (dt) => hojas.forEach((h, k) => { const x = (dt - k * 0.35) / 0.4; h.cara.map = x > 0 ? h.con.tex : h.sin.tex; const q = Math.min(1, Math.max(0, x)); const s = x > 0 ? 1 + 0.18 * Math.sin(q * Math.PI) : 1; h.hoja.scale.setScalar(s); });
   return g;
 }

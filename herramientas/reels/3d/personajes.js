@@ -39,6 +39,10 @@ export const REPARTO = {
   lucia: { tipo: "mujer", nino: true, piel: "#f3cba9", mejillas: "#f29a8a", pelo: "#9a5d2c", ropa: "#f28bb0", ropa2: "#d9497f", cuello: "#ffffff", zapato: "#ffffff", gafas: null, iris: "#3f6a8a", goma: "#ffd166" },
   mateo: { tipo: "hombre", nino: true, piel: "#e2b48e", mejillas: "#e08f7c", pelo: "#e3bc6a", peinado: "lleno", ropa: "#ffd166", ropa2: "#3a86ff", cuello: "#ffffff", zapato: "#2a9d8f", gafas: null, iris: "#4a7a5a" },
   sofia: { tipo: "mujer", nino: true, piel: "#e2b48e", mejillas: "#e08f7c", pelo: "#2e1d14", ropa: "#7fc8e8", ropa2: "#7b5ea7", cuello: "#ffffff", zapato: "#f28bb0", gafas: null, iris: "#3b2a1e", goma: "#e05a6a" },
+  // 19-12-2026 (vender casa): joven = sin arrugas ni párpado caído; peinado de mujer «coleta» o «melena» (sin permanente).
+  javi: { tipo: "hombre", joven: true, piel: "#e9b896", mejillas: "#e5927e", pelo: "#4a2f1f", peinado: "lleno", ropa: "#3f8f5a", ropa2: "#3b5b8a", cuello: "#f4f1ea", zapato: "#f4f4f4", gafas: null, iris: "#4a3222", bigote: false },
+  marta: { tipo: "mujer", joven: true, peinado: "coleta", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#a85a2a", ropa: "#e9b949", ropa2: "#2f3e5a", cuello: "#ffffff", zapato: "#c24b43", gafas: null, iris: "#4a7a5a", goma: "#2f3e5a" },
+  pilar: { tipo: "mujer", peinado: "melena", piel: "#ecc1a0", mejillas: "#e8968a", pelo: "#5b5550", ropa: "#2f3a5c", ropa2: "#262a33", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#7a2f3a", iris: "#3b2a1e" },
 };
 
 // Ángulos de cada pose: hombros (x adelante, z hacia fuera), codos (x), cabeza y torso.
@@ -141,12 +145,24 @@ export function crearPersonaje(nombre) {
     const casco = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.62, 48, 36, 0, Math.PI * 2, 0, Math.PI * 0.52), pelo));
     casco.scale.set(1, 1, 0.98); casco.position.set(0, 0.03, -0.05); casco.rotation.x = -0.22; cabeza.add(casco);
     const nuca = esfera(0.55, pelo); nuca.scale.set(1.08, 0.95, 0.7); nuca.position.set(0, -0.08, -0.22); cabeza.add(nuca);
+    if (c.peinado === "coleta") {
+      // Coleta alta con goma y flequillo de lado
+      const goma = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.035, 10, 24), mat(c.goma || "#c24b43", 0.5))); goma.position.set(0, 0.36, -0.52); goma.rotation.x = 0.5; cabeza.add(goma);
+      const col = esfera(0.2, pelo, 24, 16); col.scale.set(0.85, 1.9, 0.85); col.position.set(0, 0.0, -0.72); col.rotation.x = 0.35; cabeza.add(col);
+      const fl = esfera(0.4, pelo, 28, 18); fl.scale.set(1.3, 0.38, 0.6); fl.position.set(0.12, 0.36, 0.3); fl.rotation.set(0.35, 0, -0.18); cabeza.add(fl);
+    } else if (c.peinado === "melena") {
+      // Media melena lisa hasta la mandíbula, con raya al lado
+      for (const sx of [-1, 1]) { const lado = esfera(0.36, pelo, 28, 18); lado.scale.set(0.55, 1.15, 0.95); lado.position.set(0.47 * sx, -0.08, -0.04); cabeza.add(lado); }
+      const fl = esfera(0.42, pelo, 28, 18); fl.scale.set(1.35, 0.36, 0.62); fl.position.set(-0.1, 0.38, 0.28); fl.rotation.set(0.35, 0, 0.2); cabeza.add(fl);
+      const atras = esfera(0.55, pelo); atras.scale.set(1.12, 1.05, 0.8); atras.position.set(0, -0.1, -0.26); cabeza.add(atras);
+    } else {
     const mono = esfera(0.25, pelo); mono.position.set(0, 0.55, -0.3); cabeza.add(mono);
     const goma = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.035, 10, 24), mat(c.goma || "#c24b43", 0.5))); goma.position.set(0, 0.42, -0.24); goma.rotation.x = 1.0; cabeza.add(goma);
     // Permanente: dos filas de rizos que tapan la frente y rizos por los lados y la nuca
     for (let i = -3; i <= 3; i++) { const f = esfera(0.14, pelo, 20, 14); f.scale.set(1.1, 0.8, 0.85); f.position.set(i * 0.135, 0.36 - Math.abs(i) * 0.035, 0.44 - Math.abs(i) * 0.06); cabeza.add(f); }
     for (let i = -2; i <= 2; i++) { const f = esfera(0.13, pelo, 20, 14); f.position.set(i * 0.16 + 0.08, 0.5 - Math.abs(i) * 0.03, 0.34 - Math.abs(i) * 0.05); cabeza.add(f); }
     for (let k = 0; k < 14; k++) { const a = (k / 13) * Math.PI * 1.25 - Math.PI * 0.125, f = esfera(0.15, pelo, 18, 12); f.position.set(Math.cos(a) * 0.6, 0.12 + 0.06 * Math.sin(k * 1.7), -Math.sin(a) * 0.45 - 0.05); cabeza.add(f); }
+    }
   } else {
     if (!c.peinado) craneo.material = new THREE.MeshPhysicalMaterial({ color: c.piel, roughness: 0.38, sheen: 0.4, sheenColor: new THREE.Color("#ffd2bf"), clearcoat: 0.25, clearcoatRoughness: 0.4 });
     else {
@@ -170,9 +186,9 @@ export function crearPersonaje(nombre) {
     const pupila = new THREE.Mesh(new THREE.SphereGeometry(0.03, 20, 14), oscuro); pupila.scale.set(1, 1, 0.3); pupila.position.z = 0.088; ojo.add(pupila);
     const brillo = new THREE.Mesh(new THREE.SphereGeometry(0.016, 12, 8), new THREE.MeshBasicMaterial({ color: "#ffffff" })); brillo.position.set(0.022, 0.026, 0.094); ojo.add(brillo);
     // Párpado de arriba, algo caído: mirada de abuelo
-    if (!c.nino) { const parp = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.1, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.3), piel)); parp.rotation.x = -0.15; parp.position.set(0.19 * s, 0.045, 0.47); cabeza.add(parp); }
+    if (!c.nino && !c.joven) { const parp = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.1, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.3), piel)); parp.rotation.x = -0.15; parp.position.set(0.19 * s, 0.045, 0.47); cabeza.add(parp); }
     // Patas de gallo
-    if (!c.nino) for (const k of [0, 1]) { const ar = new THREE.Mesh(new THREE.TorusGeometry(0.05 + k * 0.025, 0.006, 6, 12, Math.PI * 0.5), mat(new THREE.Color(c.piel).multiplyScalar(0.62), 0.7)); ar.position.set(0.3 * s, 0.03, 0.47 - k * 0.02); ar.rotation.set(0, s * 0.9, s > 0 ? -Math.PI * 0.25 : Math.PI * 0.75); cabeza.add(ar); }
+    if (!c.nino && !c.joven) for (const k of [0, 1]) { const ar = new THREE.Mesh(new THREE.TorusGeometry(0.05 + k * 0.025, 0.006, 6, 12, Math.PI * 0.5), mat(new THREE.Color(c.piel).multiplyScalar(0.62), 0.7)); ar.position.set(0.3 * s, 0.03, 0.47 - k * 0.02); ar.rotation.set(0, s * 0.9, s > 0 ? -Math.PI * 0.25 : Math.PI * 0.75); cabeza.add(ar); }
     const ceja = capsula(c.tipo === "hombre" ? 0.04 : 0.025, 0.12, mat(new THREE.Color(c.pelo).multiplyScalar(c.tipo === "hombre" ? 0.85 : 0.72), 0.8)); ceja.rotation.z = Math.PI / 2;
     const cg = new THREE.Group(); cg.position.set(0.19 * s, 0.24, 0.53); cg.add(ceja); cg.userData.s = s; cabeza.add(cg); cejas.push(cg);
     const mej = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 12), mat(c.mejillas, 0.9)); mej.scale.set(1, 0.6, 0.25); mej.position.set(0.31 * s, -0.12, 0.49); cabeza.add(mej);
@@ -184,7 +200,7 @@ export function crearPersonaje(nombre) {
   const nariz = esfera(0.075, mat(new THREE.Color(c.piel).multiplyScalar(0.93), 0.55), 20, 14); nariz.position.set(0, -0.06, 0.58); cabeza.add(nariz);
   if (c.bigote) for (const s of [-1, 1]) { const big = esfera(0.075, pelo, 20, 14); big.scale.set(1.35, 0.6, 0.6); big.position.set(0.075 * s, -0.165, 0.565); big.rotation.z = -0.3 * s; cabeza.add(big); }
   // Surco de la sonrisa
-  if (!c.nino) for (const s of [-1, 1]) { const surco = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.006, 6, 14, Math.PI * 0.35), mat(new THREE.Color(c.piel).multiplyScalar(0.66), 0.7)); surco.position.set(0.1 * s, -0.17, 0.53); surco.rotation.set(0, 0, s > 0 ? -0.35 : Math.PI - 0.35 + 0.7); cabeza.add(surco); }
+  if (!c.nino && !c.joven) for (const s of [-1, 1]) { const surco = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.006, 6, 14, Math.PI * 0.35), mat(new THREE.Color(c.piel).multiplyScalar(0.66), 0.7)); surco.position.set(0.1 * s, -0.17, 0.53); surco.rotation.set(0, 0, s > 0 ? -0.35 : Math.PI - 0.35 + 0.7); cabeza.add(surco); }
   const boca = new THREE.Group(); boca.position.set(0, c.bigote ? -0.29 : -0.25, 0.535); cabeza.add(boca);
   const sonrisa = new THREE.Mesh(new THREE.TorusGeometry(0.09, 0.018, 8, 24, Math.PI), mat("#7a2a2a", 0.5)); sonrisa.rotation.z = Math.PI; boca.add(sonrisa);
   const abierta = new THREE.Mesh(new THREE.SphereGeometry(0.085, 24, 16), mat("#6e1f22", 0.5)); abierta.scale.set(1, 0.01, 0.4); boca.add(abierta);

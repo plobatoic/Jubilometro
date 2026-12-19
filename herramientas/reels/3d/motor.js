@@ -8,7 +8,8 @@ import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara, REPARTO } from "./personajes.js";
 import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello, cuartel, plato, parque, muroAnios, arcoMeta, confeti, senalAviso, fotoMili, cajaDespido,
-  playa, sillaPlaya, cajaFuerte, hucha, moneda, estacion, tren, panelSalidas, maleta, ventanilla, pantallaTurno, solicitud } from "./escenarios.js";
+  playa, sillaPlaya, cajaFuerte, hucha, moneda, estacion, tren, panelSalidas, maleta, ventanilla, pantallaTurno, solicitud,
+  calle, cartelVenta, llaves, notaria, sacoDinero, dni, pueblo, prohibido, letrero, cajaCarton, piso, anios } from "./escenarios.js";
 
 const W = 1080, H = 1920;
 const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
@@ -22,6 +23,9 @@ const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60
   // 19-12-2026 (plus por hijos): playa (tono: ["atardecer"] para el cierre), cámara acorazada, estación de tren y ventanilla
   playa: { x: 420, crear: playa, fondo: "#bfe3f7" }, cajaFuerte: { x: 480, crear: cajaFuerte, fondo: "#2b3440" },
   estacion: { x: 540, crear: estacion, fondo: "#cfe5f5" }, ventanilla: { x: 600, crear: ventanilla, fondo: "#eef2f5" },
+  // 19-12-2026 (vender casa): calle con el piso en venta (tono: ["atardecer"]), notaría, plaza de pueblo y piso de mudanza
+  calle: { x: 660, crear: calle, fondo: "#cfe5f5" }, notaria: { x: 720, crear: notaria, fondo: "#2f4f43" },
+  pueblo: { x: 780, crear: pueblo, fondo: "#cfe5f5" }, piso: { x: 840, crear: piso, fondo: "#e3ebe0" },
   real: { x: 180, crear: () => { const g = new THREE.Group(); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo); return g; }, fondo: null } };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -82,7 +86,15 @@ window.__init3d = (datos) => {
       else if (p.tipo === "panel") obj = panelSalidas(p.titulo, p.filas, p.alto);
       else if (p.tipo === "maleta") obj = maleta();
       else if (p.tipo === "turno") obj = pantallaTurno(p.de, p.a);
-      else if (p.tipo === "solicitud") obj = solicitud(p.texto);
+      else if (p.tipo === "solicitud") obj = solicitud(p.texto, p.titulo, p.color);
+      else if (p.tipo === "cartelVenta") obj = cartelVenta();
+      else if (p.tipo === "llaves") obj = llaves();
+      else if (p.tipo === "saco") obj = sacoDinero();
+      else if (p.tipo === "dni") obj = dni();
+      else if (p.tipo === "prohibido") obj = prohibido();
+      else if (p.tipo === "letrero") obj = letrero(p.texto, p);
+      else if (p.tipo === "cajon") obj = cajaCarton(p.texto, p.w, p.h, p.d);
+      else if (p.tipo === "anios") obj = anios();
       else if (p.tipo === "silla") obj = sillaPlaya(p.color);
       obj.visible = false;
       if (p.pos) obj.position.set(ox + p.pos[0], p.pos[1], p.pos[2]);
@@ -231,14 +243,33 @@ window.__frame3d = (t) => {
       o.visible = true; o.userData.actualizar(t, p.cuando?.t ?? t0, (p.filas || []).map((f) => f.t ?? 99));
     } else if (p.tipo === "turno") {
       o.visible = true; o.userData.poner(dt);
-    } else if (p.tipo === "maleta" || p.tipo === "solicitud") {
+    } else if (p.tipo === "cartelVenta") {
+      o.visible = true; o.userData.actualizar(p.vendido ? 99 : p.cambia?.t !== undefined ? t - p.cambia.t : -1);
+    } else if (p.tipo === "letrero" || p.tipo === "cajon") {
+      o.visible = true;
+    } else if (p.tipo === "anios") {
+      o.visible = true; o.userData.actualizar(dt);
+    } else if (p.tipo === "saco" || p.tipo === "prohibido") {
+      if (dt < 0) continue;
+      o.visible = true; o.scale.setScalar(Math.max(0.001, rebote(dt / 0.45)) * (p.escala || 1));
+      if (p.tipo === "prohibido") o.rotation.z = 0.15 * Math.sin(dt * 6) * Math.exp(-dt * 1.5);
+    } else if (p.tipo === "llaves") {
+      if (dt < 0) continue;
+      o.visible = true;
+      const mano = actores[p.quien].bD.mano.getWorldPosition(new THREE.Vector3());
+      o.position.copy(mano).add(v3(p.desplaza || [0, 0.12, 0.08]));
+      o.lookAt(cam.position); o.rotateZ(0.25 * Math.sin(t * 5));
+      const salL = p.hasta?.t !== undefined ? 1 - clamp((t - p.hasta.t) / 0.25) : 1; if (salL <= 0) { o.visible = false; continue; }
+      o.scale.setScalar((p.escala || 1) * Math.max(0.001, rebote(dt / 0.35)) * salL);
+    } else if (p.tipo === "maleta" || p.tipo === "solicitud" || p.tipo === "dni") {
       if (dt < 0) continue;
       o.visible = true;
       const ac = actores[p.quien], mano = (p.tipo === "maleta" ? ac.bI : ac.bD).mano.getWorldPosition(new THREE.Vector3());
       o.position.copy(mano).add(v3(p.desplaza || (p.tipo === "maleta" ? [0, 0.02, 0] : [0, 0.32, 0.08])));
       if (p.tipo === "maleta") o.rotation.y = ac.raiz.rotation.y + Math.PI / 2;
       else { o.lookAt(cam.position); o.rotateX(p.inclina ?? -0.1); o.rotateZ(p.ladea ?? 0.08); }
-      o.scale.setScalar(p.escala || 1);
+      const salS = p.hasta?.t !== undefined ? 1 - clamp((t - p.hasta.t) / 0.25) : 1; if (salS <= 0) { o.visible = false; continue; }
+      o.scale.setScalar((p.escala || 1) * salS);
     } else if (p.tipo === "sello") {
       o.visible = dt > -0.9 && dt < 1.2;
       const baja = dt < 0 ? 1 - suave((dt + 0.6) / 0.6) : suave((dt - 0.3) / 0.6);

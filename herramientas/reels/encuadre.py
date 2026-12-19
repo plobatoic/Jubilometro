@@ -71,6 +71,25 @@ ESC={
  "S8":({"luis":muneco(-0.6,-0.78,3.15,0.75,True),"paco":muneco(0.78,-0.78,3.3,0.75,True),"banco":caja(-1.3,1.3,0,1.3,-1.4,-0.5),"globo":caja(-0.1,0.55,2.6,3.55,-0.6,-0.4)},0.38,-0.6,0.1),
  "S9":({"luis":muneco(-0.8,0.7,3.4,0.85),"paco":muneco(0.85,0.5,3.4,0.8)},0.53,0.3,0.0),
 }
+def _rect(P, M, pts):
+    X,Y,Z=_proy(P,M,np.array(pts,float)); return X.min(1),X.max(1),Y.min(1),Y.max(1)
+def busca_sin_solape(elems, techo, pares, zc=0.3, cx0=0.0, holg=0.01):
+    """Como busca(), pero además exige que cada par (a, b) de `pares` no se pise en pantalla (p. ej. cabeza / rótulo).
+    Devuelve la línea de cámara lista para pegar en el reel (o None). 19-12-2026 (vender casa)."""
+    C=np.array(list(itertools.product(np.arange(cx0-1.4,cx0+1.41,0.2),np.arange(1.6,4.41,0.2),np.arange(cx0-1.0,cx0+1.01,0.1),np.arange(2.4,4.21,0.1))))
+    for z in np.arange(8.0,22.01,0.1):
+        P=np.c_[C[:,0],C[:,1],np.full(len(C),z)]; M=np.c_[C[:,2],C[:,3],np.full(len(C),zc)]
+        o=np.ones(len(P),bool); dd=np.zeros(len(P))
+        for dP,dM in (([0,0,0],[0,0,0]),([0.25,0.05,1.0],[0.1,0.05,0])):
+            okk,d=_evalua(P+np.array(dP),M+np.array(dM),elems,techo); o&=okk; dd+=d
+            for a,b in pares:
+                ax0,ax1,ay0,ay1=_rect(P+np.array(dP),M+np.array(dM),elems[a]); bx0,bx1,by0,by1=_rect(P+np.array(dP),M+np.array(dM),elems[b])
+                o&=(ax1+holg<bx0)|(bx1+holg<ax0)|(ay1+holg<by0)|(by1+holg<ay0)
+        if o.any():
+            i=int(np.argmin(np.where(o,dd,9e9))); h=[float(v) for v in P[i]]; m=[float(v) for v in M[i]]
+            return f"{{ desde: {{ pos: [{h[0]+0.25:.2f}, {h[1]+0.05:.2f}, {h[2]+1.0:.1f}], mira: [{m[0]+0.1:.2f}, {m[1]+0.05:.2f}, {zc}] }}, hasta: {{ pos: [{h[0]:.2f}, {h[1]:.2f}, {h[2]:.1f}], mira: [{m[0]:.2f}, {m[1]:.2f}, {zc}] }} }}"
+    return None
+
 def resuelve(ESC, sel=None):
     """Busca y escribe la cámara de cada escena. Otro reel puede importar este módulo y pasarle su propio ESC."""
     for k in (sel or list(ESC)):
