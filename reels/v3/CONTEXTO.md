@@ -70,3 +70,9 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
   - **Efectos de sonido más bajos**: `volumenEfectos: 0.035` (antes 0.1, el usuario dijo que estaban muy fuertes).
   - **«jubilómetro punto com»**: la voz lo decía atropellado. Texto que funciona: `jubilómetro... punto... com.` (con puntos suspensivos); se elige la toma en la que Whisper oye «punto» suelto y se acortan las pausas a ~0,2 s. Script: scratchpad `cierre06.py` + `claridad.py`.
 - 19-12-2026 (final): tampoco convenció el escenario desenfocado. **Versión definitiva = la inmersiva (e274f5c) con los colores de la web, SIN escenario de fondo**, efectos a 0.035 y la voz con «punto com» claro. Para los próximos reels retro: sencillos, cámara cerca, paleta web; no recargar el fondo (la capa `.lejos` y `decorados.mjs` quedan disponibles, pero no usarlos salvo que el usuario lo pida).
+
+### Estado 19-12-2026 · vuelta al formato de siempre (muñecos 3D)
+- El usuario dio por bueno el reel retro 06, pero **no le gusta el formato dibujos retro**: quiere el de siempre, **muñecos 3D con el mismo abuelo (Luis)**. No hacer más reels retro salvo que lo pida (el motor queda en el repo).
+- Por eso la mili se hace con `s5/02-la-mili` (3D) → `subir/2026-12-nuevos/2026-12-25-la-mili.mp4`; **sustituye al 06-mili-dibujos**. Efectos a 0.035, voz nueva con «jubilómetro... punto... com» (se oye claro). Gancho con titular de 3 líneas: cámara propia `GANCHO` (oficina mirando más arriba) para que la cifra no tape la cara de Luis. Pendiente de aprobación.
+- Regla para los próximos: si el titular del gancho ocupa 3 líneas, revisar en la previa que la cifra no pise la cara (subir `mira` de la cámara o acortar el titular).
+- Siguen pendientes en 3D: 03-plus-hijos, 04-vender-casa, 05-subida-enero (uno a uno, con aprobación). Reel 01-treinta-anos: el usuario quiere algún cambio «de la voz», sin concretar.

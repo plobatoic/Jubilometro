@@ -1,7 +1,10 @@
 // La mili cuenta para la jubilación anticipada. Fuente: contenido/jubilacion/anticipada-voluntaria/articulo.md y anticipada-involuntaria
 import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
+// Gancho con título de 3 líneas: cámara de oficina mirando más arriba para que la cifra no tape la cara de Luis.
+const GANCHO = { desde: { pos: [0.6, 3.9, 10.6], mira: [0.2, 3.05, -0.6] }, hasta: { pos: [0.5, 3.8, 9.7], mira: [0.2, 3.0, -0.6] } };
+
 export default {
-  ...BASE("a"),
+  ...BASE("a"), volumenEfectos: 0.035, // 19-12-2026: el usuario pidió efectos más bajos
   tema: "La mili cuenta", marcaAgua: "1",
   guion: `¿Hiciste la mili? Ese año te puede dejar jubilarte dos años antes.
 
@@ -24,7 +27,7 @@ Calcula tu caso en ${WEB}.
 Y guárdatelo.`,
   escenas: [
     { clase: "arriba",
-      animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "contenta", acciones: [{ en: "Ese año", pose: "senalaArriba", cara: "sorpresa" }] } }, atrezo: [{ tipo: "carpeta", pos: [0.8, 1.38, -0.95], giro: -8, texto: "Cartilla militar" }] },
+      animacion: { set: "oficina", camara: GANCHO, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "carpeta", cara: "contenta", acciones: [{ en: "Ese año", pose: "senalaArriba", cara: "sorpresa" }] } }, atrezo: [{ tipo: "carpeta", pos: [0.8, 1.38, -0.95], giro: -8, texto: "Cartilla militar" }] },
       html: `
         <div class="kicker" data-a="fijo">¿Hiciste la mili?</div>
         <div class="titular relieve" data-a="fijo">Te puede <span class="verde">adelantar</span> la jubilación</div>
