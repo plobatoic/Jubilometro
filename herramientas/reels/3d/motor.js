@@ -105,7 +105,7 @@ window.__init3d = (datos) => {
       else if (p.tipo === "silla") obj = sillaPlaya(p.color);
       else if (p.tipo === "copa") obj = copaCava();
       else if (p.tipo === "periodico") obj = periodico(p.titular, p.sub);
-      else if (p.tipo === "pizarra") obj = pizarraPie(p.titulo);
+      else if (p.tipo === "pizarra") obj = pizarraPie(p.titulo, p.pincho);
       else if (p.tipo === "carrito") obj = carritoCompra();
       else if (p.tipo === "mazo") obj = mazoFeria();
       else if (p.tipo === "fuerza") obj = medidorFuerza();
@@ -174,6 +174,7 @@ window.__frame3d = (t) => {
   const S = SETS[a.set || "salon"]; sol.intensity = S.sol ?? 2.6; sol.color.set(S.colorSol || "#fff0d8"); hemi.intensity = S.ambiente ?? 1.0;
   const grupoSet = SETS[a.set || "salon"].g;
   if (grupoSet?.userData.anim) grupoSet.userData.anim(t);
+  if (grupoSet?.userData.partes) for (const [k, o] of Object.entries(grupoSet.userData.partes)) o.visible = !(a.ocultar || []).includes(k);
   if (grupoSet?.userData.tono) grupoSet.userData.tono(...(a.tono || grupoSet.userData.tonoBase || ["#14213d"]));
 
   // Actores
@@ -291,13 +292,22 @@ window.__frame3d = (t) => {
     } else if (p.tipo === "copa" || p.tipo === "mazo") {
       // 20-12-2026: copa (derecha, siempre derecha hacia arriba) y mazo (el mango sigue al antebrazo)
       if (dt < 0) continue;
+      // `hasta`: la copa desaparece; el mazo se queda tirado en el suelo en `deja` [x, z] (giro `dejaGiro`)
+      if (p.hasta?.t !== undefined && t >= p.hasta.t) {
+        if (p.tipo === "mazo" && p.deja) { o.visible = true; o.position.set(ox + p.deja[0], 0.19 * (p.escala || 1), p.deja[1]); o.rotation.set(Math.PI / 2, ((p.dejaGiro ?? 15) * Math.PI) / 180, Math.PI / 2, "YXZ"); o.scale.setScalar(p.escala || 1); }
+        else o.visible = false;
+        continue;
+      }
       o.visible = true;
       const mano = actores[p.quien].bD.mano; mano.getWorldPosition(tmp);
       if (p.tipo === "copa") { o.position.copy(tmp).add(v3(p.desplaza || [0, -0.24, 0.1])); o.rotation.set(0, 0, 0); }
       else {
         // El mango va en la dirección hombro → mano (brazo entero), así el mazo sube con los brazos y cae al dar el golpe
         const hom = actores[p.quien].bD.hombro.getWorldPosition(new THREE.Vector3()), dir = tmp.clone().sub(hom).normalize();
-        o.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir); o.position.copy(tmp);
+        // y la cabeza siempre de lado a la cámara (si no, en alto se veía de frente, como una piruleta)
+        const yv = dir.clone().negate(), vista = cam.position.clone().sub(tmp).normalize();
+        const xv = new THREE.Vector3().crossVectors(yv, vista); if (xv.lengthSq() < 1e-6) xv.set(1, 0, 0); xv.normalize();
+        o.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(xv, yv, new THREE.Vector3().crossVectors(xv, yv).normalize())); o.position.copy(tmp);
       }
       o.scale.setScalar(p.escala || 1);
     } else if (p.tipo === "periodico") {

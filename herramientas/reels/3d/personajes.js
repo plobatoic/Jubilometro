@@ -78,7 +78,7 @@ export const POSES = {
   caja: P({ hIx: -0.95, hIz: -0.28, hDx: -0.95, hDz: 0.28, cI: -0.55, cD: -0.55, cbx: 0.12 }),
   // 20-12-2026: brindar (copa en alto, hacia delante), coger el mazo arriba y dar el mazazo, leer el periódico abierto
   brinda: P({ hDx: -1.75, hDz: 0.5, cD: -0.75, cbx: -0.06, cbz: -0.04 }),
-  mazoArriba: P({ hIz: -2.45, hDz: 2.45, hIx: -0.3, hDx: -0.3, cI: -0.3, cD: -0.3, cbx: -0.12 }),
+  mazoArriba: P({ hIx: -2.75, hDx: -2.75, hIz: -0.12, hDz: 0.12, cI: -0.35, cD: -0.35, cbx: -0.15 }), // por encima de la cabeza, para el golpe hacia delante
   mazoListo: P({ hIz: -0.2, hDz: 0.38, hIx: -0.35, hDx: -0.35, cI: -0.5, cD: -0.25, cbz: -0.05 }),
   golpe: P({ hIx: -1.05, hDx: -1.05, hIz: -0.12, hDz: 0.12, cI: -0.15, cD: -0.15, cbx: 0.2, tx: 0.08 }),
   periodico: P({ hIx: -1.0, hIz: -0.42, hDx: -1.0, hDz: 0.42, cI: -0.9, cD: -0.9, cbx: 0.08 }),

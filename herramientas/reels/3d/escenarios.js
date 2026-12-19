@@ -1373,7 +1373,8 @@ export function nochevieja() {
   const esfReloj = new THREE.Mesh(new THREE.CircleGeometry(0.9, 48), new THREE.MeshStandardMaterial({ map: relojL.tex, emissive: "#fff1c9", emissiveIntensity: 0.9, emissiveMap: relojL.tex, roughness: 0.5 })); esfReloj.position.set(0, 8.1, ZF - 0.18); g.add(esfReloj);
   const aro = new THREE.Mesh(new THREE.TorusGeometry(0.93, 0.07, 10, 48), mat("#d9b45a", 0.3, { metalness: 0.8 })); aro.position.set(0, 8.1, ZF - 0.16); g.add(aro);
   const feliz = rotulo("¡FELIZ 2027!", { w: 1024, h: 220, fondo: "#14213d", color: "#ffd166", tam: 150, borde: "#ffd166" });
-  const fl = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 0.95), new THREE.MeshStandardMaterial({ map: feliz.tex, emissive: "#ffffff", emissiveMap: feliz.tex, emissiveIntensity: 0.9, roughness: 0.5 })); fl.position.set(0, 4.3, ZF - 0.05); g.add(fl);
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 0.95), new THREE.MeshStandardMaterial({ map: feliz.tex, emissive: "#ffffff", emissiveMap: feliz.tex, emissiveIntensity: 0.9, roughness: 0.5 })); fl.scale.setScalar(0.86); fl.position.set(0, 4.05, ZF - 0.05); g.add(fl);
+  g.userData.partes = { rotulo: fl }; // una escena puede ocultarlo con animacion.ocultar: ["rotulo"] (en el cierre caía bajo la llamada final)
   // Guirnaldas de bombillas cruzando la plaza, farolas y serpentinas en el suelo
   guirnalda(g, -8, 0, 5.2, -3.2, 0.7, 20); guirnalda(g, 0, 8, 5.2, -3.2, 0.7, 20); guirnalda(g, -7, 7, 5.9, -5.2, 0.9, 28, ["#ffe6a8", "#ffd166"]);
   g.add(farolaClasica(-3.4, -2.2, 7), farolaClasica(3.6, -2.2, 7));
@@ -1425,6 +1426,7 @@ export function invierno() {
   for (const x of [4.2, 5.6, 8.4, 9.8]) { const pil = caja(0.42, 3.4, 0.3, piedra, 0.02); pil.position.set(x, 1.7, ZF + 0.12); g.add(pil); }
   const banco = rotulo("BANCO", { w: 1024, h: 200, fondo: "#14213d", color: "#e2b84a", tam: 130 });
   const pb = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 0.7), new THREE.MeshStandardMaterial({ map: banco.tex, roughness: 0.5 })); pb.position.set(7.0, 3.85, ZF + 0.3); g.add(pb);
+  g.userData.partes = { banco: pb }; // se oculta con animacion.ocultar: ["banco"] cuando caería bajo los textos
   const puertaB = caja(1.0, 2.5, 0.1, mat("#2b3c50", 0.2, { metalness: 0.4 }), 0.02); puertaB.position.set(4.9, 1.25, ZF + 0.05); g.add(puertaB);
   // Quiosco de prensa (verde) con revistas, periódicos colgados y nieve en el tejado
   const q = new THREE.Group(); q.position.set(0.3, 0, -2.4); g.add(q);
@@ -1607,6 +1609,7 @@ export function churreria() {
   // Rótulo y pizarra de precios
   const ch = rotulo("CHURRERÍA", { w: 1024, h: 200, fondo: "#a8432f", color: "#fff1c9", tam: 120 });
   const pch = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 0.58), new THREE.MeshStandardMaterial({ map: ch.tex, roughness: 0.5 })); pch.position.set(-1.4, 4.0, ZP + 0.03); g.add(pch);
+  g.userData.partes = { rotulo: pch }; // animacion.ocultar: ["rotulo"] cuando cae bajo los textos de arriba
   const menu = lienzo(512, 640, (ctx, w, h) => { ctx.fillStyle = "#24302a"; ctx.fillRect(0, 0, w, h); ctx.strokeStyle = "#a8794a"; ctx.lineWidth = 26; ctx.strokeRect(13, 13, w - 26, h - 26); ctx.fillStyle = "#fbf7ee"; ctx.font = `700 52px ${FUENTE}`; ctx.textAlign = "center"; ctx.fillText("CHOCOLATE", w / 2, 130); ctx.fillText("CON CHURROS", w / 2, 195); ctx.font = `900 96px ${FUENTE}`; ctx.fillStyle = "#ffd166"; ctx.fillText("3,50 €", w / 2, 330); ctx.fillStyle = "#fbf7ee"; ctx.font = `700 46px ${FUENTE}`; ctx.fillText("Porras ... 1,80", w / 2, 450); ctx.fillText("Café ...... 1,40", w / 2, 520); });
   const pm = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 1.62), new THREE.MeshStandardMaterial({ map: menu.tex, roughness: 0.7 })); pm.position.set(2.7, 2.75, ZP + 0.04); g.add(pm);
   g.add(planta(azar(187))); g.children.at(-1).position.set(3.9, 0, -2.6);
@@ -1647,19 +1650,22 @@ export function periodico(titular = ["LAS PENSIONES", "SUBEN UN 3,5 %"], sub = "
   return g;
 }
 // Pizarra de pie (de las de los puestos) con un texto que cambia: userData.poner(texto, sub)
-export function pizarraPie(titulo = "SUBE AL MES") {
+// pincho = true: sin patas, clavada con un palo en las cajas de fruta del mostrador (pos y ≈ 1,55), a la altura de las cabezas
+export function pizarraPie(titulo = "SUBE AL MES", pincho = false) {
   const g = new THREE.Group(); let ult = null;
   const L = lienzo(512, 640, (ctx, w, h, texto = "", sub = "") => {
     ctx.fillStyle = "#24302a"; ctx.fillRect(0, 0, w, h);
     const r = azar(5); for (let k = 0; k < 400; k++) { ctx.fillStyle = `rgba(255,255,255,${0.02 + r() * 0.04})`; ctx.fillRect(r() * w, r() * h, 6 + r() * 30, 2 + r() * 6); }
-    ctx.textAlign = "center"; ctx.fillStyle = "#f4f1e8"; ctx.font = `700 54px "Comic Sans MS", ${FUENTE}`; ctx.fillText(titulo, w / 2, 110);
-    if (sub) { ctx.font = `700 60px "Comic Sans MS", ${FUENTE}`; ctx.fillText(sub, w / 2, 250); }
-    if (texto) { ctx.fillStyle = "#ffd166"; let f = 170; ctx.font = `900 ${f}px ${FUENTE}`; while (ctx.measureText(texto).width > w - 60) { f -= 6; ctx.font = `900 ${f}px ${FUENTE}`; } ctx.fillText(texto, w / 2, 460); }
+    ctx.textAlign = "center"; ctx.fillStyle = "#f4f1e8"; ctx.font = `700 52px "Comic Sans MS", ${FUENTE}`; ctx.fillText(titulo, w / 2, 95);
+    if (sub) { ctx.font = `700 64px "Comic Sans MS", ${FUENTE}`; ctx.fillText(sub, w / 2, 215); }
+    if (texto) { ctx.fillStyle = "#ffd166"; let f = 180; ctx.font = `900 ${f}px ${FUENTE}`; while (ctx.measureText(texto).width > w - 60) { f -= 6; ctx.font = `900 ${f}px ${FUENTE}`; } ctx.fillText(texto, w / 2, 410); }
+    ctx.strokeStyle = "rgba(255,255,255,0.55)"; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(120, 505); ctx.quadraticCurveTo(256, 470, 392, 505); ctx.stroke();
   });
   const madera = mat("#a8794a", 0.7);
   const tabla = caja(1.0, 1.25, 0.05, [madera, madera, madera, madera, new THREE.MeshStandardMaterial({ map: L.tex, roughness: 0.9 }), madera], 0.02); tabla.position.set(0, 0.85, 0); tabla.rotation.x = -0.18; g.add(tabla);
   const marco = caja(1.1, 1.35, 0.04, madera, 0.02); marco.position.set(0, 0.85, -0.03); marco.rotation.x = -0.18; g.add(marco);
-  for (const s of [-1, 1]) { const pata = caja(0.06, 1.55, 0.06, madera, 0.01); pata.position.set(0.5 * s, 0.75, -0.42); pata.rotation.x = 0.28; g.add(pata); }
+  if (pincho) { tabla.rotation.x = marco.rotation.x = -0.05; const palo = cilindro(0.035, 0.035, 0.9, madera, 8); palo.position.set(0, -0.2, -0.04); g.add(palo); }
+  else for (const s of [-1, 1]) { const pata = caja(0.06, 1.55, 0.06, madera, 0.01); pata.position.set(0.5 * s, 0.75, -0.42); pata.rotation.x = 0.28; g.add(pata); }
   g.userData.poner = (texto, sub) => { const k = texto + "|" + sub; if (k !== ult) { ult = k; L.redibujar(texto, sub); } };
   return g;
 }
