@@ -11,6 +11,7 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
   - **tarjetas**: infografía azul marino de cristal;
   - **3D**: abuelos `luis` y `rosa`.
 - Cada reel es informativo, de menos de 45 s, con una cifra en la primera frase, la fuente legal en pantalla y «Guárdatelo» al final.
+- **Cada reel distinto al anterior (regla del usuario, 19-12-2026):** mismo formato (muñecos 3D + textos encima + voz del padre), pero **sitios, muñecos y atrezo nuevos según lo que cuente el guion**. Lo único que no cambia es la voz. No repetir salón/oficina ni el cierre con Rosa de siempre; si el guion lo pide, añadir al motor decorados, personajes o atrezo nuevos (ver «Motor 3D: lo que hay» más abajo).
 - Las cifras se comprueban en los artículos de la rama `origin/claude/keen-mccarthy-i7kn75` (`contenido/jubilacion/<slug>/articulo.md`).
 - Los avisos al usuario se dan en español, cortos y de vez en cuando.
 
@@ -73,6 +74,13 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 
 ### Estado 19-12-2026 · vuelta al formato de siempre (muñecos 3D)
 - El usuario dio por bueno el reel retro 06, pero **no le gusta el formato dibujos retro**: quiere el de siempre, **muñecos 3D con el mismo abuelo (Luis)**. No hacer más reels retro salvo que lo pida (el motor queda en el repo).
-- Por eso la mili se hace con `s5/02-la-mili` (3D) → `subir/2026-12-nuevos/2026-12-25-la-mili.mp4`; **sustituye al 06-mili-dibujos**. Efectos a 0.035, voz nueva con «jubilómetro... punto... com» (se oye claro). Gancho con titular de 3 líneas: cámara propia `GANCHO` (oficina mirando más arriba) para que la cifra no tape la cara de Luis. Pendiente de aprobación.
+- La mili se hace con `s5/02-la-mili` (3D) → `subir/2026-12-nuevos/2026-12-25-la-mili.mp4`; sustituye al 06-mili-dibujos. Primera versión (salón/oficina) gustó pero «se parece a los de antes»: rehecha con la misma voz en cuartel (Luis con gorro de recluta y el sargento), plató con el muro de 35 años y el ladrillo de la mili, parque con arco de meta, señal de aviso y Paco en el banco. Pendiente de aprobación.
 - Regla para los próximos: si el titular del gancho ocupa 3 líneas, revisar en la previa que la cifra no pise la cara (subir `mira` de la cámara o acortar el titular).
 - Siguen pendientes en 3D: 03-plus-hijos, 04-vender-casa, 05-subida-enero (uno a uno, con aprobación). Reel 01-treinta-anos: el usuario quiere algún cambio «de la voz», sin concretar.
+
+### Motor 3D: lo que hay (19-12-2026)
+- **Decorados** (`animacion.set`): `salon`, `oficina`, `cuartel` (patio con muro, puerta «CUARTEL», garita, banderín que ondea, barracón), `plato` (plató de tele marino con foco y luces; `tono: [fondo, suelo, aro]` para recolorearlo), `parque` (césped, camino, banco, árboles, farola, ciudad al fondo). Todos en `herramientas/reels/3d/escenarios.js`.
+- **Muñecos** (`actores`): `luis`, `rosa`, `sargento` (uniforme y gorra de plato), `paco` (abuelo con boina, compañero de Luis). Se añaden en `REPARTO` de `personajes.js` (opciones `peinado`, `gafas: null`, `bigote`, `gorro`). Cualquier actor admite `gorro: "cuartelera" | "plato" | "boina" | null`.
+- **Poses nuevas**: firmes, saludoMilitar, sentado, sentadoSenala, sentadoFoto, caja. **Caras nuevas**: seria, grita.
+- **Atrezo nuevo** (`atrezo[].tipo`): `muro` (un ladrillo por año: `total`, `llenos`, `llenar: {en}`, `durLlenar`, `lleno`, `mili: {en}` = cae el ladrillo verde), `meta` (arco con pancarta `texto`), `confeti` (`en`), `aviso` (señal «!», `en`), `foto` (foto antigua en la mano de `quien`, `texto`), `caja` (caja de despido en las manos de `quien`). `escala` vale para cualquiera.
+- El formato vertical es estrecho: a 12 m de distancia solo se ven ~3,6 m de ancho. Con atrezo grande, ponlo detrás del muñeco, no al lado, y revisa la previa.

@@ -6,8 +6,8 @@ import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
-import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara } from "./personajes.js";
-import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello } from "./escenarios.js";
+import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara, REPARTO } from "./personajes.js";
+import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello, cuartel, plato, parque, muroAnios, arcoMeta, confeti, senalAviso, fotoMili, cajaDespido } from "./escenarios.js";
 
 const W = 1080, H = 1920;
 const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
@@ -16,6 +16,8 @@ const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60
   presentador: { x: 120, crear: () => new THREE.Group(), fondo: null },
   // «real»: los muñecos de cuerpo entero dentro de un vídeo real (salón, cocina, oficina…). Fondo transparente
   // y un suelo invisible que solo recoge las sombras, para que parezcan apoyados en el suelo del vídeo.
+  // 19-12-2026: decorados nuevos (exteriores con cielo y el plató de televisión)
+  cuartel: { x: 240, crear: cuartel, fondo: "#cfe5f5" }, plato: { x: 300, crear: plato, fondo: "#0d1830" }, parque: { x: 360, crear: parque, fondo: "#cfe5f5" },
   real: { x: 180, crear: () => { const g = new THREE.Group(); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo); return g; }, fondo: null } };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -43,9 +45,9 @@ window.__init3d = (datos) => {
   mundo.add(sol, sol.target);
   const relleno = new THREE.DirectionalLight("#cfe0ff", 0.7); relleno.position.set(-6, 4, 6); mundo.add(relleno);
   const contra = new THREE.DirectionalLight("#ffe2b8", 1.1); contra.position.set(2, 6, -8); mundo.add(contra);
-  for (const [k, s] of Object.entries(SETS)) { const g = s.crear(); g.position.x = s.x; mundo.add(g); }
+  for (const [k, s] of Object.entries(SETS)) { const g = s.crear(); g.position.x = s.x; mundo.add(g); s.g = g; }
   const blob = (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const x = c.getContext("2d"); const g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, "rgba(40,25,10,0.5)"); g.addColorStop(1, "rgba(40,25,10,0)"); x.fillStyle = g; x.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(c); return t; })();
-  for (const n of ["rosa", "luis"]) {
+  for (const n of Object.keys(REPARTO)) {
     actores[n] = crearPersonaje(n); actores[n].raiz.visible = false; mundo.add(actores[n].raiz);
     const sc = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 1.5), new THREE.MeshBasicMaterial({ map: blob, transparent: true, depthWrite: false }));
     sc.rotation.x = -Math.PI / 2; sc.position.y = 0.02; actores[n].raiz.add(sc);
@@ -64,10 +66,17 @@ window.__init3d = (datos) => {
       else if (p.tipo === "monedas") obj = lluviaMonedas(p.n || 40, p.semilla || 3);
       else if (p.tipo === "carpeta") obj = carpeta(p.texto, p.marca, p.colorMarca);
       else if (p.tipo === "sello") obj = sello();
+      else if (p.tipo === "muro") obj = muroAnios(p.total, p.columnas, p.llenos, p.etiqueta);
+      else if (p.tipo === "meta") obj = arcoMeta(p.texto);
+      else if (p.tipo === "confeti") obj = confeti(p.n, p.semilla);
+      else if (p.tipo === "aviso") obj = senalAviso();
+      else if (p.tipo === "foto") obj = fotoMili(p.texto);
+      else if (p.tipo === "caja") obj = cajaDespido();
       obj.visible = false;
       if (p.pos) obj.position.set(ox + p.pos[0], p.pos[1], p.pos[2]);
       if (p.giro) obj.rotation.y = (p.giro * Math.PI) / 180;
-      if (p.tipo === "monedas") obj.position.set(ox, 0, 0);
+      if (p.tipo === "monedas" || (p.tipo === "confeti" && !p.pos)) obj.position.set(ox, 0, 0);
+      if (p.escala) obj.scale.setScalar(p.escala);
       mundo.add(obj);
       return { ...p, obj };
     });
@@ -121,6 +130,9 @@ window.__frame3d = (t) => {
   mundo.background = fondoSet ? new THREE.Color(fondoSet) : null;
   r.setClearColor(0x000000, fondoSet ? 1 : 0);
   sol.position.set(ox + 4, 8, 6); sol.target.position.set(ox, 0, -1);
+  const grupoSet = SETS[a.set || "salon"].g;
+  if (grupoSet?.userData.anim) grupoSet.userData.anim(t);
+  if (grupoSet?.userData.tono) grupoSet.userData.tono(...(a.tono || ["#14213d"]));
 
   // Actores
   for (const [n, spec] of Object.entries(a.actores || {})) {
@@ -130,7 +142,7 @@ window.__frame3d = (t) => {
     p.raiz.rotation.y = (s.giro * Math.PI) / 180;
     // Boca sincronizada con la voz para quien presenta (spec.habla: true)
     const habla = spec.habla && D.habla ? (D.habla[Math.round(t * (D.fps || 30))] || 0) * 0.75 : 0;
-    aplicar(p, s.pose, s.cara, t, { ...s.extra, anda: s.anda, ...(spec.habla ? { habla } : {}) });
+    aplicar(p, s.pose, s.cara, t, { ...s.extra, anda: s.anda, ...(spec.habla ? { habla } : {}), ...(spec.gorro !== undefined ? { gorro: spec.gorro } : {}) });
   }
   mundo.updateMatrixWorld(true);
 
@@ -167,6 +179,27 @@ window.__frame3d = (t) => {
       o.visible = true; o.userData.actualizar(dt);
     } else if (p.tipo === "carpeta") {
       o.visible = true; o.userData.sellar(p.t !== undefined && t >= p.t);
+    } else if (p.tipo === "muro") {
+      o.visible = true; o.userData.actualizar(t, p.llenar?.t ?? (p.lleno ? -99 : t0), p.mili?.t ?? (p.conMili ? -99 : 99), p.durLlenar);
+    } else if (p.tipo === "meta") {
+      o.visible = true; o.userData.actualizar(t);
+    } else if (p.tipo === "confeti") {
+      if (dt < 0) continue;
+      o.visible = true; o.userData.actualizar(dt);
+    } else if (p.tipo === "aviso") {
+      if (dt < 0) continue;
+      o.visible = true; const k = rebote(dt / 0.5); o.scale.setScalar(Math.max(0.001, k) * (p.escala || 1)); o.rotation.z = 0.12 * Math.sin(dt * 5) * Math.exp(-dt * 1.2);
+    } else if (p.tipo === "foto" || p.tipo === "caja") {
+      if (dt < 0) continue;
+      o.visible = true;
+      if (p.quien) {
+        const ac = actores[p.quien], ma = ac.bD.mano.getWorldPosition(new THREE.Vector3());
+        if (p.tipo === "caja") { const mi = ac.bI.mano.getWorldPosition(new THREE.Vector3()); ma.add(mi).multiplyScalar(0.5); }
+        o.position.copy(ma).add(v3(p.desplaza || (p.tipo === "caja" ? [0, 0.12, 0.05] : [0, 0.3, 0.06])));
+        if (p.tipo === "foto") { o.lookAt(cam.position); o.rotateX(p.inclina ?? -0.1); }
+        else o.rotation.y = ac.raiz.rotation.y;
+      }
+      const k = Math.min(1, dt / 0.35); o.scale.setScalar((p.escala || 1) * (0.6 + 0.4 * rebote(k)));
     } else if (p.tipo === "sello") {
       o.visible = dt > -0.9 && dt < 1.2;
       const baja = dt < 0 ? 1 - suave((dt + 0.6) / 0.6) : suave((dt - 0.3) / 0.6);
