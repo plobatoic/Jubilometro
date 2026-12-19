@@ -63,5 +63,9 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Arranque: primer plano del abuelo + gancho fijo arriba → zoom a sus gafas → **flash** a un recuerdo en sepia (`clase: "… recuerdo"` + `.velo-recuerdo`) → vuelta al color con confeti.
 - Arreglos del motor retro: `.camara > *` ahora es absoluto (antes las tarjetas/rótulos se iban arriba) y el suelo de los fondos (`::before/::after`) queda detrás de los personajes.
 - `render.mjs --previa` acepta `PREVIA_PASO=0.5` para sacar un fotograma cada medio segundo (revisar movimientos de cámara).
-- (cambios pedidos) Arranque fijo de la serie: **la tele del salón se enciende con el cartel «Érase una vez… tu pensión» y la cámara entra en la pantalla** (escena 1a); después, primer plano del personaje (1b). Repetir este arranque en todos los reels retro.
-- **Nunca fondos vacíos:** cada escena lleva contexto con `herramientas/reels/retro/decorados.mjs` (cuadro, ventana, lampara, planta, reloj, sofa, mesita[radio|leche|carta|tarta], estanteria, banderines, globo, cartel, taquilla, litera, calendario, archivador, escritorio, globoTerraqueo, alfombra, estrellasEn) y fondos nuevos `fondo-oficina`, `fondo-fiesta`, `fondo-dormitorio`.
+- 19-12-2026: al usuario NO le gustó la versión con la tele + decorados nítidos («caca»). Se volvió a la versión inmersiva (e274f5c) y se mejoró:
+  - **Paleta de jubilometro.com** en el motor retro (marino #14213d, azul #1f5fa8, verde #1d6b45, ámbar #ffc94a; fondos claros azulados). Los colores viejos fijos de los SVG se remapean por CSS.
+  - **Escenario de fondo en todas las escenas**, pero como capa `<div class="lejos">` (desenfocada, con paralaje respecto a la cámara), hecha con `herramientas/reels/retro/decorados.mjs`. Así hay contexto sin recargar. Fondos nuevos: `fondo-oficina`, `fondo-fiesta`, `fondo-dormitorio`.
+  - Al principio no solo el abuelo: su salón detrás (desenfocado) y su foto de la mili y un reloj a su lado.
+  - **Efectos de sonido más bajos**: `volumenEfectos: 0.035` (antes 0.1, el usuario dijo que estaban muy fuertes).
+  - **«jubilómetro punto com»**: la voz lo decía atropellado. Texto que funciona: `jubilómetro... punto... com.` (con puntos suspensivos); se elige la toma en la que Whisper oye «punto» suelto y se acortan las pausas a ~0,2 s. Script: scratchpad `cierre06.py` + `claridad.py`.

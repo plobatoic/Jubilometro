@@ -22,7 +22,7 @@ const MUS = {
 };
 export const BASE = (m = "a") => ({ estilo: "dinamico", velo: "suave", volumenMusica: 0.08, volumenEfectos: 0.1, ...MUS[m] });
 // Cierre hablado: nombra la web. En pantalla «jubilometro.com», la voz dice «jubilómetro punto com».
-export const WEB = "[[jubilometro.com|jubilómetro punto com]]";
+export const WEB = "[[jubilometro.com|jubilómetro... punto... com]]"; // 19-12-2026: con pausas, para que «punto com» se entienda
 export const FINAL = (rosa = true) => ({ set: "salon", camara: CAM.final, actores: rosa
   ? { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "saluda", cara: "feliz" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "pulgar", cara: "feliz" } }
   : { luis: { pos: [0, 0.4], giro: 0, pose: "pulgar", cara: "feliz" } } });
