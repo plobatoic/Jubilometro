@@ -1,21 +1,34 @@
 // Subida de las pensiones en enero de 2027. Fuente: contenido/cuanto-cobrare/revalorizacion-pensiones/articulo.md (RDL 46/2026)
-import { cta, CAM, BASE, WEB, FINAL } from "../../comun.mjs";
+import { cta, BASE, WEB } from "../../comun.mjs";
+// 20-12-2026: todo lo visual nuevo (regla del usuario: cada reel distinto al anterior, solo se repite la voz).
+// Plaza en Nochevieja con fuegos artificiales (Luis y Encarna brindan), calle nevada con el quiosco de Ramón y el cajero
+// del banco, mercado de abastos con Lola, feria con el medidor de fuerza (el disco sube hasta la subida de cada mínima)
+// y churrería. Encuadres calculados con reels/v3/s5/05-subida-enero/encuadre.py.
+const C = {
+  gancho: { desde: { pos: [-0.85, 3.65, 14.3], mira: [0.2, 3.15, 0.3] }, hasta: { pos: [-1.1, 3.6, 13.3], mira: [0.1, 3.1, 0.3] } },
+  oficial: { desde: { pos: [-0.75, 3.65, 15.7], mira: [0.3, 3.45, 0.0] }, hasta: { pos: [-1.0, 3.6, 14.7], mira: [0.2, 3.4, 0.0] } },
+  ejemplos: { desde: { pos: [-0.75, 3.65, 16.7], mira: [0.1, 3.05, 0.0] }, hasta: { pos: [-1.0, 3.6, 15.7], mira: [0.0, 3.0, 0.0] } },
+  minimas: { desde: { pos: [0.1, 3.9, 19.0], mira: [0.4, 4.3, 0.0] }, hasta: { pos: [-0.15, 3.85, 18.0], mira: [0.3, 4.25, 0.0] } },
+  conyuge: { desde: { pos: [-0.45, 3.65, 18.7], mira: [0.7, 3.95, 0.0] }, hasta: { pos: [-0.7, 3.6, 17.7], mira: [0.6, 3.9, 0.0] } },
+  sola: { desde: { pos: [6.45, 3.65, 11.6], mira: [7.7, 3.25, -2.0] }, hasta: { pos: [6.2, 3.6, 10.6], mira: [7.6, 3.2, -2.0] } },
+  pregunta: { desde: { pos: [0.25, 3.65, 15.1], mira: [0.1, 2.85, 0.0] }, hasta: { pos: [0.0, 3.6, 14.1], mira: [0.0, 2.8, 0.0] } },
+  final: { desde: { pos: [-0.2, 4.4, 21.0], mira: [0.0, 4.2, 0.0] }, hasta: { pos: [-0.45, 4.35, 20.0], mira: [-0.1, 4.15, 0.0] } },
+};
+
 export default {
-  ...BASE("a"),
+  ...BASE("c"), volumenEfectos: 0.035, // efectos bajos (pedido del usuario el 19-12-2026)
   tema: "Subida de enero", marcaAgua: "3,5",
-  guion: `En enero tu pensión sube. Y si cobras la mínima con tu pareja a cargo, son 178 euros más al mes.
+  guion: `178 euros más al mes. Es lo que sube en enero la pensión mínima con cónyuge a cargo.
 
 Ya es oficial: las pensiones suben un 3,5 %.
 
-Con 1.000 euros, 35 más al mes. Con 1.500, 52,50. Con 2.000, 70.
+Con 1.000 euros, 35 más al mes. Con 2.000, 70.
 
-Pero las mínimas suben mucho más.
+Pero las mínimas suben mucho más. Sin cónyuge, la mínima sube a 1.019 euros.
 
-La mínima sin pareja a cargo sube a 1.019 euros: 82,80 más al mes.
+Y con cónyuge a cargo, a 1.434,90.
 
-Y la de con pareja a cargo, a 1.434,90.
-
-Y llega sola, sin pedir nada, con la pensión de enero.
+Y llega sola, con la pensión de enero.
 
 ¿Cuánto te sube a ti? Cuéntamelo en comentarios.
 
@@ -23,63 +36,89 @@ Calcula tu caso en ${WEB}.
 
 Y guárdatelo.`,
   escenas: [
+    // 1 · Nochevieja en la plaza: Luis y Encarna brindan con cava; en «con cónyuge a cargo» Luis la señala
     { clase: "arriba",
-      animacion: { set: "salon", camara: CAM.final, actores: { luis: { pos: [-0.75, 0.6], giro: 8, pose: "movilEnsena", cara: "contenta" }, rosa: { pos: [0.95, 0.3], giro: -10, pose: "piensa", cara: "contenta", acciones: [{ en: "son 178", pose: "brazosArriba", cara: "sorpresa" }] } } },
+      animacion: { set: "nochevieja", camara: C.gancho, actores: {
+        luis: { pos: [-0.7, 0.4], giro: 15, pose: "brinda", cara: "feliz", bufanda: true, acciones: [{ en: "Es lo que sube", pose: "celebra", cara: "feliz" }, { en: "con cónyuge a cargo", pose: "senala", cara: "contenta", gira: 30 }] },
+        encarna: { pos: [0.85, 0.2], giro: -15, pose: "brinda", cara: "feliz", bufanda: true, acciones: [{ en: "con cónyuge a cargo", pose: "celebra", cara: "feliz" }] } },
+        atrezo: [{ tipo: "copa", quien: "luis", escala: 1.5, hasta: { en: "con cónyuge a cargo" } }, { tipo: "copa", quien: "encarna", escala: 1.5 }] },
       html: `
         <div class="kicker" data-a="fijo">Enero de 2027</div>
-        <div class="titular relieve" data-a="fijo">Tu pensión <span class="verde">sube</span></div>
-        <div class="cifra m verde relieve" data-en="son 178" data-a="golpe3d">+178 €</div>` },
+        <div class="titular relieve" data-a="fijo"><span class="verde">+178 €</span> al mes</div>
+        <div class="nota" data-en="la pensión mínima" data-a="aparece">Pensión mínima con cónyuge a cargo</div>` },
+    // 2 · Calle nevada: Luis lee el periódico en el quiosco de Ramón
     { en: "Ya es oficial", clase: "arriba", transicion: "latigo",
-      animacion: { set: "salon", camara: CAM.cerca, actores: { luis: { pos: [0, 0.4], giro: 0, pose: "celebra", cara: "feliz" } } },
+      animacion: { set: "invierno", camara: C.oficial, actores: {
+        luis: { pos: [-0.75, 0.6], giro: 18, pose: "periodico", cara: "sorpresa", bufanda: true, gorro: "lana", acciones: [{ en: "suben un 3,5", cara: "feliz" }] },
+        ramon: { pos: [1.35, -0.3], giro: -20, pose: "senala", cara: "contenta", bufanda: true, acciones: [{ en: "suben un 3,5", pose: "pulgar", cara: "feliz" }] } },
+        atrezo: [{ tipo: "periodico", quien: "luis", escala: 1.15 }] },
       html: `
         <div class="kicker">Ya es oficial</div>
         <div class="cifra verde relieve" data-a="cuenta" data-valor="3.5" data-dec="1" data-pre="+" data-suf=" %">0 %</div>
         <div class="nota" data-a="aparece">Real Decreto-ley 46/2026, BOE del 16 de diciembre.</div>` },
+    // 3 · Mercado de abastos: Luis con el carro de la compra y Lola en su puesto; la pizarra dice cuánto sube
     { en: "Con 1.000 euros", clase: "arriba", transicion: "zoom",
-      animacion: { set: "oficina", camara: CAM.oficina, actores: { luis: { pos: [-0.55, 0.15], giro: 22, pose: "movilEnsena", cara: "contenta" } } },
+      animacion: { set: "mercado", camara: C.ejemplos, actores: {
+        luis: { pos: [-0.85, 0.5], giro: 20, pose: "pulgar", cara: "contenta", acciones: [{ en: "Con 2.000", pose: "celebra", cara: "feliz" }] },
+        lola: { pos: [1.3, -0.6], giro: -22, pose: "senala", cara: "contenta", acciones: [{ en: "Con 2.000", pose: "pulgar", cara: "feliz" }] } },
+        atrezo: [{ tipo: "carrito", pos: [-1.75, 0, 0.45], giro: 25 }, { tipo: "pizarra", pos: [0.3, 0, -0.85], giro: -6, titulo: "SUBE AL MES", textos: [{ sub: "Con 1.000 €", texto: "+35 €" }, { en: "Con 2.000", sub: "Con 2.000 €", texto: "+70 €" }] }] },
       html: `
         <div class="kicker">Si cobras… sube al mes</div>
         <div class="tarjeta">
           <div class="par" data-a="sube"><span>1.000 €</span><b class="verde">+35 €</b></div>
-          <div class="par" data-en="Con 1.500" data-a="giro3d"><span>1.500 €</span><b class="verde">+52,50 €</b></div>
-          <div class="par" data-en="Con 2.000" data-a="sube"><span>2.000 €</span><b class="verde">+70 €</b></div>
+          <div class="par" data-en="Con 2.000" data-a="giro3d"><span>2.000 €</span><b class="verde">+70 €</b></div>
         </div>` },
+    // 4 · Feria: Luis da con el mazo y el disco pasa del +3,5 % hasta el +8,8 % (mínima sin cónyuge)
     { en: "Pero las mínimas", clase: "arriba", transicion: "giro",
-      animacion: { set: "salon", camara: CAM.lado, actores: { rosa: { pos: [0.2, 0.5], giro: -10, pose: "senalaArriba", cara: "sorpresa" } } },
+      animacion: { set: "feria", camara: C.minimas, actores: {
+        luis: { pos: [-0.8, 0.5], giro: 22, pose: "mazoArriba", cara: "contenta", acciones: [{ en: "mucho más", pose: "golpe", cara: "grita" }, { en: "la mínima sube", pose: "senalaArriba", cara: "feliz" }] } },
+        atrezo: [{ tipo: "mazo", quien: "luis" }, { tipo: "fuerza", pos: [0.75, 0, -0.7], giro: -12, escala: 0.85, niveles: [{ en: "mucho más", nivel: 0.62, retraso: 0.3 }] }] },
       html: `
         <div class="kicker">Pensiones mínimas</div>
-        <div class="titular relieve" data-a="golpe3d">Suben <span class="ambar">mucho más</span></div>` },
-    { en: "La mínima sin pareja", clase: "arriba", transicion: "latigo",
-      animacion: { set: "salon", camara: CAM.cerca, actores: { rosa: { pos: [0, 0.4], giro: 0, pose: "senala", cara: "contenta" } } },
-      html: `
-        <div class="kicker">Mínima con 65 años, sin pareja a cargo</div>
-        <div class="tarjeta">
-          <div class="par" data-a="sube"><span>2026</span><b>936,20 €</b></div>
-          <div class="par" data-en="sube a 1.019" data-a="giro3d"><span>2027</span><b class="verde">1.019 €</b></div>
+        <div class="titular relieve" data-a="golpe3d">Suben <span class="ambar">mucho más</span></div>
+        <div class="tarjeta" data-en="Sin cónyuge" data-a="sube">
+          <div class="par"><span>Sin cónyuge</span><b class="verde">1.019 €</b></div>
         </div>
-        <div class="nota" data-en="82,80 más" data-a="aparece">+82,80 € al mes</div>` },
-    { en: "Y la de con pareja", clase: "arriba", transicion: "zoom",
-      animacion: { set: "salon", camara: CAM.final, actores: { luis: { pos: [-0.75, 0.6], giro: 8, pose: "brazosArriba", cara: "feliz" }, rosa: { pos: [0.95, 0.3], giro: -10, pose: "celebra", cara: "feliz" } } },
+        <div class="nota" data-en="1.019 euros" data-a="aparece">Antes 936,20 €: +82,80 € al mes</div>` },
+    // 5 · Feria: ahora Encarna da con el mazo y suena la campana (+14,2 %: mínima con cónyuge a cargo)
+    { en: "Y con cónyuge a cargo", clase: "arriba", transicion: "latigo",
+      animacion: { set: "feria", camara: C.conyuge, actores: {
+        encarna: { pos: [-0.75, 0.55], giro: 22, pose: "mazoArriba", cara: "contenta", acciones: [{ en: "a cargo", pose: "golpe", cara: "grita" }, { en: "1.434,90", pose: "celebra", cara: "feliz" }] },
+        luis: { pos: [1.95, 0.3], giro: -25, pose: "piensa", cara: "neutra", acciones: [{ en: "1.434,90", pose: "brazosArriba", cara: "sorpresa" }] } },
+        atrezo: [{ tipo: "mazo", quien: "encarna" }, { tipo: "fuerza", pos: [0.55, 0, -0.8], giro: -8, escala: 0.85, niveles: [{ en: "a cargo", nivel: 1, retraso: 0.3 }] }, { tipo: "confeti", en: "1.434,90" }] },
       html: `
-        <div class="kicker">Mínima con 65 años, con pareja a cargo</div>
-        <div class="cifra m verde relieve" data-a="golpe3d">1.434,90 €</div>
-        <div class="titular s relieve" data-a="sube">+178,30 € al mes</div>` },
+        <div class="kicker">Mínima con cónyuge a cargo</div>
+        <div class="cifra m verde relieve" data-en="1.434,90" data-a="golpe3d">1.434,90 €</div>
+        <div class="titular s relieve" data-en="1.434,90" data-a="sube">+178,30 € al mes</div>` },
+    // 6 · Calle nevada, en el banco: la pensión de enero llega sola al cajero
     { en: "Y llega sola", clase: "arriba", transicion: "giro",
-      animacion: { set: "salon", camara: CAM.abierta, actores: { luis: { pos: [-0.4, 0.5], giro: 28, pose: "pulgar", cara: "contenta" } }, atrezo: [{ tipo: "calendarioPared", pos: [1.55, 2.25, -3.08], de: ["ENE", "2027", "#2f9e66"], a: ["ENE", "2027", "#2f9e66"], en: "llega sola" }] },
+      animacion: { set: "invierno", camara: C.sola, actores: {
+        luis: { pos: [8.0, -2.2], giro: -30, pose: "movilEnsena", cara: "contenta", bufanda: true, gorro: "lana", acciones: [{ en: "con la pensión", pose: "pulgar", cara: "feliz", gira: -12 }] } },
+        atrezo: [{ tipo: "cajero", pos: [7.0, 0, -3.75], en: "con la pensión" }] },
       html: `
         <div class="kicker">Sin pedir nada</div>
         <div class="titular relieve" data-a="golpe3d">Llega <span class="verde">sola</span></div>
-        <div class="nota" data-en="con la pensión de enero" data-a="aparece">Con la pensión de enero. El neto puede subir algo menos por el IRPF.</div>` },
-    { en: "¿Cuánto te sube", clase: "arriba", transicion: "giro",
-      animacion: { set: "salon", camara: CAM.final, actores: { rosa: { pos: [-0.75, 0.6], giro: 8, pose: "senala", cara: "contenta" }, luis: { pos: [0.95, 0.3], giro: -10, pose: "piensa", cara: "sorpresa" } }, atrezo: [{ tipo: "bocadillo", quien: "rosa", texto: "?" }] },
+        <div class="nota" data-en="con la pensión" data-a="aparece">Con la pensión de enero. El neto puede subir algo menos por el IRPF.</div>` },
+    // 7 · Churrería: chocolate con churros y la pregunta
+    { en: "¿Cuánto te sube", clase: "arriba", transicion: "zoom",
+      animacion: { set: "churreria", camara: C.pregunta, actores: {
+        luis: { pos: [-0.85, 0.1], giro: 32, pose: "sentado", cara: "neutra", acciones: [{ en: "Cuéntamelo", pose: "sentadoSenala", cara: "feliz", gira: 15 }] },
+        encarna: { pos: [0.85, 0.1], giro: -32, pose: "sentado", cara: "contenta" } },
+        atrezo: [{ tipo: "velador", pos: [0, 0, -0.45] }, { tipo: "sillaBar", pos: [-0.85, 0, 0.1], giro: 32 }, { tipo: "sillaBar", pos: [0.85, 0, 0.1], giro: -32 }, { tipo: "bocadillo", quien: "luis", texto: "?", en: "¿Cuánto te sube" }] },
       html: `
         <div class="kicker" data-a="fijo">Cuéntamelo</div>
         <div class="titular relieve" data-a="golpe3d">¿Cuánto te sube <span class="ambar">a ti?</span></div>` },
+    // 8 · Cierre en la plaza de Nochevieja con todos: Ramón, Luis, Encarna y Lola
     { en: "Calcula tu caso", clase: "arriba", transicion: "sube",
-      animacion: FINAL(),
+      animacion: { set: "nochevieja", camara: C.final, actores: {
+        ramon: { pos: [-1.65, -1.0], giro: 14, pose: "saluda", cara: "feliz", bufanda: true },
+        luis: { pos: [-0.55, 0.6], giro: 6, pose: "pulgar", cara: "feliz", bufanda: true },
+        encarna: { pos: [0.6, 0.5], giro: -6, pose: "brinda", cara: "feliz", bufanda: true },
+        lola: { pos: [1.7, -1.0], giro: -14, pose: "saluda", cara: "feliz" } },
+        atrezo: [{ tipo: "copa", quien: "encarna", escala: 1.5 }, { tipo: "confeti" }] },
       html: cta("Pásaselo a <mark>un pensionista</mark>", "RDL 46/2026 (BOE 16-12-2026) y LGSS, art. 58. Mínimas de jubilación con 65 años. Importes brutos, 14 pagas.") },
   ],
   portada: `
-    <div class="kicker" data-a="fijo">Enero de 2027</div>
-    <div class="titular relieve" data-a="fijo">Tu pensión <span class="verde">sube</span></div>`,
+    <div class="kicker" data-a="fijo">Pensiones · enero de 2027</div>
+    <div class="titular relieve" data-a="fijo"><span class="verde">+178 €</span> al mes</div>`,
 };

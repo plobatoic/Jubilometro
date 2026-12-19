@@ -9,7 +9,8 @@ import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara, REPARTO } from "./personajes.js";
 import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello, cuartel, plato, parque, muroAnios, arcoMeta, confeti, senalAviso, fotoMili, cajaDespido,
   playa, sillaPlaya, cajaFuerte, hucha, moneda, estacion, tren, panelSalidas, maleta, ventanilla, pantallaTurno, solicitud,
-  calle, cartelVenta, llaves, notaria, sacoDinero, dni, pueblo, prohibido, letrero, cajaCarton, piso, anios } from "./escenarios.js";
+  calle, cartelVenta, llaves, notaria, sacoDinero, dni, pueblo, prohibido, letrero, cajaCarton, piso, anios,
+  nochevieja, invierno, mercado, feria, churreria, copaCava, periodico, pizarraPie, carritoCompra, mazoFeria, medidorFuerza, cajeroAutomatico, sillaBar, velador } from "./escenarios.js";
 
 const W = 1080, H = 1920;
 const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
@@ -26,6 +27,12 @@ const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60
   // 19-12-2026 (vender casa): calle con el piso en venta (tono: ["atardecer"]), notaría, plaza de pueblo y piso de mudanza
   calle: { x: 660, crear: calle, fondo: "#cfe5f5" }, notaria: { x: 720, crear: notaria, fondo: "#2f4f43" },
   pueblo: { x: 780, crear: pueblo, fondo: "#cfe5f5" }, piso: { x: 840, crear: piso, fondo: "#e3ebe0" },
+  // 20-12-2026 (subida de enero): plaza en Nochevieja (de noche: sol y ambiente bajos), calle nevada con quiosco y banco,
+  // mercado de abastos, feria con noria y churrería. sol / ambiente / colorSol = luz general en ese decorado.
+  nochevieja: { x: 900, crear: nochevieja, fondo: "#0b1430", sol: 0.55, colorSol: "#9fb2ff", ambiente: 0.32 },
+  invierno: { x: 960, crear: invierno, fondo: "#dfe7ef", sol: 2.0, colorSol: "#eef3ff" },
+  mercado: { x: 1020, crear: mercado, fondo: "#f1e6cc" }, feria: { x: 1080, crear: feria, fondo: "#cfe5f5" },
+  churreria: { x: 1140, crear: churreria, fondo: "#cfe6d8" },
   real: { x: 180, crear: () => { const g = new THREE.Group(); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo); return g; }, fondo: null } };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -33,7 +40,7 @@ const salida = (x) => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
 const rebote = (x) => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
 const v3 = (a) => new THREE.Vector3(...a);
 
-let r, mundo, cam, sol, D, escenas = [], actores = {}, comp, bokeh;
+let r, mundo, cam, sol, hemi, D, escenas = [], actores = {}, comp, bokeh;
 const tmp = new THREE.Vector3();
 
 window.__init3d = (datos) => {
@@ -47,7 +54,7 @@ window.__init3d = (datos) => {
   // Luz de ambiente de estudio: reflejos suaves en piel, gafas y tela
   const pm = new THREE.PMREMGenerator(r); mundo.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; mundo.environmentIntensity = 0.22;
   cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
-  mundo.add(new THREE.HemisphereLight("#fff7ec", "#b9a58c", 1.0));
+  hemi = new THREE.HemisphereLight("#fff7ec", "#b9a58c", 1.0); mundo.add(hemi);
   sol = new THREE.DirectionalLight("#fff0d8", 2.6); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
   Object.assign(sol.shadow.camera, { left: -7, right: 7, top: 7, bottom: -3, near: 0.5, far: 40 }); sol.shadow.radius = 5; sol.shadow.bias = -0.0004;
   mundo.add(sol, sol.target);
@@ -96,6 +103,15 @@ window.__init3d = (datos) => {
       else if (p.tipo === "cajon") obj = cajaCarton(p.texto, p.w, p.h, p.d);
       else if (p.tipo === "anios") obj = anios();
       else if (p.tipo === "silla") obj = sillaPlaya(p.color);
+      else if (p.tipo === "copa") obj = copaCava();
+      else if (p.tipo === "periodico") obj = periodico(p.titular, p.sub);
+      else if (p.tipo === "pizarra") obj = pizarraPie(p.titulo);
+      else if (p.tipo === "carrito") obj = carritoCompra();
+      else if (p.tipo === "mazo") obj = mazoFeria();
+      else if (p.tipo === "fuerza") obj = medidorFuerza();
+      else if (p.tipo === "cajero") obj = cajeroAutomatico();
+      else if (p.tipo === "sillaBar") obj = sillaBar();
+      else if (p.tipo === "velador") obj = velador();
       obj.visible = false;
       if (p.pos) obj.position.set(ox + p.pos[0], p.pos[1], p.pos[2]);
       if (p.giro) obj.rotation.y = (p.giro * Math.PI) / 180;
@@ -120,7 +136,8 @@ function estadoActor(spec, t, ini) {
   let poseA = spec.pose || "reposo", poseB = poseA, tPose = -99;
   let caraA = spec.cara || "neutra", caraB = caraA, tCara = -99;
   let anda = false, extra = {};
-  const acc = [...(spec.acciones || [])].sort((x, y) => x.t - y.t);
+  // 20-12-2026: una acción puede llevar `retraso` (segundos después de su ancla)
+  const acc = (spec.acciones || []).map((a) => (a.retraso ? { ...a, t: a.t + a.retraso } : a)).sort((x, y) => x.t - y.t);
   for (const a of acc) {
     if (a.t > t) break;
     if (a.pose) { poseA = poseB; poseB = a.pose; tPose = a.t; }
@@ -154,6 +171,7 @@ window.__frame3d = (t) => {
   mundo.background = fondoSet ? new THREE.Color(fondoSet) : null;
   r.setClearColor(0x000000, fondoSet ? 1 : 0);
   sol.position.set(ox + 4, 8, 6); sol.target.position.set(ox, 0, -1);
+  const S = SETS[a.set || "salon"]; sol.intensity = S.sol ?? 2.6; sol.color.set(S.colorSol || "#fff0d8"); hemi.intensity = S.ambiente ?? 1.0;
   const grupoSet = SETS[a.set || "salon"].g;
   if (grupoSet?.userData.anim) grupoSet.userData.anim(t);
   if (grupoSet?.userData.tono) grupoSet.userData.tono(...(a.tono || grupoSet.userData.tonoBase || ["#14213d"]));
@@ -166,7 +184,7 @@ window.__frame3d = (t) => {
     p.raiz.rotation.y = (s.giro * Math.PI) / 180;
     // Boca sincronizada con la voz para quien presenta (spec.habla: true)
     const habla = spec.habla && D.habla ? (D.habla[Math.round(t * (D.fps || 30))] || 0) * 0.75 : 0;
-    aplicar(p, s.pose, s.cara, t, { ...s.extra, anda: s.anda, ...(spec.habla ? { habla } : {}), ...(spec.gorro !== undefined ? { gorro: spec.gorro } : {}) });
+    aplicar(p, s.pose, s.cara, t, { ...s.extra, anda: s.anda, ...(spec.habla ? { habla } : {}), ...(spec.gorro !== undefined ? { gorro: spec.gorro } : {}), ...(spec.bufanda !== undefined ? { bufanda: spec.bufanda } : {}) });
   }
   mundo.updateMatrixWorld(true);
 
@@ -270,6 +288,37 @@ window.__frame3d = (t) => {
       else { o.lookAt(cam.position); o.rotateX(p.inclina ?? -0.1); o.rotateZ(p.ladea ?? 0.08); }
       const salS = p.hasta?.t !== undefined ? 1 - clamp((t - p.hasta.t) / 0.25) : 1; if (salS <= 0) { o.visible = false; continue; }
       o.scale.setScalar((p.escala || 1) * salS);
+    } else if (p.tipo === "copa" || p.tipo === "mazo") {
+      // 20-12-2026: copa (derecha, siempre derecha hacia arriba) y mazo (el mango sigue al antebrazo)
+      if (dt < 0) continue;
+      o.visible = true;
+      const mano = actores[p.quien].bD.mano; mano.getWorldPosition(tmp);
+      if (p.tipo === "copa") { o.position.copy(tmp).add(v3(p.desplaza || [0, -0.24, 0.1])); o.rotation.set(0, 0, 0); }
+      else {
+        // El mango va en la dirección hombro → mano (brazo entero), así el mazo sube con los brazos y cae al dar el golpe
+        const hom = actores[p.quien].bD.hombro.getWorldPosition(new THREE.Vector3()), dir = tmp.clone().sub(hom).normalize();
+        o.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir); o.position.copy(tmp);
+      }
+      o.scale.setScalar(p.escala || 1);
+    } else if (p.tipo === "periodico") {
+      if (dt < 0) continue;
+      o.visible = true;
+      const ac = actores[p.quien], ma = ac.bD.mano.getWorldPosition(new THREE.Vector3()), mi = ac.bI.mano.getWorldPosition(new THREE.Vector3());
+      o.position.copy(ma.add(mi).multiplyScalar(0.5)).add(v3(p.desplaza || [0, -0.02, 0.16]));
+      o.lookAt(cam.position); o.rotateX(p.inclina ?? -0.08);
+      const salP = p.hasta?.t !== undefined ? 1 - clamp((t - p.hasta.t) / 0.25) : 1; if (salP <= 0) { o.visible = false; continue; }
+      o.scale.setScalar((p.escala || 1) * Math.max(0.001, 0.6 + 0.4 * rebote(Math.min(1, dt / 0.35))) * salP);
+    } else if (p.tipo === "pizarra") {
+      o.visible = true;
+      const act = (p.textos || []).filter((x) => (x.t ?? -99) <= t).at(-1);
+      o.userData.poner(act?.texto || "", act?.sub || "");
+    } else if (p.tipo === "fuerza") {
+      o.visible = true; o.userData.actualizar(t, p.niveles || []);
+      o.userData.estrella.lookAt(cam.position);
+    } else if (p.tipo === "cajero") {
+      o.visible = true; o.userData.actualizar(p.t !== undefined ? t - p.t : -1);
+    } else if (p.tipo === "carrito" || p.tipo === "sillaBar" || p.tipo === "velador") {
+      o.visible = true;
     } else if (p.tipo === "sello") {
       o.visible = dt > -0.9 && dt < 1.2;
       const baja = dt < 0 ? 1 - suave((dt + 0.6) / 0.6) : suave((dt - 0.3) / 0.6);

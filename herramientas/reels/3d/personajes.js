@@ -21,6 +21,7 @@ const matTela = (color) => new THREE.MeshStandardMaterial({ color, roughness: 0.
 const sombra = (m) => { m.castShadow = true; m.receiveShadow = true; return m; };
 const esfera = (r, m, ws = 32, hs = 24) => sombra(new THREE.Mesh(new THREE.SphereGeometry(r, ws, hs), m));
 const capsula = (r, l, m) => sombra(new THREE.Mesh(new THREE.CapsuleGeometry(r, l, 10, 24), m));
+const caja2 = (w, h, d, m) => sombra(new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m));
 
 export const REPARTO = {
   rosa: { tipo: "mujer", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#7b5a43", ropa: "#c9524b", ropa2: "#34445f", cuello: "#fbf6ee", zapato: "#4a2f25", gafas: "#8a5a3a", iris: "#5b7a99", bolsa: false },
@@ -42,6 +43,12 @@ export const REPARTO = {
   // 19-12-2026 (vender casa): joven = sin arrugas ni párpado caído; peinado de mujer «coleta» o «melena» (sin permanente).
   javi: { tipo: "hombre", joven: true, piel: "#e9b896", mejillas: "#e5927e", pelo: "#4a2f1f", peinado: "lleno", ropa: "#3f8f5a", ropa2: "#3b5b8a", cuello: "#f4f1ea", zapato: "#f4f4f4", gafas: null, iris: "#4a3222", bigote: false },
   marta: { tipo: "mujer", joven: true, peinado: "coleta", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#a85a2a", ropa: "#e9b949", ropa2: "#2f3e5a", cuello: "#ffffff", zapato: "#c24b43", gafas: null, iris: "#4a7a5a", goma: "#2f3e5a" },
+  // 20-12-2026 (subida de enero): Encarna (mujer de Luis, pelo corto rizado), Ramón (quiosquero con gorro de lana)
+  // y Lola (frutera con delantal). bufanda = color de la bufanda (se pone por escena con `bufanda: true` en el actor);
+  // lana = color del gorro de lana (`gorro: "lana"`); delantal = color del delantal (siempre puesto).
+  encarna: { tipo: "mujer", peinado: "rizos", piel: "#efc29f", mejillas: "#ec9584", pelo: "#7a3328", ropa: "#8e2f4f", ropa2: "#3f4152", cuello: "#fbf6ee", zapato: "#3a2a24", gafas: "#b8923a", iris: "#4a3222", bufanda: "#e9b949", lana: "#2a9d8f" },
+  ramon: { tipo: "hombre", piel: "#e2a987", mejillas: "#dc8a74", pelo: "#5b524a", peinado: "corto", ropa: "#2f4a6e", ropa2: "#6b4a33", cuello: "#f4efe4", zapato: "#2a211c", gafas: null, iris: "#3b2a1e", bigote: true, gorro: "lana", lana: "#c24b43", bufanda: "#3f7a5a" },
+  lola: { tipo: "mujer", peinado: "coleta", piel: "#e6b28e", mejillas: "#e18c78", pelo: "#2e1d14", ropa: "#e07a5f", ropa2: "#3d405b", cuello: "#ffffff", zapato: "#3d405b", gafas: null, iris: "#3b2a1e", goma: "#f2cc8f", delantal: "#f4f1de" },
   pilar: { tipo: "mujer", peinado: "melena", piel: "#ecc1a0", mejillas: "#e8968a", pelo: "#5b5550", ropa: "#2f3a5c", ropa2: "#262a33", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#7a2f3a", iris: "#3b2a1e" },
 };
 
@@ -69,6 +76,12 @@ export const POSES = {
   sentadoSenala: P({ hIx: -0.6, hIz: -0.2, cI: -0.75, hDz: 1.2, hDx: -0.55, cD: -0.05, cby: -0.2, pier: -1.45, sube: -0.4 }),
   sentadoFoto: P({ hIx: -0.6, hIz: -0.2, cI: -0.75, hDx: -1.15, hDz: 0.3, cD: -0.6, cbx: 0.2, pier: -1.45, sube: -0.4 }),
   caja: P({ hIx: -0.95, hIz: -0.28, hDx: -0.95, hDz: 0.28, cI: -0.55, cD: -0.55, cbx: 0.12 }),
+  // 20-12-2026: brindar (copa en alto, hacia delante), coger el mazo arriba y dar el mazazo, leer el periódico abierto
+  brinda: P({ hDx: -1.75, hDz: 0.5, cD: -0.75, cbx: -0.06, cbz: -0.04 }),
+  mazoArriba: P({ hIz: -2.45, hDz: 2.45, hIx: -0.3, hDx: -0.3, cI: -0.3, cD: -0.3, cbx: -0.12 }),
+  mazoListo: P({ hIz: -0.2, hDz: 0.38, hIx: -0.35, hDx: -0.35, cI: -0.5, cD: -0.25, cbz: -0.05 }),
+  golpe: P({ hIx: -1.05, hDx: -1.05, hIz: -0.12, hDz: 0.12, cI: -0.15, cD: -0.15, cbx: 0.2, tx: 0.08 }),
+  periodico: P({ hIx: -1.0, hIz: -0.42, hDx: -1.0, hDz: 0.42, cI: -0.9, cD: -0.9, cbx: 0.08 }),
 };
 
 // Expresiones: cejas (altura y giro), sonrisa (+ sonríe, − preocupa) y boca abierta.
@@ -155,6 +168,11 @@ export function crearPersonaje(nombre) {
       for (const sx of [-1, 1]) { const lado = esfera(0.36, pelo, 28, 18); lado.scale.set(0.55, 1.15, 0.95); lado.position.set(0.47 * sx, -0.08, -0.04); cabeza.add(lado); }
       const fl = esfera(0.42, pelo, 28, 18); fl.scale.set(1.35, 0.36, 0.62); fl.position.set(-0.1, 0.38, 0.28); fl.rotation.set(0.35, 0, 0.2); cabeza.add(fl);
       const atras = esfera(0.55, pelo); atras.scale.set(1.12, 1.05, 0.8); atras.position.set(0, -0.1, -0.26); cabeza.add(atras);
+    } else if (c.peinado === "rizos") {
+      // Pelo corto rizado (de peluquería): rizos por arriba, los lados y la nuca, sin moño
+      for (let fila = 0; fila < 3; fila++) for (let i = -3; i <= 3; i++) { if (fila === 2 && Math.abs(i) > 2) continue; const f = esfera(0.15 - fila * 0.01, pelo, 18, 12); f.position.set(i * 0.15 + (fila % 2) * 0.07, 0.36 + fila * 0.14 - Math.abs(i) * 0.03, 0.4 - fila * 0.2 - Math.abs(i) * 0.05); cabeza.add(f); }
+      for (let k = 0; k < 16; k++) { const a = (k / 15) * Math.PI * 1.3 - Math.PI * 0.15, f = esfera(0.15, pelo, 18, 12); f.position.set(Math.cos(a) * 0.6, 0.1 + 0.07 * Math.sin(k * 1.9), -Math.sin(a) * 0.47 - 0.06); cabeza.add(f); }
+      for (let k = 0; k < 7; k++) { const a = (k / 6) * Math.PI, f = esfera(0.16, pelo, 18, 12); f.position.set(Math.cos(a) * 0.42, 0.48 + 0.05 * Math.sin(k * 2.3), -Math.sin(a) * 0.32 - 0.12); cabeza.add(f); }
     } else {
     const mono = esfera(0.25, pelo); mono.position.set(0, 0.55, -0.3); cabeza.add(mono);
     const goma = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.035, 10, 24), mat(c.goma || "#c24b43", 0.5))); goma.position.set(0, 0.42, -0.24); goma.rotation.x = 1.0; cabeza.add(goma);
@@ -245,12 +263,39 @@ export function crearPersonaje(nombre) {
     const hundido = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.5, 32, 10, 0, Math.PI * 2, 0, Math.PI * 0.25), paja)); hundido.scale.set(1, 0.25, 0.92); hundido.position.y = 0.38; sp.add(hundido);
     const cintaS = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.585, 0.6, 0.1, 40), mat("#2b2f36", 0.6))); cintaS.position.y = 0.07; sp.add(cintaS);
     gorros.paja = sp;
+    // 20-12-2026 · Gorro de lana con vuelta y pompón (color: c.lana)
+    const lanaM = new THREE.MeshStandardMaterial({ color: c.lana || "#c24b43", roughness: 0.95, bumpMap: punto(), bumpScale: 1.5 });
+    const la = new THREE.Group(); la.position.set(0, 0.12, -0.02); la.rotation.set(-0.16, 0, 0.04); cabeza.add(la);
+    const copaL = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.645, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.55), lanaM)); copaL.scale.set(1, 1.02, 0.98); la.add(copaL);
+    const vuelta = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.665, 0.672, 0.2, 40), lanaM)); vuelta.position.y = 0.0; la.add(vuelta);
+    const pompon = esfera(0.16, mat("#f4efe4", 1), 20, 14); pompon.position.y = 0.69; la.add(pompon);
+    gorros.lana = la;
     for (const k in gorros) gorros[k].visible = false;
+  }
+  // 20-12-2026 · Bufanda de lana con rayas (color: c.bufanda), visible por escena con `bufanda: true`
+  const bufanda = new THREE.Group(); bufanda.visible = false; torso.add(bufanda);
+  {
+    const cv = document.createElement("canvas"); cv.width = 64; cv.height = 256; const x = cv.getContext("2d");
+    x.fillStyle = c.bufanda || "#c24b43"; x.fillRect(0, 0, 64, 256); x.fillStyle = "rgba(255,255,255,0.75)"; for (let y = 20; y < 256; y += 64) x.fillRect(0, y, 64, 14);
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+    const bm = new THREE.MeshStandardMaterial({ map: tx, roughness: 0.95, bumpMap: punto(), bumpScale: 1.4 });
+    const vuelta = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.25, 0.1, 14, 32), bm)); vuelta.rotation.x = Math.PI / 2 - 0.12; vuelta.scale.set(1, 0.92, 1.25); vuelta.position.set(0, 1.0, 0.02); bufanda.add(vuelta);
+    const caida = caja2(0.2, 0.62, 0.06, bm); caida.position.set(0.17, 0.66, 0.44); caida.rotation.set(-0.12, 0, 0.1); bufanda.add(caida);
+    const caida2 = caja2(0.19, 0.42, 0.06, bm); caida2.position.set(0.02, 0.76, 0.47); caida2.rotation.set(-0.16, 0, -0.08); bufanda.add(caida2);
+  }
+  // 20-12-2026 · Delantal (color: c.delantal) con bolsillo y lazo
+  if (c.delantal) {
+    const dm = mat(c.delantal, 0.9);
+    const pecho = caja2(0.56, 0.62, 0.03, dm); pecho.position.set(0, 0.48, 0.47); pecho.rotation.x = -0.06; torso.add(pecho);
+    const falda = caja2(0.82, 0.68, 0.03, dm); falda.position.set(0, -0.06, 0.6); falda.rotation.x = -0.3; torso.add(falda);
+    const bolsillo = caja2(0.36, 0.2, 0.02, mat(new THREE.Color(c.delantal).multiplyScalar(0.9), 0.9)); bolsillo.position.set(0, -0.14, 0.64); bolsillo.rotation.x = -0.3; torso.add(bolsillo);
+    const cinta = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.025, 8, 40), dm)); cinta.rotation.x = Math.PI / 2; cinta.scale.set(1, 0.86, 1); cinta.position.y = 0.22; torso.add(cinta);
+    for (const sx of [-1, 1]) { const ti = caja2(0.05, 0.5, 0.02, dm); ti.position.set(0.22 * sx, 0.9, 0.3); ti.rotation.set(-0.5, 0, -0.35 * sx); torso.add(ti); }
   }
 
   const escala = c.escala || (c.nino ? 0.56 : 1);
   if (escala !== 1) { cadera.scale.setScalar(escala); cadera.position.y *= escala; }
-  return { nombre, raiz, cadera, torso, cabeza, piernas, bI, bD, ojos, cejas, boca, sonrisa, abierta, cfg: c, gorros, escala };
+  return { nombre, raiz, cadera, torso, cabeza, piernas, bI, bD, ojos, cejas, boca, sonrisa, abierta, cfg: c, gorros, escala, bufanda };
 }
 
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -260,6 +305,7 @@ const suave = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * 
 export function aplicar(p, pose, cara, t, extra = {}) {
   const gorro = extra.gorro !== undefined ? extra.gorro : p.cfg.gorro;
   for (const k in p.gorros) p.gorros[k].visible = k === gorro;
+  if (p.bufanda) p.bufanda.visible = !!extra.bufanda;
   const sem = { rosa: 0, luis: 1.7, sargento: 3.1, paco: 4.4 }[p.nombre] ?? [...p.nombre].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) % 997, 7) / 97;
   const respira = Math.sin(t * 2.1 + sem);
   p.torso.scale.set(1, 1 + 0.012 * respira, 1);
