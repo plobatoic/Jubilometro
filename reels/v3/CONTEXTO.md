@@ -85,7 +85,15 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
   - Pueblo con la «2ª vivienda» prohibida y el ayuntamiento con el recibo de la plusvalía.
   - Pregunta sentado en una caja de mudanza; cierre al atardecer con Javi y Marta, la pareja joven que compra.
   - Música «a». Guion recortado a 95 palabras para bajar de 45 s.
-- Siguiente: 05-subida-enero, otra vez con decorados y muñecos nuevos (distintos a la mili, el plus por hijos y vender casa). Esperar a que el usuario lo pida.
+- **20-12-2026 · 05-subida-enero HECHO, pendiente de que el usuario lo evalúe** → `subir/2026-12-nuevos/2026-12-28-subida-enero.mp4` (39,6 s, 9,3 MB, −14,3 LUFS, pico −1,4). Todo nuevo:
+  - Gancho en la plaza en Nochevieja: Luis y Encarna (su mujer) brindan con cava bajo el reloj y los fuegos artificiales.
+  - Calle nevada: Luis lee «LAS PENSIONES SUBEN UN 3,5 %» en el quiosco de Ramón.
+  - Mercado: Lola, la frutera, con la pizarra de precios clavada en la fruta (+35 € / +70 €) y el carro de cuadros de Luis.
+  - Feria con noria: Luis da con el mazo y el disco del medidor sube a +8,8 % (mínima sin cónyuge); luego Encarna toca la campana: «¡DING!» y confeti con 1.434,90 €.
+  - Cajero del banco nevado que da la pensión de enero, pregunta en la churrería con chocolate y cierre en la plaza brindando.
+  - Música «c». Guion de 83 palabras (cifra en la primera frase, «cónyuge a cargo» como en la ley).
+  - Voz: se alargó 0,3 s la pausa de «Con dos mil, setenta» (con música Whisper oía «2070»). Mirar siempre las pausas entre cifras seguidas.
+- Siguiente: esperar la evaluación del 05. Queda el cambio «de la voz» del 01-treinta-anos, sin concretar.
 
 ### Motor 3D: lo que hay (19-12-2026)
 - **Decorados** (`animacion.set`): `salon`, `oficina`, `cuartel` (patio con muro, puerta «CUARTEL», garita, banderín que ondea, barracón), `plato` (plató de tele marino con foco y luces; `tono: [fondo, suelo, aro]` para recolorearlo), `parque` (césped, camino, banco, árboles, farola, ciudad al fondo). Todos en `herramientas/reels/3d/escenarios.js`.
