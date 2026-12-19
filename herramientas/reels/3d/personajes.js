@@ -29,6 +29,16 @@ export const REPARTO = {
   // gafas null = sin gafas; gorro = el que lleva por defecto (se puede cambiar por escena con `gorro` en el actor).
   sargento: { tipo: "hombre", piel: "#e9b08a", mejillas: "#e08a72", pelo: "#3a2c24", peinado: "corto", ropa: "#5f6b3a", ropa2: "#4b5530", cuello: "#d8d0a8", zapato: "#1d1a18", gafas: null, iris: "#3b2a1e", bigote: true, gorro: "plato", liso: true },
   paco: { tipo: "hombre", piel: "#f0c19c", mejillas: "#ec9c86", pelo: "#efeee9", peinado: "lleno", ropa: "#3f7a6a", ropa2: "#6b5a48", cuello: "#fbf6ee", zapato: "#3a2a20", gafas: null, iris: "#4a6a8a", bigote: false, gorro: "boina" },
+  // 19-12-2026 (reel del plus por hijos): familia nueva. Carmen (madre y abuela, pelo blanco, pamela en la playa),
+  // Manolo (su marido, pelo canoso, sombrero de paja), Elena (funcionaria de la Seguridad Social) y cuatro niños.
+  // nino: true = muñeco de niño (más pequeño y sin arrugas).
+  carmen: { tipo: "mujer", piel: "#f1c6a3", mejillas: "#ef9884", pelo: "#ebe7e1", ropa: "#2a9d8f", ropa2: "#27476e", cuello: "#fdf8f0", zapato: "#8a5a3a", gafas: null, iris: "#5a3f2a", goma: "#f4a261" },
+  manolo: { tipo: "hombre", piel: "#dcae8a", mejillas: "#d98f78", pelo: "#9a948c", peinado: "corto", ropa: "#d9644a", ropa2: "#d8c8a8", cuello: "#fdf8f0", zapato: "#6b4a33", gafas: null, iris: "#3f5a3a", bigote: false },
+  elena: { tipo: "mujer", piel: "#e9b896", mejillas: "#e5927e", pelo: "#3a2418", ropa: "#1f5fa8", ropa2: "#2b2f36", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#2f3540", iris: "#3b2a1e", goma: "#1f5fa8" },
+  lucas: { tipo: "hombre", nino: true, piel: "#f3cba9", mejillas: "#f29a8a", pelo: "#6a4426", peinado: "corto", ropa: "#ef8a3c", ropa2: "#2f6fdb", cuello: "#ffffff", zapato: "#e04a4a", gafas: null, iris: "#5a3a22" },
+  lucia: { tipo: "mujer", nino: true, piel: "#f3cba9", mejillas: "#f29a8a", pelo: "#9a5d2c", ropa: "#f28bb0", ropa2: "#d9497f", cuello: "#ffffff", zapato: "#ffffff", gafas: null, iris: "#3f6a8a", goma: "#ffd166" },
+  mateo: { tipo: "hombre", nino: true, piel: "#e2b48e", mejillas: "#e08f7c", pelo: "#e3bc6a", peinado: "lleno", ropa: "#ffd166", ropa2: "#3a86ff", cuello: "#ffffff", zapato: "#2a9d8f", gafas: null, iris: "#4a7a5a" },
+  sofia: { tipo: "mujer", nino: true, piel: "#e2b48e", mejillas: "#e08f7c", pelo: "#2e1d14", ropa: "#7fc8e8", ropa2: "#7b5ea7", cuello: "#ffffff", zapato: "#f28bb0", gafas: null, iris: "#3b2a1e", goma: "#e05a6a" },
 };
 
 // Ángulos de cada pose: hombros (x adelante, z hacia fuera), codos (x), cabeza y torso.
@@ -132,7 +142,7 @@ export function crearPersonaje(nombre) {
     casco.scale.set(1, 1, 0.98); casco.position.set(0, 0.03, -0.05); casco.rotation.x = -0.22; cabeza.add(casco);
     const nuca = esfera(0.55, pelo); nuca.scale.set(1.08, 0.95, 0.7); nuca.position.set(0, -0.08, -0.22); cabeza.add(nuca);
     const mono = esfera(0.25, pelo); mono.position.set(0, 0.55, -0.3); cabeza.add(mono);
-    const goma = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.035, 10, 24), mat("#c24b43", 0.5))); goma.position.set(0, 0.42, -0.24); goma.rotation.x = 1.0; cabeza.add(goma);
+    const goma = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.035, 10, 24), mat(c.goma || "#c24b43", 0.5))); goma.position.set(0, 0.42, -0.24); goma.rotation.x = 1.0; cabeza.add(goma);
     // Permanente: dos filas de rizos que tapan la frente y rizos por los lados y la nuca
     for (let i = -3; i <= 3; i++) { const f = esfera(0.14, pelo, 20, 14); f.scale.set(1.1, 0.8, 0.85); f.position.set(i * 0.135, 0.36 - Math.abs(i) * 0.035, 0.44 - Math.abs(i) * 0.06); cabeza.add(f); }
     for (let i = -2; i <= 2; i++) { const f = esfera(0.13, pelo, 20, 14); f.position.set(i * 0.16 + 0.08, 0.5 - Math.abs(i) * 0.03, 0.34 - Math.abs(i) * 0.05); cabeza.add(f); }
@@ -160,9 +170,9 @@ export function crearPersonaje(nombre) {
     const pupila = new THREE.Mesh(new THREE.SphereGeometry(0.03, 20, 14), oscuro); pupila.scale.set(1, 1, 0.3); pupila.position.z = 0.088; ojo.add(pupila);
     const brillo = new THREE.Mesh(new THREE.SphereGeometry(0.016, 12, 8), new THREE.MeshBasicMaterial({ color: "#ffffff" })); brillo.position.set(0.022, 0.026, 0.094); ojo.add(brillo);
     // Párpado de arriba, algo caído: mirada de abuelo
-    const parp = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.1, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.3), piel)); parp.rotation.x = -0.15; parp.position.set(0.19 * s, 0.045, 0.47); cabeza.add(parp);
+    if (!c.nino) { const parp = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.1, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.3), piel)); parp.rotation.x = -0.15; parp.position.set(0.19 * s, 0.045, 0.47); cabeza.add(parp); }
     // Patas de gallo
-    for (const k of [0, 1]) { const ar = new THREE.Mesh(new THREE.TorusGeometry(0.05 + k * 0.025, 0.006, 6, 12, Math.PI * 0.5), mat(new THREE.Color(c.piel).multiplyScalar(0.62), 0.7)); ar.position.set(0.3 * s, 0.03, 0.47 - k * 0.02); ar.rotation.set(0, s * 0.9, s > 0 ? -Math.PI * 0.25 : Math.PI * 0.75); cabeza.add(ar); }
+    if (!c.nino) for (const k of [0, 1]) { const ar = new THREE.Mesh(new THREE.TorusGeometry(0.05 + k * 0.025, 0.006, 6, 12, Math.PI * 0.5), mat(new THREE.Color(c.piel).multiplyScalar(0.62), 0.7)); ar.position.set(0.3 * s, 0.03, 0.47 - k * 0.02); ar.rotation.set(0, s * 0.9, s > 0 ? -Math.PI * 0.25 : Math.PI * 0.75); cabeza.add(ar); }
     const ceja = capsula(c.tipo === "hombre" ? 0.04 : 0.025, 0.12, mat(new THREE.Color(c.pelo).multiplyScalar(c.tipo === "hombre" ? 0.85 : 0.72), 0.8)); ceja.rotation.z = Math.PI / 2;
     const cg = new THREE.Group(); cg.position.set(0.19 * s, 0.24, 0.53); cg.add(ceja); cg.userData.s = s; cabeza.add(cg); cejas.push(cg);
     const mej = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 12), mat(c.mejillas, 0.9)); mej.scale.set(1, 0.6, 0.25); mej.position.set(0.31 * s, -0.12, 0.49); cabeza.add(mej);
@@ -174,7 +184,7 @@ export function crearPersonaje(nombre) {
   const nariz = esfera(0.075, mat(new THREE.Color(c.piel).multiplyScalar(0.93), 0.55), 20, 14); nariz.position.set(0, -0.06, 0.58); cabeza.add(nariz);
   if (c.bigote) for (const s of [-1, 1]) { const big = esfera(0.075, pelo, 20, 14); big.scale.set(1.35, 0.6, 0.6); big.position.set(0.075 * s, -0.165, 0.565); big.rotation.z = -0.3 * s; cabeza.add(big); }
   // Surco de la sonrisa
-  for (const s of [-1, 1]) { const surco = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.006, 6, 14, Math.PI * 0.35), mat(new THREE.Color(c.piel).multiplyScalar(0.66), 0.7)); surco.position.set(0.1 * s, -0.17, 0.53); surco.rotation.set(0, 0, s > 0 ? -0.35 : Math.PI - 0.35 + 0.7); cabeza.add(surco); }
+  if (!c.nino) for (const s of [-1, 1]) { const surco = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.006, 6, 14, Math.PI * 0.35), mat(new THREE.Color(c.piel).multiplyScalar(0.66), 0.7)); surco.position.set(0.1 * s, -0.17, 0.53); surco.rotation.set(0, 0, s > 0 ? -0.35 : Math.PI - 0.35 + 0.7); cabeza.add(surco); }
   const boca = new THREE.Group(); boca.position.set(0, c.bigote ? -0.29 : -0.25, 0.535); cabeza.add(boca);
   const sonrisa = new THREE.Mesh(new THREE.TorusGeometry(0.09, 0.018, 8, 24, Math.PI), mat("#7a2a2a", 0.5)); sonrisa.rotation.z = Math.PI; boca.add(sonrisa);
   const abierta = new THREE.Mesh(new THREE.SphereGeometry(0.085, 24, 16), mat("#6e1f22", 0.5)); abierta.scale.set(1, 0.01, 0.4); boca.add(abierta);
@@ -204,10 +214,27 @@ export function crearPersonaje(nombre) {
     const pano = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.66, 40, 24), mat("#2b3440", 0.95))); pano.scale.set(1, 0.3, 1); bo.add(pano);
     const rabito = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.03, 0.09, 8), mat("#2b3440", 0.95))); rabito.position.y = 0.22; bo.add(rabito);
     gorros.boina = bo;
+    // 19-12-2026 · Pamela de paja con cinta (Carmen en la playa) y sombrero de paja con cinta oscura (Manolo)
+    const texPaja = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 256; const x = cv.getContext("2d"); x.fillStyle = "#e8cf8f"; x.fillRect(0, 0, 256, 256); for (let i = 0; i < 256; i += 8) { x.fillStyle = "rgba(150,110,50,0.25)"; x.fillRect(0, i, 256, 3); x.fillStyle = "rgba(255,245,210,0.35)"; x.fillRect(i, 0, 2, 256); } const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(6, 3); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+    const paja = new THREE.MeshStandardMaterial({ map: texPaja, roughness: 0.9, side: THREE.DoubleSide });
+    const pa = new THREE.Group(); pa.position.set(0, 0.42, -0.04); pa.rotation.set(-0.14, 0, 0.06); cabeza.add(pa);
+    const ala = sombra(new THREE.Mesh(new THREE.CylinderGeometry(1.08, 1.12, 0.03, 48), paja)); ala.position.y = 0.02; pa.add(ala);
+    const copaP = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.66, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.5), paja)); copaP.scale.set(1, 0.78, 1); pa.add(copaP);
+    const cintaP = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.665, 0.665, 0.13, 40, 1, true), mat(c.goma || "#e05a6a", 0.6))); cintaP.position.y = 0.09; cintaP.material.side = THREE.DoubleSide; pa.add(cintaP);
+    const lazo = esfera(0.12, mat(c.goma || "#e05a6a", 0.6), 16, 12); lazo.scale.set(1.4, 0.8, 0.6); lazo.position.set(0.5, 0.1, -0.42); pa.add(lazo);
+    gorros.pamela = pa;
+    const sp = new THREE.Group(); sp.position.set(0, 0.5, -0.02); sp.rotation.set(-0.1, 0, -0.05); cabeza.add(sp);
+    const alaS = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.86, 0.9, 0.03, 40), paja)); sp.add(alaS);
+    const copaS = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 0.42, 40), paja)); copaS.position.y = 0.21; copaS.scale.set(1, 1, 0.92); sp.add(copaS);
+    const hundido = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.5, 32, 10, 0, Math.PI * 2, 0, Math.PI * 0.25), paja)); hundido.scale.set(1, 0.25, 0.92); hundido.position.y = 0.38; sp.add(hundido);
+    const cintaS = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.585, 0.6, 0.1, 40), mat("#2b2f36", 0.6))); cintaS.position.y = 0.07; sp.add(cintaS);
+    gorros.paja = sp;
     for (const k in gorros) gorros[k].visible = false;
   }
 
-  return { nombre, raiz, cadera, torso, cabeza, piernas, bI, bD, ojos, cejas, boca, sonrisa, abierta, cfg: c, gorros };
+  const escala = c.escala || (c.nino ? 0.56 : 1);
+  if (escala !== 1) { cadera.scale.setScalar(escala); cadera.position.y *= escala; }
+  return { nombre, raiz, cadera, torso, cabeza, piernas, bI, bD, ojos, cejas, boca, sonrisa, abierta, cfg: c, gorros, escala };
 }
 
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -217,7 +244,7 @@ const suave = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * 
 export function aplicar(p, pose, cara, t, extra = {}) {
   const gorro = extra.gorro !== undefined ? extra.gorro : p.cfg.gorro;
   for (const k in p.gorros) p.gorros[k].visible = k === gorro;
-  const sem = { rosa: 0, luis: 1.7, sargento: 3.1, paco: 4.4 }[p.nombre] ?? 2.5;
+  const sem = { rosa: 0, luis: 1.7, sargento: 3.1, paco: 4.4 }[p.nombre] ?? [...p.nombre].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) % 997, 7) / 97;
   const respira = Math.sin(t * 2.1 + sem);
   p.torso.scale.set(1, 1 + 0.012 * respira, 1);
   p.torso.rotation.x = pose.tx + 0.015 * respira;

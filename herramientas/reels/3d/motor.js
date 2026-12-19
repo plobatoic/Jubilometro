@@ -7,7 +7,8 @@ import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { crearPersonaje, aplicar, POSES, CARAS, mezclarPose, mezclarCara, REPARTO } from "./personajes.js";
-import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello, cuartel, plato, parque, muroAnios, arcoMeta, confeti, senalAviso, fotoMili, cajaDespido } from "./escenarios.js";
+import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpeta, sello, cuartel, plato, parque, muroAnios, arcoMeta, confeti, senalAviso, fotoMili, cajaDespido,
+  playa, sillaPlaya, cajaFuerte, hucha, moneda, estacion, tren, panelSalidas, maleta, ventanilla, pantallaTurno, solicitud } from "./escenarios.js";
 
 const W = 1080, H = 1920;
 const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
@@ -18,6 +19,9 @@ const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60
   // y un suelo invisible que solo recoge las sombras, para que parezcan apoyados en el suelo del vídeo.
   // 19-12-2026: decorados nuevos (exteriores con cielo y el plató de televisión)
   cuartel: { x: 240, crear: cuartel, fondo: "#cfe5f5" }, plato: { x: 300, crear: plato, fondo: "#0d1830" }, parque: { x: 360, crear: parque, fondo: "#cfe5f5" },
+  // 19-12-2026 (plus por hijos): playa (tono: ["atardecer"] para el cierre), cámara acorazada, estación de tren y ventanilla
+  playa: { x: 420, crear: playa, fondo: "#bfe3f7" }, cajaFuerte: { x: 480, crear: cajaFuerte, fondo: "#2b3440" },
+  estacion: { x: 540, crear: estacion, fondo: "#cfe5f5" }, ventanilla: { x: 600, crear: ventanilla, fondo: "#eef2f5" },
   real: { x: 180, crear: () => { const g = new THREE.Group(); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo); return g; }, fondo: null } };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -72,6 +76,14 @@ window.__init3d = (datos) => {
       else if (p.tipo === "aviso") obj = senalAviso();
       else if (p.tipo === "foto") obj = fotoMili(p.texto);
       else if (p.tipo === "caja") obj = cajaDespido();
+      else if (p.tipo === "hucha") obj = hucha();
+      else if (p.tipo === "moneda") obj = moneda(p.texto, p.color);
+      else if (p.tipo === "tren") obj = tren();
+      else if (p.tipo === "panel") obj = panelSalidas(p.titulo, p.filas, p.alto);
+      else if (p.tipo === "maleta") obj = maleta();
+      else if (p.tipo === "turno") obj = pantallaTurno(p.de, p.a);
+      else if (p.tipo === "solicitud") obj = solicitud(p.texto);
+      else if (p.tipo === "silla") obj = sillaPlaya(p.color);
       obj.visible = false;
       if (p.pos) obj.position.set(ox + p.pos[0], p.pos[1], p.pos[2]);
       if (p.giro) obj.rotation.y = (p.giro * Math.PI) / 180;
@@ -132,7 +144,7 @@ window.__frame3d = (t) => {
   sol.position.set(ox + 4, 8, 6); sol.target.position.set(ox, 0, -1);
   const grupoSet = SETS[a.set || "salon"].g;
   if (grupoSet?.userData.anim) grupoSet.userData.anim(t);
-  if (grupoSet?.userData.tono) grupoSet.userData.tono(...(a.tono || ["#14213d"]));
+  if (grupoSet?.userData.tono) grupoSet.userData.tono(...(a.tono || grupoSet.userData.tonoBase || ["#14213d"]));
 
   // Actores
   for (const [n, spec] of Object.entries(a.actores || {})) {
@@ -156,7 +168,7 @@ window.__frame3d = (t) => {
 
   // Atrezo
   for (const p of e.props) {
-    const o = p.obj, dt = t - (p.t ?? t0);
+    const o = p.obj, dt = t - (p.t ?? t0) - (p.retraso || 0);
     if (p.tipo === "movil") {
       o.visible = true;
       const mano = actores[p.quien].bD.mano; mano.getWorldPosition(tmp);
@@ -200,6 +212,33 @@ window.__frame3d = (t) => {
         else o.rotation.y = ac.raiz.rotation.y;
       }
       const k = Math.min(1, dt / 0.35); o.scale.setScalar((p.escala || 1) * (0.6 + 0.4 * rebote(k)));
+    } else if (p.tipo === "hucha" || p.tipo === "silla") {
+      o.visible = true; if (p.tipo === "hucha") o.userData.actualizar(t, p.lluvias || []);
+    } else if (p.tipo === "moneda") {
+      if (dt < 0) continue;
+      o.visible = true;
+      if (p.quien) {
+        const ac = actores[p.quien]; ac.cabeza.getWorldPosition(tmp);
+        o.position.copy(tmp).add(new THREE.Vector3(0, p.sobre ?? (ac.escala * 0.62 + 0.55 * (p.escala || 1)), 0));
+      } else if (p.pos) o.position.set(e.ox + p.pos[0], p.pos[1], p.pos[2]);
+      o.position.y += 0.05 * Math.sin(t * 3 + (p.fase || 0));
+      o.lookAt(cam.position); o.rotateY(0.35 * Math.sin(t * 2.2 + (p.fase || 0)));
+      const sal = p.hasta?.t !== undefined ? 1 - clamp((t - p.hasta.t) / 0.3) : 1; if (sal <= 0) { o.visible = false; continue; }
+      o.scale.setScalar(Math.max(0.001, rebote(dt / 0.45) * sal) * (p.escala || 1));
+    } else if (p.tipo === "tren") {
+      o.visible = true; o.userData.actualizar(dt, p.dur);
+    } else if (p.tipo === "panel") {
+      o.visible = true; o.userData.actualizar(t, p.cuando?.t ?? t0, (p.filas || []).map((f) => f.t ?? 99));
+    } else if (p.tipo === "turno") {
+      o.visible = true; o.userData.poner(dt);
+    } else if (p.tipo === "maleta" || p.tipo === "solicitud") {
+      if (dt < 0) continue;
+      o.visible = true;
+      const ac = actores[p.quien], mano = (p.tipo === "maleta" ? ac.bI : ac.bD).mano.getWorldPosition(new THREE.Vector3());
+      o.position.copy(mano).add(v3(p.desplaza || (p.tipo === "maleta" ? [0, 0.02, 0] : [0, 0.32, 0.08])));
+      if (p.tipo === "maleta") o.rotation.y = ac.raiz.rotation.y + Math.PI / 2;
+      else { o.lookAt(cam.position); o.rotateX(p.inclina ?? -0.1); o.rotateZ(p.ladea ?? 0.08); }
+      o.scale.setScalar(p.escala || 1);
     } else if (p.tipo === "sello") {
       o.visible = dt > -0.9 && dt < 1.2;
       const baja = dt < 0 ? 1 - suave((dt + 0.6) / 0.6) : suave((dt - 0.3) / 0.6);

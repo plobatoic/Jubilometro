@@ -1,6 +1,7 @@
 # Encuadre de los reels 3D: proyecta muñecos y atrezo con la cámara del motor (fov 30, 9:16) y busca la cámara
 # más cercana con la que todo queda dentro (márgenes 4,5 %, pies visibles) y por debajo de los textos (techo).
-# Uso: adaptar el diccionario ESC con las cajas de cada escena; `python3 herramientas/reels/encuadre.py S2`.
+# Uso: adaptar el diccionario ESC con las cajas de cada escena; `python3 herramientas/reels/encuadre.py S2`,
+# o desde otro script: `sys.path.insert(0, 'herramientas/reels'); from encuadre import *; resuelve(MI_ESC)`.
 # Coordenadas relativas al decorado (sin el desplazamiento x del set). Muñeco de pie: ~3,15 de alto (3,4 con gorra).
 # Proyecta puntos clave de cada escena con la cámara del reel (fov 30, 9:16) y dice dónde caen en pantalla (0..1).
 import numpy as np, json, sys
@@ -33,16 +34,29 @@ def ok(cam, elems, techo, margen=0.045, suelo=0.975):
         a=proyecta(cam["pos"],cam["mira"],pts); x0,y0=a.min(0); x1,y1=a.max(0)
         if x0<margen or x1>1-margen or y1>suelo or y0<techo: return False
     return True
+def _proy(P, M, pts):
+    T=np.tan(np.radians(FOV/2)); f=M-P; f=f/np.linalg.norm(f,axis=1,keepdims=True)
+    r=np.cross(f,[0,1,0]); r=r/np.linalg.norm(r,axis=1,keepdims=True); u=np.cross(r,f)
+    v=pts[None,:,:]-P[:,None,:]; z=np.einsum('nmk,nk->nm',v,f)
+    return (np.einsum('nmk,nk->nm',v,r)/(z*T*AS)+1)/2, (1-np.einsum('nmk,nk->nm',v,u)/(z*T))/2, z
+def _evalua(P, M, elems, techo, margen=0.045, suelo=0.975):
+    bien=np.ones(len(P),bool); izq=np.full(len(P),9.); der=np.full(len(P),-9.)
+    for pts in elems.values():
+        X,Y,Z=_proy(P,M,np.array(pts,float)); x0=X.min(1); x1=X.max(1)
+        bien&=(x0>=margen)&(x1<=1-margen)&(Y.max(1)<=suelo)&(Y.min(1)>=techo)&(Z.min(1)>0.5)
+        izq=np.minimum(izq,x0); der=np.maximum(der,x1)
+    return bien, np.abs(izq-(1-der))
 def busca(elems, techo, zc=0.3, cx0=0.0):
-    mejor=None
-    for z in np.arange(8.0,18.01,0.1):
-        cands=[]
-        for cx,cy,mx,my in itertools.product(np.arange(cx0-1.2,cx0+1.21,0.2),np.arange(1.6,3.61,0.2),np.arange(cx0-1.0,cx0+1.01,0.1),np.arange(2.4,4.21,0.1)):
-            h={"pos":[cx,cy,z],"mira":[mx,my,zc]}
-            d={"pos":[cx+0.25,cy+0.05,z+1.0],"mira":[mx+0.1,my+0.05,zc]}
-            if ok(h,elems,techo) and ok(d,elems,techo): cands.append((desequilibrio(h,elems)+desequilibrio(d,elems),h,d))
-        if cands:
-            cands.sort(key=lambda c:c[0]); return z,cands[0][1],cands[0][2]
+    # 19-12-2026: vectorizado con numpy (todas las cámaras de cada distancia a la vez); mismas reglas que ok()
+    C=np.array(list(itertools.product(np.arange(cx0-1.2,cx0+1.21,0.2),np.arange(1.6,3.61,0.2),np.arange(cx0-1.0,cx0+1.01,0.1),np.arange(2.4,4.21,0.1))))
+    for z in np.arange(8.0,20.01,0.1):
+        P=np.c_[C[:,0],C[:,1],np.full(len(C),z)]; M=np.c_[C[:,2],C[:,3],np.full(len(C),zc)]
+        o1,d1=_evalua(P,M,elems,techo); o2,d2=_evalua(P+[0.25,0.05,1.0],M+[0.1,0.05,0],elems,techo); o=o1&o2
+        if o.any():
+            i=int(np.argmin(np.where(o,d1+d2,9e9)))
+            h={"pos":[float(v) for v in P[i]],"mira":[float(v) for v in M[i]]}
+            d={"pos":[h["pos"][0]+0.25,h["pos"][1]+0.05,h["pos"][2]+1.0],"mira":[h["mira"][0]+0.1,h["mira"][1]+0.05,zc]}
+            return z,h,d
     return None
 def desequilibrio(cam,elems):
     a=np.vstack([proyecta(cam["pos"],cam["mira"],p) for p in elems.values()]); return abs(a[:,0].min()-(1-a[:,0].max()))
@@ -57,9 +71,12 @@ ESC={
  "S8":({"luis":muneco(-0.6,-0.78,3.15,0.75,True),"paco":muneco(0.78,-0.78,3.3,0.75,True),"banco":caja(-1.3,1.3,0,1.3,-1.4,-0.5),"globo":caja(-0.1,0.55,2.6,3.55,-0.6,-0.4)},0.38,-0.6,0.1),
  "S9":({"luis":muneco(-0.8,0.7,3.4,0.85),"paco":muneco(0.85,0.5,3.4,0.8)},0.53,0.3,0.0),
 }
-sel=sys.argv[1:] or list(ESC)
-for k in sel:
-    el,techo,zc,cx0=ESC[k]; r=busca(el,techo,zc,cx0)
-    if not r: print(k,"SIN SOLUCIÓN"); continue
-    z,h,d=r; print(k, "hasta", [round(v,2) for v in h["pos"]], [round(v,2) for v in h["mira"]], "desde", [round(v,2) for v in d["pos"]], [round(v,2) for v in d["mira"]])
-    informe(k,{"desde":d,"hasta":h},el)
+def resuelve(ESC, sel=None):
+    """Busca y escribe la cámara de cada escena. Otro reel puede importar este módulo y pasarle su propio ESC."""
+    for k in (sel or list(ESC)):
+        el,techo,zc,cx0=ESC[k]; r=busca(el,techo,zc,cx0)
+        if not r: print(k,"SIN SOLUCIÓN"); continue
+        z,h,d=r; print(k, "hasta", [round(v,2) for v in h["pos"]], [round(v,2) for v in h["mira"]], "desde", [round(v,2) for v in d["pos"]], [round(v,2) for v in d["mira"]])
+        print(f'  {k}: {{ desde: {{ pos: {[round(v,2) for v in d["pos"]]}, mira: {[round(v,2) for v in d["mira"]]} }}, hasta: {{ pos: {[round(v,2) for v in h["pos"]]}, mira: {[round(v,2) for v in h["mira"]]} }} }},')
+        informe(k,{"desde":d,"hasta":h},el)
+if __name__ == "__main__": resuelve(ESC, sys.argv[1:])
