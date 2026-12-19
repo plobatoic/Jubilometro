@@ -16,3 +16,4 @@ reels/v3/**/.comp
 reels/v3/**/.previa/
 # Máster sin comprimir de los reels de dibujos (pesa >100 MB por el grano); el bueno está en subir/
 reels/v3/**/*-dibujos/reel.mp4
+__pycache__/
