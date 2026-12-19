@@ -74,7 +74,7 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 
 ### Estado 19-12-2026 · vuelta al formato de siempre (muñecos 3D)
 - El usuario dio por bueno el reel retro 06, pero **no le gusta el formato dibujos retro**: quiere el de siempre, **muñecos 3D con el mismo abuelo (Luis)**. No hacer más reels retro salvo que lo pida (el motor queda en el repo).
-- La mili se hace con `s5/02-la-mili` (3D) → `subir/2026-12-nuevos/2026-12-25-la-mili.mp4`; sustituye al 06-mili-dibujos. Primera versión (salón/oficina) gustó pero «se parece a los de antes»: rehecha con la misma voz en cuartel (Luis con gorro de recluta y el sargento), plató con el muro de 35 años y el ladrillo de la mili, parque con arco de meta, señal de aviso y Paco en el banco. Al usuario le gustó mucho; pidió mejor encuadre → cámaras recalculadas con `encuadre.py`. Pendiente de aprobación.
+- La mili se hace con `s5/02-la-mili` (3D) → `subir/2026-12-nuevos/2026-12-25-la-mili.mp4`; sustituye al 06-mili-dibujos. Primera versión (salón/oficina) gustó pero «se parece a los de antes»: rehecha con la misma voz en cuartel (Luis con gorro de recluta y el sargento), plató con el muro de 35 años y el ladrillo de la mili, parque con arco de meta, señal de aviso y Paco en el banco. Al usuario le gustó mucho; pidió mejor encuadre → cámaras recalculadas con `encuadre.py`. **APROBADO por el usuario el 19-12-2026** (versión ef68f8c).
 - Regla para los próximos: si el titular del gancho ocupa 3 líneas, revisar en la previa que la cifra no pise la cara (subir `mira` de la cámara o acortar el titular).
 - Siguen pendientes en 3D: 03-plus-hijos, 04-vender-casa, 05-subida-enero (uno a uno, con aprobación). Reel 01-treinta-anos: el usuario quiere algún cambio «de la voz», sin concretar.
 
