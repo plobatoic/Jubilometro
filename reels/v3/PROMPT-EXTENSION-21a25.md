@@ -1,163 +1,250 @@
-# Programar la semana del 21 al 25-12-2026 (5 reels)
+# Programar la semana del 21 al 25-12-2026 (5 reels) · versión optimizada por red
 
 Copia en la extensión todo lo que hay debajo de la línea. Los vídeos están en `reels/v3/subir/2026-12-nuevos/`. Todos pesan menos de 10 MB y duran menos de 45 s.
+
+Cómo está optimizado cada texto:
+- **TikTok:** pie corto con las palabras que la gente busca, porque TikTok funciona como buscador.
+- **Instagram:** la primera línea (lo que se ve antes de «más») lleva la palabra clave y la cifra. Debajo va la lista con los datos y una llamada a guardar y compartir.
+- **Facebook:** cifra delante, una pregunta y solo 2 hashtags. Es lo que funcionó tras la caída de alcance del 16 al 18 de diciembre.
+- **YouTube:** título de menos de 70 caracteres con la búsqueda principal al principio, y descripción con palabras clave.
+- **X:** texto de menos de 280 caracteres, con 1 hashtag.
+- **Comentario fijado** en TikTok, Instagram y YouTube, con una pregunta fácil de contestar, para arrancar los comentarios.
+- **Nochebuena (24) y Navidad (25):** la tarde-noche se va en cenas y comidas familiares, así que esos dos días se publica a mediodía.
 
 ---
 
 Eres mi asistente de publicación en redes de Jubilómetro. Tienes que PROGRAMAR 5 reels en mis cuentas. Ya he quitado lo que estaba programado antes: no borres nada.
 
 ## CÓMO TRABAJAR: RED POR RED
-Ve en este orden y no empieces una red hasta terminar la anterior:
-1. TikTok, a las 17:00
-2. YouTube Shorts, a las 18:00
-3. Instagram (Reels), a las 19:00
-4. Facebook (Reels de la página), a las 19:45
-5. X, a las 19:45
+Ve en este orden y no empieces una red hasta terminar la anterior: 1. TikTok · 2. YouTube Shorts · 3. Instagram (Reels) · 4. Facebook (Reels de la página) · 5. X.
 
-Todas las horas son de España (Europe/Madrid).
+## HORARIOS (hora de España, Europe/Madrid)
+| Día | Archivo | TikTok | YouTube | Instagram | Facebook | X |
+|---|---|---|---|---|---|---|
+| Lun 21-12-2026 | 2026-12-21-lunes-treinta-anos.mp4 | 17:00 | 18:00 | 19:00 | 19:45 | 19:45 |
+| Mar 22-12-2026 | 2026-12-22-martes-la-mili.mp4 | 17:00 | 18:00 | 19:00 | 19:45 | 19:45 |
+| Mié 23-12-2026 | 2026-12-23-miercoles-plus-hijos.mp4 | 17:00 | 18:00 | 19:00 | 19:45 | 19:45 |
+| Jue 24-12-2026 (Nochebuena) | 2026-12-24-jueves-vender-casa.mp4 | 12:00 | 12:15 | 12:30 | 12:45 | 12:45 |
+| Vie 25-12-2026 (Navidad) | 2026-12-25-viernes-subida-enero.mp4 | 11:00 | 11:15 | 11:30 | 11:45 | 11:45 |
 
 ## ANTES DE PROGRAMAR EN CADA RED: EVITA DUPLICADOS
 - Abre la lista de publicaciones PROGRAMADAS de esa red.
 - Si un reel ya está (mismo día o mismo texto), no lo vuelvas a subir: márcalo como «ya estaba».
 
-## CALENDARIO
-| Día | Archivo |
-|---|---|
-| Lunes 21-12-2026 | 2026-12-21-lunes-treinta-anos.mp4 |
-| Martes 22-12-2026 | 2026-12-22-martes-la-mili.mp4 |
-| Miércoles 23-12-2026 | 2026-12-23-miercoles-plus-hijos.mp4 |
-| Jueves 24-12-2026 | 2026-12-24-jueves-vender-casa.mp4 |
-| Viernes 25-12-2026 | 2026-12-25-viernes-subida-enero.mp4 |
-
-## QUÉ TEXTO VA EN CADA RED
-- **TikTok e Instagram:** el PIE completo + HASHTAGS IG/TIKTOK.
-- **Facebook:** el PIE completo + HASHTAGS FB (solo 2).
-- **YouTube Shorts:** TÍTULO YT en el título; PIE + HASHTAGS YT en la descripción. Marca «No, no es contenido para niños».
-- **X:** el TEXTO X tal cual (ya cabe en 280 caracteres).
+## QUÉ PONER EN CADA RED
+- **TikTok:** el texto «TIKTOK». Si la herramienta deja programar un comentario, programa también el «COMENTARIO FIJADO»; si no, apúntamelo en la tabla final para fijarlo yo.
+- **YouTube Shorts:** «TÍTULO YT» en el título y «DESCRIPCIÓN YT» en la descripción. Marca «No, no es contenido para niños». Categoría «Formación». Comentario fijado como en TikTok.
+- **Instagram:** el texto «INSTAGRAM». Activa «Compartir también en el feed». Comentario fijado como en TikTok.
+- **Facebook:** el texto «FACEBOOK».
+- **X:** el texto «X» tal cual.
 
 No cambies los textos, no pongas «enlace en la bio» y deja la portada que proponga la red.
 
 ---
 
 ### 1 · Lunes 21-12 · 30 años cotizados
-**TÍTULO YT:** Con 30 años cotizados NO cobras el 100 % de tu pensión (y desde enero, menos)
 
-**PIE:**
-Con 30 años cotizados no cobras el 100 % de tu pensión: cobras el 85,18 % si te jubilas en 2026.
-Y si te jubilas desde el 1 de enero de 2027, se queda en el 84,20 %.
+**TIKTOK:**
+Con 30 años cotizados no cobras el 100 % de tu pensión 😳 Cobras el 85,18 %, y desde enero el 84,20 %. ¿Cuántos años llevas tú? #jubilacion #pension #añoscotizados #seguridadsocial #pensiones2027
+
+**INSTAGRAM:**
+Años cotizados y pensión: con 30 años NO cobras el 100 % 👇
+
+Si te jubilas en 2026 → 85,18 % de tu base reguladora.
+Si te jubilas desde el 1 de enero de 2027 → 84,20 %.
 
 📌 Ejemplo con una base reguladora de 1.500 €:
 · Jubilado en 2026: 1.278 € al mes
 · Jubilado en 2027: 1.263 € al mes
 
-Con 15 años empiezas en el 50 % y cada mes de más suma.
+Con 15 años empiezas en el 50 % y cada mes cotizado de más suma.
 
-¿Cuántos años llevas cotizados tú? Te leo en comentarios 👇
-Calcula tu caso gratis en jubilometro.com. Guárdatelo.
+💬 ¿Cuántos años llevas cotizados tú?
+🔖 Guárdatelo y pásaselo a quien esté cerca de jubilarse.
+Calcula tu caso gratis en jubilometro.com
 
-**HASHTAGS IG/TIKTOK:** #jubilacion #pension #seguridadsocial #añoscotizados #jubilometro
-**HASHTAGS FB:** #jubilacion #pension
-**HASHTAGS YT:** #shorts #jubilacion #pension
+#jubilacion #pension #añoscotizados #seguridadsocial #pensiones2027
 
-**TEXTO X:** Con 30 años cotizados no cobras el 100 % de tu pensión: el 85,18 % si te jubilas en 2026 y el 84,20 % desde enero. Con una base de 1.500 €: 1.278 € frente a 1.263 € al mes. ¿Cuántos años llevas tú? jubilometro.com #jubilacion
+**FACEBOOK:**
+85,18 %. Eso es lo que cobras con 30 años cotizados si te jubilas este año, no el 100 %. Y desde enero, el 84,20 %.
+Con una base de 1.500 €: 1.278 € al mes en 2026 y 1.263 € en 2027.
+¿Cuántos años llevas cotizados tú?
+Calcula tu caso en jubilometro.com
+#jubilacion #pension
+
+**TÍTULO YT:** Años cotizados: con 30 años NO cobras el 100 % de tu pensión
+
+**DESCRIPCIÓN YT:**
+¿Cuánto cobras de pensión con 30 años cotizados? El 85,18 % de tu base reguladora si te jubilas en 2026, y el 84,20 % si te jubilas desde enero de 2027. Ejemplo con 1.500 € de base: 1.278 € frente a 1.263 € al mes. Con 15 años empiezas en el 50 %.
+Calcula tu caso gratis en jubilometro.com
+#shorts #jubilacion #pension #añoscotizados
+
+**X:** Con 30 años cotizados no cobras el 100 % de tu pensión: el 85,18 % si te jubilas en 2026 y el 84,20 % desde enero. Con una base de 1.500 €: 1.278 € frente a 1.263 € al mes. ¿Cuántos años llevas tú? jubilometro.com #jubilacion
+
+**COMENTARIO FIJADO:** Dime tus años cotizados y te digo qué porcentaje te toca 👇
 
 ---
 
 ### 2 · Martes 22-12 · La mili
-**TÍTULO YT:** ¿Hiciste la mili? Te puede dejar jubilarte 2 años antes
 
-**PIE:**
-¿Hiciste la mili? Ese año puede adelantar tu jubilación hasta 2 años.
+**TIKTOK:**
+¿Hiciste la mili? Cuenta hasta 1 año para jubilarte antes 🪖 Te ayuda a llegar a los 35 años de la anticipada. ¿Dónde la hiciste tú? #mili #jubilacionanticipada #jubilacion #pension #seguridadsocial
+
+**INSTAGRAM:**
+La mili y la jubilación: ese año te puede dejar jubilarte 2 años antes 🪖
 
 Para la jubilación anticipada voluntaria necesitas 35 años cotizados, y la mili (o la prestación social sustitutoria) cuenta hasta 1 año.
-👉 Si tienes 34 años cotizados e hiciste la mili, llegas a los 35.
+
+👉 Con 34 años cotizados + la mili, llegas a los 35.
 👉 Si te despiden, bastan 33 años, y la mili también suma.
 
-Ojo: solo sirve para llegar a esos años. No sube la pensión, y la anticipada lleva recorte.
+⚠️ Solo sirve para llegar a esos años: no sube la pensión, y la anticipada lleva recorte.
 
-¿Dónde hiciste tú la mili? Cuéntamelo en comentarios 👇
-Calcula tu caso en jubilometro.com. Guárdatelo.
+💬 ¿Dónde hiciste tú la mili?
+🔖 Guárdatelo y pásaselo a un compañero de reemplazo.
+Calcula tu caso gratis en jubilometro.com
 
-**HASHTAGS IG/TIKTOK:** #mili #jubilacionanticipada #pension #seguridadsocial #jubilometro
-**HASHTAGS FB:** #mili #jubilacion
-**HASHTAGS YT:** #shorts #mili #jubilacion
+#mili #jubilacionanticipada #jubilacion #pension #seguridadsocial
 
-**TEXTO X:** ¿Hiciste la mili? Cuenta hasta 1 año para llegar a los 35 cotizados de la jubilación anticipada voluntaria (33 si te despiden). Así te puedes jubilar hasta 2 años antes. Ojo: no sube la pensión. ¿Dónde la hiciste tú? jubilometro.com #mili
+**FACEBOOK:**
+1 año de mili puede adelantar tu jubilación hasta 2 años. Cuenta para llegar a los 35 años cotizados de la anticipada voluntaria (33 si te despiden). Ojo: no sube la pensión.
+¿Dónde hiciste tú la mili?
+Calcula tu caso en jubilometro.com
+#mili #jubilacion
+
+**TÍTULO YT:** ¿La mili cuenta para la jubilación? Sí: hasta 2 años antes
+
+**DESCRIPCIÓN YT:**
+¿Cuenta la mili para jubilarse? Sí: el servicio militar o la prestación social sustitutoria computa hasta 1 año para llegar a los 35 años cotizados de la jubilación anticipada voluntaria (33 en la involuntaria, por despido). No sube la pensión.
+Calcula tu caso gratis en jubilometro.com
+#shorts #mili #jubilacionanticipada #pension
+
+**X:** ¿Hiciste la mili? Cuenta hasta 1 año para llegar a los 35 cotizados de la jubilación anticipada voluntaria (33 si te despiden). Así te puedes jubilar hasta 2 años antes. Ojo: no sube la pensión. ¿Dónde la hiciste tú? jubilometro.com #mili
+
+**COMENTARIO FIJADO:** ¿En qué cuartel y en qué año? Los que la hicimos lo recordamos todo 🪖👇
 
 ---
 
 ### 3 · Miércoles 23-12 · Plus por hijos
-**TÍTULO YT:** 38,20 € más al mes de pensión por cada hijo (también para padres)
 
-**PIE:**
-Si tuviste hijos, tu pensión puede llevar 38,20 € más al mes por cada uno desde enero de 2027, en 14 pagas.
+**TIKTOK:**
+38,20 € más de pensión al mes por cada hijo 👶 Y también lo cobran padres. Si no lo tienes, pídelo. ¿Lo cobras? #pension #complementobrechadegenero #hijos #seguridadsocial #pensiones2027
+
+**INSTAGRAM:**
+Complemento por hijos en la pensión: 38,20 € más al mes por cada hijo 👶
+
+Desde enero de 2027, en 14 pagas.
 Con 4 hijos o más, el máximo: 152,80 € al mes.
 
-✅ Es el complemento para reducir la brecha de género.
-✅ Vale para pensiones de jubilación, incapacidad o viudedad desde febrero de 2021.
+✅ Pensiones de jubilación, incapacidad o viudedad desde febrero de 2021.
 ✅ Lo cobran las madres y, con requisitos, también los padres: casi 1 de cada 3 que lo cobra es un hombre.
+✅ Si te corresponde y no lo tienes, pídelo a la Seguridad Social.
 
-Si te corresponde y no lo tienes, pídelo a la Seguridad Social.
+💬 ¿Lo cobras tú?
+🔖 Guárdatelo y pásaselo a tu madre o a tu padre.
+Calcula tu caso gratis en jubilometro.com
 
-¿Lo cobras tú? Cuéntamelo en comentarios 👇
-Calcula tu caso en jubilometro.com. Guárdatelo.
+#pension #complementobrechadegenero #hijos #seguridadsocial #pensiones2027
 
-**HASHTAGS IG/TIKTOK:** #pension #complementobrechadegenero #hijos #seguridadsocial #jubilometro
-**HASHTAGS FB:** #pension #hijos
-**HASHTAGS YT:** #shorts #pension #hijos
+**FACEBOOK:**
+38,20 € más al mes de pensión por cada hijo, y hasta 152,80 € con 4 o más. Vale para pensiones desde febrero de 2021 y también lo cobran padres.
+¿Lo cobras tú?
+Calcula tu caso en jubilometro.com
+#pension #hijos
 
-**TEXTO X:** 38,20 € más al mes de pensión por cada hijo desde enero, en 14 pagas (máximo 152,80 € con 4 o más). Jubilación, incapacidad o viudedad desde febrero de 2021, y también para padres con requisitos. ¿Lo cobras? jubilometro.com #pension
+**TÍTULO YT:** Complemento por hijos: 38,20 € más de pensión por cada hijo
+
+**DESCRIPCIÓN YT:**
+Complemento para la reducción de la brecha de género en 2027: 38,20 € al mes por hijo, en 14 pagas, hasta 4 hijos (152,80 €). Para pensiones de jubilación, incapacidad o viudedad desde febrero de 2021. Lo cobran madres y, con requisitos, padres.
+Calcula tu caso gratis en jubilometro.com
+#shorts #pension #hijos #seguridadsocial
+
+**X:** 38,20 € más al mes de pensión por cada hijo desde enero, en 14 pagas (máximo 152,80 € con 4 o más). Jubilación, incapacidad o viudedad desde febrero de 2021, y también para padres con requisitos. ¿Lo cobras? jubilometro.com #pension
+
+**COMENTARIO FIJADO:** ¿Cuántos hijos tienes y lo estás cobrando? Si no, pregúntame 👇
 
 ---
 
 ### 4 · Jueves 24-12 · Vender la casa
-**TÍTULO YT:** Vendió su piso con 180.000 € de ganancia y no pagó nada a Hacienda
 
-**PIE:**
-Luis vendió su piso con 180.000 € de ganancia y no pagó ni un euro a Hacienda. ¿Por qué? Porque tiene más de 65 años.
-Sin esta ventaja habría pagado unos 40.000 € en el IRPF.
+**TIKTOK:**
+Vendió su piso con 180.000 € de ganancia y no pagó nada a Hacienda 🏠 La clave: tener más de 65 años. ¿Venderías tu casa? #hacienda #vendercasa #irpf #jubilacion #vivienda
+
+**INSTAGRAM:**
+Vender tu casa después de los 65: 0 € a Hacienda por la ganancia 🏠
+
+Luis vendió su piso con 180.000 € de ganancia y no pagó ni un euro de IRPF. Sin esta ventaja habría pagado unos 40.000 €.
 
 📋 Requisitos:
-1️⃣ Tener más de 65 años el día de la venta.
+1️⃣ Más de 65 años el día de la venta.
 2️⃣ Que sea tu vivienda habitual (en general, 3 años viviendo en ella).
 
 ⚠️ No vale para una segunda vivienda, y la plusvalía municipal sí se paga.
 
-¿Venderías tu casa al jubilarte? Cuéntamelo en comentarios 👇
-Calcula tu caso en jubilometro.com. Guárdatelo.
+💬 ¿Venderías tu casa al jubilarte?
+🔖 Guárdatelo y pásaselo a quien esté pensando en vender.
+Calcula tu caso gratis en jubilometro.com
 
-**HASHTAGS IG/TIKTOK:** #hacienda #vivienda #jubilacion #irpf #jubilometro
-**HASHTAGS FB:** #hacienda #jubilacion
-**HASHTAGS YT:** #shorts #hacienda #jubilacion
+#hacienda #vendercasa #irpf #jubilacion #vivienda
 
-**TEXTO X:** Con más de 65 años, vender tu vivienda habitual no paga IRPF por la ganancia: Luis ganó 180.000 € y se ahorró unos 40.000 €. Requisito: 3 años viviendo en ella. Ojo: no vale para segundas viviendas y la plusvalía municipal sí se paga. #hacienda
+**FACEBOOK:**
+180.000 € de ganancia vendiendo su piso y 0 € a Hacienda. Con más de 65 años, vender tu vivienda habitual no paga IRPF por la ganancia. Ojo: la plusvalía municipal sí se paga.
+¿Venderías tu casa al jubilarte?
+Calcula tu caso en jubilometro.com
+#hacienda #jubilacion
+
+**TÍTULO YT:** Vender tu casa con más de 65 años: 0 € a Hacienda
+
+**DESCRIPCIÓN YT:**
+Si tienes más de 65 años y vendes tu vivienda habitual, la ganancia está exenta de IRPF. Ejemplo: 180.000 € de ganancia, unos 40.000 € de ahorro. Requisitos: más de 65 años en la venta y vivienda habitual (en general, 3 años). No vale para segundas viviendas y la plusvalía municipal sí se paga.
+Calcula tu caso gratis en jubilometro.com
+#shorts #hacienda #irpf #jubilacion
+
+**X:** Con más de 65 años, vender tu vivienda habitual no paga IRPF por la ganancia: Luis ganó 180.000 € y se ahorró unos 40.000 €. Requisito: 3 años viviendo en ella. Ojo: no vale para segundas viviendas y la plusvalía municipal sí se paga. #hacienda
+
+**COMENTARIO FIJADO:** ¿Vender y vivir de alquiler, o quedarte en tu casa? Te leo 👇
 
 ---
 
 ### 5 · Viernes 25-12 · Subida de enero
-**TÍTULO YT:** Pensiones 2027: suben un 3,5 % y las mínimas hasta 178 € al mes
 
-**PIE:**
-178 € más al mes: es lo que sube en enero la pensión mínima con cónyuge a cargo.
+**TIKTOK:**
+Pensiones 2027: suben un 3,5 % y las mínimas hasta 178 € al mes 📈 Llega sola en enero. ¿Cuánto te sube a ti? #pensiones2027 #subidapensiones #pension #jubilacion #seguridadsocial
 
-📈 Ya es oficial: las pensiones suben un 3,5 % en 2027.
+**INSTAGRAM:**
+Subida de las pensiones en 2027: +3,5 %, y las mínimas hasta 178 € más 📈
+
 · Con 1.000 € → 35 € más al mes
 · Con 2.000 € → 70 € más al mes
 
 Las mínimas suben mucho más:
 · Sin cónyuge: 1.019 € al mes
-· Con cónyuge a cargo: 1.434,90 € al mes
+· Con cónyuge a cargo: 1.434,90 € al mes (+178 €)
 
 No hay que pedir nada: llega sola con la pensión de enero.
 
-¿Cuánto te sube a ti? Cuéntamelo en comentarios 👇
-Calcula tu caso en jubilometro.com. Guárdatelo.
+💬 ¿Cuánto te sube a ti?
+🔖 Guárdatelo y pásaselo a tus padres o abuelos.
+Calcula tu caso gratis en jubilometro.com
 
-**HASHTAGS IG/TIKTOK:** #pensiones2027 #subidapensiones #pension #seguridadsocial #jubilometro
-**HASHTAGS FB:** #pensiones2027 #pension
-**HASHTAGS YT:** #shorts #pensiones2027 #pension
+#pensiones2027 #subidapensiones #pension #jubilacion #seguridadsocial
 
-**TEXTO X:** Ya es oficial: las pensiones suben un 3,5 % en enero de 2027 (35 € con 1.000 € y 70 € con 2.000 €). Las mínimas suben más: 1.019 € sin cónyuge y 1.434,90 € con cónyuge a cargo (+178 €). Llega sola. ¿Cuánto te sube? #pensiones2027
+**FACEBOOK:**
+178 € más al mes: es lo que sube en enero la pensión mínima con cónyuge a cargo, hasta 1.434,90 €. Las demás pensiones suben un 3,5 %: 35 € con 1.000 € y 70 € con 2.000 €.
+¿Cuánto te sube a ti?
+Calcula tu caso en jubilometro.com
+#pensiones2027 #pension
+
+**TÍTULO YT:** Subida de pensiones 2027: +3,5 % y las mínimas hasta 178 €
+
+**DESCRIPCIÓN YT:**
+Las pensiones suben un 3,5 % en enero de 2027: 35 € más al mes con 1.000 € y 70 € con 2.000 €. Las mínimas suben más: 1.019 € sin cónyuge y 1.434,90 € con cónyuge a cargo. La subida llega sola con la pensión de enero.
+Calcula tu caso gratis en jubilometro.com
+#shorts #pensiones2027 #subidapensiones #pension
+
+**X:** Ya es oficial: las pensiones suben un 3,5 % en enero de 2027 (35 € con 1.000 € y 70 € con 2.000 €). Las mínimas suben más: 1.019 € sin cónyuge y 1.434,90 € con cónyuge a cargo (+178 €). Llega sola. ¿Cuánto te sube? #pensiones2027
+
+**COMENTARIO FIJADO:** Pon tu pensión actual y te digo cuánto cobrarás en enero 👇
 
 ---
 
@@ -168,4 +255,4 @@ Si un vídeo da error, apúntalo y sigue con el siguiente.
 Dime: «Red X: programados N, ya estaban M, errores E», con la lista.
 
 ## AL TERMINAR TODO
-Dame una tabla final (archivo × red) con fecha, hora y una de estas marcas: OK / ya estaba / error.
+Dame una tabla final (archivo × red) con fecha, hora y una de estas marcas: OK / ya estaba / error. Añade una columna «Comentario fijado: programado / pendiente».
