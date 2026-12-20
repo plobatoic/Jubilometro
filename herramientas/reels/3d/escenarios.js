@@ -1806,7 +1806,7 @@ export function taller() {
   // Panel de herramientas perforado con siluetas
   const pan = lienzo(1024, 640, (ctx, w, h) => {
     ctx.fillStyle = "#c7a374"; ctx.fillRect(0, 0, w, h); ctx.fillStyle = "rgba(60,35,15,0.55)";
-    for (let x = 24; x < w; x += 40) for (let y = 24; y < h; y += 40) { ctx.beginPath(); ctx.arc(x, y, 5, 0, 7); ctx.fill(); }
+    for (let x = 48; x < w; x += 96) for (let y = 48; y < h; y += 96) { ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.fill(); } // separados y grandes: a 40 px hacían moiré y el panel parpadeaba (20-12-2026)
     ctx.fillStyle = "rgba(40,30,25,0.22)";
     const sil = (x, y, w2, h2, rr = 8) => { ctx.beginPath(); ctx.roundRect(x, y, w2, h2, rr); ctx.fill(); };
     sil(80, 70, 40, 260); sil(60, 60, 80, 60); sil(200, 70, 30, 300); sil(290, 80, 220, 120, 14); sil(560, 70, 26, 240); sil(620, 70, 26, 200); sil(680, 70, 26, 160); sil(760, 90, 180, 60); sil(300, 300, 160, 40); sil(560, 360, 360, 50);

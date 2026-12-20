@@ -5,6 +5,7 @@
 import { cta, BASE, WEB } from "../../comun.mjs";
 const C = {
   gancho: { desde: { pos: [-1.05, 4.45, 16.5], mira: [0.20, 3.35, 0.0] }, hasta: { pos: [-1.30, 4.40, 15.5], mira: [0.10, 3.30, 0.0] } },
+  gancho2: { desde: { pos: [2.45, 4.05, 15.1], mira: [3.80, 3.35, 0.0] }, hasta: { pos: [2.20, 4.00, 14.1], mira: [3.70, 3.30, 0.0] } },
   plantas: { desde: { pos: [-0.95, 4.05, 16.8], mira: [-0.10, 3.65, 0.0] }, hasta: { pos: [-1.20, 4.00, 15.8], mira: [-0.20, 3.60, 0.0] } },
   tarta: { desde: { pos: [1.45, 2.45, 18.0], mira: [0.20, 2.45, 0.0] }, hasta: { pos: [1.20, 2.40, 17.0], mira: [0.10, 2.40, 0.0] } },
   enero: { desde: { pos: [1.15, 1.65, 18.8], mira: [0.00, 2.85, 0.0] }, hasta: { pos: [0.90, 1.60, 17.8], mira: [-0.10, 2.80, 0.0] } },
@@ -38,6 +39,15 @@ Y guárdatelo.`,
         luis: { pos: [-1.0, 0.5], giro: 22, pose: "senala", cara: "contenta", acciones: [{ en: "Cobras el 85", pose: "encoge", cara: "preocupada" }, { en: "todavía menos", pose: "piensa", cara: "sorpresa" }] },
         andres: { pos: [1.35, -0.2], giro: -22, pose: "pulgar", cara: "contenta", acciones: [{ en: "Cobras el 85", pose: "piensa", cara: "sorpresa" }] } },
         atrezo: [{ tipo: "manometro", pos: [0.15, 3.05, -3.22], escala: 1.05, valores: [{ en: "Cobras el 85", v: 85.18 }, { en: "todavía menos", v: 84.2 }] }] },
+      html: `
+        <div class="kicker" data-a="fijo">30 años cotizados</div>
+        <div class="titular relieve" data-a="fijo">Y no cobras <span class="rojo">el 100 %</span></div>` },
+    // 1b · Otra pared del taller (estantería de pinturas y tablones): el manómetro baja un poco más desde enero
+    { en: "Y desde enero", clase: "arriba",
+      animacion: { set: "taller", camara: C.gancho2, ocultar: ["rotulo", "lampara"], actores: {
+        luis: { pos: [2.7, 0.5], giro: 22, pose: "encoge", cara: "preocupada", acciones: [{ en: "todavía menos", pose: "piensa", cara: "sorpresa" }] },
+        andres: { pos: [4.7, -0.2], giro: -22, pose: "piensa", cara: "sorpresa" } },
+        atrezo: [{ tipo: "manometro", pos: [3.7, 3.72, -3.0], escala: 0.9, inicial: 85.18, valores: [{ en: "todavía menos", v: 84.2 }] }] },
       html: `
         <div class="kicker" data-a="fijo">30 años cotizados</div>
         <div class="titular relieve" data-a="fijo">Y no cobras <span class="rojo">el 100 %</span></div>` },
