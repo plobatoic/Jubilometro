@@ -54,7 +54,7 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 ### Estado 18-12-2026 (noche) · nuevo formato «dibujos retro»
 - Se alternan los reels de muñecos 3D con el formato **dibujos retro** «Érase una vez… tu pensión» (prototipo del usuario: tele TELE-JUBILO, pizarra, cartel con rayos, abuelo de chaleco azul). Motor: `herramientas/reels/retro/retro.html` (se activa con `plantilla: "retro"` en reel.mjs); fuentes OFL en `retro/fuentes/`.
 - En estos reels usar `alineacion: "whisper"` (render.mjs + `alinear_whisper.py`): el reparto por tramos se desfasaba hasta 2,5 s.
-- Hecho: `s5/06-mili-dibujos` (capítulo 2, la mili) → `subir/descartados/2026-12-25-mili-dibujos.mp4` (44,2 s, 9,19 MB, −14 LUFS). Sustituye al reel de muñecos de la mili (02-la-mili, sin renderizar). Pendiente de aprobación del usuario.
+- Hecho: `s5/06-mili-dibujos` (capítulo 2, la mili) → `subir/descartados/2026-12-25-mili-dibujos.mp4` (44,2 s, 9,19 MB, −14 LUFS). Sustituye al reel de muñecos de la mili (02-la-mili, sin renderizar). 
 - El cierre de todos los guiones va en dos párrafos: «Calcula tu caso en jubilómetro punto com.» / «Y guárdatelo.» (sin la «y» arrastrada).
 
 ### Estado 18-12-2026 (madrugada) · reel 06 más inmersivo
@@ -120,8 +120,9 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 
 **19-12-2026 (noche) · calendario nuevo:** el usuario quita lo programado y cuadra la semana de lunes a viernes. En `subir/2026-12-nuevos/`: lunes 21 treinta años, martes 22 la mili, miércoles 23 plus por hijos, jueves 24 vender casa, viernes 25 subida de enero. El de la mili en dibujos retro pasa a `subir/descartados/`.
 
-**20-12-2026 · 01-treinta-anos rehecho** (el usuario: «cuando lo hicimos no estaba la corrección de los reels»). Todo nuevo con el listón actual: voz nueva (43,4 s en bruto; Whisper lo oye todo bien, pausas entre cifras ≥0,4 s), cámaras calculadas con `s5/01-treinta-anos/encuadre.py` y la misma salida `subir/2026-12-nuevos/2026-12-21-lunes-treinta-anos.mp4`. Pendiente de aprobación del usuario.
+**20-12-2026 · 01-treinta-anos rehecho** (el usuario: «cuando lo hicimos no estaba la corrección de los reels»). **APROBADO por el usuario el 20-12-2026** (versión 9f57b71). Corregido antes: el panel de herramientas parpadeaba (z-fighting con su marco: separar siempre ≥0,03 las caras planas) y el gancho se parte en dos sitios del taller desde «Y desde enero». Todo nuevo con el listón actual: voz nueva (43,4 s en bruto; Whisper lo oye todo bien, pausas entre cifras ≥0,4 s), cámaras calculadas con `s5/01-treinta-anos/encuadre.py` y la misma salida `subir/2026-12-nuevos/2026-12-21-lunes-treinta-anos.mp4`. 
 - Decorados nuevos: `taller` (carpintería «CARPINTERÍA ANDRÉS»: panel de herramientas, banco de trabajo con tablero a y≈1,07, estantería de pinturas, tablones; partes ocultables `rotulo` y `lampara`), `huerto` (bancales de lechugas y tomateras, valla, caseta de aperos, espantapájaros, montes) y `cocina` (suelo de damero, azulejos, muebles, fregadero, fogones, nevera, mesa con tablero a y≈1,04; pared libre a la izquierda para el calendario).
 - Muñecos `andres` (carpintero: mono azul y delantal) y `nieves` (pelo blanco, chaqueta verde, gafas azules).
 - Atrezo `manometro` (aguja 50-100 % con `inicial` y `valores: [{en, v}]`), `plantas` (macetas que crecen: `filas: [{en, titulo, texto, alto}]`), `regadera` (en la mano de `quien`, con `hasta`; sin `quien`, en el suelo), `tarta` (con `texto`, velas que parpadean), `balanza` (`izq`/`der`: {en, titulo, texto}; se inclina al aparecer cada platillo). `calendarioPared` admite `pie` como texto o [antes, después].
 - Lección: en `busca_sin_solape`, si un rótulo grande (manómetro, balanza) va entre dos cabezas, pedir que no pise ninguna suele no tener solución → dejar solo el par de cabezas.
+- Semana del 21 al 25-12-2026 completa y aprobada (los 5 reels en `subir/2026-12-nuevos/`).
