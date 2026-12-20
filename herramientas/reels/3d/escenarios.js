@@ -1811,7 +1811,7 @@ export function taller() {
     const sil = (x, y, w2, h2, rr = 8) => { ctx.beginPath(); ctx.roundRect(x, y, w2, h2, rr); ctx.fill(); };
     sil(80, 70, 40, 260); sil(60, 60, 80, 60); sil(200, 70, 30, 300); sil(290, 80, 220, 120, 14); sil(560, 70, 26, 240); sil(620, 70, 26, 200); sil(680, 70, 26, 160); sil(760, 90, 180, 60); sil(300, 300, 160, 40); sil(560, 360, 360, 50);
   });
-  const panel = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 2.1), new THREE.MeshStandardMaterial({ map: pan.tex, roughness: 0.8 })); panel.position.set(-2.4, 3.0, ZP + 0.03); g.add(panel);
+  const panel = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 2.1), new THREE.MeshStandardMaterial({ map: pan.tex, roughness: 0.8 })); panel.position.set(-2.4, 3.0, ZP + 0.06); g.add(panel);
   const marcoP = caja(3.55, 2.25, 0.05, mat("#6b4a33", 0.6), 0.02); marcoP.position.set(-2.4, 3.0, ZP + 0.005); g.add(marcoP);
   // herramientas en 3D colgadas: martillos, sierra, llaves, serrucho
   const acero = mat("#9aa3ad", 0.3, { metalness: 0.85 }), mango = mat("#a0522d", 0.5), rojo = mat("#c0392b", 0.45);
