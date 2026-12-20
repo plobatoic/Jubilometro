@@ -126,3 +126,10 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Atrezo `manometro` (aguja 50-100 % con `inicial` y `valores: [{en, v}]`), `plantas` (macetas que crecen: `filas: [{en, titulo, texto, alto}]`), `regadera` (en la mano de `quien`, con `hasta`; sin `quien`, en el suelo), `tarta` (con `texto`, velas que parpadean), `balanza` (`izq`/`der`: {en, titulo, texto}; se inclina al aparecer cada platillo). `calendarioPared` admite `pie` como texto o [antes, después].
 - Lección: en `busca_sin_solape`, si un rótulo grande (manómetro, balanza) va entre dos cabezas, pedir que no pise ninguna suele no tener solución → dejar solo el par de cabezas.
 - Semana del 21 al 25-12-2026 completa y aprobada (los 5 reels en `subir/2026-12-nuevos/`).
+
+**20-12-2026 · semana 21-25 programada por el usuario** con `PROMPT-EXTENSION-21a25.md`: 25 publicaciones, sin duplicados ni errores, apuntadas en `reels/publicaciones.csv` con `hecho = programado`. Las filas antiguas de esos días (13-demorada, 14-subsidio-52, s14-baja-menopausia y 16-despido-60) se quitaron del calendario. Reglas para los próximos prompts de la extensión:
+- Los comentarios fijados no se pueden programar en ninguna red: se ponen en el prompt como texto para que el usuario los fije a mano.
+- Instagram (Meta Business Suite) no tiene «Compartir también en el feed»: no pedirlo.
+- Facebook comparte por defecto también en la Historia; se deja así.
+- En YouTube la categoría es «Educación».
+- No escribir «Ya es oficial» si la norma puede no estar aún en el BOE el día de publicación.

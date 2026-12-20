@@ -8,7 +8,7 @@ Cómo está optimizado cada texto:
 - **Facebook:** cifra delante, una pregunta y solo 2 hashtags. Es lo que funcionó tras la caída de alcance del 16 al 18 de diciembre.
 - **YouTube:** título de menos de 70 caracteres con la búsqueda principal al principio, y descripción con palabras clave.
 - **X:** texto de menos de 280 caracteres, con 1 hashtag.
-- **Comentario fijado** en TikTok, Instagram y YouTube, con una pregunta fácil de contestar, para arrancar los comentarios.
+- **Comentario fijado** en TikTok, Instagram y YouTube, con una pregunta fácil de contestar, para arrancar los comentarios. No se puede programar: se fija a mano al publicarse cada reel.
 - **Nochebuena (24) y Navidad (25):** la tarde-noche se va en cenas y comidas familiares, así que esos dos días se publica a mediodía.
 
 ---
@@ -32,9 +32,9 @@ Ve en este orden y no empieces una red hasta terminar la anterior: 1. TikTok · 
 - Si un reel ya está (mismo día o mismo texto), no lo vuelvas a subir: márcalo como «ya estaba».
 
 ## QUÉ PONER EN CADA RED
-- **TikTok:** el texto «TIKTOK». Si la herramienta deja programar un comentario, programa también el «COMENTARIO FIJADO»; si no, apúntamelo en la tabla final para fijarlo yo.
-- **YouTube Shorts:** «TÍTULO YT» en el título y «DESCRIPCIÓN YT» en la descripción. Marca «No, no es contenido para niños». Categoría «Formación». Comentario fijado como en TikTok.
-- **Instagram:** el texto «INSTAGRAM». Activa «Compartir también en el feed». Comentario fijado como en TikTok.
+- **TikTok:** el texto «TIKTOK». El «COMENTARIO FIJADO» no se puede programar en ninguna red: lo fijo yo a mano al publicarse.
+- **YouTube Shorts:** «TÍTULO YT» en el título y «DESCRIPCIÓN YT» en la descripción. Marca «No, no es contenido para niños». Categoría «Educación».
+- **Instagram:** el texto «INSTAGRAM».
 - **Facebook:** el texto «FACEBOOK».
 - **X:** el texto «X» tal cual.
 
@@ -242,7 +242,7 @@ Las pensiones suben un 3,5 % en enero de 2027: 35 € más al mes con 1.000 € 
 Calcula tu caso gratis en jubilometro.com
 #shorts #pensiones2027 #subidapensiones #pension
 
-**X:** Ya es oficial: las pensiones suben un 3,5 % en enero de 2027 (35 € con 1.000 € y 70 € con 2.000 €). Las mínimas suben más: 1.019 € sin cónyuge y 1.434,90 € con cónyuge a cargo (+178 €). Llega sola. ¿Cuánto te sube? #pensiones2027
+**X:** Las pensiones suben un 3,5 % en enero de 2027 (35 € con 1.000 € y 70 € con 2.000 €). Las mínimas suben más: 1.019 € sin cónyuge y 1.434,90 € con cónyuge a cargo (+178 €). Llega sola. ¿Cuánto te sube? #pensiones2027
 
 **COMENTARIO FIJADO:** Pon tu pensión actual y te digo cuánto cobrarás en enero 👇
 
@@ -255,4 +255,12 @@ Si un vídeo da error, apúntalo y sigue con el siguiente.
 Dime: «Red X: programados N, ya estaban M, errores E», con la lista.
 
 ## AL TERMINAR TODO
-Dame una tabla final (archivo × red) con fecha, hora y una de estas marcas: OK / ya estaba / error. Añade una columna «Comentario fijado: programado / pendiente».
+Dame una tabla final (archivo × red) con fecha, hora y una de estas marcas: OK / ya estaba / error.
+
+
+## RESULTADO (20-12-2026)
+Programadas las 25 publicaciones (5 reels × 5 redes), sin duplicados ni errores. Cambios hechos al programar:
+- En el X del viernes 25 se quitó «Ya es oficial:», porque la subida puede no estar en el BOE ese día.
+- Los 15 comentarios fijados quedan pendientes: se fijan a mano.
+- Facebook comparte también en la Historia, como viene por defecto en Business Suite.
+- El X del jueves 24 va sin jubilometro.com.
