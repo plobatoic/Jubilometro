@@ -1858,6 +1858,7 @@ export function taller() {
   const cable = cilindro(0.01, 0.01, 2.0, mat("#222", 0.5), 4); cable.position.set(-1.6, 6.0, -1.6); g.add(cable);
   const tul = new THREE.Mesh(new THREE.ConeGeometry(0.42, 0.4, 24, 1, true), mat("#2f5d50", 0.5, { side: THREE.DoubleSide })); tul.position.set(-1.6, 4.85, -1.6); g.add(tul);
   const bom = esferaS(0.12, matLuz("#fff1c9", 1.4)); bom.position.set(-1.6, 4.7, -1.6); g.add(bom);
+  const lamp = new THREE.Group(); [cable, tul, bom].forEach((o) => lamp.add(o)); g.add(lamp); g.userData.partes = { ...(g.userData.partes || {}), lampara: lamp };
   const luz = new THREE.PointLight("#ffe2b0", 9, 14, 1.4); luz.position.set(-1.0, 4.6, 1.5); g.add(luz);
   return g;
 }

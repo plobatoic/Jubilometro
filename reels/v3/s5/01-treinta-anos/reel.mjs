@@ -4,13 +4,13 @@
 // huerto con tomateras que crecen, tarta de 30 años, cocina con el calendario y la balanza de 2026 frente a 2027.
 import { cta, BASE, WEB } from "../../comun.mjs";
 const C = {
-  gancho: { desde: { pos: [0.25, 3.65, 15.0], mira: [0.1, 3.0, 0.0] }, hasta: { pos: [0.0, 3.6, 14.0], mira: [0.0, 2.95, 0.0] } },
-  plantas: { desde: { pos: [0.25, 3.65, 15.0], mira: [0.1, 2.7, 0.0] }, hasta: { pos: [0.0, 3.6, 14.0], mira: [0.0, 2.65, 0.0] } },
-  tarta: { desde: { pos: [0.25, 3.65, 15.0], mira: [0.1, 2.9, 0.0] }, hasta: { pos: [0.0, 3.6, 14.0], mira: [0.0, 2.85, 0.0] } },
-  enero: { desde: { pos: [0.25, 3.65, 15.0], mira: [0.1, 2.9, 0.0] }, hasta: { pos: [0.0, 3.6, 14.0], mira: [0.0, 2.85, 0.0] } },
-  base: { desde: { pos: [0.25, 3.65, 15.0], mira: [0.1, 2.9, 0.0] }, hasta: { pos: [0.0, 3.6, 14.0], mira: [0.0, 2.85, 0.0] } },
-  pregunta: { desde: { pos: [0.25, 3.65, 15.0], mira: [0.1, 2.7, 0.0] }, hasta: { pos: [0.0, 3.6, 14.0], mira: [0.0, 2.65, 0.0] } },
-  final: { desde: { pos: [0.25, 4.4, 17.0], mira: [0.1, 3.7, 0.3] }, hasta: { pos: [0.0, 4.35, 16.0], mira: [0.0, 3.65, 0.3] } },
+  gancho: { desde: { pos: [-1.05, 4.45, 16.5], mira: [0.20, 3.35, 0.0] }, hasta: { pos: [-1.30, 4.40, 15.5], mira: [0.10, 3.30, 0.0] } },
+  plantas: { desde: { pos: [-0.95, 4.05, 16.8], mira: [-0.10, 3.65, 0.0] }, hasta: { pos: [-1.20, 4.00, 15.8], mira: [-0.20, 3.60, 0.0] } },
+  tarta: { desde: { pos: [1.45, 2.45, 18.0], mira: [0.20, 2.45, 0.0] }, hasta: { pos: [1.20, 2.40, 17.0], mira: [0.10, 2.40, 0.0] } },
+  enero: { desde: { pos: [1.15, 1.65, 18.8], mira: [0.00, 2.85, 0.0] }, hasta: { pos: [0.90, 1.60, 17.8], mira: [-0.10, 2.80, 0.0] } },
+  base: { desde: { pos: [-0.95, 4.45, 19.3], mira: [0.30, 3.05, 0.0] }, hasta: { pos: [-1.20, 4.40, 18.3], mira: [0.20, 3.00, 0.0] } },
+  pregunta: { desde: { pos: [1.65, 4.45, 15.9], mira: [-0.00, 2.55, 0.0] }, hasta: { pos: [1.40, 4.40, 14.9], mira: [-0.10, 2.50, 0.0] } },
+  final: { desde: { pos: [0.25, 4.45, 17.5], mira: [0.10, 3.75, 0.3] }, hasta: { pos: [-0.00, 4.40, 16.5], mira: [-0.00, 3.70, 0.3] } },
 };
 
 export default {
@@ -34,7 +34,7 @@ Y guárdatelo.`,
   escenas: [
     // 1 · Carpintería de Andrés: el manómetro «% de tu pensión» baja del 100 al 85 y luego un poco más
     { clase: "arriba",
-      animacion: { set: "taller", camara: C.gancho, ocultar: ["rotulo"], actores: {
+      animacion: { set: "taller", camara: C.gancho, ocultar: ["rotulo", "lampara"], actores: {
         luis: { pos: [-1.0, 0.5], giro: 22, pose: "senala", cara: "contenta", acciones: [{ en: "Cobras el 85", pose: "encoge", cara: "preocupada" }, { en: "todavía menos", pose: "piensa", cara: "sorpresa" }] },
         andres: { pos: [1.35, -0.2], giro: -22, pose: "pulgar", cara: "contenta", acciones: [{ en: "Cobras el 85", pose: "piensa", cara: "sorpresa" }] } },
         atrezo: [{ tipo: "manometro", pos: [0.15, 3.05, -3.22], escala: 1.05, valores: [{ en: "Cobras el 85", v: 85.18 }, { en: "todavía menos", v: 84.2 }] }] },
@@ -51,7 +51,7 @@ Y guárdatelo.`,
         <div class="titular s relieve" data-a="golpe3d">Empiezas en el <span class="verde">50 %</span></div>` },
     // 3 · Carpintería: tarta de 30 años
     { en: "Con 30 años llegas", clase: "arriba", transicion: "zoom",
-      animacion: { set: "taller", camara: C.tarta, ocultar: ["rotulo"], actores: {
+      animacion: { set: "taller", camara: C.tarta, ocultar: ["rotulo", "lampara"], actores: {
         luis: { pos: [-0.3, 0.5], giro: 12, pose: "celebra", cara: "feliz", acciones: [{ en: "si te jubilas", pose: "pulgar", cara: "contenta" }] },
         andres: { pos: [1.5, -0.1], giro: -22, pose: "brazosArriba", cara: "feliz", acciones: [{ en: "si te jubilas", pose: "pulgar", cara: "feliz" }] } },
         atrezo: [{ tipo: "tarta", pos: [-2.1, 1.07, -2.55] }, { tipo: "confeti", en: "Con 30 años llegas" }] },
