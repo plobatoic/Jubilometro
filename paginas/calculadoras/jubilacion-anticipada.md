@@ -1,4 +1,4 @@
-## Ejemplos resueltos con las cifras de 2026
+## Ejemplos resueltos con las cifras de 2027
 
 ### Marta: voluntaria, 2 años antes y 36 años cotizados
 
@@ -8,7 +8,7 @@ Su pensión sin recorte sería de 1.800 euros.
 2. Pensión: 1.800 × (100 % − 21 %) = **1.422 euros al mes**.
 3. Pierde 378 euros al mes, 5.292 euros al año, **para siempre**.
 
-Cumple los dos requisitos de la voluntaria: 35 años cotizados y una pensión final por encima de la mínima que le correspondería a los 65 (936,20 euros sin cónyuge).
+Cumple los dos requisitos de la voluntaria: 35 años cotizados y una pensión final por encima de la mínima que le correspondería a los 65 (1.019 euros sin cónyuge).
 
 ### Jorge: voluntaria, 1 año antes y 40 años cotizados
 
@@ -28,9 +28,9 @@ Para la involuntaria necesita 33 años cotizados, haber perdido el empleo por un
 
 - **Aplicar el recorte a la base reguladora.** Se aplica a la pensión ya calculada, después del porcentaje por años cotizados.
 - **Pensar que el recorte se acaba al cumplir la edad ordinaria.** Es para siempre. La pensión sigue subiendo cada enero con la revalorización, pero desde la cifra recortada.
-- **Contar los meses desde los 65.** Se cuentan desde tu edad ordinaria, que en 2026 es de 65 años si has cotizado 38 años y 3 meses, o de 66 años y 10 meses si no. Comprueba la tuya en la [calculadora de edad de jubilación](/calculadoras/edad-jubilacion/).
+- **Contar los meses desde los 65.** Se cuentan desde tu edad ordinaria, que en 2027 es de 65 años si has cotizado 38 años y 6 meses, o de 67 años si no. Comprueba la tuya en la [calculadora de edad de jubilación](/calculadoras/edad-jubilacion/).
 - **Olvidar el requisito de la mínima.** En la voluntaria, si la pensión final queda por debajo de la mínima que te correspondería a los 65 años, no puedes jubilarte antes.
-- **Pensiones por encima de la máxima.** Si tu pensión sin recorte superaría la máxima (3.359,60 euros), el recorte se aplica sobre la máxima con un calendario gradual. En ese caso, pide el cálculo al INSS.
+- **Pensiones por encima de la máxima.** Si tu pensión sin recorte superaría la máxima (3.481 euros), el recorte se aplica sobre la máxima con un calendario gradual. En ese caso, pide el cálculo al INSS.
 
 ## Preguntas frecuentes
 

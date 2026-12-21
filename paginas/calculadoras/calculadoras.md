@@ -28,6 +28,6 @@ Para la cifra oficial, usa el simulador de Tu Seguridad Social con tu certificad
 
 ## Cada cuánto las actualizamos
 
-Las cuantías de 2026 (pensión máxima de 3.359,60 euros, mínimas, límite de ingresos de 9.442 euros y bases de cotización) salen del decreto de revalorización y de la orden de cotización de este año, y las cambiamos cuando se publica el BOE del año siguiente. El IRPF usa las escalas del último ejercicio que ha publicado la Agencia Tributaria. Las reglas de cálculo y las fuentes de cada cifra están en [cómo hacemos los cálculos](/metodologia/).
+Las cuantías de 2027 (pensión máxima de 3.481 euros, mínimas, límite de ingresos de 9.773 euros y bases de cotización) salen del decreto de revalorización y de la orden de cotización de este año, y las cambiamos cuando se publica el BOE del año siguiente. El IRPF usa las escalas del último ejercicio que ha publicado la Agencia Tributaria. Las reglas de cálculo y las fuentes de cada cifra están en [cómo hacemos los cálculos](/metodologia/).
 
 Los datos que escribes no salen de tu navegador: no los guardamos ni los enviamos a ningún sitio.

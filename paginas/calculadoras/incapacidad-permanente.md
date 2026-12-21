@@ -1,4 +1,4 @@
-## Ejemplos resueltos con las cifras de 2026
+## Ejemplos resueltos con las cifras de 2027
 
 Los cinco casos parten de la misma base reguladora, 1.500 euros, para ver cuánto cambia la cuantía según el grado.
 

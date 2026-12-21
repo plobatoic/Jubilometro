@@ -1314,6 +1314,8 @@ img[data-jm-local] { object-fit: cover; }
 .jm-cc__btn:hover { filter: brightness(1.12); }
 .jm-cc__btn:focus-visible { outline: 3px solid var(--jm-accent, #1d4ed8); outline-offset: 2px; }
 @media print { .jm-cc { display: none !important; } }
+/* Móvil (21/12/2026): ventana más baja para que no tape el inicio de la página */
+@media (max-width: 600px) { .jm-cc { bottom: .5rem; width: calc(100% - 1rem); padding: .75rem .9rem; font-size: .9375rem; line-height: 1.4; } .jm-cc__t { font-size: 1rem; margin-bottom: .2rem; } .jm-cc__x { margin-bottom: .6rem; } .jm-cc__b { gap: .5rem; } .jm-cc__btn { min-height: 44px; padding: .5rem .75rem; } }
 
 /* 31. UTILIDADES ----------------------------------------------------------- */
 .jm-mt-0 { margin-top: 0 !important; }

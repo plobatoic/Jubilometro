@@ -1,4 +1,4 @@
-## Ejemplos resueltos con las cifras de 2026
+## Ejemplos resueltos con las cifras de 2027
 
 ### Teresa retrasa la jubilación 2 años y 6 meses
 
@@ -28,7 +28,7 @@ Pensión: **975 euros al mes**, además de su salario. Con una jornada del 40 %,
 - **Contar el medio año antes de tiempo.** Los 6 meses extra solo suman un 2 % a partir del segundo año completo: con 1 año y 6 meses de demora el incremento es del 4 %.
 - **Pensar que la activa exige el 100 % de la pensión.** Desde abril de 2025 ya no: basta con haber retrasado la jubilación al menos un año.
 - **Confundir la flexible con la parcial.** La flexible es para quien ya está jubilado y vuelve a trabajar. La [jubilación parcial](/jubilacion/parcial/) es para quien aún no se ha jubilado y reduce su jornada.
-- **Superar la pensión máxima con la demora.** Si con el incremento pasas de 3.359,60 euros, el exceso se cobra aparte, como una cantidad anual.
+- **Superar la pensión máxima con la demora.** Si con el incremento pasas de 3.481 euros, el exceso se cobra aparte, como una cantidad anual.
 
 ## Preguntas frecuentes
 

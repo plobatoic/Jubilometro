@@ -14,9 +14,9 @@ const copia = join(mkdtempSync(join(tmpdir(), 'jm-')), 'calc.cjs');
 copyFileSync(new URL('../../tema/jubilometro/assets/js/calculadoras.js', import.meta.url), copia);
 const J = require(copia);
 const C = J.CFG, A = C.anio;
-// Los textos describen reglas de 2026 (porcentaje por años cotizados, edad, coeficientes). Con otro año
+// Los textos describen reglas de 2027 (revisados el 21/12/2026) (porcentaje por años cotizados, edad, coeficientes). Con otro año
 // hay que revisarlos antes de volver a publicar.
-if (A !== 2026) throw new Error(`CFG es de ${A}: revisa los textos de este archivo antes de generarlos`);
+if (A !== 2027) throw new Error(`CFG es de ${A}: revisa los textos de este archivo antes de generarlos`);
 const CARPETA = new URL('../../paginas/calculadoras/', import.meta.url).pathname;
 
 const n = (x, d = 0) => J.num(x, d);
@@ -33,7 +33,7 @@ const paginas = {};
   const car = J.pension({ anio: A, base: 2000, cotAnios: 37 });
   const ant = J.pension({ anio: A, base: 1600, cotAnios: 25 });
   const [per, mejores, div] = car.dual;
-  const x = ant.cot - 180, p1 = Math.min(x, 49) * 0.21, p2 = Math.max(0, Math.min(x - 49, 209)) * 0.19;
+  const x = ant.cot - 180, p1 = Math.min(x, 248) * 0.19, p2 = Math.max(0, Math.min(x - 248, 16)) * 0.18;
   if (Math.abs(50 + p1 + p2 - ant.porcentaje) > 0.001 || car.porcentaje !== 100) throw new Error('El porcentaje por años cotizados no cuadra con el texto');
   paginas['pension-jubilacion'] = `## Ejemplos resueltos con las cifras de ${A}
 
@@ -51,14 +51,14 @@ Pensión: **${eu(car.bruta)} al mes** en 14 pagas, ${eu(car.anual, 0)} al año.
 ### Antonio: 25 años cotizados y bases de 1.600 euros
 
 1. Base reguladora: **${eu(ant.br)}**, con el método nuevo (el tradicional da ${eu(ant.brT)}).
-2. Porcentaje: los primeros 15 años dan el 50 %. Los ${x} meses siguientes suman ${Math.min(x, 49)} × 0,21 + ${Math.max(0, x - 49)} × 0,19 = ${n(p1 + p2, 2)} puntos: **${pc(ant.porcentaje)}**.
+2. Porcentaje: los primeros 15 años dan el 50 %. Desde 2027, cada uno de los ${x} meses siguientes suma 0,19 puntos: ${x} × 0,19 = ${n(p1 + p2, 2)} puntos: **${pc(ant.porcentaje)}**.
 3. Pensión: ${eu(ant.br)} × ${pc(ant.porcentaje)} = **${eu(ant.bruta)} al mes**.
 
-Queda por encima de la pensión mínima de 65 años sin cónyuge (${eu(MIN65)}), así que no le corresponde complemento a mínimos.
+${ant.bruta >= MIN65 ? `Queda por encima de la pensión mínima de 65 años sin cónyuge (${eu(MIN65)}), así que no le corresponde complemento a mínimos.` : `Queda por debajo de la pensión mínima de 65 años sin cónyuge (${eu(MIN65)}): si sus otros ingresos no pasan de ${eu(C.limiteIngresosMinimos, 0)} al año, la Seguridad Social le paga la diferencia, ${eu(MIN65 - ant.bruta)} al mes, como [complemento a mínimos](/cuanto-cobrare/complemento-a-minimos/).`}
 
 ## Errores frecuentes
 
-- **Usar el sueldo neto.** La base de cotización es, más o menos, tu sueldo bruto mensual con la parte proporcional de las pagas extra, con un máximo de ${eu(C.baseMaxima)} al mes en ${A}. La ves en tus nóminas o en tu informe de bases de cotización de Tu Seguridad Social.
+- **Usar el sueldo neto.** La base de cotización es, más o menos, tu sueldo bruto mensual con la parte proporcional de las pagas extra, con un máximo de ${eu(C.baseMaxima)} al mes en 2026 (la base máxima de ${A} aún no se ha publicado). La ves en tus nóminas o en tu informe de bases de cotización de Tu Seguridad Social.
 - **Contar como cotizados los meses sin cotizar.** Los meses sin trabajar ni cobrar el paro son lagunas: no suman años y en la base reguladora pesan menos que un mes trabajado. Lo explicamos en [las lagunas de cotización](/cuanto-cobrare/lagunas-de-cotizacion/).
 - **Olvidar la pensión máxima.** Aunque tu base reguladora sea más alta, en ${A} la pensión no pasa de ${eu(MAX)} al mes.
 - **Leer la cifra como neta.** Es bruta. Para saber lo que te llega al banco, pásala por la [calculadora de pensión neta](/calculadoras/pension-neta-irpf/).
@@ -72,7 +72,7 @@ Porque el simulador oficial usa tus bases reales mes a mes, actualizadas con el 
 
 ### ¿Cuántos años hay que cotizar para cobrar el 100 %?
 
-En 2026, 36 años y 6 meses. Desde 2027, 37 años.
+Desde 2027, 37 años (en 2026 eran 36 años y 6 meses).
 
 ### ¿Cuál es el mínimo para cobrar una pensión de jubilación?
 

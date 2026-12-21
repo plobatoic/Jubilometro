@@ -1,4 +1,4 @@
-## Ejemplos resueltos con las cifras de 2026
+## Ejemplos resueltos con las cifras de 2027
 
 ### Marisa, 58 años, trabaja y gana 24.000 euros al año
 
@@ -9,20 +9,20 @@ La base reguladora de su marido es de 2.000 euros. Le corresponde el porcentaje 
 La base reguladora de su marido es de 1.400 euros.
 
 1. Cumple los requisitos del 60 % y lo pide: 1.400 × 60 % = 840 euros (con el 52 % serían 728 euros).
-2. La mínima de viudedad con 65 años o más es de 936,20 euros. Como no tiene otros ingresos, cobra 96,20 euros de complemento a mínimos.
+2. La mínima de viudedad con 65 años o más es de 1.019 euros. Como no tiene otros ingresos, cobra 179 euros de complemento a mínimos.
 
-Total: **936,20 euros al mes**.
+Total: **1.019 euros al mes**.
 
 ### Laura, 45 años, con dos hijos de 8 y 12 años y sin otros ingresos
 
 La base reguladora de su marido es de 1.500 euros.
 
 1. Con cargas familiares puede pedir el 70 %: 1.500 × 70 % = 1.050 euros al mes, 14.700 euros al año.
-2. Límite de ingresos para el 70 % con menos de 60 años: 19.373,60 euros. Cumple.
+2. Límite de ingresos para el 70 % con menos de 60 años: 20.583,80 euros. Cumple.
 3. Ingresos por miembro de la familia: 14.700 euros ÷ 3 = 4.900 euros, por debajo de 10.989 euros. Cumple.
-4. La mínima con cargas familiares es de 1.256,60 euros: le corresponden 206,60 euros de complemento a mínimos.
+4. La mínima con cargas familiares es de 1.434,90 euros: le corresponden 384,90 euros de complemento a mínimos.
 
-Total: **1.256,60 euros al mes**.
+Total: **1.434,90 euros al mes**.
 
 ## Errores frecuentes
 
@@ -35,7 +35,7 @@ Total: **1.256,60 euros al mes**.
 
 ### ¿Cuánto se cobra de viudedad con una base reguladora de 1.000 euros?
 
-520 euros con el 52 %, 600 con el 60 % y 700 con el 70 %. Si quedas por debajo de la mínima de tu situación y tus otros ingresos no pasan de 9.442 euros al año, se completa hasta ella.
+520 euros con el 52 %, 600 con el 60 % y 700 con el 70 %. Si quedas por debajo de la mínima de tu situación y tus otros ingresos no pasan de 9.773 euros al año, se completa hasta ella.
 
 ### ¿La viudedad se cobra en 14 pagas?
 
