@@ -11,7 +11,11 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Credenciales: `export WP_USER="${WP_USER%.}"` y `WP_APP_PASSWORD` (variables del entorno). Estadísticas propias: `/wp-json/jm/v1/estadisticas?dias=N` con fetch de Node y Authorization Basic.
 - Reglas: nunca editar WordPress a mano (salvo metadatos de Rank Math), no tocar el código de AdSense, no borrar nada, no inventar cifras (todo con fuente oficial y `verificacion-fuentes.md`), máximo 2-3 piezas nuevas a la semana entre todas las conversaciones.
 
-## Estado (16/12/2026)
+## Estado (21/12/2026)
+
+- **Visitas (estadísticas propias)**: del 10/12 la web sube mucho. 14 días hasta el 21/12: 2.190 entradas; Google 648 (antes, 197 en 60 días), Facebook 577, Bing 364, Yahoo 177. Pico el 15-16/12 (unas 310 entradas al día), luego baja a 110-180. Las calculadoras se usan mucho (edad, simulador, pensión).
+- **Llave de Search Console**: funciona (Google da el pase), pero la cuenta `claude-lector@cybernetic-bolt-517912-t2.iam.gserviceaccount.com` no tiene ninguna propiedad: falta añadirla en Search Console → Configuración → Usuarios y permisos (Restringido). Pedido al titular el 21/12. Script de prueba: firmar JWT con `GSC_EMAIL` y `GSC_CLAVE` (cambiar `\n` escritos por saltos de línea), pedir token a oauth2.googleapis.com y llamar a webmasters/v3/sites.
+- **Comprobación de la web (21/12)**: 0 enlaces rotos (el PDF del checklist dio 429 por ir muy seguido: es el límite del servidor, no está roto). Único aviso: `/jubilacion/agrarios/` en vivo tiene título y descripción más nuevos que el repositorio («cuánto se cobra en 2026», con ejemplo con números) y no consta en ninguna nota. **No subir esa guía desde el repositorio** sin traer antes lo de la web, o se pierde. Preguntado al titular.
 
 - **Search Console a 14/12** (sacado a mano por el titular el 16/12): 28 días 196 clics y 1.380 impresiones. Últimos 7 días (8-14/12): media de 81 impresiones al día (máximo 127 el 14/12); del 5 al 9/12 eran unas 53. Sube, pero lejos de 300. 116 de los 196 clics son de gente que busca «jubilometro». 166 indexadas y 21 sin indexar. Sin acciones manuales. **AdSense: no se pide todavía.**
 - **Acceso a Search Console (16/12)**: el titular ha guardado en el entorno `GSC_EMAIL` y `GSC_CLAVE` (cuenta de servicio con permiso restringido; la clave lleva los `\n` escritos tal cual). Los chats nuevos deberían poder leer Search Console solos: probarlo y, si falla, ver red, permiso o API habilitada.
@@ -24,6 +28,8 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Lo que mejor posiciona en Google: guías de jubilación por profesión (militares, docentes, bomberos, Guardia Civil, Policía Nacional; posición 6-9), ingreso mínimo vital para mayores y la calculadora de la subida.
 
 ## Hecho (por fecha)
+
+- **21/12**: repaso de SEO y AdSense (visitas, comprobación de la web, llave de Search Console probada).
 
 - **16/12**: el único 404 de Search Console (`/wp-content/plugins/*`) sale del bloque «speculationrules» que pone WordPress en todas las páginas (lista de rutas que no se precargan; no es un enlace). Es inofensivo y habitual: **no se toca** (ni redirección ni robots.txt).
 - **16/12**: revisión de AdSense con los datos de Search Console (no se pide: 81 impresiones al día de media, la regla pide 300 durante 7 días); acceso de Search Console preparado con el titular.
