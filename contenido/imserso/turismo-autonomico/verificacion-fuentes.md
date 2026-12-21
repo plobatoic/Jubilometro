@@ -21,3 +21,6 @@
 - Castilla y León, Club de los 60: la página oficial de la campaña 2027 (https://serviciossociales.jcyl.es/web/es/personas-mayores/convocatoria-campana-viajes-2027.html) recoge la convocatoria publicada en el BOCyL el 22/06/2026 (resolución para mayoristas y acreditación de agencias; adjudicación definitiva a mayoristas ya resuelta) y el inicio de los viajes: primavera desde el 17/04/2027, otoño desde el 01/09/2027 y Navidad desde el 23/11/2027. La página de campaña 2026 (https://serviciossociales.jcyl.es/web/es/personas-mayores/programa-viajes-club-campana.html) sigue con el plazo de socios cerrado (7 a 21 de enero de 2026). Ninguna página oficial publica aún el plazo de solicitudes de los socios para 2027. Cambiada la frase que decía que la de 2027 estaba por anunciar.
 - Castilla-La Mancha (termalismo hasta el 15/12/2026): sin cambios, según lo indicado.
 
+## 21/12/2026
+- Castilla-La Mancha, Termalismo 2026: plazo de solicitudes hasta el 15/12/2026 o hasta agotar plazas (página oficial bienestarsocial.castillalamancha.es/actuaciones/termalismo-2026, leída el 21/12/2026); a esa fecha el plazo ha vencido.
+- Imserso termalismo 2027: ver guía de termalismo (plazo con prioridad cerrado el 4/12/2026).

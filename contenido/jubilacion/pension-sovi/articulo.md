@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pension jubilacion"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-12
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Pensión del SOVI: quién puede cobrarla, qué días cuentan y cuánto se paga en 2026
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos del BOE y de la Seguridad Social*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos del BOE y de la Seguridad Social*
 
 > **Respuesta rápida**
 >
@@ -105,6 +105,10 @@ Dos reglas cuando el SOVI se cobra con otras pensiones:
 
 Si te la deniegan, tienes **30 días** para presentar una **reclamación previa** ante el INSS y, después, puedes ir al juzgado de lo social. Así llegaron al Tribunal Supremo los casos de mujeres a las que se les había negado el SOVI sin contar sus partos, y los ganaron.
 
+## Cuánto se cobrará en 2027
+
+Desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) (BOE del 16 de diciembre de 2026, artículo 2.4), el SOVI que no concurre con otra pensión pública es de **9.137,80 euros al año** (**652,70 euros al mes** en 14 pagas), y el que se cobra junto a una pensión de viudedad, de **8.870,40 euros al año** (**633,60 euros al mes**). El tope con la viudedad pasa a ser el doble de la mínima de viudedad con 65 años de 2027 (14.266 euros al año): **28.532 euros al año**.
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto cobra un pensionista del SOVI en 2026?
@@ -149,4 +153,4 @@ No. Basta con que sumen 1.800 días entre todos los periodos cotizados antes de 
 
 *Este artículo es informativo y no sustituye la resolución del INSS. Cuantías de 2026 según el Real Decreto 241/2026. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, corrección de una concordancia. 12 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, cuantías de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de octubre de 2026, corrección de una concordancia. 12 de octubre de 2026, primera versión.*

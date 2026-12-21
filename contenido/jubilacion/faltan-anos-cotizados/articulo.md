@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "kast jubilacion 75 años"
 intencion: informativa
 fase_plan: F3 (artículo n.º 20)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-21
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -30,7 +30,7 @@ fuentes_legales:
 
 # Me faltan años cotizados para jubilarme: opciones legales para completarlos
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -88,7 +88,7 @@ Si hiciste **prácticas universitarias, de formación profesional o becas de for
 
 ## Vía 5: si no llegas a 15 años
 
-Si no alcanzas el mínimo, puedes pedir la **[pensión no contributiva](/ayudas/pension-no-contributiva/)** de jubilación a partir de los 65 años, si tienes pocos ingresos y has residido legalmente en España el tiempo exigido. En 2026 es de 628,80 euros al mes en 14 pagas.
+Si no alcanzas el mínimo, puedes pedir la **[pensión no contributiva](/ayudas/pension-no-contributiva/)** de jubilación a partir de los 65 años, si tienes pocos ingresos y has residido legalmente en España el tiempo exigido. En 2026 es de 628,80 euros al mes en 14 pagas y en 2027 será de 717,50 ([Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)).
 
 ## Ejemplos
 
@@ -135,4 +135,4 @@ Todavía puedes cotizar el año que te falta (trabajando o con convenio especial
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, se cita la Orden ISM/812/2024, que amplió el plazo del convenio de prácticas. 14 de octubre de 2026, enlace a la guía de las empleadas de hogar. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, cuantías de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 2 de diciembre de 2026, se cita la Orden ISM/812/2024, que amplió el plazo del convenio de prácticas. 14 de octubre de 2026, enlace a la guía de las empleadas de hogar. 27 de septiembre de 2026, primera versión.*

@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "imserso turismo de escapada"
 intencion: informativa (estacional)
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,20 +31,20 @@ fuentes_legales:
 
 # Viajes y balnearios para mayores de las comunidades autónomas: alternativas al Imserso en 2026
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en las webs oficiales de cada comunidad*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en las webs oficiales de cada comunidad*
 
 > **Respuesta rápida**
 >
 > Además del Imserso, varias comunidades autónomas organizan **viajes o estancias en balnearios** para sus mayores, con requisitos y plazos propios. Solo exigen, en general, **estar empadronado** en la comunidad y tener **60 o 65 años** (55 en Madrid).
 >
-> **Aún abiertos hoy:** el **termalismo de Castilla-La Mancha** (hasta el 15 de diciembre de 2026 o hasta agotar plazas, por orden de solicitud, desde 208,64 euros) y las **Rutas Culturales de Madrid** (reservas en agencias). **Cerrados hasta la próxima convocatoria:** el Club de los 60 de Castilla y León, el Termalismo Valenciano y Bienestar en Balnearios de Galicia.
+> **Aún abiertas hoy:** las **Rutas Culturales de Madrid** (reservas en agencias). El **termalismo de Castilla-La Mancha** cerró el plazo el 15 de diciembre de 2026 (era por orden de solicitud, desde 208,64 euros). **Cerrados hasta la próxima convocatoria:** el Club de los 60 de Castilla y León, el Termalismo Valenciano y Bienestar en Balnearios de Galicia.
 
 ## Resumen de los programas
 
 <!-- tabla: Programas de viajes y balnearios para mayores de las comunidades autónomas en 2026 -->
 | Comunidad | Programa | Quién puede ir | Plazo de 2026 |
 |---|---|---|---|
-| Castilla-La Mancha | Programa de Termalismo | 65 años, o 60 si eres pensionista, empadronado en la región | Abierto hasta el 15-12-2026 o hasta agotar plazas |
+| Castilla-La Mancha | Programa de Termalismo | 65 años, o 60 si eres pensionista, empadronado en la región | Hasta el 15-12-2026 o hasta agotar plazas (cerrado) |
 | Comunidad de Madrid | Rutas Culturales | 55 años, residente en la Comunidad (un acompañante mayor de edad) | Reservas desde el 3-3-2026 en agencias, hasta agotar plazas |
 | Castilla y León | Viajes del Club de los 60 | 60 años y residencia en Castilla y León | Del 7 al 21 de enero de 2026 (cerrado) |
 | Comunitat Valenciana | Termalismo Valenciano | 65 años, o 60 si eres pensionista o tienes discapacidad del 33 %, empadronado | Del 3 de enero al 2 de julio de 2026 (cerrado) |
@@ -52,9 +52,9 @@ fuentes_legales:
 
 Muchos **ayuntamientos** y **diputaciones** organizan también excursiones y viajes para mayores. Pregunta en los servicios sociales o en el centro de mayores de tu municipio.
 
-## Castilla-La Mancha: Programa de Termalismo (abierto)
+## Castilla-La Mancha: Programa de Termalismo (cerrado hasta la próxima convocatoria)
 
-Es el más interesante ahora mismo, porque **sigue abierto** y las plazas se dan **por orden de presentación**: no hay baremo ni sorteo ([Consejería de Bienestar Social](https://bienestarsocial.castillalamancha.es/actuaciones/termalismo-2026)).
+Su plazo terminó el 15 de diciembre de 2026. Las plazas se daban **por orden de presentación**, sin baremo ni sorteo ([Consejería de Bienestar Social](https://bienestarsocial.castillalamancha.es/actuaciones/termalismo-2026)).
 
 - **Qué incluye:** 5 días y 5 noches en el hotel del balneario, habitación doble compartida, **pensión completa**, reconocimiento médico, **cinco días de tratamiento** de hidroterapia, seguimiento médico y actividades. El **transporte** va por tu cuenta.
 - **Requisitos:** 65 años, o 60 si cobras una pensión de la Seguridad Social (jubilación, incapacidad, viudedad u otras); estar **empadronado** en Castilla-La Mancha; **valerte por ti mismo** y no tener contraindicaciones para el tratamiento. Puede acompañarte tu **pareja** sin requisito de edad y un **hijo con discapacidad del 33 %** o más que se desenvuelva con autonomía.
@@ -131,7 +131,7 @@ En general, no: estos programas exigen estar empadronado o residir en la comunid
 
 ### ¿Qué programa para mayores sigue abierto ahora?
 
-A 4 de noviembre de 2026, el termalismo de Castilla-La Mancha (hasta el 15 de diciembre o hasta agotar plazas) y las Rutas Culturales de Madrid (en persona en las agencias autorizadas, hasta agotar plazas). En el Imserso, la convocatoria de [termalismo de 2027](/imserso/termalismo/) está abierta: para los turnos de febrero a agosto, hasta el 4 de diciembre de 2026.
+A 21 de diciembre de 2026, las Rutas Culturales de Madrid (en persona en las agencias autorizadas, hasta agotar plazas). El termalismo de Castilla-La Mancha cerró el 15 de diciembre. En el Imserso, la convocatoria de [termalismo de 2027](/imserso/termalismo/) sigue abierta: el plazo con prioridad para febrero a agosto terminó el 4 de diciembre de 2026, pero hay lista de espera hasta el 11 de mayo de 2027.
 
 ### ¿Hay que estar jubilado para las Rutas Culturales de Madrid?
 
@@ -159,4 +159,4 @@ Sí. Son programas distintos, de administraciones distintas, y ninguno excluye a
 
 *Este artículo es informativo. Cada comunidad fija y puede cambiar sus requisitos, plazas y precios: confírmalos en su web oficial antes de solicitar. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, convocatoria de la campaña de 2027 del Club de los 60 (Castilla y León). 4 de noviembre de 2026, precio del termalismo del Imserso de 2027 y convocatoria abierta. 22 de octubre de 2026, situación de los programas a 22 de octubre y plazas gratuitas para cuidadores en Madrid. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, termalismo de Castilla-La Mancha cerrado (15 de diciembre) y plazo del termalismo del Imserso con prioridad ya cerrado. 2 de diciembre de 2026, convocatoria de la campaña de 2027 del Club de los 60 (Castilla y León). 4 de noviembre de 2026, precio del termalismo del Imserso de 2027 y convocatoria abierta. 22 de octubre de 2026, situación de los programas a 22 de octubre y plazas gratuitas para cuidadores en Madrid. 29 de septiembre de 2026, primera versión.*

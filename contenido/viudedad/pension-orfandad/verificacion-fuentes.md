@@ -21,3 +21,7 @@
 - Orfandad 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I): 4.366,60 €/año por beneficiario -> /14 = 311,90 €/mes; menor de 18 con discapacidad >= 65 %: 8.579,20 -> 612,80 €/mes; orfandad absoluta, incremento de 10.810,80 €/año -> 772,20 €/mes a repartir.
 - Orfandad por violencia contra la mujer: el decreto da el doble del SMI de 2027 (art. 2.3 y 2.9) y 36.008 €/año en el anexo I; no se incluye porque el SMI de 2027 no está en el decreto.
 - Cifras de 2026 se mantienen como 2026.
+
+## 21/12/2026
+- SMI 2027: 42,87 €/día o 1.286 €/mes (Real Decreto 1013/2026, BOE-A-2026-24189, BOE 19/11/2026, art. 1). Anual en 14 pagas: 1.286 × 14 = 18.004 €.
+- Doble del SMI mensual 2027: 2 × 1.286 = 2.572 €/mes (coincide con los 36.008 €/año de orfandad por violencia contra la mujer del anexo I del RDL 46/2026 = 2 × 18.004).

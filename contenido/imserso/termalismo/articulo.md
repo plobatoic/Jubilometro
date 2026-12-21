@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Termalismo del Imserso 2027: precios, plazos y cómo pedirlo"
 h1: "Termalismo del Imserso: precios de los balnearios, requisitos, baremo y plazos"
-meta_descripcion: "Termalismo del Imserso 2027: 199.000 plazas, 10 días de balneario desde 322,45 €. Para febrero-agosto se pide hasta el 4 de diciembre. Requisitos y baremo."
+meta_descripcion: "Termalismo del Imserso 2027: 199.000 plazas y 10 días de balneario desde 322,45 €. Plazo con prioridad de febrero-agosto cerrado; lista de espera abierta."
 url: /imserso/termalismo/
 categoria: IMSERSO
 miga: Termalismo
@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "como solicitar termalismo imserso"
 intencion: informativa (estacional)
 fase_plan: F3 (artículo n.º 91)
-fecha_actualizacion: 2026-11-04
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,13 +32,13 @@ fuentes_legales:
 
 # Termalismo del Imserso: precios de los balnearios, requisitos, baremo y plazos
 
-*Actualizado el 4 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
 > El Programa de Termalismo del Imserso ofrece estancias de **10 días (9 noches) en un balneario**, con **pensión completa, reconocimiento médico y el tratamiento termal que te prescriban**. La [convocatoria de 2027](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23163), publicada en el BOE el **4 de noviembre de 2026**, tiene **199.000 plazas** de febrero a diciembre de 2027, a un precio por persona de entre **322,45 y 477,48 euros**, según el balneario y el mes.
 >
-> Pueden ir los **pensionistas de jubilación o incapacidad permanente**, los de **viudedad desde los 55 años** y otras personas desde los 60 o 65 años, con su pareja. Las plazas se reparten por **puntos**. Para los turnos de **febrero a agosto de 2027** hay que pedirlo **hasta el 4 de diciembre de 2026**; para los de septiembre a diciembre, hasta el 12 de mayo de 2027.
+> Pueden ir los **pensionistas de jubilación o incapacidad permanente**, los de **viudedad desde los 55 años** y otras personas desde los 60 o 65 años, con su pareja. Las plazas se reparten por **puntos**. Para los turnos de **febrero a agosto de 2027**, el plazo con prioridad **terminó el 4 de diciembre de 2026** y aún puedes entrar en la lista de espera hasta el 11 de mayo de 2027; para los de septiembre a diciembre, se pide hasta el 12 de mayo de 2027.
 
 ## Qué es el termalismo del Imserso y qué incluye
 
@@ -183,12 +183,12 @@ Hay dos periodos y, en cada uno, dos plazos: uno con prioridad en la adjudicaci�
 <!-- tabla: Plazos de solicitud del termalismo del Imserso 2027 -->
 | Turnos | Con prioridad | Lista de espera |
 |---|---|---|
-| De febrero a agosto de 2027 | Hasta el 4 de diciembre de 2026 (un mes desde el día siguiente a la publicación) | Hasta el 11 de mayo de 2027 |
+| De febrero a agosto de 2027 | Hasta el 4 de diciembre de 2026 (cerrado; era un mes desde el día siguiente a la publicación) | Hasta el 11 de mayo de 2027 |
 | De septiembre a diciembre de 2027 | Hasta el 12 de mayo de 2027 | Hasta el 31 de octubre de 2027 |
 
 Puedes pedir plaza en los dos periodos. Si ya has ido en el primero, en el segundo **se restan 60 puntos** a tu solicitud y deben pasar al menos **seis meses** entre los dos turnos.
 
-> **¿Fuiste en 2026 o lo pediste?** Si tu expediente de la convocatoria anterior estaba completo, el Imserso te enviará una carta para facilitarte la solicitud de 2027. Aun así, puedes presentarla tú directamente: **para los turnos de primavera y verano, el plazo con prioridad acaba el 4 de diciembre de 2026**.
+> **¿Fuiste en 2026 o lo pediste?** Si tu expediente de la convocatoria anterior estaba completo, el Imserso te enviará una carta para facilitarte la solicitud de 2027. Aun así, puedes presentarla tú directamente: **para los turnos de primavera y verano, el plazo con prioridad terminó el 4 de diciembre de 2026**, pero puedes seguir pidiendo plaza en la lista de espera hasta el 11 de mayo de 2027.
 
 ### Qué cambia en 2027
 
@@ -246,4 +246,4 @@ Con la solicitud de la convocatoria (anexo I), por internet en la sede electrón
 
 *Este artículo es informativo y no sustituye la información oficial del Imserso ni de los balnearios. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 4 de noviembre de 2026, convocatoria de 2027 (BOE del 4 de noviembre): 199.000 plazas, precios, aportación del Imserso, tramos de ingresos del baremo y plazos nuevos. 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, plazo de la lista de espera de 2026 cerrado y convocatoria de 2027 aún sin publicar. 20 de octubre de 2026, dos frases corregidas. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, plazo con prioridad de febrero a agosto ya cerrado (4 de diciembre); sigue abierta la lista de espera. 4 de noviembre de 2026, convocatoria de 2027 (BOE del 4 de noviembre): 199.000 plazas, precios, aportación del Imserso, tramos de ingresos del baremo y plazos nuevos. 3 de noviembre de 2026, pregunta frecuente nueva. 1 de noviembre de 2026, plazo de la lista de espera de 2026 cerrado y convocatoria de 2027 aún sin publicar. 20 de octubre de 2026, dos frases corregidas. 29 de septiembre de 2026, primera versión.*

@@ -10,3 +10,7 @@
 | 6 | Esas cotizaciones cuentan para la cuantía pero no para los 15 años mínimos | Art. 280 LGSS | elEconomista (04/2026) | Verificado |
 | 7 | Ejemplo simplificado: base reguladora (300 bases / 350) de 2.571,43 € a 2.362,37 € (−8,1 %) | — | Cálculo propio sin actualización de bases | Cálculo propio |
 | 8 | Suspensión por trabajo y reanudación; complemento de apoyo al empleo; declaración anual de rentas; plazo de 15 días hábiles | LGSS y RDL 2/2024 | Conocimiento general | Cotejar |
+
+## 21/12/2026
+- SMI 2027: 42,87 €/día o 1.286 €/mes (Real Decreto 1013/2026, BOE-A-2026-24189, BOE 19/11/2026, art. 1). Anual en 14 pagas: 1.286 × 14 = 18.004 €.
+- Límite de rentas 2027: 75 % de 1.286 = 964,50 €/mes (2026: 915,75).

@@ -21,3 +21,6 @@
 - «Pensión inicial anual»: el artículo no la define; se toma la pensión mensual × 14 pagas (interpretación, avisada como orientativa en la guía).
 - Cuentas (python): 14.000 → 6.027,75; 21.000 → 7.706,86; 28.000 → 9.174,83; 35.000 → 10.503,43; 47.034,40 (máxima 2026, RD 241/2026) → 12.563,70; ×1,1: 6.630,53; 8.477,55; 10.092,31; 11.553,78; 13.820,07.
 - Javier: 9.174,83 × 2,5 = 22.937,07 €. Porcentaje: 4 + 4 + 2 = 10 % de 2.000 = 200 €/mes × 14 = 2.800 €/año; 22.937,07 / 2.800 = 8,2 años.
+
+## 21/12/2026
+- Pensión máxima 2027: 3.481,00 €/mes o 48.734,00 €/año (RDL 46/2026, BOE-A-2026-26373, art. 1). No se recalcula la tabla de pago único (cálculo propio con la máxima de 2026).

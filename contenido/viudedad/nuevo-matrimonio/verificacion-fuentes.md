@@ -13,3 +13,7 @@
 | 9 | SMI 2026: 1.221 € × 14 = 17.094 €/año; 2 × 17.094 = 34.188 € | RD 126/2026, art. 1 | Texto del BOE | Verificado en BOE |
 | 10 | Ejemplos: 900 × 14 = 12.600; 1.000 × 14 = 14.000; suma 26.600 < 34.188; 1.800 × 14 = 25.200; 12.600 + 25.200 = 37.800; 34.188 − 25.200 = 8.988 €/año ≈ 642 €/mes en 14 pagas | — | Cálculo propio | Cálculo propio |
 | 11 | La convivencia sin matrimonio ni pareja de hecho formalizada no figura entre las causas de extinción del art. 11 | Orden de 1967, art. 11 (lectura de las causas 1 a 4) | Lectura del texto | Advertido en el texto («en principio») |
+
+## 21/12/2026
+- SMI 2027: 42,87 €/día o 1.286 €/mes (Real Decreto 1013/2026, BOE-A-2026-24189, BOE 19/11/2026, art. 1). Anual en 14 pagas: 1.286 × 14 = 18.004 €.
+- Límite del nuevo matrimonio 2027: 2 × 18.004 = 36.008 €/año.

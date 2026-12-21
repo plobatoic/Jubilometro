@@ -14,7 +14,7 @@ palabras_clave_secundarias:
   - "calendario pago pensiones no contributivas"
 intencion: informativa
 fase_plan: F1 (artículo n.º 35)
-fecha_actualizacion: 2026-11-25
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Calendario de pago de las pensiones: qué día se cobra cada mes, las pagas extra y el primer pago
 
-*Actualizado el 25 de noviembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y la Seguridad Social*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y la Seguridad Social*
 
 > **Respuesta rápida**
 >
@@ -81,7 +81,7 @@ Si empezaste a cobrar a mitad de semestre, cobras **una sexta parte por cada mes
 - **Una mensualidad completa** de tu pensión, si la has cobrado todo el semestre en que se genera ([artículo 46 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a46)). Las **pensiones no contributivas** de jubilación e invalidez también se cobran en 14 pagas.
 - **Incluye los complementos** que cobras cada mes en 14 pagas, como el complemento a mínimos.
 - **Tributa igual que la pensión**: se aplica el mismo porcentaje de retención de IRPF, así que ese mes se retiene el doble porque cobras el doble.
-- **Cuenta para la pensión máxima**: el límite de 2026 es de 3.359,60 euros al mes en 14 pagas, 47.034,40 al año. Si cobras en 12 pagas, el límite mensual se ajusta para que al año no pase de esa cifra.
+- **Cuenta para la pensión máxima**: el límite de 2026 es de 3.359,60 euros al mes en 14 pagas, 47.034,40 al año (3.481 al mes y 48.734 al año desde el 1 de enero de 2027, según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)). Si cobras en 12 pagas, el límite mensual se ajusta para que al año no pase de esa cifra.
 
 <!-- tabla: Lo que se cobra en noviembre con la paga extra (pensión completa todo el semestre, importes brutos) -->
 | Pensión mensual | Noviembre (pensión + extra) |
@@ -200,4 +200,4 @@ Sí. Es un rendimiento del capital mobiliario y se declara en la base del ahorro
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la información de la Seguridad Social o de tu banco. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 25 de noviembre de 2026, se suma la guía «Domiciliar la pensión o cambiarla de banco» (cómo, cuándo llega, regalos, cuenta gratuita y cuentas conjuntas). 17 de noviembre de 2026, se incorpora la guía de las pagas extra (cuánto son, ejemplos de noviembre, finiquito, retención y paga compensatoria), que ahora lleva aquí. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, cuantías de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 25 de noviembre de 2026, se suma la guía «Domiciliar la pensión o cambiarla de banco» (cómo, cuándo llega, regalos, cuenta gratuita y cuentas conjuntas). 17 de noviembre de 2026, se incorpora la guía de las pagas extra (cuánto son, ejemplos de noviembre, finiquito, retención y paga compensatoria), que ahora lleva aquí. 28 de septiembre de 2026, primera versión.*

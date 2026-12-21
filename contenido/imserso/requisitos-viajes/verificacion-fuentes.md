@@ -26,3 +26,6 @@
 | Dato cambiado | Fuente | Comprobación |
 |---|---|---|
 | Se quita «cuando salga la convocatoria de 2027»: ya está publicada (BOE 4-11-2026) y el plazo con prioridad para febrero-agosto de 2027 acaba el 4-12-2026 | Resolución de 30-10-2026 del Imserso (BOE-A-2026-23163), art. 5 y anexo II | Texto del BOE leído el 02/12/2026 |
+
+## 21/12/2026
+- Termalismo 2027: plazo con prioridad de febrero a agosto cerrado el 4/12/2026; lista de espera hasta el 11/05/2027 (BOE-A-2026-23163, ver guía de termalismo).

@@ -35,3 +35,10 @@
 | 29 | Ejemplo de Carmen: 14 años en España desde los 16; con 2 años seguidos tras volver reúne la residencia de la PNC | LGSS, art. 369 (residencia de la PNC); RD 8/2008, art. 25.8.e | Razonamiento propio sobre las normas | Comprobado |
 
 **Para revisar cada año:** el IPREM y el salario mínimo (cuantías y límite de rentas del subsidio), la cuantía de la pensión no contributiva (pensión asistencial) y la convocatoria anual de la Xunta.
+
+## 21/12/2026
+- PNC 2027: 10.045,00 €/año (RDL 46/2026, art. 2.5); 10.045 / 12 = 837,08 €/mes (la pensión asistencial iguala la no contributiva al año, según la guía).
+
+## 21/12/2026
+- SMI 2027: 42,87 €/día o 1.286 €/mes (Real Decreto 1013/2026, BOE-A-2026-24189, BOE 19/11/2026, art. 1). Anual en 14 pagas: 1.286 × 14 = 18.004 €.
+- Límite de rentas 2027: 75 % de 1.286 = 964,50 €/mes (2026: 0,75 × 1.221 = 915,75).

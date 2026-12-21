@@ -23,3 +23,7 @@
 - Mínimos 2027 (RDL 46/2026, BOE-A-2026-26373, anexo I, €/año): por beneficiario 4.366,60; uno solo 65+ 10.540,60; uno solo <65 9.934,40; varios 4.366,60 cada uno + 6.444,20 a repartir. Mensual / 14: 311,90; 752,90; 709,60; 311,90 + 460,30.
 - Límite de ingresos para mínimos 2027: 9.773 €/año sin cónyuge a cargo (anexo I).
 - Cifras de 2026 se mantienen como 2026.
+
+## 21/12/2026
+- SMI 2027: 42,87 €/día o 1.286 €/mes (Real Decreto 1013/2026, BOE-A-2026-24189, BOE 19/11/2026, art. 1). Anual en 14 pagas: 1.286 × 14 = 18.004 €.
+- 75 % del SMI anual 2027: 18.004 × 0,75 = 13.503 € (mismo método que 12.820,50 de 2026).

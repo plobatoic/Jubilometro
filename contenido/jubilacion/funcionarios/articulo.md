@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "seguridad social pension jubilacion calculo"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-15
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-02
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,7 +33,7 @@ fuentes_legales:
 
 # Jubilación de los funcionarios: Clases Pasivas o Seguridad Social, edades, cálculo de la pensión y MUFACE
 
-*Actualizado el 15 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -92,6 +92,20 @@ No se usa tu sueldo real. La pensión sale de multiplicar dos cifras:
 | E y agrupaciones profesionales | 21.485,65 € | 1.534,69 € |
 
 Los importes son los del [anexo III del Real Decreto-ley 3/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548) para las pensiones que empiezan en 2026. En el grupo A1, la pensión con 35 años sería de 3.764,08 euros al mes, pero no puede pasar de la **pensión máxima**, que en 2026 es de **3.359,60 euros al mes** (47.034,40 al año), igual que en la Seguridad Social. Lo explicamos en [pensión máxima](/cuanto-cobrare/pension-maxima/).
+
+### Haberes reguladores de 2027
+
+Si te jubilas desde el 1 de enero de 2027, los haberes suben un 3,5 % (anexo III del [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), BOE del 16 de diciembre de 2026):
+
+<!-- tabla: Haberes reguladores de Clases Pasivas en 2027 (anexo III del Real Decreto-ley 46/2026) -->
+| Grupo o subgrupo | Haber regulador anual | Pensión con 35 años (en 14 pagas) |
+|---|---|---|
+| A1 | 54.541,46 € | 3.481 € (limitada por la pensión máxima de 2027) |
+| A2 | 42.925,50 € | 3.066,11 € |
+| B | 37.588,23 € | 2.684,87 € |
+| C1 | 32.967,51 € | 2.354,82 € |
+| C2 | 26.082,77 € | 1.863,06 € |
+| E y agrupaciones profesionales | 22.237,65 € | 1.588,40 € |
 
 ### Porcentaje según los años de servicio
 
@@ -194,4 +208,4 @@ Sí, puedes pedirlo hasta los 70 años, y tu administración debe responder de f
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución de Clases Pasivas o de tu órgano de personal. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 15 de octubre de 2026, enlaces a las guías de docentes y militares. 14 de octubre de 2026, enlace a lo que pagan los pensionistas en la farmacia. 6 de octubre de 2026, enlaces a las guías de docentes, Guardia Civil, Policía Nacional y militares. 2 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, haberes reguladores y pensión máxima de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 15 de octubre de 2026, enlaces a las guías de docentes y militares. 14 de octubre de 2026, enlace a lo que pagan los pensionistas en la farmacia. 6 de octubre de 2026, enlaces a las guías de docentes, Guardia Civil, Policía Nacional y militares. 2 de octubre de 2026, primera versión.*

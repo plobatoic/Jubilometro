@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "subsidio mayores de 52 años requisitos economicos"
 intencion: informativa
 fase_plan: F1 (artículo n.º 17)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-21
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -29,7 +29,7 @@ fuentes_legales:
 
 # Subsidio para mayores de 52 años: requisitos, cuantía y efecto en tu futura pensión
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -46,7 +46,7 @@ fuentes_legales:
 | Situación | Estar en paro, inscrito como demandante de empleo, y haber agotado la prestación contributiva o no tener derecho a ella |
 | Cotización total | 15 años cotizados, 2 de ellos dentro de los últimos 15, y al menos 6 años cotizados por desempleo a lo largo de tu vida laboral |
 | Jubilación | Cumplir todos los requisitos para una pensión contributiva de jubilación, salvo la edad |
-| Rentas | Que tus rentas propias no superen el 75 % del salario mínimo: 915,75 euros al mes en 2026. No se cuentan las de tu familia |
+| Rentas | Que tus rentas propias no superen el 75 % del salario mínimo: 915,75 euros al mes en 2026 y 964,50 en 2027. No se cuentan las de tu familia |
 | Compromiso | Firmar el acuerdo de actividad con el servicio público de empleo |
 
 ## Cuánto se cobra y cuánto dura
@@ -126,4 +126,4 @@ Sí, si cumples los requisitos de la [jubilación anticipada involuntaria](/jubi
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del SEPE o del INSS. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, corrección ortográfica. 12 de octubre de 2026, enlaces a las guías de prejubilación y de emigrantes retornados. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, salario mínimo de 2027 (1.286 euros al mes, Real Decreto 1013/2026) en los límites. 20 de octubre de 2026, corrección ortográfica. 12 de octubre de 2026, enlaces a las guías de prejubilación y de emigrantes retornados. 27 de septiembre de 2026, primera versión.*

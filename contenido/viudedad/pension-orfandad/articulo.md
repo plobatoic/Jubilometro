@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pension viudedad"
 intencion: informativa
 fase_plan: F3 (artículo n.º 42)
-fecha_actualizacion: 2026-12-16
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Pensión de orfandad en 2026: quién la cobra, cuánto es, hasta qué edad y qué pasa si faltan los dos padres
 
-*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -45,7 +45,7 @@ fuentes_legales:
 Según el [artículo 224 de la Ley General de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a224), cada hijo o hija del fallecido, sea cual sea su filiación, si en el momento de la muerte:
 
 - Tiene **menos de 21 años**, o
-- Tiene **menos de 25 años** y **no trabaja** o sus ingresos anuales son **inferiores al salario mínimo** (17.094 euros en 2026), o
+- Tiene **menos de 25 años** y **no trabaja** o sus ingresos anuales son **inferiores al salario mínimo** (17.094 euros en 2026; 18.004 en 2027), o
 - Está **incapacitado para el trabajo** (con una incapacidad permanente absoluta o gran incapacidad), a cualquier edad.
 
 **Si estudia y cumple 25 años** durante el curso, sigue cobrando hasta el primer día del mes siguiente al inicio del curso académico siguiente.
@@ -65,7 +65,7 @@ Porcentajes del [artículo 17 de la Orden de 13 de febrero de 1967](https://www.
 
 **Hay un límite**: la suma de la viudedad y las orfandades no puede superar el **100 % de la base reguladora**. Si la viudedad es del 70 % (por cargas familiares), el límite puede superarse, pero las orfandades juntas no pueden pasar del **48 %** ([artículo 229](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a229)).
 
-**Violencia contra la mujer**: si la madre fallece por violencia contra la mujer, desde el **21 de octubre de 2026** la pensión de orfandad es, como mínimo, el **doble del salario mínimo** al mes (2.442 euros en 2026), y si los hijos no reúnen los requisitos de la pensión tienen una **prestación de orfandad** de esa misma cuantía. Si hay varios hermanos, se reparten esa cantidad. Además, la pensión **no se pierde si los niños son adoptados** ([Real Decreto-ley 31/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21872), que modifica el [artículo 224](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a224)).
+**Violencia contra la mujer**: si la madre fallece por violencia contra la mujer, desde el **21 de octubre de 2026** la pensión de orfandad es, como mínimo, el **doble del salario mínimo** al mes (2.442 euros en 2026; 2.572 en 2027), y si los hijos no reúnen los requisitos de la pensión tienen una **prestación de orfandad** de esa misma cuantía. Si hay varios hermanos, se reparten esa cantidad. Además, la pensión **no se pierde si los niños son adoptados** ([Real Decreto-ley 31/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21872), que modifica el [artículo 224](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a224)).
 
 ## Ejemplos con una base reguladora de 1.800 euros
 
@@ -111,6 +111,7 @@ No, si el huérfano tiene menos de 22 años o está incapacitado para todo traba
 - [Orden de 13 de febrero de 1967, prestaciones de muerte y supervivencia: artículos 17, 18 y 21](https://www.boe.es/buscar/act.php?id=BOE-A-1967-2876) (BOE).
 - [Real Decreto 241/2026, revalorización de pensiones: anexo I (mínimas de orfandad)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (BOE).
 - [Real Decreto 126/2026, salario mínimo interprofesional](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3815) (BOE).
+- [Real Decreto 1013/2026, salario mínimo interprofesional para 2027](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189) (BOE).
 - [Ley del IRPF: artículo 7.h](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764) (BOE).
 
 ## Siguiente paso
@@ -123,4 +124,4 @@ No, si el huérfano tiene menos de 22 años o está incapacitado para todo traba
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, mínimos de orfandad de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 21 de octubre de 2026, el Real Decreto-ley 31/2026 ya está en el BOE: orfandad por violencia contra la mujer. 20 de octubre de 2026, aviso del real decreto-ley aprobado el 20 de octubre sobre la prestación de orfandad por violencia contra la mujer (pendiente del BOE). 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, salario mínimo de 2027 (1.286 euros al mes, Real Decreto 1013/2026) en los límites. 16 de diciembre de 2026, mínimos de orfandad de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 21 de octubre de 2026, el Real Decreto-ley 31/2026 ya está en el BOE: orfandad por violencia contra la mujer. 20 de octubre de 2026, aviso del real decreto-ley aprobado el 20 de octubre sobre la prestación de orfandad por violencia contra la mujer (pendiente del BOE). 29 de septiembre de 2026, primera versión.*

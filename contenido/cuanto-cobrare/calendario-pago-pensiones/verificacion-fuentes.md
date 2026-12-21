@@ -19,3 +19,6 @@
 
 - Se incorpora «Cambiar la pensión de banco» con el contenido de /dinero/domiciliar-pension/ (verificado el 29/09/2026 y revisado el 20/10/2026; copia en publicacion/fusionadas/dinero/).
 - Libre elección y cambio, titularidad, segundo mes: Orden de 22/02/1996, arts. 16, 16.4.2 y 17 (BOE-A-1996-4581). Sin coste: RD 696/2018 art. 24.4. Regalos: Manual de la Renta 7.2.3.1 y Reglamento del IRPF art. 103 (400 × 1,2 = 480; 480 × 19 % = 91,20; 491,20 × 19 % = 93,33). Cuenta básica: Orden ECE/228/2019 art. 4 (3 €/mes) y RD 164/2019 art. 3 (IPREM anual 2026 de 7.200 € en 12 pagas: × 3 = 21.600; × 3,5 = 25.200; × 4 = 28.800).
+
+## 21/12/2026
+- Pensión máxima 2027: 3.481,00 €/mes o 48.734,00 €/año (RDL 46/2026, BOE-A-2026-26373, art. 1).

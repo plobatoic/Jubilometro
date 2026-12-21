@@ -15,3 +15,6 @@
 
 - Plazo hasta el 31/12/2028 para suscribir el convenio especial de prácticas y becas: Orden ISM/812/2024, de 26 de julio (BOE-A-2024-15859), que modifica el art. 2.3 de la Orden ISM/386/2024 (el plazo original era de dos años desde su entrada en vigor el 01/06/2024). Texto leído en el BOE el 02/12/2026. Cierra la fila 3 de la tabla anterior marcada «cotejar orden de ampliación».
 - Tope de 1.825 días (5 años) confirmado en la Orden ISM/386/2024 (BOE-A-2024-8713). Cuotas de convenio (392 € al mes con la base mínima) coherentes con la guía del convenio especial, rehechas con Python.
+
+## 21/12/2026
+- PNC 2027: 10.045,00 €/año (RDL 46/2026, art. 2.5); 10.045 / 14 = 717,50 €/mes.

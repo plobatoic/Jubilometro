@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "jubilación docentes universitarios investigadores"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-06
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-06
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Jubilación de los docentes: a qué edad se jubila un maestro o un profesor y cuánto cobra
 
-*Actualizado el 6 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -85,6 +85,8 @@ La pensión es el **haber regulador** del grupo de tu cuerpo por un **porcentaje
 
 Con 30 años de servicio se aplica el 81,73 % del haber regulador, y con 35 o más, el 100 %. Los haberes reguladores son los de 2026 ([Real Decreto-ley 3/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548)). Si empezaste como maestro y pasaste a secundaria, cada etapa se calcula con el haber de su grupo. Los complementos, sexenios o trienios no cuentan: la pensión de Clases Pasivas no depende de tu sueldo real.
 
+**Si te jubilas o retiras en 2027**, los haberes reguladores suben un 3,5 % (anexo III del [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), BOE del 16 de diciembre de 2026): maestros (A2), 42.925,50 euros al año, con lo que 35 años de servicio dan 3.066,11 euros al mes y 30 años, 2.505,93; profesores de secundaria y universidad (A1), 54.541,46 euros al año, con 30 años 3.184,05 euros al mes y con 35 se llega a la pensión máxima de 2027, 3.481 euros al mes.
+
 **Un ejemplo**: Carmen, maestra desde 1992, se jubila voluntariamente en 2026 con 60 años y 34 de servicios. Le corresponde el 96,35 % del haber del grupo A2: **2.854,29 euros al mes**, en 14 pagas.
 
 Tras la jubilación sigues siendo mutualista de **MUFACE** si lo eras en activo.
@@ -129,4 +131,4 @@ No. Era un régimen transitorio ligado a los cinco años de implantación de la 
 
 *Este artículo es informativo y no sustituye la información de tu consejería de Educación ni de Clases Pasivas. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 6 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, haberes reguladores y pensión máxima de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 6 de octubre de 2026, primera versión.*

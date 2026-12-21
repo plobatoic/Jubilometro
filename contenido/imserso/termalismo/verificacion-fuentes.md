@@ -40,3 +40,6 @@
 | 31 | Devolución de la reserva (fallecimiento hasta 2.º grado, hospitalización 1.er grado, certificado médico; aviso 15 días antes) y datos falsos (pérdida de plaza o precio real) | BOE-A-2026-23163, arts. 9 y 10 | Texto del BOE | Verificado en BOE |
 | 32 | Ejemplos: Luis y Carmen 99 puntos y 840,62 €; Mercedes 86 puntos | — | Cálculo propio con los anexos III y IV de 2027 | Cálculo propio |
 | 33 | «Hasta cuatro balnearios y cuatro meses» se presenta como dato de la convocatoria de 2026: el anexo I de 2027 es una imagen y no se ha podido leer | BOE-A-2025-22236, anexo I | — | Pendiente de confirmar con el formulario de 2027 |
+
+## 21/12/2026
+- Plazo con prioridad de los turnos de febrero a agosto de 2027: hasta el 4/12/2026 (un mes desde el día siguiente a la publicación en el BOE del 4/11/2026). A 21/12/2026 está cerrado; se mantiene la lista de espera hasta el 11/05/2027 (misma convocatoria, BOE-A-2026-23163). Sin cifras nuevas.

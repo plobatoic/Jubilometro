@@ -18,3 +18,7 @@
 - Límite de ingresos para mínimos 2027: 9.773 €/año (sin cónyuge a cargo, anexo I).
 - No se actualizan los límites del 60 % y 70 % (9.442 € y sumas de 2026): el decreto no los da. Cifras de 2026 se mantienen como 2026.
 - Ejemplo de Rosa 2027: 1.019 - 900 = 119 €/mes (mínima 65+ 14.266 / 14, anexo I). El ejemplo de Ana (límite de 19.373,60 € para el 70 %) se queda en 2026: el decreto no da ese límite.
+
+## 21/12/2026
+- SMI 2027: 42,87 €/día o 1.286 €/mes (Real Decreto 1013/2026, BOE-A-2026-24189, BOE 19/11/2026, art. 1). Anual en 14 pagas: 1.286 × 14 = 18.004 €.
+- Cargas familiares 2027: 75 % del SMI sin pagas extra = 1.286 × 12 × 0,75 = 11.574 €/año por persona (2026: 1.221 × 12 × 0,75 = 10.989).

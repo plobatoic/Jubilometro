@@ -10,17 +10,17 @@
 
   /* ---------- 1. PARÁMETROS LEGALES ---------------------------------------- */
   var CFG = {
-    actualizado: '30 de septiembre de 2026',
-    anio: 2026,
-    pensionMax: 3359.60,                 // RD 241/2026, €/mes en 14 pagas
-    limiteIngresosMinimos: 9442,         // €/año sin cónyuge a cargo (2026)
-    minimos: {                           // €/mes, 14 pagas (2026)
-      jub65: { conyuge: 1256.60, sin: 936.20, noCargo: 888.70 },
-      jubMenor65: { conyuge: 1256.60, sin: 875.90, noCargo: 827.90 },
-      viudedad: { cargas: 1256.60, mayor65: 936.20, de60a64: 875.90, menor60: 709.40 },
-      ip: { gran: 1884.70, absoluta: 1256.60, total65: 1256.60, total60: 1256.60 }
+    actualizado: '21 de diciembre de 2026',
+    anio: 2027,
+    pensionMax: 3481.00,                 // RDL 46/2026, art. 1, €/mes en 14 pagas (48.734 €/año)
+    limiteIngresosMinimos: 9773,         // €/año sin cónyuge a cargo (RDL 46/2026, 2027)
+    minimos: {                           // €/mes, 14 pagas (2027, RDL 46/2026, anexo I: anual / 14)
+      jub65: { conyuge: 1434.90, sin: 1019.00, noCargo: 967.30 },
+      jubMenor65: { conyuge: 1434.90, sin: 953.40, noCargo: 901.10 },
+      viudedad: { cargas: 1434.90, mayor65: 1019.00, de60a64: 953.40, menor60: 772.20 },
+      ip: { gran: 2152.00, absoluta: 1434.90, total65: 1434.90, total60: 1434.90 }
     },
-    baseMinima: 1424.40,                 // Orden PJC/297/2026 (grupos 4 a 11)
+    baseMinima: 1424.40,                 // 2026, Orden PJC/297/2026 (la de 2027 aún no está publicada) (grupos 4 a 11)
     baseMaxima: 5101.20,                 // Orden PJC/297/2026
     // Revalorización del año siguiente (art. 58 LGSS): media del IPC interanual de diciembre a
     // noviembre, redondeada a un decimal. Mientras no se publique el IPC de noviembre es una
@@ -28,7 +28,7 @@
     // horquilla de la guía de revalorización. Al aprobarse, poner oficial: true y la cifra.
     // Desde el 27/11/2026, con los doce meses (noviembre adelantado), min = pct = max = 3,5 % provisional;
     // minimas: horquilla de subida de mínimas y no contributivas que da la Seguridad Social (nota de 27/11/2026).
-    subida: { anio: 2027, pct: 3.5, min: 3.5, max: 3.5, oficial: false, datos: 'la inflación media con el IPC adelantado de noviembre de 2026', minimas: [8.8, 14.2], pnc: 628.80 }
+    subida: { anio: 2027, pct: 3.5, min: 3.5, max: 3.5, oficial: true, datos: 'la inflación media de diciembre de 2025 a noviembre de 2026 (RDL 46/2026)', minimas: [8.8, 14.2], pnc: 628.80, pnc2027: 717.50 }
   };
 
   // Edad ordinaria (art. 205.1.a y DT 7ª LGSS): año -> [meses cotizados para 65, edad exigida en meses si no]
@@ -378,7 +378,7 @@
       var r = subida(i), S = CFG.subida, est = S.oficial ? '' : ' provisional';
       var out = head(ej) + '<div class="jm-result__hero"><p class="jm-result__figure">' + eur(r.nueva) + ' <small>/ mes en ' + S.anio + '</small></p><p class="jm-result__sub">' + (r.tipo === 'contributiva' ? '' : 'Como mínimo: ') + eur(r.mas) + ' más al mes con una subida' + est + ' del ' + pct(r.pct, 1) + '. En un año, ' + eur(r.masAnio) + ' más con ' + r.pagas + ' pagas.</p></div>';
       if (r.tipo === 'minimos') out += alert('Con complemento a mínimos cobrarás la pensión mínima de ' + S.anio + ', que sube más que el resto porque la ley obliga a acercarla al umbral de la pobreza: esta cifra es lo mínimo que cobrarás, contando el complemento. Según la Seguridad Social, en ' + S.anio + ' las mínimas subirán entre un ' + pct(S.minimas[0], 1) + ' y un ' + pct(S.minimas[1], 1) + ', según el tipo (cifra provisional). Las cuantías nuevas llegan con el decreto de la subida, normalmente a finales de diciembre.');
-      if (r.tipo === 'pnc') out += alert('Las pensiones no contributivas suben al menos este porcentaje y, además, un extra para acercarlas al 75 % del umbral de la pobreza. En ' + (S.anio - 1) + ' subieron un 11,4 %, hasta ' + eur(S.pnc) + ' al mes; para ' + S.anio + ' la Seguridad Social calcula una subida de entre el ' + pct(S.minimas[0], 1) + ' y el ' + pct(S.minimas[1], 1) + ' para mínimas y no contributivas (provisional). La cuantía de ' + S.anio + ' llega con el decreto de la subida, normalmente a finales de diciembre.');
+      if (r.tipo === 'pnc') out += alert('Las pensiones no contributivas suben más que el porcentaje general: en ' + S.anio + ' pasan de ' + eur(S.pnc) + ' a ' + eur(S.pnc2027) + ' al mes (14 pagas), según el Real Decreto-ley 46/2026. Las pensiones mínimas suben entre el ' + pct(S.minimas[0], 1) + ' y el ' + pct(S.minimas[1], 1) + ' según el tipo.');
       if (r.tipo !== 'pnc' && r.bruta > CFG.pensionMax) out += alert('La pensión máxima de ' + CFG.anio + ' es de ' + eur(CFG.pensionMax) + ' al mes. Revisa la cifra: solo se supera en casos especiales, como varias pensiones a la vez.');
       out += kv([['Tu pensión en ' + (S.anio - 1), eur(r.bruta)], ['Subida aplicada', pct(r.pct, 1) + (S.oficial ? ' (oficial)' : ' (provisional)')], ['Subida al mes', '+' + eur(r.mas)], ['Subida al año (' + r.pagas + ' pagas)', '+' + eur(r.masAnio)], ['Pensión en ' + S.anio, eur(r.nueva) + ' / mes', 'is-win'], ['Total bruto en ' + S.anio, eur(r.anual, 0) + ' al año']]);
       if (!S.oficial && r.esc.length > 1) out += '<div class="jm-explain"><p>Todavía no se conoce la cifra exacta. Con ' + S.datos + ', tu pensión de ' + S.anio + ' quedaría así:</p></div>' + kv(r.esc.map(function (e) { return ['Si la subida es del ' + pct(e[0], 1), eur(e[1]) + ' / mes', e[0] === r.pct ? 'is-win' : '']; }));
@@ -431,7 +431,7 @@
         ['Pensión máxima ' + CFG.anio, eur(CFG.pensionMax)]
       ]);
       out += '<div class="jm-explain"><p>Durante la transición, la Seguridad Social calcula tu base reguladora de las dos formas y aplica la que más te conviene. Con tus datos gana el <strong>método ' + (r.gana === 'nuevo' ? 'nuevo, porque descarta tus peores meses' : 'tradicional') + '</strong>.</p><p>Tu pensión es la base reguladora por el ' + pct(r.porcentaje) + ' que corresponde a tus años cotizados' + (r.tope ? ', limitada a la pensión máxima' : '') + '.</p></div>';
-      return out + notes('arts. 209 y 210 LGSS; disposiciones transitorias 40.ª y 41.ª LGSS (RDL 2/2023); RD 241/2026 (pensión máxima).', 'Simulamos tu historial a partir de una base media: el cálculo real usa tus bases mes a mes, actualizadas con el IPC. Los meses sin cotizar se rellenan con la regla general (48 con la base mínima y el resto con la mitad); si eres trabajadora por cuenta ajena, los meses 49 a 60 cuentan al 100 % y del 61 al 84 al 80 %, así que tu pensión puede ser algo mayor. No incluye complementos (brecha de género, mínimos).');
+      return out + notes('arts. 209 y 210 LGSS; disposiciones transitorias 40.ª y 41.ª LGSS (RDL 2/2023); RDL 46/2026 (pensión máxima de 2027).', 'Simulamos tu historial a partir de una base media: el cálculo real usa tus bases mes a mes, actualizadas con el IPC. Los meses sin cotizar se rellenan con la regla general (48 con la base mínima y el resto con la mitad); si eres trabajadora por cuenta ajena, los meses 49 a 60 cuentan al 100 % y del 61 al 84 al 80 %, así que tu pensión puede ser algo mayor. No incluye complementos (brecha de género, mínimos).');
     },
     anticipada: function (i, ej) {
       var r = anticipada(i);

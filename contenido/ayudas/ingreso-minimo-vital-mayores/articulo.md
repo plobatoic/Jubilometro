@@ -17,7 +17,7 @@ palabras_clave_secundarias:
   - "pensión de viudedad divorciados mayores de 65 años"
 intencion: informativa
 fase_plan: F3 (artículo n.º 57)
-fecha_actualizacion: 2026-10-20
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -28,7 +28,7 @@ fuentes_legales:
 
 # Ingreso mínimo vital para mayores de 65 años en 2026: cuándo puedes cobrarlo, cuánto es y cómo se compatibiliza con la pensión
 
-*Actualizado el 20 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -38,7 +38,7 @@ fuentes_legales:
 
 ## Cuánto garantiza en 2026
 
-La renta garantizada de una persona sola es el importe anual de la pensión no contributiva dividido entre doce: 8.803,20 ÷ 12 = **733,60 euros al mes** ([artículo 13](https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007)). Con más miembros en casa, sube un 30 % por cada persona adicional:
+La renta garantizada de una persona sola es el importe anual de la pensión no contributiva dividido entre doce: 8.803,20 ÷ 12 = **733,60 euros al mes** ([artículo 13](https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007)). En 2027, con la no contributiva en 10.045 euros al año ([Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)), será de 837,08 euros al mes (10.045 ÷ 12). Con más miembros en casa, sube un 30 % por cada persona adicional:
 
 <!-- tabla: Renta garantizada del ingreso mínimo vital en 2026 según la unidad de convivencia (al mes, 12 pagas) -->
 | Hogar | Renta garantizada al mes |
@@ -123,4 +123,4 @@ Sí. Es una obligación de todos los titulares del ingreso mínimo vital, aunque
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 20 de octubre de 2026, regla del límite de patrimonio más clara y una frase corregida. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, cuantías de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de octubre de 2026, regla del límite de patrimonio más clara y una frase corregida. 29 de septiembre de 2026, primera versión.*

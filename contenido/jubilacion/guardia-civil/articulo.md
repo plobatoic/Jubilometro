@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "incapacidad permanente guardia civil"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-15
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-06
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Jubilación de la Guardia Civil: pase a la reserva, retiro a los 65 y cuánto se cobra de pensión
 
-*Actualizado el 15 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -75,6 +75,8 @@ La pensión es el **haber regulador** de tu grupo por un **porcentaje** según t
 | De teniente a teniente general | A1 | 52.697,06 €/año | 3.076,38 € | 3.359,60 € (pensión máxima) |
 
 Con 30 años de servicio se aplica el 81,73 % del haber regulador, y con 35 o más, el 100 %. Los haberes reguladores son los de 2026 ([Real Decreto-ley 3/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548)); si has estado en varios empleos de distinto grupo, cada etapa se calcula con el haber de su grupo.
+
+**Si te jubilas o retiras en 2027**, los haberes reguladores suben un 3,5 % (anexo III del [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), BOE del 16 de diciembre de 2026): A1, 54.541,46 euros al año (con 30 años, 3.184,05 euros al mes; con 35, la pensión máxima de 2027, 3.481); A2, 42.925,50 (3.066,11 con 35 años); C1, 32.967,51 (2.354,82).
 
 **Retiro voluntario en Clases Pasivas**: con carácter general, desde los **60 años** con **30 años de servicios** al Estado. Para tener pensión hacen falta al menos **15 años** de servicios.
 
@@ -124,4 +126,4 @@ No en la Seguridad Social: a diferencia de los policías locales o los bomberos,
 
 *Este artículo es informativo y no sustituye la información de la Dirección General de la Guardia Civil ni de Clases Pasivas. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 15 de octubre de 2026, enlace a la jubilación de los militares. 6 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, haberes reguladores y pensión máxima de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 15 de octubre de 2026, enlace a la jubilación de los militares. 6 de octubre de 2026, primera versión.*

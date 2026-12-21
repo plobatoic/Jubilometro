@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "emigrantes retornados zaidin"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-14
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-12
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Emigrantes retornados: el subsidio de hasta 18 meses, la pensión para mayores de 65 y la sanidad al volver a España
 
-*Actualizado el 14 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos del BOE, del SEPE y de la Delegación del Gobierno*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos del BOE, del SEPE y de la Delegación del Gobierno*
 
 > **Respuesta rápida**
 >
@@ -64,7 +64,7 @@ Lo regula la [disposición adicional 57.ª de la Ley General de la Seguridad Soc
 3. **No haber cobrado paro** en el país donde trabajaste.
 4. **Estar en paro y no tener derecho a la prestación contributiva.** Si antes de irte cotizaste por desempleo 360 días o más en los 6 años anteriores a tu salida, lo que te corresponde es el paro normal ([SEPE](https://www.sepe.es/HomeSepe/es/prestaciones-desempleo/subsidio-desempleo/subsidio-de-emigrante-retornado.html)).
 5. **Inscribirte como demandante de empleo** y firmar el **acuerdo de actividad**.
-6. **No tener rentas propias de más de 915,75 euros** en el mes anterior a la solicitud: el 75 % del salario mínimo, sin pagas extra ([artículo 275](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a275)). No cuentan los ingresos de tu familia.
+6. **No tener rentas propias de más de 915,75 euros** en el mes anterior a la solicitud: el 75 % del salario mínimo, sin pagas extra (en 2027, 964,50 euros; [artículo 275](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a275)). No cuentan los ingresos de tu familia.
 7. Tener el **certificado de emigrante retornado** (te contamos abajo cómo se pide).
 
 **Si vuelves de la Unión Europea no es para ti.** Según el SEPE, este subsidio no se aplica si trabajaste en el Espacio Económico Europeo (la Unión Europea, Islandia, Liechtenstein y Noruega), en Suiza, en Chile, en China si cotizaste allí por desempleo, o en Australia si tenías la residencia permanente. Si vuelves de la Unión Europea, del Espacio Económico Europeo, del Reino Unido, de Suiza o de Australia con residencia permanente, no te hace falta el certificado de emigrante retornado: el trabajo hecho allí se acredita directamente en el SEPE, normalmente con el **formulario U1** (el E301 si vienes de Noruega, Islandia o Liechtenstein).
@@ -124,7 +124,7 @@ Es una pensión del Estado para los **españoles de origen** que vivían en un p
 
 - **Quién:** los españoles de origen nacidos en España que emigraron. Si naciste fuera, necesitas además haber vivido en España **8 años** antes de pedirla, con la nacionalidad española durante todo ese tiempo.
 - **Requisitos:** los de la [pensión no contributiva de jubilación](/ayudas/pension-no-contributiva/) (65 años o más e ingresos por debajo del límite), **menos los 10 años de residencia** en España.
-- **Cuánto:** lo mismo al año que la no contributiva, repartido en **12 pagas**: en 2026, 8.803,20 euros al año, **733,60 euros al mes** si no tienes otros ingresos.
+- **Cuánto:** lo mismo al año que la no contributiva, repartido en **12 pagas**: en 2026, 8.803,20 euros al año, **733,60 euros al mes** si no tienes otros ingresos. En 2027 la no contributiva sube a 10.045 euros al año ([Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)), y con ella esta pensión: 837,08 euros al mes en 12 pagas.
 - **Lo que no cuenta como ingreso:** el subsidio de desempleo para retornados, las ayudas de las comunidades autónomas y otras prestaciones asistenciales.
 - **Dónde:** la reconoce y la paga el **Ministerio de Inclusión, Seguridad Social y Migraciones**. Puedes presentar la solicitud en cualquier registro público.
 - **Cuándo se pierde:** si pasas fuera de España más de 90 días al año (salvo por enfermedad justificada), si tienes ingresos suficientes, si no presentas cada año la fe de vida y la declaración de ingresos, o cuando reúnas los requisitos de otra pensión pública. En ese caso, pide la que te corresponda, por ejemplo la no contributiva.
@@ -216,4 +216,4 @@ Si eres español de origen y vuelves de un país donde España paga la prestaci�
 
 *Este artículo es informativo. Los requisitos y los documentos pueden variar según tu caso y tu provincia: confírmalos en el SEPE y en tu Delegación o Subdelegación del Gobierno antes de hacer el trámite. Información vigente a 12 de octubre de 2026. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 14 de octubre de 2026, precisión sobre los países de los que se puede volver. 12 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, salario mínimo de 2027 (1.286 euros al mes, Real Decreto 1013/2026) en los límites. 21 de diciembre de 2026, cuantías de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 14 de octubre de 2026, precisión sobre los países de los que se puede volver. 12 de octubre de 2026, primera versión.*

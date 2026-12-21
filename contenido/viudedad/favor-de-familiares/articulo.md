@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "que es pension en favor de familiares"
 intencion: informativa
 fase_plan: F3 (artículo n.º 44)
-fecha_actualizacion: 2026-12-16
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Pensión en favor de familiares en 2026: qué hijos, hermanos, nietos, padres o abuelos la cobran y cuánto es
 
-*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -46,14 +46,14 @@ Los nietos, hermanos, padres y abuelos tienen que cumplir tres condiciones comun
 
 - Haber **convivido con el fallecido y a sus expensas** al menos los **dos años** anteriores a su muerte.
 - **No tener derecho a otra pensión pública**.
-- **Carecer de medios de subsistencia**: ingresos anuales iguales o inferiores al **salario mínimo** (17.094 euros en 2026), y que no queden familiares obligados y con posibilidad de darles alimentos según el Código Civil.
+- **Carecer de medios de subsistencia**: ingresos anuales iguales o inferiores al **salario mínimo** (17.094 euros en 2026; 18.004 en 2027), y que no queden familiares obligados y con posibilidad de darles alimentos según el Código Civil.
 
 Además, cada tipo de familiar tiene su requisito propio. Los hijos y hermanos de un pensionista tienen un régimen aparte, fijado directamente en la ley:
 
 <!-- tabla: Beneficiarios de la pensión en favor de familiares y requisitos propios de cada uno -->
 | Familiar | Requisito propio |
 |---|---|
-| Nietos y hermanos | Huérfanos de padre y madre, y **menores de 18 años** o con una incapacidad absoluta o gran invalidez. Hasta los **22 años** si no trabajan o ganan menos del 75 % del salario mínimo (12.820,50 euros en 2026) |
+| Nietos y hermanos | Huérfanos de padre y madre, y **menores de 18 años** o con una incapacidad absoluta o gran invalidez. Hasta los **22 años** si no trabajan o ganan menos del 75 % del salario mínimo (12.820,50 euros en 2026; 13.503 en 2027) |
 | Madre y abuelas | Viudas, solteras, o casadas con un marido incapacitado para el trabajo |
 | Padre y abuelos | **60 años** cumplidos o incapacitados para el trabajo |
 | Hijos y hermanos de un pensionista de jubilación o incapacidad permanente | **Más de 45 años**, solteros, divorciados o viudos, haber convivido con él y a su cargo, **haberlo cuidado de forma prolongada** y carecer de medios propios de vida |
@@ -128,6 +128,7 @@ Para los nietos, hermanos, padres y abuelos, uno de los requisitos es no tener d
 - [Orden de 13 de febrero de 1967, prestaciones de muerte y supervivencia: artículos 22 a 26](https://www.boe.es/buscar/act.php?id=BOE-A-1967-2876) (BOE).
 - [Real Decreto 241/2026, revalorización de pensiones: anexo I (mínimas en favor de familiares)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (BOE).
 - [Real Decreto 126/2026, salario mínimo interprofesional](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3815) (BOE).
+- [Real Decreto 1013/2026, salario mínimo interprofesional para 2027](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189) (BOE).
 
 ## Siguiente paso
 
@@ -139,4 +140,4 @@ Para los nietos, hermanos, padres y abuelos, uno de los requisitos es no tener d
 
 *Este artículo es informativo y no sustituye la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, mínimas de las pensiones en favor de familiares de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de octubre de 2026, precisión en la respuesta rápida. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, salario mínimo de 2027 (1.286 euros al mes, Real Decreto 1013/2026) en los límites. 16 de diciembre de 2026, mínimas de las pensiones en favor de familiares de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 20 de octubre de 2026, precisión en la respuesta rápida. 29 de septiembre de 2026, primera versión.*

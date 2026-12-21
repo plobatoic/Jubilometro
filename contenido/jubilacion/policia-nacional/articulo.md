@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "pensionistas clases pasivas"
 intencion: informativa
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-10-06
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-06
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,7 +32,7 @@ fuentes_legales:
 
 # Jubilación de la Policía Nacional: segunda actividad, jubilación a los 65 y cuánto se cobra
 
-*Actualizado el 6 de octubre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -86,6 +86,8 @@ La pensión es el **haber regulador** de tu grupo por un **porcentaje** según t
 
 Con 30 años de servicio se aplica el 81,73 % del haber regulador, y con 35 o más, el 100 %. Los haberes reguladores son los de 2026 ([Real Decreto-ley 3/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548)). Si has estado en varias escalas, cada etapa se calcula con el haber de su grupo: por ejemplo, quien empezó como policía (C1) y ascendió a subinspector (A2) suma una parte de cada uno. Para tener pensión hacen falta al menos **15 años** de servicios.
 
+**Si te jubilas o retiras en 2027**, los haberes reguladores suben un 3,5 % (anexo III del [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), BOE del 16 de diciembre de 2026): A1, 54.541,46 euros al año (con 30 años, 3.184,05 euros al mes; con 35, la pensión máxima de 2027, 3.481); A2, 42.925,50 (3.066,11 con 35 años); C1, 32.967,51 (2.354,82).
+
 ## Si estás en la Seguridad Social
 
 Si ingresaste desde 2011, tu pensión se calcula con las reglas del Régimen General: [la edad de jubilación](/jubilacion/edad-de-jubilacion/) que te corresponda (67, o 65 con 38 años y 6 meses cotizados en 2027) y la fórmula de [cómo se calcula la pensión](/cuanto-cobrare/como-se-calcula-la-pension/). Si quieres irte antes de esa edad, revisa la [jubilación anticipada voluntaria](/jubilacion/anticipada-voluntaria/), que exige 35 años cotizados.
@@ -131,4 +133,4 @@ No en la Seguridad Social: a diferencia de los policías locales o los bomberos,
 
 *Este artículo es informativo y no sustituye la información de la Dirección General de la Policía ni de Clases Pasivas. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 6 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, haberes reguladores y pensión máxima de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 6 de octubre de 2026, primera versión.*

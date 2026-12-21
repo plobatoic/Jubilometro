@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "jubilación demorada 2026"
 intencion: informativa
 fase_plan: F2 (artículo n.º 5)
-fecha_actualizacion: 2026-12-01
+fecha_actualizacion: 2026-12-21
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
 fuentes_legales:
@@ -31,7 +31,7 @@ fuentes_legales:
 
 # Jubilación demorada: cuánto sube tu pensión por cada año extra (porcentaje, cheque o mixto)
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -100,6 +100,8 @@ Si al cumplir tu edad ordinaria tenías **44 años y 6 meses cotizados o más**,
 | 2.000 € | 28.000 € | 9.174,83 € | 10.092,31 € |
 | 2.500 € | 35.000 € | 10.503,43 € | 11.553,78 € |
 | 3.359,60 € (la máxima de 2026) | 47.034,40 € | 12.563,70 € | 13.820,07 € |
+
+La pensión máxima de 2027 es de 3.481 euros al mes (48.734 al año), según el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373); para quien se jubile en 2027, el tope de la última fila de la tabla será esa cifra.
 
 La fórmula sube menos que la pensión: con el doble de pensión no cobras el doble de cheque. Por eso, con pensiones bajas el pago único rinde algo más en proporción.
 
@@ -175,4 +177,4 @@ No hay una edad máxima para pedir la pensión. Ojo: algunos convenios colectivo
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 1 de diciembre de 2026, fórmula del pago único del artículo 210.2.b), tabla por pensión, ejemplo de Javier y pregunta frecuente nueva. 27 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, cuantías de 2027 (Real Decreto-ley 46/2026, BOE del 16/12). 1 de diciembre de 2026, fórmula del pago único del artículo 210.2.b), tabla por pensión, ejemplo de Javier y pregunta frecuente nueva. 27 de septiembre de 2026, primera versión.*

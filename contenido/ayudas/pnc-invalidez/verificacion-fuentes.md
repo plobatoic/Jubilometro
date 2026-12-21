@@ -18,3 +18,6 @@
 
 - Artículo 363.1.d de la Ley General de la Seguridad Social, párrafo nuevo: no se consideran rentas o ingresos computables las indemnizaciones por responsabilidad civil por daños personales en la cuantía legal o judicialmente reconocida; sí cuentan las cantidades de naturaleza salarial, prestacional, retributiva o de sustitución ordinaria de rentas y los rendimientos que produzcan las indemnizaciones una vez percibidas. Fuente: disposición final duodécima, apartado dos, de la Ley 4/2026, de 1 de octubre (BOE-A-2026-20528), en vigor desde el 23/10/2026; texto consolidado de la LGSS (actualizado el 25/11/2026, BOE-A-2015-11724).
 - Comprobado sin cambios en el texto consolidado: requisitos del artículo 363 (18 a 64 años; cinco años de residencia, dos inmediatamente anteriores; discapacidad del 65 %), compatibilidad con el trabajo del artículo 366 (pensión más IPREM anual de 12 pagas: 8.803,20 + 7.200 = 16.003,20 €) y cuantías del Real Decreto 241/2026. Ejemplo de Daniel rehecho con Python (7.003,20 €/año; 500,23 €/mes).
+
+## 21/12/2026
+- PNC de invalidez y jubilación 2027: 10.045,00 €/año (RDL 46/2026, BOE-A-2026-26373, art. 2.5); 10.045 / 14 = 717,50 €/mes; 10.045 − 8.803,20 = 1.241,80.

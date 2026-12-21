@@ -29,3 +29,9 @@
 | 23 | Ejemplos: 41.473,91 × 0,9269 = 38.442,17 (/14 = 2.745,87); 31.852,67 × 0,8173 = 26.033,19 (/14 = 1.859,51); 52.697,06/14 = 3.764,08 > 3.359,60; A1 con 30 años: 43.069,31/14 = 3.076,38; columna de la tabla: haber/14 | — | Cálculo propio | Cálculo propio |
 
 **Pendiente para el revisor:** confirmar si conviene detallar las edades propias de otros cuerpos (profesores universitarios, militares, policía) y el procedimiento de cada comunidad autónoma para los docentes.
+
+## 21/12/2026
+- Tabla nueva de haberes 2027 y pensión con 35 años.
+- Haberes reguladores 2027 de Clases Pasivas: RDL 46/2026 (BOE-A-2026-26373, BOE 16/12/2026), anexo III: A1 54.541,46; A2 42.925,50; B 37.588,23; C1 32.967,51; C2 26.082,77; E 22.237,65 €/año (+3,5 % sobre 2026: 52.697,06 × 1,035 = 54.541,46).
+- Pensión máxima 2027: 3.481,00 €/mes o 48.734,00 €/año (art. 1).
+- Cuentas propias (python): pensión con 35 años = haber / 14 (A2 3.066,11; B 2.684,87; C1 2.354,82; C2 1.863,06; E 1.588,40; A1 3.895,82, limitada a 3.481); con 30 años = haber × 0,8173 / 14 (A1 3.184,05; A2 2.505,93; C1 1.924,60; C2 1.522,67). Mismo método que las cifras de 2026.

@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "cuánto cobra un jubilado la mínima"
 intencion: informativa
 fase_plan: F1 (artículo n.º 37b)
-fecha_actualizacion: 2026-12-16
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,7 +33,7 @@ fuentes_legales:
 
 # Cuánto se cobra de pensión de viudedad en 2026: el 52, el 60 o el 70 % de la base reguladora, con ejemplos
 
-*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -71,7 +71,7 @@ Depende de la situación de la persona fallecida ([Decreto 1646/1972, artículo 
 | 60 % | 65 años o más; sin derecho a otra pensión pública, española o extranjera; sin ingresos por trabajo; rentas de capital, actividades o ganancias por debajo de 9.442 € al año | [Real Decreto 900/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-10397) |
 | 70 % | Cargas familiares; la viudedad es al menos el 50 % de tus ingresos; tus ingresos totales no superan el límite de la tabla siguiente | [Decreto 3158/1966, art. 31.2](https://www.boe.es/buscar/act.php?id=BOE-A-1966-21116) |
 
-**Cargas familiares** significa vivir con hijos menores de 26 años o mayores incapacitados, o con menores acogidos, siempre que los ingresos de toda la familia (incluida tu pensión) divididos entre el número de miembros no superen el 75 % del salario mínimo sin pagas extra: **10.989 euros al año por persona en 2026** (salario mínimo de 1.221 euros al mes).
+**Cargas familiares** significa vivir con hijos menores de 26 años o mayores incapacitados, o con menores acogidos, siempre que los ingresos de toda la familia (incluida tu pensión) divididos entre el número de miembros no superen el 75 % del salario mínimo sin pagas extra: **10.989 euros al año por persona en 2026** (salario mínimo de 1.221 euros al mes) y **11.574 en 2027** (salario mínimo de 1.286 euros al mes).
 
 **Límite de ingresos para el 70 % en 2026**: tus rendimientos anuales por todos los conceptos, contando la propia pensión, no pueden superar 9.442 euros más la pensión mínima de viudedad de tu edad:
 
@@ -158,6 +158,7 @@ Con la misma base reguladora de su pensión de jubilación, actualizada con las 
 - [Real Decreto 900/2018 (porcentaje del 60 %)](https://www.boe.es/buscar/act.php?id=BOE-A-2018-10397) (BOE).
 - [Real Decreto 241/2026, mínimas y límite de ingresos de 2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977) (BOE).
 - [Real Decreto 126/2026, salario mínimo interprofesional para 2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815) (BOE).
+- [Real Decreto 1013/2026, salario mínimo interprofesional para 2027](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189) (BOE).
 
 ## Siguiente paso
 
@@ -169,4 +170,4 @@ Con la misma base reguladora de su pensión de jubilación, actualizada con las 
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien calcula la pensión de viudedad. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, el ejemplo de Rosa, con la mínima de 2027. mínimas de viudedad de 2027 y nuevo límite de ingresos (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, pensión media de viudedad de octubre (Seguridad Social) y enlaces a las tablas de datos. 20 de octubre de 2026, aclarado un ejemplo. 30 de septiembre de 2026, el ejemplo de Rosa incluye el complemento a mínimos que le corresponde. 28 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, salario mínimo de 2027 (1.286 euros al mes, Real Decreto 1013/2026) en los límites. 16 de diciembre de 2026, el ejemplo de Rosa, con la mínima de 2027. mínimas de viudedad de 2027 y nuevo límite de ingresos (Real Decreto-ley 46/2026, BOE del 16/12). 2 de noviembre de 2026, pensión media de viudedad de octubre (Seguridad Social) y enlaces a las tablas de datos. 20 de octubre de 2026, aclarado un ejemplo. 30 de septiembre de 2026, el ejemplo de Rosa incluye el complemento a mínimos que le corresponde. 28 de septiembre de 2026, primera versión.*

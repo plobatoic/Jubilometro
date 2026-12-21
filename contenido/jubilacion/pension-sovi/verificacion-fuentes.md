@@ -24,3 +24,7 @@
 | 18 | Documentos de aquellos años (cartilla, contratos, certificados) «ayudan a encontrar cotizaciones antiguas» | — | Consejo práctico, no requisito oficial | Redacción prudente |
 
 **Para revisar cada año:** las cuantías del RD de revalorización (arts. 11 y 17) y la mínima de viudedad con 65 años.
+
+## 21/12/2026
+- SOVI 2027: 9.137,80 €/año sin otra pensión pública; 8.870,40 €/año concurrente con viudedad (RDL 46/2026, BOE-A-2026-26373, art. 2.4). Mensual en 14 pagas: 9.137,80 / 14 = 652,70; 8.870,40 / 14 = 633,60.
+- Tope con la viudedad 2027: 2 × 14.266,00 (mínima de viudedad con 65 años, anexo I) = 28.532,00 €/año.

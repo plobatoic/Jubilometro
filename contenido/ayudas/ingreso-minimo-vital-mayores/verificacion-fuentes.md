@@ -19,3 +19,6 @@
 | 15 | Obligaciones: comunicar cambios en 30 días, salidas al extranjero de más de 90 días y presentar la declaración del IRPF cada año | Ley 19/2021, art. 36.1 | Texto del BOE | Verificado en BOE |
 | 16 | Mínima de jubilación con 65 años sin cónyuge 2026: 936,20 € × 14 = 13.106,80; ÷ 12 = 1.092,23 € | RD 241/2026, anexo I (mismo dato que en «Pensión mínima») | Texto del BOE y cálculo propio | Verificado en BOE |
 | 17 | Derecho al bono social eléctrico de los beneficiarios del IMV | Mismo dato que en «Bono social eléctrico» | Texto del BOE | Verificado en BOE |
+
+## 21/12/2026
+- PNC 2027: 10.045,00 €/año (RDL 46/2026, art. 2.5). Renta garantizada de una persona sola 2027 = 10.045 / 12 = 837,08 €/mes (art. 13 de la Ley 19/2021).
