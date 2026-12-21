@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Cuánto tarda la dependencia en 2026: días en cada comunidad"
 h1: "Cuánto tarda la dependencia: días de espera en cada comunidad autónoma y qué puedes hacer mientras"
-meta_descripcion: "La dependencia tarda de media 277 días desde la solicitud hasta la prestación, aunque la ley da 3 meses. Días de espera por comunidad y qué hacer mientras."
+meta_descripcion: "La dependencia tarda de media 268 días desde la solicitud hasta la prestación, aunque la ley da 3 meses. Días de espera por comunidad y qué hacer mientras."
 url: /dependencia/tiempos-dependencia/
 categoria: Dependencia
 miga: Cuánto tarda la dependencia
@@ -14,7 +14,7 @@ palabras_clave_secundarias:
   - "canarias7 dependencia"
 intencion: informativa
 fase_plan: F2 (artículo n.º 69)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,51 +25,51 @@ fuentes_legales:
 
 # Cuánto tarda la dependencia: días de espera en cada comunidad autónoma y qué puedes hacer mientras
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos oficiales del Imserso y del BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos oficiales del Imserso y del BOE*
 
 > **Respuesta rápida**
 >
-> La ley da a las comunidades autónomas **tres meses** para resolver la dependencia, desde la solicitud hasta la prestación (seis hasta el 11 de noviembre de 2026). En la práctica, según el **Imserso**, se tarda de media **277 días** en España: **212** de media hasta que te reconocen el grado y **48** de media del grado a la prestación (cada media sale de expedientes distintos, por eso no suman 277) (datos de octubre de 2025 a octubre de 2026).
+> La ley da a las comunidades autónomas **tres meses** para resolver la dependencia, desde la solicitud hasta la prestación (seis hasta el 11 de noviembre de 2026). En la práctica, según el **Imserso**, se tarda de media **268 días** en España: **206** de media hasta que te reconocen el grado y **48** de media del grado a la prestación (cada media sale de expedientes distintos, por eso no suman 268) (datos de diciembre de 2025 a noviembre de 2026).
 >
-> Depende mucho de dónde vivas: desde **75 días en Ceuta** y **109 en Aragón** hasta **413 en Asturias** y **529 en la Región de Murcia**. Si pasan tres meses sin resolución, tu derecho empieza a contar igualmente desde ese momento.
+> Depende mucho de dónde vivas: desde **71 días en Ceuta** y **105 en Aragón** hasta **401 en Asturias** y **526 en la Región de Murcia**. Si pasan tres meses sin resolución, tu derecho empieza a contar igualmente desde ese momento.
 
 ## Días de espera en cada comunidad
 
-Tiempos medios calculados por el Imserso sobre las resoluciones dictadas entre el 1 de octubre de 2025 y el 31 de octubre de 2026 ([estadísticas mensuales del SAAD](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual), situación a 31 de octubre de 2026):
+Tiempos medios calculados por el Imserso sobre las resoluciones dictadas entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026 ([estadísticas mensuales del SAAD](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual), situación a 30 de noviembre de 2026):
 
-<!-- tabla: Tiempo medio de tramitación de la dependencia por comunidad autónoma (días, datos a 31 de octubre de 2026) -->
+<!-- tabla: Tiempo medio de tramitación de la dependencia por comunidad autónoma (días, datos a 30 de noviembre de 2026) -->
 | Comunidad | De la solicitud al grado | Del grado a la prestación | De la solicitud a la prestación |
 |---|---|---|---|
-| Ceuta | 29 | 45 | 71 |
-| [Aragón](/dependencia/aragon/) | 86 | 20 | 107 |
+| Ceuta | 28 | 46 | 71 |
+| [Aragón](/dependencia/aragon/) | 85 | 19 | 105 |
 | [Castilla y León](/dependencia/castilla-y-leon/) | 121 | 0 | 122 |
-| [La Rioja](/dependencia/la-rioja/) | 70 | 69 | 124 |
-| [País Vasco](/dependencia/pais-vasco/) | 80 | 47 | 130 |
-| [Castilla-La Mancha](/dependencia/castilla-la-mancha/) | 116 | 52 | 169 |
-| [Cantabria](/dependencia/cantabria/) | 115 | 50 | 166 |
-| Melilla | 68 | 87 | 171 |
-| [Illes Balears](/dependencia/baleares/) | 87 | 92 | 186 |
-| [Canarias](/dependencia/canarias/) | 119 | 38 | 184 |
-| [Navarra](/dependencia/navarra/) | 148 | 89 | 232 |
-| [Cataluña](/dependencia/cataluna/) | 190 | 46 | 254 |
-| [Extremadura](/dependencia/extremadura/) | 153 | 126 | 281 |
-| [Comunitat Valenciana](/dependencia/comunitat-valenciana/) | 253 | 44 | 300 |
-| [Galicia](/dependencia/galicia/) | 152 | 142 | 301 |
-| [Comunidad de Madrid](/dependencia/madrid/) | 200 | 40 | 263 |
-| [Andalucía](/dependencia/andalucia/) | 367 | 12 | 396 |
-| [Asturias](/dependencia/asturias/) | 289 | 114 | 407 |
-| [Región de Murcia](/dependencia/murcia/) | 278 | 200 | 527 |
-| **España** | **212** | **48** | **277** |
+| [La Rioja](/dependencia/la-rioja/) | 70 | 70 | 124 |
+| [País Vasco](/dependencia/pais-vasco/) | 81 | 45 | 129 |
+| [Canarias](/dependencia/canarias/) | 104 | 29 | 157 |
+| [Cantabria](/dependencia/cantabria/) | 118 | 50 | 163 |
+| Melilla | 60 | 85 | 163 |
+| [Castilla-La Mancha](/dependencia/castilla-la-mancha/) | 116 | 52 | 168 |
+| [Illes Balears](/dependencia/baleares/) | 84 | 93 | 183 |
+| [Navarra](/dependencia/navarra/) | 150 | 91 | 235 |
+| [Cataluña](/dependencia/cataluna/) | 182 | 45 | 248 |
+| [Comunidad de Madrid](/dependencia/madrid/) | 196 | 37 | 251 |
+| [Extremadura](/dependencia/extremadura/) | 152 | 131 | 285 |
+| [Galicia](/dependencia/galicia/) | 137 | 146 | 294 |
+| [Comunitat Valenciana](/dependencia/comunitat-valenciana/) | 253 | 45 | 302 |
+| [Andalucía](/dependencia/andalucia/) | 361 | 11 | 393 |
+| [Asturias](/dependencia/asturias/) | 288 | 111 | 401 |
+| [Región de Murcia](/dependencia/murcia/) | 272 | 206 | 526 |
+| **España** | **206** | **48** | **268** |
 
 Cómo leer la tabla:
 
-- **Solo ocho territorios** estaban, de media, por debajo del plazo legal de seis meses que regía hasta el 11 de noviembre de 2026 (unos 180 días), y **ninguno** por debajo de los tres meses actuales (unos 90 días) salvo Ceuta, con 71. Los ocho eran: Ceuta, Aragón, Castilla y León, La Rioja, País Vasco, Castilla-La Mancha, Cantabria y Melilla.
+- **Solo nueve territorios** estaban, de media, por debajo del plazo legal de seis meses que regía hasta el 11 de noviembre de 2026 (unos 180 días), y **ninguno** por debajo de los tres meses actuales (unos 90 días) salvo Ceuta, con 71. Los nueve eran: Ceuta, Aragón, Castilla y León, La Rioja, País Vasco, Canarias, Cantabria, Melilla y Castilla-La Mancha.
 - **Las columnas no suman exactamente**, porque cada media se calcula sobre un grupo distinto de expedientes (la primera resolución de grado y la primera de prestación de cada persona).
 - En Andalucía, Aragón, Asturias, Canarias, Castilla y León, Madrid y País Vasco, la mayoría de las veces el grado y la prestación se resuelven **a la vez**.
 
 ## Cuánta gente está esperando
 
-A 31 de octubre de 2026, **117.027 personas** llevaban **seis meses o más** esperando la resolución del grado o de la prestación sin un motivo que les sea imputable: el 4,8 % de todas las solicitudes. Las comunidades con más personas en esa situación eran **Cataluña (34.041)**, **Andalucía (25.624)**, **Comunitat Valenciana (15.377)**, **Comunidad de Madrid (9.857)** y **Región de Murcia (9.274)**.
+A 30 de noviembre de 2026, **108.583 personas** llevaban **seis meses o más** esperando la resolución del grado o de la prestación sin un motivo que les sea imputable: el 4,4 % de todas las solicitudes. Las comunidades con más personas en esa situación eran **Cataluña (29.431)**, **Andalucía (24.311)**, **Comunitat Valenciana (15.124)**, **País Vasco (9.054)** y **Región de Murcia (8.785)**.
 
 ## Qué dice la ley sobre los plazos
 
@@ -90,15 +90,15 @@ A 31 de octubre de 2026, **117.027 personas** llevaban **seis meses o más** esp
 
 ### ¿Cuánto tarda en resolverse la dependencia?
 
-Según el Imserso, 277 días de media en España desde la solicitud hasta la resolución de la prestación (datos a octubre de 2026). La ley fija un máximo de tres meses (seis hasta el 11 de noviembre de 2026).
+Según el Imserso, 268 días de media en España desde la solicitud hasta la resolución de la prestación (datos a noviembre de 2026). La ley fija un máximo de tres meses (seis hasta el 11 de noviembre de 2026).
 
 ### ¿Qué comunidad tramita más rápido la dependencia?
 
-De media, Ceuta (71 días), Aragón (107), Castilla y León (122), La Rioja (124) y el País Vasco (130).
+De media, Ceuta (71 días), Aragón (105), Castilla y León (122), La Rioja (124) y el País Vasco (129).
 
 ### ¿Y cuál es la más lenta?
 
-La Región de Murcia (527 días), Asturias (407) y Andalucía (396), según los datos del Imserso a 31 de octubre de 2026.
+La Región de Murcia (526 días), Asturias (401) y Andalucía (393), según los datos del Imserso a 30 de noviembre de 2026.
 
 ### ¿Pierdo dinero si la Administración tarda más de tres meses?
 
@@ -110,7 +110,7 @@ Presenta un escrito en los servicios sociales de tu comunidad pidiendo que resue
 
 ## Fuentes oficiales
 
-- [Imserso: estadísticas mensuales del Sistema para la Autonomía y Atención a la Dependencia, situación a 31 de octubre de 2026 (tablas 9 y 10.3)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del Sistema para la Autonomía y Atención a la Dependencia, situación a 30 de noviembre de 2026 (tablas 9 y 10.3)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia: artículo 28 y disposición final primera](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Ley 4/2026, de reforma de la ley de dependencia (en vigor desde el 23 de octubre de 2026)](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528) (BOE).
 
@@ -124,4 +124,4 @@ Presenta un escrito en los servicios sociales de tu comunidad pidiendo que resue
 
 *Este artículo es informativo y no sustituye la información de los servicios sociales de tu comunidad autónoma. Los tiempos son medias oficiales: tu expediente puede tardar más o menos. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 21 de octubre de 2026, enlace a la guía nueva de Navarra. 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): fin del aplazamiento de dos años, plazo de tres meses del artículo 28 y tramitación urgente, y datos del Imserso a 30 de septiembre de 2026; medias por fases aclaradas. 5 de octubre de 2026, enlaces a las guías de cada comunidad autónoma. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, datos del Imserso a 30 de noviembre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 21 de octubre de 2026, enlace a la guía nueva de Navarra. 20 de octubre de 2026, reforma de la ley de dependencia (Ley 4/2026, en vigor el 23 de octubre): fin del aplazamiento de dos años, plazo de tres meses del artículo 28 y tramitación urgente, y datos del Imserso a 30 de septiembre de 2026; medias por fases aclaradas. 5 de octubre de 2026, enlaces a las guías de cada comunidad autónoma. 29 de septiembre de 2026, primera versión.*

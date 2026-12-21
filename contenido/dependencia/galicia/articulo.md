@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "cuanto tarda la ley de dependencia en galicia"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,13 +33,13 @@ fuentes_legales:
 
 # Dependencia en Galicia: cómo se pide, cuánto tarda y qué ayudas da la Xunta en 2026
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Xunta de Galicia, Imserso y BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Xunta de Galicia, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En Galicia, la dependencia se pide con una **solicitud conjunta de dependencia y discapacidad** (procedimiento **BS210A**), por internet en la sede electrónica de la Xunta o en persona en cualquier registro. **No hace falta llevar un informe médico**: la Xunta consulta tu historia clínica del Sergas. Los servicios sociales de tu ayuntamiento o de tu centro de salud te ayudan a presentarla.
 >
-> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, si no contesta, la solicitud se entiende **denegada**. Según el Imserso, la media real fue de **301 días** desde la solicitud hasta la prestación. Si te cuida un familiar en casa, puedes cobrar el **Bono Cuidado en el Hogar: 5.000 euros al año**, sin importar tu renta ni tu grado.
+> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** (antes, seis) para resolver y, si no contesta, la solicitud se entiende **denegada**. Según el Imserso, la media real fue de **294 días** desde la solicitud hasta la prestación. Si te cuida un familiar en casa, puedes cobrar el **Bono Cuidado en el Hogar: 5.000 euros al año**, sin importar tu renta ni tu grado.
 
 ## Quién puede pedirla
 
@@ -66,15 +66,15 @@ Para dudas, llama al **012**, el teléfono de atención a la ciudadanía de la X
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en Galicia frente a España (días, datos a 31 de octubre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en Galicia frente a España (días, datos a 30 de noviembre de 2026) -->
 | | Galicia | España |
 |---|---|---|
-| De la solicitud al grado | 152 días | 212 días |
-| Del grado a la prestación | 142 días | 48 días |
-| De la solicitud a la prestación | 301 días | 277 días |
-| Personas esperando seis meses o más | 467 | 117.027 |
+| De la solicitud al grado | 137 días | 206 días |
+| Del grado a la prestación | 146 días | 48 días |
+| De la solicitud a la prestación | 294 días | 268 días |
+| Personas esperando seis meses o más | 476 | 108.583 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). En Galicia el grado llega antes que en el conjunto de España, pero el paso del grado a la prestación es más lento. Casi no hay personas con más de seis meses de espera: **467**.
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). En Galicia el grado llega antes que en el conjunto de España, pero el paso del grado a la prestación es más lento. Casi no hay personas con más de seis meses de espera: **476**.
 
 Aunque la solicitud se entiende denegada si no hay respuesta en plazo, puedes reclamar. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y en [cómo reclamar la dependencia](/dependencia/reclamar-dependencia/).
 
@@ -89,23 +89,23 @@ La persona cuidadora puede ser tu cónyuge o pareja de hecho, un familiar hasta 
 
 ## Qué ayudas se dan en Galicia
 
-A 31 de octubre de 2026, **100.032 personas** tenían resuelto su PIA en Galicia y **99.284** (el 99,25 %) recibían ya alguna prestación. Así se reparten:
+A 30 de noviembre de 2026, **100.891 personas** tenían resuelto su PIA en Galicia y **100.246** (el 99,36 %) recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en Galicia (31 de octubre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en Galicia (30 de noviembre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Teleasistencia | 58.157 | 34,66 % |
-| Prestación por cuidados familiares | 44.957 | 26,80 % |
-| Ayuda a domicilio | 22.108 | 13,18 % |
-| Prestación vinculada al servicio | 21.139 | 12,60 % |
-| Centros de día y de noche | 7.803 | 4,65 % |
-| Atención residencial | 7.448 | 4,44 % |
-| Prevención de la dependencia y promoción de la autonomía | 6.015 | 3,59 % |
-| Prestación de asistencia personal | 149 | 0,09 % |
+| Teleasistencia | 59.730 | 35,06 % |
+| Prestación por cuidados familiares | 46.381 | 27,22 % |
+| Ayuda a domicilio | 21.805 | 12,80 % |
+| Prestación vinculada al servicio | 21.096 | 12,38 % |
+| Centros de día y de noche | 7.757 | 4,55 % |
+| Atención residencial | 7.454 | 4,38 % |
+| Prevención de la dependencia y promoción de la autonomía | 6.000 | 3,52 % |
+| Prestación de asistencia personal | 153 | 0,09 % |
 
-Cada persona recibe de media **1,68 prestaciones**, más que la media española (1,45). La **teleasistencia** (34,66 % frente al 27,30 % en España) y la **prestación vinculada al servicio** (12,60 % frente al 9,45 %) pesan más que en el resto del país.
+Cada persona recibe de media **1,69 prestaciones**, más que la media española (1,45). La **teleasistencia** (35,06 % frente al 27,39 % en España) y la **prestación vinculada al servicio** (12,38 % frente al 9,45 %) pesan más que en el resto del país.
 
-**Cuantía media de la prestación por cuidados familiares en Galicia**: 383,09 euros al mes con grado I, 389,64 con grado II y 397,14 con grado III, muy por encima de la media española en los grados I y II (174,91 y 278,78) y algo por encima en el grado III (386,36), gracias al Bono Cuidado en el Hogar. Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
+**Cuantía media de la prestación por cuidados familiares en Galicia**: 385,79 euros al mes con grado I, 391,14 con grado II y 397,52 con grado III, muy por encima de la media española en los grados I y II (175,05 y 277,82) y algo por encima en el grado III (385,16), gracias al Bono Cuidado en el Hogar. Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
 **Plazas públicas**: para los centros de día, residencias, teleasistencia y ayuda en el hogar, la Xunta ordena la lista de espera con su **Programa de Asignación de Recursos**, que da prioridad al mayor grado, a la menor capacidad económica, a la situación familiar y a quien no recibe otra prestación.
 
@@ -121,7 +121,7 @@ No. La Xunta consulta directamente tu historia clínica del Sergas, salvo que te
 
 ### ¿Cuánto tarda la dependencia en Galicia?
 
-Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver (antes, seis). Según el Imserso, la media fue de 301 días desde la solicitud hasta la prestación (datos a octubre de 2026). Por fases, la media fue de 152 días hasta el grado y de 142 del grado a la prestación (cada media sale de expedientes distintos, por eso no suman 301).
+Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver (antes, seis). Según el Imserso, la media fue de 294 días desde la solicitud hasta la prestación (datos a noviembre de 2026). Por fases, la media fue de 137 días hasta el grado y de 146 del grado a la prestación (cada media sale de expedientes distintos, por eso no suman 301).
 
 ### ¿Qué es el bono de 5.000 euros de la Xunta?
 
@@ -135,7 +135,7 @@ Sí. En Galicia es la misma solicitud: el procedimiento BS210A sirve para pedir 
 
 - [Xunta de Galicia: procedimiento BS210A, reconocimiento de la situación de dependencia y de la discapacidad](https://sede.xunta.gal/detalle-procedemento?langId=es_ES&codtram=BS210A).
 - [Consellería de Política Social e Igualdade: Bono Cuidado en el Hogar](https://politicasocial.xunta.gal/es/areas/mayores-y-dependencia/bonos-para-personas-con-dependencia/bono-cuidado-en-el-hogar) y [Bono Cuidado en Residencia](https://politicasocial.xunta.gal/es/areas/mayores-y-dependencia/bonos-para-personas-con-dependencia/bono-cuidado-en-residencia).
-- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 30 de noviembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 
 ## Siguiente paso
@@ -148,4 +148,4 @@ Sí. En Galicia es la misma solicitud: el procedimiento BS210A sirve para pedir 
 
 *Este artículo es informativo y no sustituye la información de la Xunta de Galicia, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; comparación del grado III y medias por fases aclaradas. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, datos del Imserso a 30 de noviembre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; comparación del grado III y medias por fases aclaradas. 5 de octubre de 2026, primera versión.*

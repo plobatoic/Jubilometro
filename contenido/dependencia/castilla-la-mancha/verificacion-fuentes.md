@@ -27,3 +27,11 @@
 - Artículo 1.a: máximos de cuidados en el entorno familiar 546,48 (III), 379,08 (II) y 216,00 (I); vinculada al servicio y asistencia personal, grado III, 986,80. Artículo 1.b: mínimos 240, 180 y 120.
 - Comprobado: 455,40 × 1,2 = 546,48; 315,90 × 1,2 = 379,08; 180 × 1,2 = 216.
 - Disposición final segunda: la actualización de las prestaciones ya reconocidas se hace de oficio. Entrada en vigor: 1 de enero de 2027.
+
+## 21/12/2026 · Datos del Imserso a 30 de noviembre de 2026
+
+- Fuente: Imserso, «Información estadística del SAAD. Situación a 30 de noviembre de 2026» (estsisaad_20261130.xlsx, https://imserso.es/documents/20123/11151734/estsisaad_20261130.xlsx/90346f8d-d359-3dd4-0c6b-b67c66b10f2e), descargado el 21/12/2026 con el User-Agent de Jubilómetro.
+- Método: cada cifra de la guía que venía del informe a 31/10/2026 se localizó en su celda (hoja, fila de la comunidad o «Total Nacional», columna) y se sustituyó por la misma celda del informe de noviembre; las cifras que no cuadraban con ninguna celda del informe de octubre se releyeron en el de noviembre. Hojas: 9 (9TiempoEspera), 10.3 (10pend), 4.1 (41benpresaad), 12 (12BenefEfect) y 8.1.a (8CuantíaPEC_CCAA). Los tiempos se calculan sobre las resoluciones del 1/12/2025 al 30/11/2026.
+- Las cifras que no vienen del informe del Imserso (plazos legales, cuantías máximas, teléfonos, trámites, datos de otras administraciones) no se han tocado.
+- Valores de esta comunidad a 30/11/2026: tiempos 116 / 52 / 168 días (España 206 / 48 / 268); personas esperando seis meses o más 1.737 (España 108.583); personas con PIA 84.496; ratio de prestaciones por persona 1,53; cuantía media de cuidados familiares 156,44 / 267,20 / 365,14 € (tabla 8.1.a).
+- Comparaciones y clasificaciones revisadas con los datos nuevos (más rápidas: Ceuta 71, Aragón 105, Castilla y León 122, La Rioja 124, País Vasco 129; más lentas: Murcia 526, Asturias 401, Andalucía 393; nueve territorios por debajo de 180 días; media de España 268).

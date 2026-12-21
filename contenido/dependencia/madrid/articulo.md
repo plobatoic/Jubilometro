@@ -1,7 +1,7 @@
 ---
 titulo_seo: "Dependencia en la Comunidad de Madrid 2026: trámite y plazos"
 h1: "Dependencia en la Comunidad de Madrid: cómo se pide, documentos, plazos y qué ayudas se dan en 2026"
-meta_descripcion: "En Madrid la dependencia se pide por internet o en los servicios sociales municipales. Documentos, plazo legal de 3 meses, media real de 263 días y ayudas."
+meta_descripcion: "En Madrid la dependencia se pide por internet o en los servicios sociales municipales. Documentos, plazo legal de 3 meses, media real de 251 días y ayudas."
 url: /dependencia/madrid/
 categoria: Dependencia
 miga: Dependencia en Madrid
@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "ley de dependencia madrid"
 intencion: transaccional
 fase_plan: F2 (artículo n.º 64)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -32,13 +32,13 @@ fuentes_legales:
 
 # Dependencia en la Comunidad de Madrid: cómo se pide, documentos, plazos y qué ayudas se dan en 2026
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Comunidad de Madrid, Imserso y BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Comunidad de Madrid, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En la Comunidad de Madrid, la dependencia se pide **por internet** en la sede electrónica, con firma electrónica, o **en persona** a través de los **servicios sociales de tu ayuntamiento o junta de distrito**. Necesitas, entre otros documentos, un **informe de salud de menos de tres meses** y el **informe social** de los servicios sociales municipales. Después, te llaman para hacer la **valoración en tu domicilio**.
 >
-> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** para resolver (antes, seis, y tres para personas con **ELA** u otras enfermedades de alta complejidad); si no contesta, se entiende **denegada**. Según el Imserso, la media real fue de **263 días** desde la solicitud hasta la prestación.
+> Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** para resolver (antes, seis, y tres para personas con **ELA** u otras enfermedades de alta complejidad); si no contesta, se entiende **denegada**. Según el Imserso, la media real fue de **251 días** desde la solicitud hasta la prestación.
 
 ## Quién puede pedirla
 
@@ -66,31 +66,31 @@ Una vez reconocida, tienes que **comunicar cualquier cambio** en los datos que d
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en la Comunidad de Madrid frente a España (días, datos a 31 de octubre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en la Comunidad de Madrid frente a España (días, datos a 30 de noviembre de 2026) -->
 | | Comunidad de Madrid | España |
 |---|---|---|
-| De la solicitud al grado | 200 días | 212 días |
-| Del grado a la prestación | 40 días | 48 días |
-| De la solicitud a la prestación | 263 días | 277 días |
-| Personas esperando seis meses o más | 9.857 | 117.027 |
+| De la solicitud al grado | 196 días | 206 días |
+| Del grado a la prestación | 37 días | 48 días |
+| De la solicitud a la prestación | 251 días | 268 días |
+| Personas esperando seis meses o más | 8.778 | 108.583 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). Aunque la solicitud se entiende denegada si no hay respuesta en plazo, tu derecho nace, como tarde, al cumplirse ese plazo si después te lo reconocen. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/).
 
 ## Qué ayudas se dan en Madrid
 
-A 31 de octubre de 2026, **232.276 personas** tenían resuelto su PIA en la Comunidad de Madrid, y todas recibían ya alguna prestación. Las más frecuentes:
+A 30 de noviembre de 2026, **233.900 personas** tenían resuelto su PIA en la Comunidad de Madrid, y todas recibían ya alguna prestación. Las más frecuentes:
 
-<!-- tabla: Prestaciones de dependencia en la Comunidad de Madrid (31 de octubre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en la Comunidad de Madrid (30 de noviembre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Teleasistencia | 115.290 | 33,82 % |
-| Ayuda a domicilio | 70.719 | 20,74 % |
-| Prestación por cuidados familiares | 68.897 | 20,21 % |
-| Prestación vinculada al servicio | 33.697 | 9,88 % |
-| Atención residencial | 25.645 | 7,52 % |
-| Centros de día y de noche | 19.369 | 5,68 % |
+| Teleasistencia | 116.215 | 33,73 % |
+| Ayuda a domicilio | 71.854 | 20,85 % |
+| Prestación por cuidados familiares | 70.323 | 20,41 % |
+| Prestación vinculada al servicio | 33.967 | 9,86 % |
+| Atención residencial | 25.451 | 7,39 % |
+| Centros de día y de noche | 19.469 | 5,65 % |
 
-**Cuantía media de la prestación por cuidados familiares en Madrid**: 182,10 euros al mes con grado I, 275,14 con grado II y 387,65 con grado III (en España, 174,91, 278,78 y 386,36). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)).
+**Cuantía media de la prestación por cuidados familiares en Madrid**: 182,00 euros al mes con grado I, 274,38 con grado II y 385,70 con grado III (en España, 175,05, 277,82 y 385,16). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)).
 
 ## Preguntas frecuentes
 
@@ -104,7 +104,7 @@ DNI o NIE, informe de salud de menos de tres meses, informe social de los servic
 
 ### ¿Cuánto tarda la dependencia en Madrid?
 
-El plazo legal es de tres meses desde el 12 de noviembre de 2026 (antes, seis, y tres para ELA y enfermedades de alta complejidad). Según el Imserso, la media real fue de 263 días desde la solicitud hasta la prestación entre noviembre de 2025 y octubre de 2026.
+El plazo legal es de tres meses desde el 12 de noviembre de 2026 (antes, seis, y tres para ELA y enfermedades de alta complejidad). Según el Imserso, la media real fue de 251 días desde la solicitud hasta la prestación entre diciembre de 2025 y noviembre de 2026.
 
 ### ¿Qué pasa si no contestan a tiempo?
 
@@ -112,12 +112,12 @@ La solicitud se entiende denegada por silencio, pero la Comunidad sigue obligada
 
 ### ¿Qué ayuda es la más habitual en Madrid?
 
-La teleasistencia (33,82 % de las prestaciones), seguida de la ayuda a domicilio (20,74 %) y la prestación por cuidados familiares (20,21 %).
+La teleasistencia (33,73 % de las prestaciones), seguida de la ayuda a domicilio (20,85 %) y la prestación por cuidados familiares (20,41 %).
 
 ## Fuentes oficiales
 
 - [Comunidad de Madrid: reconocimiento de la situación de dependencia (sede electrónica)](https://sede.comunidad.madrid/prestacion-social/reconocimiento-dependencia).
-- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 30 de noviembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 
@@ -131,4 +131,4 @@ La teleasistencia (33,82 % de las prestaciones), seguida de la ayuda a domicilio
 
 *Este artículo es informativo y no sustituye la información de la Comunidad de Madrid, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, datos del Imserso a 30 de noviembre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 29 de septiembre de 2026, primera versión.*

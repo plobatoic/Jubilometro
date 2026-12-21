@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "dependencia gobierno de la rioja"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-12-02
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,13 +33,13 @@ fuentes_legales:
 
 # Dependencia en La Rioja: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 2 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de La Rioja, Imserso y BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Gobierno de La Rioja, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En La Rioja, la dependencia se pide con la solicitud oficial (anexo I), el **certificado o volante histórico de empadronamiento** y un **informe del Sistema Público de Salud de La Rioja** que rellena tu **médico de atención primaria**. Se presenta en las oficinas de atención al ciudadano del Gobierno de La Rioja, en cualquier registro o en su oficina electrónica. La valora el **Centro de Valoración de la Discapacidad y la Dependencia**.
 >
-> Si no te notifican la resolución a tiempo, la solicitud se entiende **desestimada**. Según el Imserso, la media real fue de **124 días** desde la solicitud hasta la prestación, de las más rápidas de España (277 de media).
+> Si no te notifican la resolución a tiempo, la solicitud se entiende **desestimada**. Según el Imserso, la media real fue de **124 días** desde la solicitud hasta la prestación, de las más rápidas de España (268 de media).
 
 ## Quién puede pedirla
 
@@ -61,36 +61,36 @@ El procedimiento lo regula la **Orden 2/2012**, de 3 de abril, de la Consejería
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en La Rioja frente a España (días, datos a 31 de octubre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en La Rioja frente a España (días, datos a 30 de noviembre de 2026) -->
 | | La Rioja | España |
 |---|---|---|
-| De la solicitud al grado | 70 días | 212 días |
-| Del grado a la prestación | 69 días | 48 días |
-| De la solicitud a la prestación | 124 días | 277 días |
-| Personas esperando seis meses o más | 250 | 117.027 |
+| De la solicitud al grado | 70 días | 206 días |
+| Del grado a la prestación | 70 días | 48 días |
+| De la solicitud a la prestación | 124 días | 268 días |
+| Personas esperando seis meses o más | 157 | 108.583 |
 
-Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). De todas las comunidades autónomas, La Rioja es donde antes llega el grado (70 días de media; solo la ciudad de Ceuta es más rápida) y, en el conjunto del proceso, uno de los cinco territorios más rápidos de España.
+Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). De todas las comunidades autónomas, La Rioja es donde antes llega el grado (70 días de media; solo las ciudades de Ceuta y Melilla son más rápidas) y, en el conjunto del proceso, uno de los cinco territorios más rápidos de España.
 
 Desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** para resolver la prestación (antes, seis) y tu derecho nace, como tarde, al cumplirse ese plazo ([Real Decreto-ley 36/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605)). Si la Administración no te notifica la resolución en plazo, se entiende **desestimada**: puedes recurrir. Lo explicamos en [cuánto tarda la dependencia](/dependencia/tiempos-dependencia/) y en [cómo reclamar la dependencia](/dependencia/reclamar-dependencia/).
 
 ## Qué ayudas se dan en La Rioja
 
-A 31 de octubre de 2026, **9.919 personas** tenían resuelto su PIA en La Rioja y prácticamente todas (**9.915**) recibían ya alguna prestación. Así se reparten:
+A 30 de noviembre de 2026, **10.009 personas** tenían resuelto su PIA en La Rioja y prácticamente todas (**9.943**) recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en La Rioja (31 de octubre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en La Rioja (30 de noviembre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Teleasistencia | 4.414 | 30,05 % |
-| Ayuda a domicilio | 3.466 | 23,59 % |
-| Atención residencial | 2.175 | 14,81 % |
-| Prestación por cuidados familiares | 1.228 | 8,36 % |
-| Centros de día y de noche | 1.219 | 8,30 % |
-| Prevención de la dependencia y promoción de la autonomía | 1.148 | 7,81 % |
-| Prestación vinculada al servicio | 1.040 | 7,08 % |
+| Teleasistencia | 4.616 | 30,99 % |
+| Ayuda a domicilio | 3.465 | 23,26 % |
+| Atención residencial | 2.182 | 14,65 % |
+| Prestación por cuidados familiares | 1.228 | 8,24 % |
+| Centros de día y de noche | 1.212 | 8,14 % |
+| Prevención de la dependencia y promoción de la autonomía | 1.141 | 7,66 % |
+| Prestación vinculada al servicio | 1.051 | 7,06 % |
 
-Cada persona recibe de media **1,48 prestaciones** (en España, 1,45). La Rioja apuesta por los **servicios** más que por el dinero: la **ayuda a domicilio** (23,59 %, frente al 16,21 % en España), la **atención residencial** (14,81 %, frente al 7,37 %) y los **centros de día** (8,30 %, frente al 4,32 %). La **prestación por cuidados familiares** es la menos usada de todas las comunidades: el 8,36 %, frente al 31,50 % de media.
+Cada persona recibe de media **1,49 prestaciones** (en España, 1,45). La Rioja apuesta por los **servicios** más que por el dinero: la **ayuda a domicilio** (23,26 %, frente al 16,17 % en España), la **atención residencial** (14,65 %, frente al 7,31 %) y los **centros de día** (8,14 %, frente al 4,26 %). La **prestación por cuidados familiares** es la menos usada de todas las comunidades: el 8,24 %, frente al 31,54 % de media.
 
-**Cuantía media de la prestación por cuidados familiares en La Rioja**: 183,58 euros al mes con grado I, 211,66 con grado II y 292,90 con grado III (en España, 174,91, 278,78 y 386,36). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
+**Cuantía media de la prestación por cuidados familiares en La Rioja**: 181,28 euros al mes con grado I, 213,31 con grado II y 299,77 con grado III (en España, 175,05, 277,82 y 385,16). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
 ## Preguntas frecuentes
 
@@ -104,7 +104,7 @@ El informe del Sistema Público de Salud de La Rioja en el modelo oficial (anexo
 
 ### ¿Cuánto tarda la dependencia en La Rioja?
 
-Según el Imserso, la media fue de 70 días hasta el grado y de 124 desde la solicitud hasta la prestación (datos a octubre de 2026), de las más rápidas de España. Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis).
+Según el Imserso, la media fue de 70 días hasta el grado y de 124 desde la solicitud hasta la prestación (datos a noviembre de 2026), de las más rápidas de España. Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver la prestación (antes, seis).
 
 ### ¿Qué pasa si no estoy en casa el día de la valoración?
 
@@ -118,7 +118,7 @@ La teleasistencia, seguida de la ayuda a domicilio y de la atención residencial
 
 - [Gobierno de La Rioja: valoración y reconocimiento de la situación de dependencia (oficina electrónica)](https://web.larioja.org/oficina-electronica/tramite?n=15867) y [prestaciones económicas del Sistema Riojano para la Autonomía Personal y la Dependencia](https://web.larioja.org/oficina-electronica/tramite?n=16167).
 - [Orden 2/2012, de 3 de abril, del procedimiento de valoración y reconocimiento de la situación de dependencia en La Rioja (texto en La Administración al Día, INAP)](https://laadministracionaldia.inap.es/noticia.asp?id=1100234).
-- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 30 de noviembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 
 ## Siguiente paso
@@ -131,4 +131,4 @@ La teleasistencia, seguida de la ayuda a domicilio y de la atención residencial
 
 *Este artículo es informativo y no sustituye la información del Gobierno de La Rioja, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias); plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, datos del Imserso a 30 de noviembre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias); plazo máximo de tres meses para resolver la prestación (Real Decreto-ley 36/2026, en vigor desde el 12 de noviembre de 2026). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026. 5 de octubre de 2026, primera versión.*

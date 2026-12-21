@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "requisitos teleasistencia castilla la mancha"
 intencion: transaccional
 fase_plan: F3 (artículo extra)
-fecha_actualizacion: 2026-12-13
+fecha_actualizacion: 2026-12-21
 publicacion: 2026-10-05
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -33,13 +33,13 @@ fuentes_legales:
 
 # Dependencia en Castilla-La Mancha: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
 
-*Actualizado el 13 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Comunidades de Castilla-La Mancha, Imserso y BOE*
+*Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Comunidades de Castilla-La Mancha, Imserso y BOE*
 
 > **Respuesta rápida**
 >
 > En Castilla-La Mancha, la dependencia se pide con la solicitud oficial y un **informe de salud que hace tu médico de atención primaria**. Se presenta en la **Delegación Provincial de Bienestar Social**, en cualquier registro o por la **sede electrónica** de la Junta, y los **servicios sociales de tu localidad** te ayudan a rellenarla. Después, un profesional va a tu casa a valorarte.
 >
-> La Junta tenía **seis meses** para resolver (**tres** si tienes **más de 90 años** o si es un menor de 6 años); desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** para todos. Si no contesta a tiempo, se entiende **denegada**. Según el Imserso, la media real fue de **169 días** desde la solicitud hasta la prestación, frente a 277 en España.
+> La Junta tenía **seis meses** para resolver (**tres** si tienes **más de 90 años** o si es un menor de 6 años); desde el 12 de noviembre de 2026, la ley estatal da como máximo **tres meses** para todos. Si no contesta a tiempo, se entiende **denegada**. Según el Imserso, la media real fue de **168 días** desde la solicitud hasta la prestación, frente a 268 en España.
 
 ## Quién puede pedirla
 
@@ -68,13 +68,13 @@ Datos de la [Consejería de Bienestar Social](https://bienestarsocial.castillala
 
 ## Cuánto tarda
 
-<!-- tabla: Tiempo de tramitación de la dependencia en Castilla-La Mancha frente a España (días, datos a 31 de octubre de 2026) -->
+<!-- tabla: Tiempo de tramitación de la dependencia en Castilla-La Mancha frente a España (días, datos a 30 de noviembre de 2026) -->
 | | Castilla-La Mancha | España |
 |---|---|---|
-| De la solicitud al grado | 116 días | 212 días |
+| De la solicitud al grado | 116 días | 206 días |
 | Del grado a la prestación | 52 días | 48 días |
-| De la solicitud a la prestación | 169 días | 277 días |
-| Personas esperando seis meses o más | 1.969 | 117.027 |
+| De la solicitud a la prestación | 168 días | 268 días |
+| Personas esperando seis meses o más | 1.737 | 108.583 |
 
 Datos de las [estadísticas del Imserso](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual) (tablas 9 y 10.3). El grado llega en poco más de la mitad de tiempo que en el conjunto de España (116 días frente a 212).
 
@@ -82,25 +82,25 @@ Si la Junta no resuelve en plazo, la solicitud se entiende **desestimada**, pero
 
 ## Qué ayudas se dan en Castilla-La Mancha
 
-A 31 de octubre de 2026, **83.634 personas** tenían resuelto su PIA en Castilla-La Mancha y **82.399** (el 98,52 %) recibían ya alguna prestación. Así se reparten:
+A 30 de noviembre de 2026, **84.496 personas** tenían resuelto su PIA en Castilla-La Mancha y **83.297** (el 98,58 %) recibían ya alguna prestación. Así se reparten:
 
-<!-- tabla: Prestaciones de dependencia en Castilla-La Mancha (31 de octubre de 2026) -->
+<!-- tabla: Prestaciones de dependencia en Castilla-La Mancha (30 de noviembre de 2026) -->
 | Prestación | Número | % del total |
 |---|---|---|
-| Teleasistencia | 35.339 | 27,86 % |
-| Prestación por cuidados familiares | 25.965 | 20,47 % |
-| Prevención de la dependencia y promoción de la autonomía | 20.019 | 15,78 % |
-| Ayuda a domicilio | 15.385 | 12,13 % |
-| Atención residencial | 13.122 | 10,35 % |
-| Prestación vinculada al servicio | 12.613 | 9,94 % |
-| Centros de día y de noche | 4.371 | 3,45 % |
+| Teleasistencia | 35.635 | 27,55 % |
+| Prestación por cuidados familiares | 26.786 | 20,71 % |
+| Prevención de la dependencia y promoción de la autonomía | 21.095 | 16,31 % |
+| Ayuda a domicilio | 15.500 | 11,98 % |
+| Atención residencial | 13.169 | 10,18 % |
+| Prestación vinculada al servicio | 12.771 | 9,87 % |
+| Centros de día y de noche | 4.386 | 3,39 % |
 | Prestación de asistencia personal | 17 | 0,01 % |
 
-Cada persona recibe de media **1,52 prestaciones** (en España, 1,45). Destacan los **servicios de prevención y promoción de la autonomía** (talleres de memoria, de ejercicio o de estimulación para mantener la autonomía), con el **15 %** de las prestaciones frente al 3,33 % de media en España, y la **atención residencial** (10,35 % frente al 7,37 %).
+Cada persona recibe de media **1,53 prestaciones** (en España, 1,45). Destacan los **servicios de prevención y promoción de la autonomía** (talleres de memoria, de ejercicio o de estimulación para mantener la autonomía), con el **15 %** de las prestaciones frente al 3,35 % de media en España, y la **atención residencial** (10,18 % frente al 7,31 %).
 
-**Cuantía media de la prestación por cuidados familiares en Castilla-La Mancha**: 156,72 euros al mes con grado I, 267,18 con grado II y 364,35 con grado III (en España, 174,91, 278,78 y 386,36). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
+**Cuantía media de la prestación por cuidados familiares en Castilla-La Mancha**: 156,44 euros al mes con grado I, 267,20 con grado II y 365,14 con grado III (en España, 175,05, 277,82 y 385,16). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
-**Desde el 1 de enero de 2027, las ayudas en dinero suben un 20 % en Castilla-La Mancha.** Lo dice la [Ley 8/2026 de Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115), que la Junta paga con su propio dinero. Los máximos de la prestación por cuidados familiares pasan a **216 euros al mes con grado I, 379,08 con grado II y 546,48 con grado III**. La prestación vinculada al servicio y la de asistencia personal llegan a 986,80 euros con grado III. Los mínimos quedan en 120, 180 y 240 euros. La subida también llega a quien ya cobra la ayuda: la Junta la aplica de oficio, sin que tengas que pedirla.
+**Desde el 1 de enero de 2027, las ayudas en dinero suben un 21 % en Castilla-La Mancha.** Lo dice la [Ley 8/2026 de Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115), que la Junta paga con su propio dinero. Los máximos de la prestación por cuidados familiares pasan a **216 euros al mes con grado I, 379,08 con grado II y 546,48 con grado III**. La prestación vinculada al servicio y la de asistencia personal llegan a 986,80 euros con grado III. Los mínimos quedan en 120, 180 y 240 euros. La subida también llega a quien ya cobra la ayuda: la Junta la aplica de oficio, sin que tengas que pedirla.
 
 ## Preguntas frecuentes
 
@@ -114,7 +114,7 @@ La solicitud con sus declaraciones responsables y el informe de salud de tu méd
 
 ### ¿Cuánto tarda la dependencia en Castilla-La Mancha?
 
-Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver en todos los casos (antes, seis, y tres para mayores de 90 años y menores de 6). Según el Imserso, la media fue de 169 días desde la solicitud hasta la prestación (datos a octubre de 2026).
+Desde el 12 de noviembre de 2026, la ley estatal da como máximo tres meses para resolver en todos los casos (antes, seis, y tres para mayores de 90 años y menores de 6). Según el Imserso, la media fue de 168 días desde la solicitud hasta la prestación (datos a noviembre de 2026).
 
 ### ¿Qué pasa si no me contestan a tiempo?
 
@@ -128,7 +128,7 @@ Dos: la primera reconoce tu grado de dependencia y la segunda, tu Programa Indiv
 
 - [Junta de Comunidades de Castilla-La Mancha: solicitud de la valoración de la dependencia (trámite 1001691)](https://www.jccm.es/tramites/1001691).
 - [Consejería de Bienestar Social: reconocimiento de la situación de dependencia y direcciones de las delegaciones provinciales](https://bienestarsocial.castillalamancha.es/actuaciones/reconocimiento-de-la-situacion-de-dependencia-y-derecho-las-prestaciones-del-sistema).
-- [Imserso: estadísticas mensuales del SAAD, situación a 31 de octubre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
+- [Imserso: estadísticas mensuales del SAAD, situación a 30 de noviembre de 2026 (tablas 4.1, 8.1.a, 9, 10.3 y 12)](https://imserso.es/el-imserso/documentacion/estadisticas/sistema-autonomia-atencion-dependencia-saad/estadisticas-mensual).
 - [Ley 39/2006 de dependencia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990) (BOE).
 - [Real Decreto 1051/2013, anexo IV (cuantías máximas)](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811) (BOE).
 - [Ley 8/2026, de 16 de noviembre, de medidas urgentes en materia de dependencia en Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115) (BOE del 12/12/2026).
@@ -143,4 +143,4 @@ Dos: la primera reconoce tu grado de dependencia y la segunda, tu Programa Indiv
 
 *Este artículo es informativo y no sustituye la información de la Junta de Comunidades de Castilla-La Mancha, que es quien reconoce la dependencia. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 13 de diciembre de 2026, subida del 20 % de las prestaciones económicas desde el 1/1/2027 (Ley 8/2026 de Castilla-La Mancha, BOE del 12/12/2026). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; comparación precisada. 5 de octubre de 2026, primera versión.*
+*Historial de cambios: 21 de diciembre de 2026, datos del Imserso a 30 de noviembre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 13 de diciembre de 2026, subida del 20 % de las prestaciones económicas desde el 1/1/2027 (Ley 8/2026 de Castilla-La Mancha, BOE del 12/12/2026). 2 de diciembre de 2026, datos del Imserso a 31 de octubre de 2026 (tiempos de tramitación, personas esperando, prestaciones y cuantías medias). 11 de noviembre de 2026, desde el 12 de noviembre de 2026, el plazo máximo para resolver la prestación de dependencia pasa de seis a tres meses (Real Decreto-ley 36/2026, BOE del 11 de noviembre). 20 de octubre de 2026, datos del Imserso a 30 de septiembre de 2026; comparación precisada. 5 de octubre de 2026, primera versión.*
