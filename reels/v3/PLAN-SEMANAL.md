@@ -1,4 +1,4 @@
-# Plan semanal básico de reels (desde el 28-12-2026)
+# Plan semanal básico de reels (desde el 28-12-2026; Facebook y X a las 10:00 desde el 22-12)
 
 Esta es la regla básica para todas las redes. Se revisa una vez al mes con los datos de Metricool, y cualquier cambio se apunta aquí.
 
@@ -10,11 +10,11 @@ Esta es la regla básica para todas las redes. Se revisa una vez al mes con los 
 ## Horas (España)
 | Red | Hora | Por qué |
 |---|---|---|
-| Facebook | **09:00** | 6 de sus 7 éxitos se publicaron a las 09:00 (168.816 y 155.947 reproducciones). A las 19:45 solo ha dado 1.506 y 3.190. Su audiencia está más activa de 10 a 12. |
+| Facebook | **10:00** | Su público es el más mayor de todas las redes (más de 45 años), y en España lo que más se repite para ese público es la media mañana entre semana, de 10:00 a 13:00. Nuestra audiencia en Metricool también está más activa de 10:00 a 12:00. Por la noche (19:45) solo se ha conseguido 1.506 y 3.190. |
 | YouTube Shorts | **16:00** | Es la hora de más audiencia activa del canal, todos los días. Metricool aún no tiene datos de los Shorts. |
 | TikTok | **17:00** | A esa hora la mediana es de 12.882 reproducciones, frente a 2.475 a las 09:00. Hay picos de audiencia a las 10, a las 12 y a las 18. |
 | Instagram | **20:00** | La audiencia está más activa de 20:00 a 21:00 todos los días. El reel de las 20:01 dio 34.955 reproducciones. |
-| X | 19:45 | X no está conectado a Metricool y no hay datos. Se deja así hasta tenerlos. |
+| X | **10:00** | Es una red de noticias que se consulta sobre todo por la mañana entre semana, y va junto con Facebook. X no está conectado a Metricool: hay que revisarlo cuando haya datos. |
 
 ## Fiestas
 - En Nochebuena, Navidad, Nochevieja y Año Nuevo no se publica.

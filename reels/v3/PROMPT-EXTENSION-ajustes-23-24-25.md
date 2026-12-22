@@ -1,31 +1,38 @@
-# Mover los reels del 24 y 25-12 al 28 y 29-12
+# Ajustes de la semana: 23, 24 y 25-12 (sustituye a PROMPT-EXTENSION-mover-24-25.md)
 
 Copia en la extensión todo lo que hay debajo de la línea.
 
 ---
 
-Eres mi asistente de publicación en redes de Jubilómetro. Hay que MOVER 2 reels que caen en Nochebuena y Navidad. No toques nada más.
+Eres mi asistente de publicación en redes de Jubilómetro. Hay que hacer 2 cosas. No toques nada que no esté aquí.
 
-## PASO 1 · BORRAR (en las 5 redes)
-En la lista de publicaciones PROGRAMADAS de cada red (TikTok, YouTube, Instagram/Business Suite, Facebook/Business Suite y X), borra SOLO estas 10:
-- Jueves 24-12-2026: el reel «vender casa» (2026-12-24-jueves-vender-casa.mp4), a las 12:00 / 12:15 / 12:30 / 12:45.
-- Viernes 25-12-2026: el reel «subida de enero» (2026-12-25-viernes-subida-enero.mp4), a las 11:00 / 11:15 / 11:30 / 11:45.
+## TAREA 1 · Miércoles 23-12 (plus por hijos): cambiar la hora de Facebook y X
+Archivo: 2026-12-23-miercoles-plus-hijos.mp4. Ahora mismo está programado a las 19:45 en Facebook y en X.
+- En **Facebook (Business Suite)** y en **X**, cambia la hora de esa publicación a las **10:00 del miércoles 23-12-2026**. Si la herramienta no deja cambiar la hora, bórrala y vuelve a programarla a las 10:00 con el mismo texto.
+- Texto de Facebook (por si hay que volver a programarla):
+38,20 € más al mes de pensión por cada hijo, y hasta 152,80 € con 4 o más. Vale para pensiones desde febrero de 2021 y también lo cobran padres.
+¿Lo cobras tú?
+Calcula tu caso en jubilometro.com
+#pension #hijos
+- Texto de X (por si hay que volver a programarla):
+38,20 € más al mes de pensión por cada hijo desde enero, en 14 pagas (máximo 152,80 € con 4 o más). Jubilación, incapacidad o viudedad desde febrero de 2021, y también para padres con requisitos. ¿Lo cobras? jubilometro.com #pension
+- TikTok, YouTube e Instagram del miércoles se quedan como están.
 
-No borres nada de otros días.
+## TAREA 2 · Mover los reels de Nochebuena y Navidad al lunes 28 y al martes 29
+### Paso 1 · Borrar (en las 5 redes)
+Borra SOLO estas publicaciones programadas:
+- Jueves 24-12-2026: 2026-12-24-jueves-vender-casa.mp4 (12:00 / 12:15 / 12:30 / 12:45).
+- Viernes 25-12-2026: 2026-12-25-viernes-subida-enero.mp4 (11:00 / 11:15 / 11:30 / 11:45).
 
-## PASO 2 · PROGRAMAR DE NUEVO, RED POR RED
-Horas nuevas (España): Facebook 09:00 · YouTube 16:00 · TikTok 17:00 · X 19:45 · Instagram 20:00.
-
-| Día | Archivo | Facebook | YouTube | TikTok | X | Instagram |
+### Paso 2 · Programar de nuevo, red por red
+| Día | Archivo | Facebook | X | YouTube | TikTok | Instagram |
 |---|---|---|---|---|---|---|
-| Lun 28-12-2026 | 2026-12-24-jueves-vender-casa.mp4 | 09:00 | 16:00 | 17:00 | 19:45 | 20:00 |
-| Mar 29-12-2026 | 2026-12-25-viernes-subida-enero.mp4 | 09:00 | 16:00 | 17:00 | 19:45 | 20:00 |
+| Lun 28-12-2026 | 2026-12-24-jueves-vender-casa.mp4 | 10:00 | 10:00 | 16:00 | 17:00 | 20:00 |
+| Mar 29-12-2026 | 2026-12-25-viernes-subida-enero.mp4 | 10:00 | 10:00 | 16:00 | 17:00 | 20:00 |
 
-El nombre del archivo no cambia: aunque ponga «jueves» y «viernes», se publican el lunes y el martes.
+El nombre del archivo no cambia: aunque ponga «jueves» y «viernes», se publican el lunes y el martes. Antes de programar, mira si ya están en esa red ese día; si ya están, márcalos como «ya estaba».
 
-Antes de programar, mira si ya están en esa red ese día. Si ya están, márcalos como «ya estaba».
-
-## QUÉ PONER EN CADA RED
+### Qué poner en cada red
 - **TikTok:** el texto «TIKTOK».
 - **YouTube Shorts:** «TÍTULO YT» en el título y «DESCRIPCIÓN YT» en la descripción. Marca «No, no es contenido para niños» y la categoría «Educación».
 - **Instagram:** el texto «INSTAGRAM».
@@ -34,7 +41,7 @@ Antes de programar, mira si ya están en esa red ese día. Si ya están, márcal
 
 No cambies los textos. El «COMENTARIO FIJADO» no se programa: lo fijo yo.
 
-### Lunes 28-12 · Vender la casa
+#### Lunes 28-12 · Vender la casa
 **TIKTOK:**
 Vendió su piso con 180.000 € de ganancia y no pagó nada a Hacienda 🏠 La clave: tener más de 65 años. ¿Venderías tu casa? #hacienda #vendercasa #irpf #jubilacion #vivienda
 
@@ -72,7 +79,7 @@ Calcula tu caso gratis en jubilometro.com
 
 **COMENTARIO FIJADO:** ¿Vender y vivir de alquiler, o quedarte en tu casa? Te leo 👇
 
-### Martes 29-12 · Subida de enero
+#### Martes 29-12 · Subida de enero
 **TIKTOK:**
 Pensiones 2027: suben un 3,5 % y las mínimas hasta 178 € al mes 📈 Llega sola en enero. ¿Cuánto te sube a ti? #pensiones2027 #subidapensiones #pension #jubilacion #seguridadsocial
 
@@ -115,5 +122,6 @@ Calcula tu caso gratis en jubilometro.com
 
 ## AL TERMINAR
 Dame una tabla con:
-- Lo borrado: archivo × red.
-- Lo programado: archivo × red, con fecha, hora y una de estas marcas: OK / ya estaba / error.
+- Tarea 1: Facebook y X del miércoles 23, con su hora final.
+- Lo borrado del 24 y del 25: archivo × red.
+- Lo programado el 28 y el 29: archivo × red, con fecha, hora y una de estas marcas: OK / ya estaba / error.
