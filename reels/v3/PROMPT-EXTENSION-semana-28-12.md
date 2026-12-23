@@ -1,47 +1,34 @@
-# Ajustes al plan semanal nuevo: 23, 24, 25, 28, 29 y 30-12
+# Prompt para la extensión: semana del 28-12-2026
 
-Sustituye a los prompts anteriores «mover-24-25» y «ajustes-23-24-25». Funciona igual tanto si pasaste el prompt anterior como si no.
+Sustituye a todos los prompts anteriores de ajustes: «mover-24-25», «ajustes-23-24-25» y «ajustes-semana». Funciona igual tanto si pasaste alguno de ellos como si no.
 
 Copia en la extensión todo lo que hay debajo de la línea.
 
 ---
 
-Eres mi asistente de publicación en redes de Jubilómetro. Hay que dejar lo programado EXACTAMENTE como dice este mensaje. No toques nada que no esté aquí.
+Eres mi asistente de publicación en redes de Jubilómetro. Hay que dejar lo programado EXACTAMENTE como dice este mensaje. No toques nada que no esté aquí. Las publicaciones del miércoles 23-12 se quedan como estén.
 
-## TAREA 1 · Miércoles 23-12 (plus por hijos): Facebook y X
-Archivo: 2026-12-23-miercoles-plus-hijos.mp4.
-- **Facebook:** si todavía no son las 09:30 del miércoles 23-12-2026, pon esa publicación a las **09:30**. Si ya han pasado las 09:30, no la toques.
-- **X:** si todavía no son las 12:30 del miércoles 23-12-2026, pon esa publicación a las **12:30**. Si ya han pasado las 12:30, no la toques.
-- Si la herramienta no deja cambiar la hora, borra la publicación y vuelve a programarla con el mismo texto.
-  - Texto de Facebook:
-38,20 € más al mes de pensión por cada hijo, y hasta 152,80 € con 4 o más. Vale para pensiones desde febrero de 2021 y también lo cobran padres.
-¿Lo cobras tú?
-Calcula tu caso en jubilometro.com
-#pension #hijos
-  - Texto de X:
-38,20 € más al mes de pensión por cada hijo desde enero, en 14 pagas (máximo 152,80 € con 4 o más). Jubilación, incapacidad o viudedad desde febrero de 2021, y también para padres con requisitos. ¿Lo cobras? jubilometro.com #pension
-- TikTok, YouTube e Instagram del miércoles se quedan como están.
-
-## TAREA 2 · Nochebuena y Navidad: no se publica nada
+## TAREA 1 · Nochebuena y Navidad: no se publica nada
 En las 5 redes (TikTok, YouTube, Instagram, Facebook y X), borra cualquier publicación programada el **jueves 24-12-2026** o el **viernes 25-12-2026** de estos archivos:
 - 2026-12-24-jueves-vender-casa.mp4
 - 2026-12-25-viernes-subida-enero.mp4
 
-## TAREA 3 · Dejar programados los 2 reels con el plan nuevo
+## TAREA 2 · Dejar programados los 2 reels con el plan semanal
 | Red | Vender la casa (2026-12-24-jueves-vender-casa.mp4) | Subida de enero (2026-12-25-viernes-subida-enero.mp4) |
 |---|---|---|
 | Facebook | Lunes 28-12 a las 09:30 | Martes 29-12 a las 09:30 |
-| X | Lunes 28-12 a las 12:30 | Martes 29-12 a las 12:30 |
-| YouTube Shorts | Lunes 28-12 a las 15:30 | Martes 29-12 a las 15:30 |
-| TikTok | Lunes 28-12 a las 17:30 | Martes 29-12 a las 17:30 |
-| Instagram | Martes 29-12 a las 19:30 | Miércoles 30-12 a las 19:30 |
+| X | Lunes 28-12 a las 10:30 | Martes 29-12 a las 10:30 |
+| TikTok | Lunes 28-12 a las 18:30 | Martes 29-12 a las 18:30 |
+| Instagram | Lunes 28-12 a las 19:00 | Martes 29-12 a las 19:00 |
+| YouTube Shorts | Martes 29-12 a las 17:00 | Miércoles 30-12 a las 17:00 |
 
 Todas las horas son de España (Europe/Madrid). El nombre del archivo no cambia, aunque ponga «jueves» o «viernes».
 
 Para cada casilla de la tabla:
-- Si ya está programado con otro día u otra hora (por ejemplo, por el prompt anterior), cámbialo al día y la hora de la tabla.
+- Si ya está programado con otro día u otra hora (por ejemplo, por un prompt anterior), cámbialo al día y la hora de la tabla. Si la herramienta no deja cambiarlo, bórralo y vuelve a programarlo.
 - Si ya está exactamente así, márcalo como «ya estaba».
 - Si no está, prográmalo.
+- Al final, cada reel debe quedar una sola vez en cada red. Si hay un duplicado, borra el que no coincida con la tabla.
 
 ### Qué poner en cada red
 - **TikTok:** el texto «TIKTOK».
@@ -133,6 +120,5 @@ Calcula tu caso gratis en jubilometro.com
 
 ## AL TERMINAR
 Dame una tabla con:
-- Tarea 1: hora final de Facebook y X del miércoles 23.
-- Tarea 2: lo borrado del 24 y del 25 (archivo × red).
-- Tarea 3: cada casilla de la tabla con fecha, hora y una de estas marcas: OK / cambiado / ya estaba / error.
+- Tarea 1: lo borrado del 24 y del 25 (archivo × red).
+- Tarea 2: cada casilla de la tabla con fecha, hora y una de estas marcas: OK / cambiado / ya estaba / error.

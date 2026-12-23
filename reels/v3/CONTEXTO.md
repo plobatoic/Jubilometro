@@ -140,14 +140,15 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Los reels del 24 y del 25-12 pasan al lunes 28 y al martes 29 con `PROMPT-EXTENSION-ajustes-23-24-25.md`, que también pasa Facebook y X del miércoles 23 a las 10:00. En el calendario aparecen como «pendiente de mover» hasta que el usuario confirme.
 - La tabla de «jueves y sábado ❌» de otro chat no coincide con nuestros datos: el jueves 17-12 fue el mejor día de diciembre en Instagram y TikTok.
 
-**23-12-2026 · Plan semanal definitivo** (el usuario pidió repartir los 5 reels mirando toda la semana). Está en `reels/v3/PLAN-SEMANAL.md` y en Word, `reels/v3/Plan-semanal-reels-Jubilometro.docx`, y sustituye a lo anterior.
-- Cada red publica en sus 5 mejores días de los 7, media hora antes de la hora punta de su audiencia en Metricool:
+**23-12-2026 · Plan semanal definitivo** (el usuario pidió repartir los 5 reels mirando toda la semana). Está en `reels/v3/PLAN-SEMANAL.md` y en Word, `reels/v3/Plan-semanal-reels-Jubilometro.docx`, y sustituye a todo lo anterior.
+- **No usar datos de Metricool:** el usuario ya no lo usa. El plan se basa en estudios públicos de 2026 (Buffer, Sprout Social, Hootsuite, Later, SocialPilot, Adobe, CoSchedule y Hopper), en guías de Facebook para España y en Fundación MAPFRE. Cada mes se revisa con las estadísticas de cada app.
+- Cada red publica en sus 5 mejores días de los 7 (hora de España; las franjas de tarde de los estudios se retrasan una hora):
   - Facebook: de lunes a viernes, a las 09:30.
-  - X: de lunes a viernes, a las 12:30.
-  - YouTube: de lunes a viernes, a las 15:30.
-  - TikTok: de lunes a viernes, a las 17:30.
-  - Instagram: de martes a sábado, a las 19:30 (el viernes, a las 20:30).
-- Ninguna red publica el domingo, que es el peor día en todas.
+  - X: de lunes a viernes, a las 10:30.
+  - YouTube: de martes a viernes a las 17:00, y el sábado a las 10:30.
+  - TikTok: lunes, martes y miércoles a las 18:30; el sábado a las 18:00 y el domingo a las 09:00.
+  - Instagram: de lunes a jueves y el domingo, a las 19:00.
 - Reel N = el día N de cada red. El tema más fuerte va como Reel 3.
-- Prompt para dejar la semana bien: `PROMPT-EXTENSION-ajustes-semana.md`, que sustituye a «mover-24-25» y a «ajustes-23-24-25».
+- Prompt para la semana del 28-12: `PROMPT-EXTENSION-semana-28-12.md`. Sustituye a «mover-24-25», «ajustes-23-24-25» y «ajustes-semana» (borrados).
+- El miércoles 23 se queda como esté: su hora en Facebook y X depende del prompt que pasara el usuario.
 - El usuario dijo que había quitado el plan antiguo: se han borrado sus 655 filas de `reels/publicaciones.csv` (siguen en el historial de git).
