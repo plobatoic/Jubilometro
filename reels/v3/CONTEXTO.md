@@ -152,3 +152,12 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Prompt para la semana del 28-12: `PROMPT-EXTENSION-semana-28-12.md`. Sustituye a «mover-24-25», «ajustes-23-24-25» y «ajustes-semana» (borrados).
 - El miércoles 23 se queda como esté: su hora en Facebook y X depende del prompt que pasara el usuario.
 - El usuario dijo que había quitado el plan antiguo: se han borrado sus 655 filas de `reels/publicaciones.csv` (siguen en el historial de git).
+
+**23-12-2026 · lista de la semana del 4 al 10-01-2027** en `reels/v3/s6/LISTA.md`, con 5 temas nuevos que no repiten ninguno anterior:
+1. Pensión según tu sueldo.
+2. Plan de pensiones y el 40 %.
+3. Viudedad sin estar casados (el más fuerte).
+4. Prejubilación en un ERE a los 55.
+5. Incapacidad total del 55 al 75 %.
+
+Cada uno lleva gancho, cifras comprobadas, fuente y decorados, muñecos y atrezo nuevos. Se hacen uno a uno, con aprobación del usuario, igual que la semana del 21-12. El 6-01 (Reyes) no se publica.
