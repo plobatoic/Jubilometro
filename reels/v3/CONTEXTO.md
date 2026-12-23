@@ -139,3 +139,15 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 - Horas: Facebook 10:00, X 10:00, YouTube 16:00, TikTok 17:00 e Instagram 20:00. Facebook y X pasan a las 10:00 el 22-12 porque el público de más de 45 años usa Facebook sobre todo a media mañana.
 - Los reels del 24 y del 25-12 pasan al lunes 28 y al martes 29 con `PROMPT-EXTENSION-ajustes-23-24-25.md`, que también pasa Facebook y X del miércoles 23 a las 10:00. En el calendario aparecen como «pendiente de mover» hasta que el usuario confirme.
 - La tabla de «jueves y sábado ❌» de otro chat no coincide con nuestros datos: el jueves 17-12 fue el mejor día de diciembre en Instagram y TikTok.
+
+**23-12-2026 · Plan semanal definitivo** (el usuario pidió repartir los 5 reels mirando toda la semana). Está en `reels/v3/PLAN-SEMANAL.md` y en Word, `reels/v3/Plan-semanal-reels-Jubilometro.docx`, y sustituye a lo anterior.
+- Cada red publica en sus 5 mejores días de los 7, media hora antes de la hora punta de su audiencia en Metricool:
+  - Facebook: de lunes a viernes, a las 09:30.
+  - X: de lunes a viernes, a las 12:30.
+  - YouTube: de lunes a viernes, a las 15:30.
+  - TikTok: de lunes a viernes, a las 17:30.
+  - Instagram: de martes a sábado, a las 19:30 (el viernes, a las 20:30).
+- Ninguna red publica el domingo, que es el peor día en todas.
+- Reel N = el día N de cada red. El tema más fuerte va como Reel 3.
+- Prompt para dejar la semana bien: `PROMPT-EXTENSION-ajustes-semana.md`, que sustituye a «mover-24-25» y a «ajustes-23-24-25».
+- El usuario dijo que había quitado el plan antiguo: se han borrado sus 655 filas de `reels/publicaciones.csv` (siguen en el historial de git).

@@ -1,33 +1,43 @@
-# Plan semanal básico de reels (desde el 28-12-2026; Facebook y X a las 10:00 desde el 22-12)
+# Plan semanal de publicación de reels (desde el 28-12-2026)
 
-Esta es la regla básica para todas las redes. Se revisa una vez al mes con los datos de Metricool, y cualquier cambio se apunta aquí.
+Esta es la regla básica para todas las redes. La versión para leer está en Word, `reels/v3/Plan-semanal-reels-Jubilometro.docx`. Se revisa cada mes con Metricool.
 
-## Días: de lunes a viernes, 1 reel al día (5 por semana)
-- En fin de semana no se publican reels. Es cuando hay menos audiencia activa en Facebook, TikTok y YouTube, y en Instagram los reels del sábado son los que menos han dado (mediana de 629 reproducciones).
-- Ningún día laborable es malo de por sí. Los éxitos (más de 10.000 reproducciones) salieron en lunes, martes, miércoles, jueves y viernes: lo que decide es el tema, no el día.
-- Los mejores temas van en lunes o jueves, que son los días que más éxitos acumulan en Instagram y TikTok.
+**Regla:** cada semana se publican 5 reels. Cada red los publica en sus 5 mejores días de la semana (se miran los 7), media hora antes de la hora punta de su audiencia. Hora de España.
 
-## Horas (España)
-| Red | Hora | Por qué |
+## Días y horas por red
+| Red | Días | Hora |
 |---|---|---|
-| Facebook | **10:00** | Su público es el más mayor de todas las redes (más de 45 años), y en España lo que más se repite para ese público es la media mañana entre semana, de 10:00 a 13:00. Nuestra audiencia en Metricool también está más activa de 10:00 a 12:00. Por la noche (19:45) solo se ha conseguido 1.506 y 3.190. |
-| YouTube Shorts | **16:00** | Es la hora de más audiencia activa del canal, todos los días. Metricool aún no tiene datos de los Shorts. |
-| TikTok | **17:00** | A esa hora la mediana es de 12.882 reproducciones, frente a 2.475 a las 09:00. Hay picos de audiencia a las 10, a las 12 y a las 18. |
-| Instagram | **20:00** | La audiencia está más activa de 20:00 a 21:00 todos los días. El reel de las 20:01 dio 34.955 reproducciones. |
-| X | **10:00** | Es una red de noticias que se consulta sobre todo por la mañana entre semana, y va junto con Facebook. X no está conectado a Metricool: hay que revisarlo cuando haya datos. |
+| Facebook | lun, mar, mié, jue, vie | 09:30 |
+| X | lun, mar, mié, jue, vie | 12:30 |
+| YouTube Shorts | lun, mar, mié, jue, vie | 15:30 |
+| TikTok | lun, mar, mié, jue, vie | 17:30 |
+| Instagram | mar, mié, jue, vie, sáb | 19:30 (viernes 20:30) |
 
-## Fiestas
-- En Nochebuena, Navidad, Nochevieja y Año Nuevo no se publica.
-- Si cae alguna de esas fiestas en laborable, el reel pasa al siguiente laborable o se pierde ese día.
+## Calendario de la semana
+| Día | Facebook | X | YouTube | TikTok | Instagram |
+|---|---|---|---|---|---|
+| Lunes | 09:30 · Reel 1 | 12:30 · Reel 1 | 15:30 · Reel 1 | 17:30 · Reel 1 | — |
+| Martes | 09:30 · Reel 2 | 12:30 · Reel 2 | 15:30 · Reel 2 | 17:30 · Reel 2 | 19:30 · Reel 1 |
+| Miércoles | 09:30 · Reel 3 | 12:30 · Reel 3 | 15:30 · Reel 3 | 17:30 · Reel 3 | 19:30 · Reel 2 |
+| Jueves | 09:30 · Reel 4 | 12:30 · Reel 4 | 15:30 · Reel 4 | 17:30 · Reel 4 | 19:30 · Reel 3 |
+| Viernes | 09:30 · Reel 5 | 12:30 · Reel 5 | 15:30 · Reel 5 | 17:30 · Reel 5 | 20:30 · Reel 4 |
+| Sábado | — | — | — | — | 19:30 · Reel 5 |
+| Domingo | — | — | — | — | — |
 
-## Lo que no se usa
-- La tabla de «mejores días» con jueves y sábado ❌ venía de otro chat y no coincide con nuestros datos. El jueves 17-12 fue el mejor día de diciembre en Instagram (45.592) y en TikTok (52.061).
+- El tema más fuerte de la semana va como **Reel 3**. El miércoles es el mejor día de Facebook y YouTube y el segundo de TikTok, y ese reel cae en Instagram el jueves.
+- En festivos nacionales no se publica: ese reel pasa al siguiente día que le toque a esa red.
+- Si una semana hay menos de 5 reels, se usan los primeros días de cada red.
 
-## Web (jubilometro.com)
-- Metricool no tiene datos de tráfico de la web: el bloque «website» está vacío.
-- Las estadísticas de la web están en el chat de la web, en `/wp-json/jm/v1/estadisticas`. Cuando estén aquí, se comprobará qué reels traen visitas y se ajustarán los temas.
+## Evidencia (resumen)
+Los números son la actividad de nuestra audiencia en Metricool, semana del 15 al 21-12-2026, en la hora punta de cada día.
 
-## Datos usados
-- Resultados de los reels desde el 30-11-2026 hasta el 21-12-2026: Instagram 18, TikTok 22 y Facebook 19.
-- Actividad de la audiencia por día y hora de cada red en Metricool, semana del 15 al 21-12-2026.
-- Con 2-5 reels por día de la semana es poca muestra: hay que revisarlo cada mes.
+- **Facebook:** hora punta a las 10:00. Entre semana va de 12.351 a 15.834; el sábado baja a 8.850 y el domingo a 7.653 (entre un 28 % y un 52 % menos). Las guías para público de más de 45 años en España apuntan a la media mañana. 6 de nuestros 7 éxitos salieron a las 09:00.
+- **X:** no hay datos propios porque X no está conectado a Metricool. Sprout Social da el mediodía de martes a jueves, con fines de semana flojos. Las 12:30 son el mediodía español.
+- **YouTube:** hora punta a las 16:00. Miércoles 12.033 y jueves 11.979; sábado 5.880 y domingo 5.648. Es la red más usada por los mayores de 55 conectados en España (97 %, Fundación MAPFRE).
+- **TikTok:** horas punta a las 10:00 y a las 18:00. Jueves 1.471 y miércoles 1.432; sábado 852 y domingo 816. Nuestros reels de las 17:00 tienen la mejor mediana (12.882). Metricool, en general, también da las 18:00.
+- **Instagram:** hora punta a las 20:00 (el viernes, a las 21:00). Sábado 525, viernes 481, miércoles 425, jueves 408 y martes 387; lunes 379 y domingo 354. Metricool, en general, también da las 20:00.
+- **Domingo:** es el peor día o casi en todas las redes, tanto en nuestra audiencia como en Sprout Social.
+- **Muestra pequeña:** en nuestros resultados de Instagram, el lunes dio 2 éxitos y el sábado ninguno. Con 18 reels no es concluyente; se revisa a final de enero.
+
+## Web
+Metricool no tiene datos de tráfico de jubilometro.com. Cuando estén las estadísticas de la web, se cruzarán con los reels.
