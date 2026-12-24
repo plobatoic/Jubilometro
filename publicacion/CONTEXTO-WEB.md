@@ -73,7 +73,7 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 
 ## Títulos 2027 y pausa (24/12/2026)
 - El 24/12 se pasaron a 2027 los títulos de 25 guías con cifras 2027, la portada, las calculadoras y las cajas «Datos clave» de jubilación, cuánto cobraré, ayudas, incapacidad y viudedad. Siguen en 2026 las guías sin cifras 2027 publicadas (lista en la tarea del 1/1/2027).
-- Pau puede pasar al plan gratuito hasta el 25/1/2027: si al volver no se hizo la tarea del 1/1, hacerla entonces y repasar el BOE de enero.
+- Pau sigue con el plan de pago (24/12/2026): las tareas de enero corren en su día.
 
 ## Ritmo de cambios (acordado con posicionamiento el 24/12/2026)
 - Se sube una guía y cambia su fecha solo si cambia algo que importa al lector: una cifra, una norma o un plazo, con fuente oficial.
