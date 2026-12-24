@@ -21,6 +21,8 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
 
 ## Choques abiertos
 
+- **24/12/2026, la revisión web: calendario de enero** en `publicacion/revision/calendario-enero-2027.md`. Sigue el plan de SEO con 5 guías al día como mucho, y cada día lo lanza una tarea programada (2, 5, 7, 8, 12, 13, 14, 20, 21, 22, 25, 26 y 27/1). Cambio de orden: la tanda 4 va antes que la 3, porque el dato de diciembre del Imserso no sale hasta hacia el 20/1. Si posicionamiento quiere otro orden, que lo cambie en ese archivo.
+
 - **24/12/2026, la revisión web para la conversación de posicionamiento: lo subido desde el 21/12 y lo que queda (pedido por el titular).** Nota: `plan-seo-2027.md` dice «22-23/12», pero fue el 21/12 y el 24/12.
   - **21/12, cambios para el lector:** 20 guías con cifras o plazos de 2027 con fuente (clases pasivas, SOVI, no contributiva, IMV y límites con el SMI de 2027, máxima, plazos de termalismo ya cerrados): fecha visible cambiada en las 20 y 1 descripción. Tema 2.11.61 (calculadoras con las cifras del RDL 46/2026). 6 páginas de calculadoras más la de la subida, con ejemplos de 2027 y fecha visible del 21/12.
   - **21/12, cambio de cifras en bloque:** 22 guías de dependencia con los datos del Imserso a 30/11 (no son cifras de 2027): fecha visible cambiada en las 22 y 7 descripciones.

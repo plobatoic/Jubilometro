@@ -1,0 +1,36 @@
+# Calendario de cambios de enero de 2027 (revisión web, 24/12/2026)
+
+Sigue `publicacion/seo/plan-seo-2027.md` y «Ritmo de cambios» de `CONTEXTO-WEB.md`.
+- Como mucho 5 guías al día. Dentro de cada tanda, primero las más visitadas (visitas de los 30 días hasta el 24/12).
+- «2027» en el título solo si la guía ya tiene las cifras de 2027 con fuente. Si la guía no depende del año, se quita el año. Si le faltan las cifras, se deja y se apunta aquí.
+- Solo cambia la fecha visible si cambia una cifra, una norma o un plazo. Si solo cambian el título o la descripción, se suben los metadatos sin tocar la fecha.
+- Se avisa a IndexNow. Al acabar cada grupo, se marca [x] aquí, se apunta en COORDINACION.md y se hace commit y push.
+- Si un día no se hace (plan gratuito, fallo…), el grupo pasa al siguiente día libre; nunca se juntan dos grupos el mismo día.
+
+## Tanda 1: cifras que cambian en enero
+- [ ] 2/1: subsidio-mayores-52, pension-bruta-y-neta, autonomos, cuanto-se-cobra-de-baja, activa
+
+## Tanda 2
+- [ ] 5/1: viudedad-y-jubilacion, descuentos-transporte, incapacidad-parcial, bono-social-electrico, divorcio-separacion
+- [ ] 7/1: anticipada-discapacidad, flexible, auxilio-por-defuncion, pareja-de-hecho, prestacion-temporal. Además, comprobar que el certificado SSL se renovó (caduca el 9/1).
+
+## Sin año (quitar el año del título si no depende de él)
+- [ ] 8/1: cuanto-tarda-jubilacion, lagunas-de-cotizacion, convenio-especial, incapacidad-y-trabajo
+
+## Tanda 4: dinero y otras
+Va antes que la 3 porque el dato de diciembre del Imserso no sale hasta hacia el 20/1.
+- [ ] 12/1: agrarios (antes, traer al repositorio lo que hay en vivo), emigrantes-retornados, solicitar-jubilacion-internet, pension-extranjero, ahorro-jubilacion
+- [ ] 13/1: regimen-del-mar, baja-menopausia, ayudas-autonomicas, hipoteca-inversa, vender-vivienda-65
+- [ ] 14/1: turismo-autonomico, ayudas-vivienda, herencias-donaciones
+
+## Tanda 3: dependencia, con el dato del Imserso a 31/12/2026
+Solo cuando el Imserso lo haya publicado; si no ha salido, no se hace nada y se deja para el día siguiente. Las comunidades y servicios llevan el dato nuevo; ley-dependencia, prestacion-cuidados-familiares, precio-residencias y cuidadora-interna-externa solo cambian el título (si tienen cifras de 2027). Después, el dato del Imserso se actualiza cada 3 meses, salvo que la espera cambie más de un mes.
+- [ ] 20/1: ley-dependencia, prestacion-cuidados-familiares, precio-residencias, comunitat-valenciana, teleasistencia
+- [ ] 21/1: cataluna, pais-vasco, tiempos-dependencia, galicia, ayuda-a-domicilio
+- [ ] 22/1: aragon, asturias, canarias, cantabria, cuidadora-interna-externa
+- [ ] 25/1: andalucia, castilla-la-mancha, convenio-cuidador, extremadura, madrid
+- [ ] 26/1: baleares, castilla-y-leon, centro-de-dia, la-rioja, murcia
+- [ ] 27/1: navarra
+
+## Cifras del BOE (cuando salgan)
+Bases y tope de cotización de 2027, IPREM, mínimo y límites de la no contributiva, retenciones de IRPF, cuotas de empleadas de hogar y Abono Único. Las mete la revisión de cada 3 días. Si tocan más de 5 guías, se reparten de 5 en 5, empezando por las más visitadas.
