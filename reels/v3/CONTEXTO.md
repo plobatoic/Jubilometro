@@ -170,5 +170,8 @@ Cada uno lleva gancho, cifras comprobadas, fuente y decorados, muñecos y atrezo
   - El muñeco de la derecha no señala hacia fuera: se le saca el brazo del encuadre.
   - Para las escenas con atrezo grande: un solo muñeco y el atrezo (z ≈ 17–19).
   - Las cámaras altas (mirando abajo) se probaron en el puente del reel 4 y quedaban peor.
-- Voz: `locutar_qwen.py s6` tarda más de 1 h por reel en CPU. Después, el montaje se hace con `final.sh` (scratchpad): copiar la voz, render, ebur128, compresión a 9,2 MB en `subir/2027-01-nuevos/` con los nombres de `s6/PUBLICACION.md`.
+- Voz: el fallo de la voz (balbuceos y tomas eternas) venía de que `REF_TXT` no era lo que dice `voz-padre.wav` («Luis cotizó quince años justos…»). Ya está corregido en `locutar_qwen.py`, con caché de tomas en `<sem>/audio/.tomas/` y un tope de tokens. Ahora los 5 reels se locutan en unos 25 min (peor párrafo ≥ 0,98).
+- Pausas entre cifras seguidas: `alarga_pausas.py` (scratchpad, dentro de `final.sh`) las alarga a 0,45 s. Volúmenes: efectos 0,035 y música 0,1 en cada `reel.mjs`.
+- Hecho (24-12, tarde): los 5 finales están en `subir/2027-01-nuevos/` (≈ −14 LUFS, < 10 MB, 35–41 s). Se quitaron los banderines de la pizzería, los farolillos de la verbena y el cartel REGISTRO del padrón porque quedaban detrás de los titulares o tapaban la cara de Maite.
+- Montaje: se hace con `final.sh` (scratchpad): copiar la voz, render, ebur128, compresión a 9,2 MB en `subir/2027-01-nuevos/` con los nombres de `s6/PUBLICACION.md`.
 - Calendario: el miércoles 6-01 no se publica (Reyes), así que el reel 5 pasa al lunes 11-01 (YouTube: martes 12-01) y choca con el reel 1 de la semana siguiente.
