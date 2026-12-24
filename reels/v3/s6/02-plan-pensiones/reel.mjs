@@ -5,7 +5,7 @@ import { cta, BASE, WEB } from "../../comun.mjs";
 // Fernando (exbancario). Encuadres: reels/v3/s6/02-plan-pensiones/encuadre.py.
 import C from "./camaras.mjs";
 export default {
-  ...BASE("b"), volumenEfectos: 0.035,
+  ...BASE("b"), volumenEfectos: 0.035, volumenMusica: 0.1,
   tema: "Plan de pensiones", marcaAgua: "40 %",
   guion: `Si metiste dinero en un plan de pensiones antes de 2007, Hacienda te rebaja un 40 % de esa parte. Pero solo si lo sacas a tiempo.
 

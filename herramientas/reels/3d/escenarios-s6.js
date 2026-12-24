@@ -163,7 +163,7 @@ export function pizzeria() {
   g.userData.partes = { rotulo: pro };
   const cols = ["#1f8a4a", "#fbfaf6", "#c0392b"].map((c) => mat(c, 0.7, { side: THREE.DoubleSide }));
   const banderines = [];
-  for (const [z, y0] of [[-1.0, 4.7], [0.6, 4.9]]) {
+  for (const [z, y0] of []) { // 24-12: sin banderines (cruzaban los titulares); antes [[-1.0, 4.7], [0.6, 4.9]]
     const pts = []; for (let i = 0; i <= 20; i++) { const k = i / 20; pts.push(new THREE.Vector3(-6 + 12 * k, y0 - 0.5 * 4 * k * (1 - k), z)); }
     g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.01, 4), mat("#2a2a2a", 0.6)));
     for (let i = 0; i < 24; i++) { const k = (i + 0.5) / 24, x = -6 + 12 * k, y = y0 - 0.5 * 4 * k * (1 - k); const tri = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape().moveTo(-0.17, 0).lineTo(0.17, 0).lineTo(0, -0.34)), cols[i % 3]); tri.position.set(x, y, z); g.add(tri); banderines.push(tri); }

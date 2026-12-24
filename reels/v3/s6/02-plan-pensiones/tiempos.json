@@ -1,0 +1,577 @@
+{
+ "duracion": 35.172,
+ "escenas": [
+  {
+   "ini": -1,
+   "fin": 9.081
+  },
+  {
+   "ini": 9.081,
+   "fin": 15.859
+  },
+  {
+   "ini": 15.859,
+   "fin": 20.997
+  },
+  {
+   "ini": 20.997,
+   "fin": 27.4
+  },
+  {
+   "ini": 27.4,
+   "fin": 31.579
+  },
+  {
+   "ini": 31.579,
+   "fin": 36.172
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Si",
+   "ini": 0.1,
+   "fin": 0.262,
+   "tramo": 0
+  },
+  {
+   "texto": "metiste",
+   "ini": 0.262,
+   "fin": 0.693,
+   "tramo": 0
+  },
+  {
+   "texto": "dinero",
+   "ini": 0.693,
+   "fin": 1.07,
+   "tramo": 0
+  },
+  {
+   "texto": "en",
+   "ini": 1.07,
+   "fin": 1.231,
+   "tramo": 0
+  },
+  {
+   "texto": "un",
+   "ini": 1.231,
+   "fin": 1.393,
+   "tramo": 0
+  },
+  {
+   "texto": "plan",
+   "ini": 1.393,
+   "fin": 1.662,
+   "tramo": 0
+  },
+  {
+   "texto": "de",
+   "ini": 1.662,
+   "fin": 1.824,
+   "tramo": 0
+  },
+  {
+   "texto": "pensiones",
+   "ini": 1.824,
+   "fin": 2.363,
+   "tramo": 0
+  },
+  {
+   "texto": "antes",
+   "ini": 2.363,
+   "fin": 2.686,
+   "tramo": 0
+  },
+  {
+   "texto": "de",
+   "ini": 2.686,
+   "fin": 2.847,
+   "tramo": 0
+  },
+  {
+   "texto": "2007,",
+   "ini": 2.847,
+   "fin": 3.494,
+   "tramo": 0
+  },
+  {
+   "texto": "Hacienda",
+   "ini": 3.931,
+   "fin": 4.408,
+   "tramo": 1
+  },
+  {
+   "texto": "te",
+   "ini": 4.408,
+   "fin": 4.567,
+   "tramo": 1
+  },
+  {
+   "texto": "rebaja",
+   "ini": 4.567,
+   "fin": 4.937,
+   "tramo": 1
+  },
+  {
+   "texto": "un",
+   "ini": 4.937,
+   "fin": 5.096,
+   "tramo": 1
+  },
+  {
+   "texto": "40",
+   "ini": 5.096,
+   "fin": 5.572,
+   "tramo": 1
+  },
+  {
+   "texto": "%",
+   "ini": 5.572,
+   "fin": 6.102,
+   "tramo": 1
+  },
+  {
+   "texto": "de",
+   "ini": 6.102,
+   "fin": 6.261,
+   "tramo": 1
+  },
+  {
+   "texto": "esa",
+   "ini": 6.261,
+   "fin": 6.472,
+   "tramo": 1
+  },
+  {
+   "texto": "parte.",
+   "ini": 6.472,
+   "fin": 6.79,
+   "tramo": 1
+  },
+  {
+   "texto": "Pero",
+   "ini": 7.111,
+   "fin": 7.351,
+   "tramo": 2
+  },
+  {
+   "texto": "solo",
+   "ini": 7.351,
+   "fin": 7.591,
+   "tramo": 2
+  },
+  {
+   "texto": "si",
+   "ini": 7.591,
+   "fin": 7.736,
+   "tramo": 2
+  },
+  {
+   "texto": "lo",
+   "ini": 7.736,
+   "fin": 7.88,
+   "tramo": 2
+  },
+  {
+   "texto": "sacas",
+   "ini": 7.88,
+   "fin": 8.168,
+   "tramo": 2
+  },
+  {
+   "texto": "a",
+   "ini": 8.168,
+   "fin": 8.264,
+   "tramo": 2
+  },
+  {
+   "texto": "tiempo.",
+   "ini": 8.264,
+   "fin": 8.601,
+   "tramo": 2
+  },
+  {
+   "texto": "Tienes",
+   "ini": 9.201,
+   "fin": 9.561,
+   "tramo": 3
+  },
+  {
+   "texto": "que",
+   "ini": 9.561,
+   "fin": 9.767,
+   "tramo": 3
+  },
+  {
+   "texto": "cobrarlo",
+   "ini": 9.767,
+   "fin": 10.231,
+   "tramo": 3
+  },
+  {
+   "texto": "de",
+   "ini": 10.231,
+   "fin": 10.385,
+   "tramo": 3
+  },
+  {
+   "texto": "una",
+   "ini": 10.385,
+   "fin": 10.591,
+   "tramo": 3
+  },
+  {
+   "texto": "vez,",
+   "ini": 10.591,
+   "fin": 10.797,
+   "tramo": 3
+  },
+  {
+   "texto": "el",
+   "ini": 11.033,
+   "fin": 11.184,
+   "tramo": 4
+  },
+  {
+   "texto": "año",
+   "ini": 11.184,
+   "fin": 11.386,
+   "tramo": 4
+  },
+  {
+   "texto": "en",
+   "ini": 11.386,
+   "fin": 11.537,
+   "tramo": 4
+  },
+  {
+   "texto": "que",
+   "ini": 11.537,
+   "fin": 11.738,
+   "tramo": 4
+  },
+  {
+   "texto": "te",
+   "ini": 11.738,
+   "fin": 11.89,
+   "tramo": 4
+  },
+  {
+   "texto": "jubilas",
+   "ini": 11.89,
+   "fin": 12.293,
+   "tramo": 4
+  },
+  {
+   "texto": "o",
+   "ini": 12.293,
+   "fin": 12.393,
+   "tramo": 4
+  },
+  {
+   "texto": "en",
+   "ini": 12.393,
+   "fin": 12.544,
+   "tramo": 4
+  },
+  {
+   "texto": "los",
+   "ini": 12.544,
+   "fin": 12.746,
+   "tramo": 4
+  },
+  {
+   "texto": "2",
+   "ini": 12.746,
+   "fin": 12.947,
+   "tramo": 4
+  },
+  {
+   "texto": "siguientes.",
+   "ini": 12.947,
+   "fin": 13.502,
+   "tramo": 4
+  },
+  {
+   "texto": "Si",
+   "ini": 13.774,
+   "fin": 13.961,
+   "tramo": 5
+  },
+  {
+   "texto": "te",
+   "ini": 13.961,
+   "fin": 14.148,
+   "tramo": 5
+  },
+  {
+   "texto": "pasas,",
+   "ini": 14.148,
+   "fin": 14.522,
+   "tramo": 5
+  },
+  {
+   "texto": "la",
+   "ini": 14.726,
+   "fin": 14.905,
+   "tramo": 6
+  },
+  {
+   "texto": "pierdes.",
+   "ini": 14.905,
+   "fin": 15.379,
+   "tramo": 6
+  },
+  {
+   "texto": "Y",
+   "ini": 15.979,
+   "fin": 16.143,
+   "tramo": 7
+  },
+  {
+   "texto": "ojo:",
+   "ini": 16.143,
+   "fin": 16.469,
+   "tramo": 7
+  },
+  {
+   "texto": "todo",
+   "ini": 16.882,
+   "fin": 17.175,
+   "tramo": 8
+  },
+  {
+   "texto": "lo",
+   "ini": 17.175,
+   "fin": 17.351,
+   "tramo": 8
+  },
+  {
+   "texto": "que",
+   "ini": 17.351,
+   "fin": 17.586,
+   "tramo": 8
+  },
+  {
+   "texto": "cobras",
+   "ini": 17.586,
+   "fin": 17.996,
+   "tramo": 8
+  },
+  {
+   "texto": "tributa",
+   "ini": 17.996,
+   "fin": 18.465,
+   "tramo": 8
+  },
+  {
+   "texto": "como",
+   "ini": 18.465,
+   "fin": 18.758,
+   "tramo": 8
+  },
+  {
+   "texto": "un",
+   "ini": 18.758,
+   "fin": 18.934,
+   "tramo": 8
+  },
+  {
+   "texto": "sueldo,",
+   "ini": 18.934,
+   "fin": 19.345,
+   "tramo": 8
+  },
+  {
+   "texto": "sumado",
+   "ini": 19.345,
+   "fin": 19.755,
+   "tramo": 8
+  },
+  {
+   "texto": "a",
+   "ini": 19.755,
+   "fin": 19.872,
+   "tramo": 8
+  },
+  {
+   "texto": "tu",
+   "ini": 19.872,
+   "fin": 20.048,
+   "tramo": 8
+  },
+  {
+   "texto": "pensión.",
+   "ini": 20.048,
+   "fin": 20.517,
+   "tramo": 8
+  },
+  {
+   "texto": "Por",
+   "ini": 21.117,
+   "fin": 21.349,
+   "tramo": 9
+  },
+  {
+   "texto": "eso,",
+   "ini": 21.349,
+   "fin": 21.581,
+   "tramo": 9
+  },
+  {
+   "texto": "el",
+   "ini": 21.867,
+   "fin": 22.122,
+   "tramo": 10
+  },
+  {
+   "texto": "resto",
+   "ini": 22.122,
+   "fin": 22.63,
+   "tramo": 10
+  },
+  {
+   "texto": "conviene",
+   "ini": 22.63,
+   "fin": 23.394,
+   "tramo": 10
+  },
+  {
+   "texto": "sacarlo",
+   "ini": 23.394,
+   "fin": 24.072,
+   "tramo": 10
+  },
+  {
+   "texto": "poco",
+   "ini": 24.072,
+   "fin": 24.496,
+   "tramo": 10
+  },
+  {
+   "texto": "a",
+   "ini": 24.496,
+   "fin": 24.666,
+   "tramo": 10
+  },
+  {
+   "texto": "poco,",
+   "ini": 24.666,
+   "fin": 25.09,
+   "tramo": 10
+  },
+  {
+   "texto": "en",
+   "ini": 25.69,
+   "fin": 25.936,
+   "tramo": 11
+  },
+  {
+   "texto": "varios",
+   "ini": 25.936,
+   "fin": 26.51,
+   "tramo": 11
+  },
+  {
+   "texto": "años.",
+   "ini": 26.51,
+   "fin": 26.92,
+   "tramo": 11
+  },
+  {
+   "texto": "¿Tienes",
+   "ini": 27.52,
+   "fin": 27.923,
+   "tramo": 12
+  },
+  {
+   "texto": "dudas",
+   "ini": 27.923,
+   "fin": 28.269,
+   "tramo": 12
+  },
+  {
+   "texto": "con",
+   "ini": 28.269,
+   "fin": 28.499,
+   "tramo": 12
+  },
+  {
+   "texto": "tu",
+   "ini": 28.499,
+   "fin": 28.672,
+   "tramo": 12
+  },
+  {
+   "texto": "caso?",
+   "ini": 28.672,
+   "fin": 28.959,
+   "tramo": 12
+  },
+  {
+   "texto": "Déjalas",
+   "ini": 29.559,
+   "fin": 30.079,
+   "tramo": 13
+  },
+  {
+   "texto": "en",
+   "ini": 30.079,
+   "fin": 30.274,
+   "tramo": 13
+  },
+  {
+   "texto": "los",
+   "ini": 30.274,
+   "fin": 30.533,
+   "tramo": 13
+  },
+  {
+   "texto": "comentarios.",
+   "ini": 30.533,
+   "fin": 31.312,
+   "tramo": 13
+  },
+  {
+   "texto": "Calcula",
+   "ini": 31.699,
+   "fin": 31.876,
+   "tramo": 14
+  },
+  {
+   "texto": "tu",
+   "ini": 31.876,
+   "fin": 31.942,
+   "tramo": 14
+  },
+  {
+   "texto": "caso",
+   "ini": 31.942,
+   "fin": 32.052,
+   "tramo": 14
+  },
+  {
+   "texto": "en",
+   "ini": 32.052,
+   "fin": 32.118,
+   "tramo": 14
+  },
+  {
+   "texto": "jubilometro.com.",
+   "ini": 32.545,
+   "fin": 32.864,
+   "tramo": 15
+  },
+  {
+   "texto": "Y",
+   "ini": 33.464,
+   "fin": 33.588,
+   "tramo": 16
+  },
+  {
+   "texto": "guárdatelo.",
+   "ini": 33.588,
+   "fin": 34.272,
+   "tramo": 16
+  }
+ ]
+}

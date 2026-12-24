@@ -6,7 +6,7 @@ import { cta, BASE, WEB } from "../../comun.mjs";
 // Encuadres: reels/v3/s6/03-viudedad-pareja/encuadre.py.
 import C from "./camaras.mjs";
 export default {
-  ...BASE("c"), volumenEfectos: 0.035,
+  ...BASE("c"), volumenEfectos: 0.035, volumenMusica: 0.1,
   tema: "Viudedad sin estar casados", marcaAgua: "52 %",
   guion: `Vivió 30 años con su pareja sin casarse, y se quedó sin viudedad. Desde octubre, eso puede cambiar.
 

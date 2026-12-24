@@ -5,7 +5,7 @@ import { cta, BASE, WEB } from "../../comun.mjs";
 // de cristal (la columna de 5.000 € se para en la máxima). Encuadres: reels/v3/s6/01-pension-sueldo/encuadre.py.
 import C from "./camaras.mjs";
 export default {
-  ...BASE("a"), volumenEfectos: 0.035,
+  ...BASE("a"), volumenEfectos: 0.035, volumenMusica: 0.1,
   tema: "Pensión según tu sueldo", marcaAgua: "6/7",
   guion: `Si cotizas toda tu vida por 2.000 euros al mes, tu pensión será de unos 1.714. Y hay una cuenta que casi nadie hace.
 

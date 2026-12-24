@@ -6,7 +6,7 @@ import { cta, BASE, WEB } from "../../comun.mjs";
 // vecino. Encuadres: reels/v3/s6/05-incapacidad-total/encuadre.py.
 import C from "./camaras.mjs";
 export default {
-  ...BASE("b"), volumenEfectos: 0.035,
+  ...BASE("b"), volumenEfectos: 0.035, volumenMusica: 0.1,
   tema: "Incapacidad total", marcaAgua: "75 %",
   guion: `Si tienes la incapacidad total, a los 55 años tu pensión puede pasar del 55 al 75 %. Pero hay una condición.
 

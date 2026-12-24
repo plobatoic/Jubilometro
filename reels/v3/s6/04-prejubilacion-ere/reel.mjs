@@ -6,7 +6,7 @@ import { cta, BASE, WEB } from "../../comun.mjs";
 // con casco y chaleco; Luis es su antiguo compañero; Pili, compañera. Encuadres: reels/v3/s6/04-prejubilacion-ere/encuadre.py.
 import C from "./camaras.mjs";
 export default {
-  ...BASE("a"), volumenEfectos: 0.035,
+  ...BASE("a"), volumenEfectos: 0.035, volumenMusica: 0.1,
   tema: "Prejubilación", marcaAgua: "63",
   guion: `Si te despiden en un [[ERE|ere]] con 55 años, la empresa tiene que seguir pagando tu cotización hasta los 63. Pero solo en un tipo de despido.
 
