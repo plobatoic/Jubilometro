@@ -1,7 +1,7 @@
 # Plan de SEO para 2027 (24/12/2026)
 
 ## Dónde estamos
-- 133 guías. La revisión web ya pasó a 2027 los títulos de 25 guías, la portada y las cajas de datos (tema 2.11.63, 22-23/12), con las cuantías del RDL 46/2026.
+- 133 guías. La revisión web ya pasó a 2027 los títulos de 25 guías, la portada y las cajas de datos (21/12 y 24/12; tema 2.11.63), con las cuantías del RDL 46/2026.
 - Aún llevan «2026» en el título 63 guías. Algunas están bien así: las que dicen «2026-2027» (Imserso, calendario de pagos, porcentaje) y la pensión media (es un dato de la nómina de 2026 hasta que salga la de enero).
 - Google: actualización principal de diciembre en marcha. Desde el 10/12 las visitas de Google suben (648 entradas en 14 días). Search Console aún sin acceso por la API (falta dar permiso a la cuenta de servicio).
 - Lo técnico está limpio (comprobación del 21/12: 0 enlaces rotos).
@@ -9,7 +9,7 @@
 ## Regla para pasar títulos a 2027
 1. Solo se pone «2027» en el título si la guía ya tiene las cifras o las reglas de 2027 (lo hace la revisión web, con fuente). Poner «2027» sin cambiar el contenido sería engañar al lector y a Google.
 2. Si la guía no depende del año (no tiene cifras que cambien cada enero), se quita el año del título en vez de cambiarlo.
-3. Como mucho 5 guías al día, y no antes del 2/1/2027 (la actualización de Google y los 25 cambios del 22-23/12 son recientes). Se suben solo los metadatos (`npm run subir -- --solo=/url/`, sin cambiar la fecha) y se avisa a IndexNow.
+3. Como mucho 5 guías al día, y no antes del 2/1/2027 (la actualización de Google y los cambios del 21 y el 24/12 son recientes). Se suben solo los metadatos (`npm run subir -- --solo=/url/`, sin cambiar la fecha) y se avisa a IndexNow.
 
 ## Orden (de más a menos búsquedas en enero)
 **Tanda 1 (2-3/1), cifras que cambian en enero:** autónomos, pensión bruta y neta (IRPF), subsidio de mayores de 52, jubilación activa, cuánto se cobra de baja.

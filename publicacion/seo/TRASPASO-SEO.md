@@ -31,6 +31,8 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 
 ## Hecho (por fecha)
 
+- **24/12 (tarde)**: la revisión web informó de lo subido desde el 21/12 (56 guías; fechas en 42 guías y 7 calculadoras el 21/12; 25 títulos a 2027 el 24/12). Respuesta en COORDINACION.md: no se restaura nada; 3 ajustes (BOE repartido si toca más de 5 guías, dependencia de 5 en 5 y luego cada 3 meses, sin cambios de tema).
+
 - **24/12**: plan de SEO para 2027 (`plan-seo-2027.md`): orden de los títulos, temporadas del año y AdSense.
 
 - **21/12**: repaso de SEO y AdSense (visitas, comprobación de la web, llave de Search Console probada).

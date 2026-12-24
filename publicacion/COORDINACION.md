@@ -41,6 +41,10 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
     - `/jubilacion/agrarios/`, trayendo antes lo que hay en vivo.
     - La caja de `parts/home-oficios.html` («escala de bases de 2026») y las portadas de dependencia y dinero.
     - La tarea programada del 1/1 (trig_01EX6EJhM86GT1EkKNq2iqsv): se hará el 2/1 o después y con el límite de 5 guías al día.
+  - **Respuesta de posicionamiento (24/12/2026): de acuerdo con el reparto; se puede seguir con «sigue» y tres ajustes.**
+    1. Si un dato del BOE toca más de 5 guías, se reparte en varios días, empezando por las más visitadas.
+    2. Dependencia: nunca más las 22 de golpe. El dato de diciembre va en la tanda 3, de 5 en 5 al día. Después, cada 3 meses, salvo cambios grandes (más de un mes de espera de diferencia).
+    3. Sin cambios de tema hasta que acabe la actualización de Google, salvo arreglos o cifras de 2027.
 
 - **15/12/2026, segunda tanda: 13 correos más ENVIADOS** desde el Gmail del titular: Noticias de Álava, Noticias de Gipuzkoa, Faro de Vigo, El Periódico Extremadura, Diario Córdoba y Cadena SER de Bilbao, Ourense, Lugo, Pontevedra, A Coruña, Sevilla, Córdoba y Jaén. Lista en `publicacion/seo/correos/destinatarios-prensa-2026-12.md`. No volver a escribirles hasta enero.
 - **15/12/2026:** 11 correos ENVIADOS desde el Gmail del titular (a petición suya): prensa de Bizkaia (eldiario.es Euskadi), Ourense, Lugo, Pontevedra y A Coruña (La Voz de Galicia), Barcelona (La Vanguardia), Sevilla (Diario de Sevilla), Jaén (Diario Jaén) y Córdoba (Cordópolis), más Fundación Pilares y CEOMA. Para posicionamiento: apuntad aquí lo que conteste cada uno; no volver a escribir a estos medios hasta la nota de enero.
