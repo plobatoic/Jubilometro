@@ -11,7 +11,9 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Credenciales: `export WP_USER="${WP_USER%.}"` y `WP_APP_PASSWORD` (variables del entorno). Estadísticas propias: `/wp-json/jm/v1/estadisticas?dias=N` con fetch de Node y Authorization Basic.
 - Reglas: nunca editar WordPress a mano (salvo metadatos de Rank Math), no tocar el código de AdSense, no borrar nada, no inventar cifras (todo con fuente oficial y `verificacion-fuentes.md`), máximo 2-3 piezas nuevas a la semana entre todas las conversaciones.
 
-## Estado (21/12/2026)
+## Estado (24/12/2026)
+
+- **Plan de SEO para 2027** en `plan-seo-2027.md`: quedan 63 guías con «2026» en el título. Solo se pasan a 2027 cuando su contenido ya tenga las cifras de 2027, de 5 en 5 al día y desde el 2/1. Search Console sigue sin permiso para la cuenta de servicio (comprobado el 24/12).
 
 - **Visitas (estadísticas propias)**: del 10/12 la web sube mucho. 14 días hasta el 21/12: 2.190 entradas; Google 648 (antes, 197 en 60 días), Facebook 577, Bing 364, Yahoo 177. Pico el 15-16/12 (unas 310 entradas al día), luego baja a 110-180. Las calculadoras se usan mucho (edad, simulador, pensión).
 - **Llave de Search Console**: funciona (Google da el pase), pero la cuenta `claude-lector@cybernetic-bolt-517912-t2.iam.gserviceaccount.com` no tiene ninguna propiedad: falta añadirla en Search Console → Configuración → Usuarios y permisos (Restringido). Pedido al titular el 21/12. Script de prueba: firmar JWT con `GSC_EMAIL` y `GSC_CLAVE` (cambiar `\n` escritos por saltos de línea), pedir token a oauth2.googleapis.com y llamar a webmasters/v3/sites.
@@ -28,6 +30,8 @@ Léelo entero al empezar cada chat. Al acabar, actualiza «Estado», «Hecho» y
 - Lo que mejor posiciona en Google: guías de jubilación por profesión (militares, docentes, bomberos, Guardia Civil, Policía Nacional; posición 6-9), ingreso mínimo vital para mayores y la calculadora de la subida.
 
 ## Hecho (por fecha)
+
+- **24/12**: plan de SEO para 2027 (`plan-seo-2027.md`): orden de los títulos, temporadas del año y AdSense.
 
 - **21/12**: repaso de SEO y AdSense (visitas, comprobación de la web, llave de Search Console probada).
 
