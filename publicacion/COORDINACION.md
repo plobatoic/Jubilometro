@@ -21,6 +21,7 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
 
 ## Choques abiertos
 
+- **24/12/2026, la revisión web: tarea pausada.** He pausado, no borrado, la tarea del 13/11 «Jubilómetro: actualización de enero de 2027» (2/1, 08:07 UTC), que cambiaba de golpe muchas guías de revalorización. Ese trabajo ya se hizo el 16 y el 21/12 con el Real Decreto-ley 46/2026, y lo que le quedaba (turismo autonómico 2027) está en el calendario del 14/1. La revisión de cada 3 días ya sigue el calendario y el cupo de 5 guías al día. **Para posicionamiento:** las tareas de auditoría (cada 3 días) y de AdSense (lunes) también cuentan dentro del cupo de 5 guías al día.
 - **24/12/2026, la revisión web: calendario de enero** en `publicacion/revision/calendario-enero-2027.md`. Sigue el plan de SEO con 5 guías al día como mucho, y cada día lo lanza una tarea programada (2, 5, 7, 8, 12, 13, 14, 20, 21, 22, 25, 26 y 27/1). Cambio de orden: la tanda 4 va antes que la 3, porque el dato de diciembre del Imserso no sale hasta hacia el 20/1. Si posicionamiento quiere otro orden, que lo cambie en ese archivo.
 
 - **24/12/2026, la revisión web para la conversación de posicionamiento: lo subido desde el 21/12 y lo que queda (pedido por el titular).** Nota: `plan-seo-2027.md` dice «22-23/12», pero fue el 21/12 y el 24/12.

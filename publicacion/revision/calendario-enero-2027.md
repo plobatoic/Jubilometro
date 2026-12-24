@@ -7,6 +7,7 @@ Sigue `publicacion/seo/plan-seo-2027.md` y «Ritmo de cambios» de `CONTEXTO-WEB
 - Se avisa a IndexNow. Al acabar cada grupo, se marca [x] aquí, se apunta en COORDINACION.md y se hace commit y push.
 - Si un día no se hace (fallo, sesión parada…), el grupo pasa al siguiente día libre; nunca se juntan dos grupos el mismo día. Si al acabar enero queda algún grupo, lo hace la revisión de cada 3 días, uno cada vez.
 - Si la revisión de cada 3 días cae el mismo día que un grupo (7, 13, 22 y 25/1), entre las dos no pasan de 5 guías.
+- El cupo de 5 es para toda la web: si otra conversación (posicionamiento, auditoría) ya subió guías ese día, se restan. Se mira en git log y en COORDINACION.md.
 
 ## Tanda 1: cifras que cambian en enero
 - [ ] 2/1: subsidio-mayores-52, pension-bruta-y-neta, autonomos, cuanto-se-cobra-de-baja, activa
