@@ -12,6 +12,7 @@ import { salon, oficina, movil, calendarioPared, bocadillo, lluviaMonedas, carpe
   calle, cartelVenta, llaves, notaria, sacoDinero, dni, pueblo, prohibido, letrero, cajaCarton, piso, anios,
   nochevieja, invierno, mercado, feria, churreria, copaCava, periodico, pizarraPie, carritoCompra, mazoFeria, medidorFuerza, cajeroAutomatico, sillaBar, velador,
   taller, huerto, cocina, manometro, plantasCrecen, regadera, tarta, balanza } from "./escenarios.js";
+import { ATREZO_S6, SETS_S6 } from "./escenarios-s6.js";
 
 const W = 1080, H = 1920;
 const ESCALA = 1; // 9-12-2026: resolución interna del 3D (1 = 1080×1920 nativo, más lento)
@@ -36,6 +37,7 @@ const SETS = { salon: { x: 0, crear: salon, fondo: "#f4e4cf" }, oficina: { x: 60
   churreria: { x: 1140, crear: churreria, fondo: "#cfe6d8" },
   // 20-12-2026 (30 años cotizados): carpintería, huerto y cocina
   taller: { x: 1200, crear: taller, fondo: "#ece3d0" }, huerto: { x: 1260, crear: huerto, fondo: "#cfe5f5" }, cocina: { x: 1320, crear: cocina, fondo: "#f3e2b8" },
+  ...SETS_S6,
   real: { x: 180, crear: () => { const g = new THREE.Group(); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; g.add(suelo); return g; }, fondo: null } };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -63,9 +65,13 @@ window.__init3d = (datos) => {
   mundo.add(sol, sol.target);
   const relleno = new THREE.DirectionalLight("#cfe0ff", 0.7); relleno.position.set(-6, 4, 6); mundo.add(relleno);
   const contra = new THREE.DirectionalLight("#ffe2b8", 1.1); contra.position.set(2, 6, -8); mundo.add(contra);
-  for (const [k, s] of Object.entries(SETS)) { const g = s.crear(); g.position.x = s.x; mundo.add(g); s.g = g; }
+  // 24-12-2026: solo se construyen los decorados y los muñecos que salen en el reel (arranca antes y gasta menos memoria)
+  const setsUsados = new Set(D.escenas.map((e) => e.animacion && (e.animacion.set || "salon")).filter(Boolean));
+  const actoresUsados = new Set(D.escenas.flatMap((e) => Object.keys(e.animacion?.actores || {})));
+  for (const [k, s] of Object.entries(SETS)) { if (!setsUsados.has(k)) continue; const g = s.crear(); g.position.x = s.x; mundo.add(g); s.g = g; }
   const blob = (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const x = c.getContext("2d"); const g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, "rgba(40,25,10,0.5)"); g.addColorStop(1, "rgba(40,25,10,0)"); x.fillStyle = g; x.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(c); return t; })();
   for (const n of Object.keys(REPARTO)) {
+    if (!actoresUsados.has(n)) continue;
     actores[n] = crearPersonaje(n); actores[n].raiz.visible = false; mundo.add(actores[n].raiz);
     const sc = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 1.5), new THREE.MeshBasicMaterial({ map: blob, transparent: true, depthWrite: false }));
     sc.rotation.x = -Math.PI / 2; sc.position.y = 0.02; actores[n].raiz.add(sc);
@@ -120,6 +126,7 @@ window.__init3d = (datos) => {
       else if (p.tipo === "regadera") obj = regadera();
       else if (p.tipo === "tarta") obj = tarta(p.texto);
       else if (p.tipo === "balanza") obj = balanza(p.izq, p.der);
+      else if (ATREZO_S6[p.tipo]) obj = ATREZO_S6[p.tipo](p);
       obj.visible = false;
       if (p.pos) obj.position.set(ox + p.pos[0], p.pos[1], p.pos[2]);
       if (p.giro) obj.rotation.y = (p.giro * Math.PI) / 180;
@@ -208,6 +215,22 @@ window.__frame3d = (t) => {
   // Atrezo
   for (const p of e.props) {
     const o = p.obj, dt = t - (p.t ?? t0) - (p.retraso || 0);
+    if (o.userData.generico) {
+      // 24-12-2026: atrezo genérico (escenarios-s6.js): aparece en su ancla, se va en `hasta`, puede ir en la mano de `quien`
+      if (p.t !== undefined && dt < 0) continue;
+      const sal = p.hasta?.t !== undefined ? 1 - clamp((t - p.hasta.t) / 0.25) : 1; if (sal <= 0) continue;
+      o.visible = true;
+      if (p.quien) {
+        const ac = actores[p.quien], m = (p.mano === "I" ? ac.bI : ac.bD).mano.getWorldPosition(new THREE.Vector3());
+        if (p.mano === "ambas") m.add(ac.bI.mano.getWorldPosition(new THREE.Vector3())).multiplyScalar(0.5);
+        o.position.copy(m).add(v3(p.desplaza || [0, 0, 0]));
+        if (p.mira !== false) { o.lookAt(cam.position); o.rotateX(p.inclina ?? 0); o.rotateZ(p.ladea ?? 0); }
+      }
+      const ent = p.t !== undefined && p.entra !== false ? Math.max(0.001, rebote(Math.min(1, dt / 0.4))) : 1;
+      o.scale.setScalar((p.escala || 1) * ent * sal);
+      o.userData.actualizar(t, p, dt);
+      continue;
+    }
     if (p.tipo === "movil") {
       o.visible = true;
       const mano = actores[p.quien].bD.mano; mano.getWorldPosition(tmp);

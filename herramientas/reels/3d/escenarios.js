@@ -2075,3 +2075,6 @@ export function balanza(izq = { titulo: "2026", texto: "1.278 €" }, der = { ti
   };
   return g;
 }
+
+// 24-12-2026: piezas comunes para los decorados de escenarios-s6.js (reels del 4 al 10-1-2027)
+export const H = { mat, sombra, caja, lienzo, redondeado, azar, texMadera, texRuido, cieloLejano, cilindro, esferaS, rotulo, estuco, matLuz, planta, arbol, guirnalda, farolaClasica, fachada, cieloCalle, FUENTE };

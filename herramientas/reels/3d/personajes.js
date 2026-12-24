@@ -53,6 +53,27 @@ export const REPARTO = {
   nieves: { tipo: "mujer", peinado: "melena", piel: "#f1c4a2", mejillas: "#ee9783", pelo: "#ece8e1", ropa: "#6f9a4a", ropa2: "#5a4636", cuello: "#fbf6ee", zapato: "#5a4636", gafas: "#3a6a8a", iris: "#4a6a8a" },
   lola: { tipo: "mujer", peinado: "coleta", piel: "#e6b28e", mejillas: "#e18c78", pelo: "#2e1d14", ropa: "#e07a5f", ropa2: "#3d405b", cuello: "#ffffff", zapato: "#3d405b", gafas: null, iris: "#3b2a1e", goma: "#f2cc8f", delantal: "#f4f1de" },
   pilar: { tipo: "mujer", peinado: "melena", piel: "#ecc1a0", mejillas: "#e8968a", pelo: "#5b5550", ropa: "#2f3a5c", ropa2: "#262a33", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#7a2f3a", iris: "#3b2a1e" },
+  // 24-12-2026 (reels del 4 al 10-1-2027). gorro «cocinero» (gorro alto blanco), «casco» (casco de obra, color: c.casco);
+  // rayas: true = dos bandas reflectantes en el torso (chaleco de obra o de fábrica).
+  // Pensión según sueldo: Pepe (peluquero, bata blanca), Amparo y Tomás (clientes), Gino (pizzero)
+  pepe: { tipo: "hombre", piel: "#e6b08c", mejillas: "#e0907a", pelo: "#2e2a28", peinado: "corto", ropa: "#f4f4f1", ropa2: "#2b2f36", cuello: "#2a9d8f", zapato: "#1d1a18", gafas: null, iris: "#3b2a1e", bigote: true },
+  amparo: { tipo: "mujer", peinado: "rizos", piel: "#f0c4a2", mejillas: "#ee9583", pelo: "#cfc8bf", ropa: "#b5487a", ropa2: "#3f3a52", cuello: "#fbf6ee", zapato: "#5a2f3a", gafas: "#5a3f6a", iris: "#4a6a8a" },
+  tomas: { tipo: "hombre", piel: "#dca684", mejillas: "#d88a74", pelo: "#a8a29a", peinado: "corto", ropa: "#4f7a3a", ropa2: "#5a4a3a", cuello: "#f4efe4", zapato: "#3a2a20", gafas: "#2f3540", iris: "#4a3222", bigote: false },
+  gino: { tipo: "hombre", piel: "#e2a987", mejillas: "#dc8a74", pelo: "#2a1d16", peinado: "lleno", ropa: "#c0392b", ropa2: "#2b2f36", cuello: "#ffffff", zapato: "#1d1a18", gafas: null, iris: "#3b2a1e", bigote: true, gorro: "cocinero", delantal: "#fbfaf6" },
+  // Plan de pensiones: Fernando (exbancario, traje) y Rocío (gestora)
+  fernando: { tipo: "hombre", piel: "#efc19f", mejillas: "#ea9884", pelo: "#ecebe6", peinado: "lleno", ropa: "#2b3a55", ropa2: "#262c3a", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#8a6a3a", iris: "#4a6a8a", bigote: false },
+  rocio: { tipo: "mujer", joven: true, peinado: "melena", piel: "#ebb994", mejillas: "#e6927e", pelo: "#5a3420", ropa: "#7b5ea7", ropa2: "#2f2a40", cuello: "#ffffff", zapato: "#2f2a40", gafas: "#2f3540", iris: "#3b2a1e" },
+  // Viudedad: Julia (68), su hija Sara y Maite (funcionaria del padrón)
+  julia: { tipo: "mujer", peinado: "melena", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#dcd6cd", ropa: "#c94f6d", ropa2: "#4a4a5a", cuello: "#fdf8f0", zapato: "#6b4a33", gafas: "#b06a3a", iris: "#5a3f2a", goma: "#2a9d8f" },
+  sara: { tipo: "mujer", joven: true, peinado: "coleta", piel: "#efbf9c", mejillas: "#ec9584", pelo: "#5a3a22", ropa: "#3a86ff", ropa2: "#2f3e5a", cuello: "#ffffff", zapato: "#f4f4f4", gafas: null, iris: "#5a3f2a", goma: "#ffd166" },
+  maite: { tipo: "mujer", peinado: "rizos", piel: "#e2ad8a", mejillas: "#dc8f7a", pelo: "#3a2418", ropa: "#2a9d8f", ropa2: "#2b2f36", cuello: "#ffffff", zapato: "#1d1a18", gafas: "#8a2f3a", iris: "#3b2a1e" },
+  // Prejubilación: Antonio (56, operario con casco y chaleco), Pili (compañera) y Begoña (Recursos Humanos)
+  antonio: { tipo: "hombre", piel: "#e2a987", mejillas: "#dc8a74", pelo: "#6b6157", peinado: "corto", ropa: "#f07f2a", ropa2: "#2f4a6e", cuello: "#2f4a6e", zapato: "#3a2a20", gafas: null, iris: "#3b2a1e", bigote: true, gorro: "casco", casco: "#f2c230", rayas: true },
+  pili: { tipo: "mujer", peinado: "coleta", piel: "#efc29f", mejillas: "#ec9584", pelo: "#8a4a2a", ropa: "#c9d94a", ropa2: "#2f4a6e", cuello: "#2f4a6e", zapato: "#3a2a20", gafas: null, iris: "#4a6a3a", goma: "#2f4a6e", gorro: "casco", casco: "#ffffff", rayas: true },
+  begona: { tipo: "mujer", peinado: "melena", piel: "#f1c4a2", mejillas: "#ee9783", pelo: "#2e1d14", ropa: "#3d405b", ropa2: "#262a33", cuello: "#f4f1de", zapato: "#1d1a18", gafas: "#2f3540", iris: "#3b2a1e" },
+  // Incapacidad total: Rafa (albañil, 57) y la doctora Inés
+  rafa: { tipo: "hombre", piel: "#d9a07c", mejillas: "#d4846e", pelo: "#3a2c24", peinado: "corto", ropa: "#3f6fb5", ropa2: "#5a5a52", cuello: "#3f6fb5", zapato: "#5a4636", gafas: null, iris: "#3b2a1e", bigote: false, gorro: "casco", casco: "#e9e9e4", rayas: true },
+  ines: { tipo: "mujer", peinado: "coleta", piel: "#f2c7a5", mejillas: "#f09a88", pelo: "#a8742a", ropa: "#f4f6f8", ropa2: "#3a6a8a", cuello: "#7fc8e8", zapato: "#f4f4f4", gafas: "#2f3540", iris: "#4a7a5a", goma: "#3a6a8a" },
 };
 
 // Ángulos de cada pose: hombros (x adelante, z hacia fuera), codos (x), cabeza y torso.
@@ -273,6 +294,21 @@ export function crearPersonaje(nombre) {
     const vuelta = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.665, 0.672, 0.2, 40), lanaM)); vuelta.position.y = 0.0; la.add(vuelta);
     const pompon = esfera(0.16, mat("#f4efe4", 1), 20, 14); pompon.position.y = 0.69; la.add(pompon);
     gorros.lana = la;
+    // 24-12-2026 · Gorro de cocinero (Gino) y casco de obra (color: c.casco)
+    const blancoG = mat("#fbfaf6", 0.85);
+    const co = new THREE.Group(); co.position.set(0, 0.42, -0.02); co.rotation.set(-0.1, 0, 0.04); cabeza.add(co);
+    const bandaC = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.22, 40), blancoG)); bandaC.position.y = 0.06; co.add(bandaC);
+    for (let k = 0; k < 7; k++) { const a = (k / 7) * Math.PI * 2; const s2 = esfera(0.32, blancoG, 20, 14); s2.position.set(Math.cos(a) * 0.38, 0.5, Math.sin(a) * 0.38); co.add(s2); }
+    const centro = esfera(0.42, blancoG, 22, 16); centro.position.y = 0.55; co.add(centro);
+    const cuerpoC = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.66, 0.6, 0.4, 40), blancoG)); cuerpoC.position.y = 0.32; co.add(cuerpoC);
+    gorros.cocinero = co;
+    const cascoM = mat(c.casco || "#f2c230", 0.35);
+    const ca = new THREE.Group(); ca.position.set(0, 0.3, -0.02); ca.rotation.set(-0.1, 0, 0); cabeza.add(ca);
+    const copaK = sombra(new THREE.Mesh(new THREE.SphereGeometry(0.66, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.5), cascoM)); copaK.scale.set(1, 0.95, 1.05); ca.add(copaK);
+    const alaK = sombra(new THREE.Mesh(new THREE.CylinderGeometry(0.74, 0.76, 0.04, 40), cascoM)); alaK.position.y = 0.01; ca.add(alaK);
+    const viseraK = sombra(new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.04, 0.32), cascoM)); viseraK.position.set(0, 0.02, 0.78); viseraK.rotation.x = 0.12; ca.add(viseraK);
+    const crestaK = sombra(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.1, 1.15), cascoM)); crestaK.position.set(0, 0.6, 0); ca.add(crestaK);
+    gorros.casco = ca;
     for (const k in gorros) gorros[k].visible = false;
   }
   // 20-12-2026 · Bufanda de lana con rayas (color: c.bufanda), visible por escena con `bufanda: true`
@@ -285,6 +321,11 @@ export function crearPersonaje(nombre) {
     const vuelta = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.25, 0.1, 14, 32), bm)); vuelta.rotation.x = Math.PI / 2 - 0.12; vuelta.scale.set(1, 0.92, 1.25); vuelta.position.set(0, 1.0, 0.02); bufanda.add(vuelta);
     const caida = caja2(0.2, 0.62, 0.06, bm); caida.position.set(0.17, 0.66, 0.44); caida.rotation.set(-0.12, 0, 0.1); bufanda.add(caida);
     const caida2 = caja2(0.19, 0.42, 0.06, bm); caida2.position.set(0.02, 0.76, 0.47); caida2.rotation.set(-0.16, 0, -0.08); bufanda.add(caida2);
+  }
+  // 24-12-2026 · Bandas reflectantes (chaleco de obra o de fábrica)
+  if (c.rayas) {
+    const refl = new THREE.MeshStandardMaterial({ color: "#e8eef2", emissive: "#9aa4ad", emissiveIntensity: 0.35, roughness: 0.3, metalness: 0.3 });
+    for (const y of [0.18, 0.46]) { const banda = sombra(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.035, 8, 40), refl)); banda.rotation.x = Math.PI / 2; banda.scale.set(1.02, 0.9, 1); banda.position.y = y; torso.add(banda); }
   }
   // 20-12-2026 · Delantal (color: c.delantal) con bolsillo y lazo
   if (c.delantal) {
