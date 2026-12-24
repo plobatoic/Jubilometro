@@ -14,7 +14,7 @@ Sigue `publicacion/seo/plan-seo-2027.md` y «Ritmo de cambios» de `CONTEXTO-WEB
 
 ## Tanda 2
 - [ ] 5/1: viudedad-y-jubilacion, descuentos-transporte, incapacidad-parcial, bono-social-electrico, divorcio-separacion
-- [ ] 7/1: anticipada-discapacidad, flexible, auxilio-por-defuncion, pareja-de-hecho, prestacion-temporal. Además, comprobar que el certificado SSL se renovó (caduca el 9/1).
+- [ ] 7/1: anticipada-discapacidad, flexible, auxilio-por-defuncion, pareja-de-hecho, prestacion-temporal.
 
 ## Sin año (quitar el año del título si no depende de él)
 - [ ] 8/1: cuanto-tarda-jubilacion, lagunas-de-cotizacion, convenio-especial, incapacidad-y-trabajo

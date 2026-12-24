@@ -82,3 +82,5 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - Títulos a 2027 y retoques menores: no antes del 2/1/2027, como mucho 5 guías al día, en el orden del plan. «2027» solo si la guía ya tiene las cifras de 2027.
 - Tema: ningún cambio hasta que acabe la actualización de Google de diciembre, salvo arreglos o cifras de 2027.
 - `/jubilacion/agrarios/`: antes de subirla, traer al repositorio lo que hay en vivo.
+
+- **Certificado SSL (comprobado el 24/12/2026 con SSL Labs y Cert Spotter):** Let's Encrypt, se renueva solo. La web ya sirve el emitido el 25/11/2026, válido hasta el 23/2/2027, con nota A+ en sus 4 direcciones. El «9/1/2027» del informe del 21/12 era un error. La próxima renovación debería llegar hacia el 24/1/2027; si a mediados de febrero no ha llegado, avisar a Pau.
