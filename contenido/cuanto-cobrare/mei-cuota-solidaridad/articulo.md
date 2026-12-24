@@ -1,13 +1,13 @@
 ---
-titulo_seo: "Cotización MEI y cuota de solidaridad 2026: cuánto pagas"
-h1: "El MEI y la cuota de solidaridad en 2026: qué son, cuánto te descuentan en la nómina y si dan más pensión"
-meta_descripcion: "El MEI es una cotización del 0,90 % en 2026 (0,15 % a tu cargo) que no da más pensión. La de solidaridad grava el sueldo que pasa de 5.101,20 € al mes."
+titulo_seo: "Cotización MEI y cuota de solidaridad 2027: cuánto pagas"
+h1: "El MEI y la cuota de solidaridad en 2027: qué son, cuánto te descuentan en la nómina y si dan más pensión"
+meta_descripcion: "El MEI es una cotización del 1 % en 2027 (0,17 % a tu cargo) que no da más pensión. La de solidaridad grava el sueldo que pasa de la base máxima."
 url: /cuanto-cobrare/mei-cuota-solidaridad/
 categoria: Cuánto cobraré
 miga: MEI y cuota de solidaridad
 palabra_clave_principal: MEI cotización
 palabras_clave_secundarias:
-  - "mei cotizacion 2026"
+  - "mei cotizacion 2027"
   - "mei cotizacion seguridad social"
   - "cotizacion mei en nomina"
   - "cotizacion mei desde cuando se aplica"
@@ -15,7 +15,7 @@ palabras_clave_secundarias:
   - "cotizacion mei 2027"
   - "qué es cotización mei en la nómina"
   - "mei cotización empresarial"
-  - "cotización mei 2026"
+  - "cotización mei 2027"
   - "que es cotizacion mei empleado"
   - "cotización mei nomina"
 intencion: informativa
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2023-6967
 ---
 
-# El MEI y la cuota de solidaridad en 2026: qué son, cuánto te descuentan en la nómina y si dan más pensión
+# El MEI y la cuota de solidaridad en 2027: qué son, cuánto te descuentan en la nómina y si dan más pensión
 
 *Actualizado el 29 de septiembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

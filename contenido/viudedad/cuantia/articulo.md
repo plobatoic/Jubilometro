@@ -1,19 +1,19 @@
 ---
-titulo_seo: "Cuantía de la pensión de viudedad 2026: 52, 60 o 70 %"
-h1: "Cuánto se cobra de pensión de viudedad en 2026: el 52, el 60 o el 70 % de la base reguladora, con ejemplos"
-meta_descripcion: "Cuantía de la pensión de viudedad 2026: el 52 % de la base reguladora, el 60 % desde los 65 sin otros ingresos o el 70 % con cargas. Cálculo y mínimas."
+titulo_seo: "Cuantía de la pensión de viudedad 2027: 52, 60 o 70 %"
+h1: "Cuánto se cobra de pensión de viudedad en 2027: el 52, el 60 o el 70 % de la base reguladora, con ejemplos"
+meta_descripcion: "Cuantía de la pensión de viudedad 2027: el 52 % de la base reguladora, el 60 % desde los 65 sin otros ingresos o el 70 % con cargas. Cálculo y mínimas."
 url: /viudedad/cuantia/
 categoria: Viudedad
 miga: Cuantía
 palabra_clave_principal: cuantía pensión de viudedad
 palabras_clave_secundarias:
-  - "cuantía pensión de viudedad 2026"
-  - "cuantia minima pension de viudedad 2026"
+  - "cuantía pensión de viudedad 2027"
+  - "cuantia minima pension de viudedad 2027"
   - "cuantía mínima pensión de viudedad"
   - "cuantia pension viudedad seguridad social"
-  - "pension minima viudedad 2026"
+  - "pension minima viudedad 2027"
   - "pensión de viudedad mínima"
-  - "pension minima seguridad social 2026"
+  - "pension minima seguridad social 2027"
   - "cuanto cobra un jubilado minima"
   - "qué cuantía es la pensión mínima de viudedad"
   - "pensión de viudedad base reguladora"
@@ -31,7 +31,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Cuánto se cobra de pensión de viudedad en 2026: el 52, el 60 o el 70 % de la base reguladora, con ejemplos
+# Cuánto se cobra de pensión de viudedad en 2027: el 52, el 60 o el 70 % de la base reguladora, con ejemplos
 
 *Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

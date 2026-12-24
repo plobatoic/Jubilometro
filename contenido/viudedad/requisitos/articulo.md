@@ -1,6 +1,6 @@
 ---
-titulo_seo: "Requisitos de la pensión de viudedad en 2026: quién la cobra"
-h1: "Requisitos de la pensión de viudedad en 2026: quién puede cobrarla y qué tiene que haber cotizado el fallecido"
+titulo_seo: "Requisitos de la pensión de viudedad en 2027: quién la cobra"
+h1: "Requisitos de la pensión de viudedad en 2027: quién puede cobrarla y qué tiene que haber cotizado el fallecido"
 meta_descripcion: "Para cobrar la viudedad, el fallecido debía tener 500 días cotizados en 5 años o 15 años en total. Requisitos de matrimonios, parejas de hecho y divorciados."
 url: /viudedad/requisitos/
 categoria: Viudedad
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2018-10397
 ---
 
-# Requisitos de la pensión de viudedad en 2026: quién puede cobrarla y qué tiene que haber cotizado el fallecido
+# Requisitos de la pensión de viudedad en 2027: quién puede cobrarla y qué tiene que haber cotizado el fallecido
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

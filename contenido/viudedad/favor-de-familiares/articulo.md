@@ -1,14 +1,14 @@
 ---
-titulo_seo: "Pensión en favor de familiares 2026: requisitos y cuantía"
-h1: "Pensión en favor de familiares en 2026: qué hijos, hermanos, nietos, padres o abuelos la cobran y cuánto es"
-meta_descripcion: "Pensión en favor de familiares: hijos, hermanos, nietos, padres o abuelos a cargo del fallecido cobran el 20 % de su base reguladora. Requisitos 2026."
+titulo_seo: "Pensión en favor de familiares 2027: requisitos y cuantía"
+h1: "Pensión en favor de familiares en 2027: qué hijos, hermanos, nietos, padres o abuelos la cobran y cuánto es"
+meta_descripcion: "Pensión en favor de familiares: hijos, hermanos, nietos, padres o abuelos a cargo del fallecido cobran el 20 % de su base reguladora. Requisitos 2027."
 url: /viudedad/favor-de-familiares/
 categoria: Viudedad
 miga: Pensión en favor de familiares
 palabra_clave_principal: pensión en favor de familiares
 palabras_clave_secundarias:
-  - "pension en favor de familiares 2026"
-  - "pension en favor de familiares 2026 requisitos"
+  - "pension en favor de familiares 2027"
+  - "pension en favor de familiares 2027 requisitos"
   - "pensión en favor de familiares requisitos"
   - "pensión en favor de familiares hijos"
   - "pensión en favor de familiares incompatibilidades"
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Pensión en favor de familiares en 2026: qué hijos, hermanos, nietos, padres o abuelos la cobran y cuánto es
+# Pensión en favor de familiares en 2027: qué hijos, hermanos, nietos, padres o abuelos la cobran y cuánto es
 
 *Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

@@ -27,7 +27,7 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - Rama de trabajo: `claude/keen-mccarthy-i7kn75`. Commit y push al acabar cada tarea.
 
 ## Cómo se publica
-- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.62** (2.11.61: calculadoras con cifras de 2027 del RDL 46/2026, base de cotización aún 2026; 2.11.62: ventana de cookies más baja en móvil; 2.11.59: sin enlaces a la API REST ni oEmbed en la cabecera; 2.11.60: las estadísticas apuntan lo que se busca en el buscador de la web, tipo `busqueda`). Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
+- WordPress en Hostinger (LiteSpeed). Tema hijo propio en `tema/jubilometro/`, versión en `style.css` y en `JM_THEME_VER` de `functions.php`. **Versión actual: 2.11.63** (2.11.63: portada con cifras de 2027 y título «calculadoras 2027» por filtro de Rank Math; 2.11.61: calculadoras con cifras de 2027 del RDL 46/2026, base de cotización aún 2026; 2.11.62: ventana de cookies más baja en móvil; 2.11.59: sin enlaces a la API REST ni oEmbed en la cabecera; 2.11.60: las estadísticas apuntan lo que se busca en el buscador de la web, tipo `busqueda`). Para cambiarlo: subir la versión, `npm run subir-tema` y comprobarlo en vivo.
 - Guías: `contenido/<sección>/<guía>/articulo.md`. Pasos: `npm run publicar`, `npm test` (25 pruebas), `npm run comprobar` y `npm run subir -- --solo=/url/`.
 - Páginas fijas (contacto 26, metodología 25, privacidad 28, cookies 29) en HTML propio: se suben por la API REST (`POST /wp/v2/pages/<id>`) y se guarda copia en `publicacion/paginas-vivas/`.
 - Redirecciones: `tema/jubilometro/inc/data.json` («fusionadas» y «cortos»), más 7 líneas en `.htaccess`.
@@ -70,3 +70,7 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 - **23/12:** se constituyen las Cortes.
 - **Finales de diciembre:** el real decreto con las cuantías de 2027. Pondrá al día mínimas, máxima, PNC y todas las tablas.
 - **Antes del 3/1/2027:** comprobar que el certificado de seguridad se ha renovado solo.
+
+## Títulos 2027 y pausa (24/12/2026)
+- El 24/12 se pasaron a 2027 los títulos de 25 guías con cifras 2027, la portada, las calculadoras y las cajas «Datos clave» de jubilación, cuánto cobraré, ayudas, incapacidad y viudedad. Siguen en 2026 las guías sin cifras 2027 publicadas (lista en la tarea del 1/1/2027).
+- Pau puede pasar al plan gratuito hasta el 25/1/2027: si al volver no se hizo la tarea del 1/1, hacerla entonces y repasar el BOE de enero.

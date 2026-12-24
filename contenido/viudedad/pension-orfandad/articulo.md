@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Pensión de orfandad 2026: requisitos, cuantía y hasta qué edad"
-h1: "Pensión de orfandad en 2026: quién la cobra, cuánto es, hasta qué edad y qué pasa si faltan los dos padres"
-meta_descripcion: "La pensión de orfandad es el 20 % de la base reguladora por hijo, con un mínimo de 286,50 € al mes en 2026. Edad límite, orfandad absoluta y límites."
+titulo_seo: "Pensión de orfandad 2027: requisitos, cuantía y hasta qué edad"
+h1: "Pensión de orfandad en 2027: quién la cobra, cuánto es, hasta qué edad y qué pasa si faltan los dos padres"
+meta_descripcion: "La pensión de orfandad es el 20 % de la base reguladora por hijo, con un mínimo de 311,90 € al mes en 2027. Edad límite, orfandad absoluta y límites."
 url: /viudedad/pension-orfandad/
 categoria: Viudedad
 miga: Pensión de orfandad
@@ -12,7 +12,7 @@ palabras_clave_secundarias:
   - "pension de orfandad edad"
   - "pension de orfandad hasta que edad se cobra"
   - "cuantía pensión de viudedad"
-  - "cuantía pensión de viudedad 2026"
+  - "cuantía pensión de viudedad 2027"
   - "pension de viudedad cuantia"
   - "pensión de viudedad"
   - "pensión de viudedad en españa"
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Pensión de orfandad en 2026: quién la cobra, cuánto es, hasta qué edad y qué pasa si faltan los dos padres
+# Pensión de orfandad en 2027: quién la cobra, cuánto es, hasta qué edad y qué pasa si faltan los dos padres
 
 *Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

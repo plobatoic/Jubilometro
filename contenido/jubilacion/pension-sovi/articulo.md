@@ -1,13 +1,13 @@
 ---
-titulo_seo: "Pensión SOVI 2026: requisitos y cuánto se cobra (599,60 €)"
-h1: "Pensión del SOVI: quién puede cobrarla, qué días cuentan y cuánto se paga en 2026"
-meta_descripcion: "El SOVI paga 599,60 € al mes en 14 pagas a quien cotizó 1.800 días antes de 1967 y no tiene otra pensión. Requisitos, partos que suman y cómo pedirla."
+titulo_seo: "Pensión SOVI 2027: requisitos y cuánto se cobra (652,70 €)"
+h1: "Pensión del SOVI: quién puede cobrarla, qué días cuentan y cuánto se paga en 2027"
+meta_descripcion: "El SOVI paga 652,70 € al mes en 14 pagas en 2027 a quien cotizó 1.800 días antes de 1967 y no tiene otra pensión. Requisitos, partos y cómo pedirla."
 url: /jubilacion/pension-sovi/
 categoria: Jubilación
 miga: Pensión del SOVI
 palabra_clave_principal: pensión SOVI
 palabras_clave_secundarias:
-  - "pensión sovi 2026"
+  - "pensión sovi 2027"
   - "pension sovi da derecho a viudedad"
   - "pensión sovi y viudedad"
   - "pensión sovi es contributiva"
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/44539/45964
 ---
 
-# Pensión del SOVI: quién puede cobrarla, qué días cuentan y cuánto se paga en 2026
+# Pensión del SOVI: quién puede cobrarla, qué días cuentan y cuánto se paga en 2027
 
 *Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Datos del BOE y de la Seguridad Social*
 

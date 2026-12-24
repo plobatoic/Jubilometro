@@ -1,6 +1,6 @@
 ---
-titulo_seo: "Dependencia en Castilla-La Mancha 2026: solicitud y plazos"
-h1: "Dependencia en Castilla-La Mancha: cómo se pide, cuánto tarda y qué ayudas se dan en 2026"
+titulo_seo: "Dependencia en Castilla-La Mancha 2027: solicitud y plazos"
+h1: "Dependencia en Castilla-La Mancha: cómo se pide, cuánto tarda y qué ayudas se dan en 2027"
 meta_descripcion: "En Castilla-La Mancha la dependencia se pide con un informe de tu médico de cabecera. Plazo legal: 3 meses desde el 12/11/2026. Pasos, teléfonos y ayudas."
 url: /dependencia/castilla-la-mancha/
 categoria: Dependencia
@@ -31,7 +31,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990
 ---
 
-# Dependencia en Castilla-La Mancha: cómo se pide, cuánto tarda y qué ayudas se dan en 2026
+# Dependencia en Castilla-La Mancha: cómo se pide, cuánto tarda y qué ayudas se dan en 2027
 
 *Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes: Junta de Comunidades de Castilla-La Mancha, Imserso y BOE*
 
@@ -100,7 +100,7 @@ Cada persona recibe de media **1,53 prestaciones** (en España, 1,45). Destacan 
 
 **Cuantía media de la prestación por cuidados familiares en Castilla-La Mancha**: 156,44 euros al mes con grado I, 267,20 con grado II y 365,14 con grado III (en España, 175,05, 277,82 y 385,16). Los máximos legales son 180, 315,90 y 455,40 euros ([Real Decreto 1051/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811)). Lo explicamos en [prestación por cuidados familiares](/dependencia/prestacion-cuidados-familiares/).
 
-**Desde el 1 de enero de 2027, las ayudas en dinero suben un 21 % en Castilla-La Mancha.** Lo dice la [Ley 8/2026 de Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115), que la Junta paga con su propio dinero. Los máximos de la prestación por cuidados familiares pasan a **216 euros al mes con grado I, 379,08 con grado II y 546,48 con grado III**. La prestación vinculada al servicio y la de asistencia personal llegan a 986,80 euros con grado III. Los mínimos quedan en 120, 180 y 240 euros. La subida también llega a quien ya cobra la ayuda: la Junta la aplica de oficio, sin que tengas que pedirla.
+**Desde el 1 de enero de 2027, las ayudas en dinero suben un 20 % en Castilla-La Mancha.** Lo dice la [Ley 8/2026 de Castilla-La Mancha](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115), que la Junta paga con su propio dinero. Los máximos de la prestación por cuidados familiares pasan a **216 euros al mes con grado I, 379,08 con grado II y 546,48 con grado III**. La prestación vinculada al servicio y la de asistencia personal llegan a 986,80 euros con grado III. Los mínimos quedan en 120, 180 y 240 euros. La subida también llega a quien ya cobra la ayuda: la Junta la aplica de oficio, sin que tengas que pedirla.
 
 ## Preguntas frecuentes
 

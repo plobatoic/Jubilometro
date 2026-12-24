@@ -1,7 +1,7 @@
 ---
-titulo_seo: "¿Se puede trabajar cobrando la viudedad? Qué cambia en 2026"
-h1: "Viudedad y trabajo en 2026: puedes trabajar cobrando la pensión, pero esto es lo que puede cambiar"
-meta_descripcion: "La viudedad es compatible con cualquier sueldo, pero trabajar puede quitarte el complemento a mínimos, el 60 % o el 70 %. Paro, IRPF y ejemplos de 2026."
+titulo_seo: "¿Se puede trabajar cobrando la viudedad? Qué cambia en 2027"
+h1: "Viudedad y trabajo en 2027: puedes trabajar cobrando la pensión, pero esto es lo que puede cambiar"
+meta_descripcion: "La viudedad es compatible con cualquier sueldo, pero trabajar puede quitarte el complemento a mínimos, el 60 % o el 70 %. Paro, IRPF y ejemplos."
 url: /viudedad/compatibilidad-trabajo/
 categoria: Viudedad
 miga: Viudedad y trabajo
@@ -24,7 +24,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2018-10397
 ---
 
-# Viudedad y trabajo en 2026: puedes trabajar cobrando la pensión, pero esto es lo que puede cambiar
+# Viudedad y trabajo en 2027: puedes trabajar cobrando la pensión, pero esto es lo que puede cambiar
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

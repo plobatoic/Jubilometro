@@ -1,13 +1,13 @@
 ---
 titulo_seo: "Jubilación de funcionarios: Clases Pasivas, edad y pensión"
 h1: "Jubilación de los funcionarios: Clases Pasivas o Seguridad Social, edades, cálculo de la pensión y MUFACE"
-meta_descripcion: "Cómo se jubila un funcionario en 2026: forzosa a los 65, voluntaria a los 60 con 30 años, haberes reguladores de Clases Pasivas, ejemplos y MUFACE."
+meta_descripcion: "Cómo se jubila un funcionario en 2027: forzosa a los 65, voluntaria a los 60 con 30 años, haberes reguladores de Clases Pasivas, ejemplos y MUFACE."
 url: /jubilacion/funcionarios/
 categoria: Jubilación
 miga: Jubilación de funcionarios
 palabra_clave_principal: jubilación funcionarios clases pasivas
 palabras_clave_secundarias:
-  - "jubilacion funcionarios clases pasivas 2026"
+  - "jubilacion funcionarios clases pasivas 2027"
   - "jubilación funcionarios clases pasivas 72 años"
   - "jubilación funcionarios justicia clases pasivas"
   - "jubilacion voluntaria funcionarios clases pasivas"

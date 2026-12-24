@@ -1,22 +1,22 @@
 ---
-titulo_seo: "Pensión máxima de jubilación 2026: cuantía y quién la cobra"
-h1: "Pensión máxima de jubilación en 2026: cuánto es, quién la cobra y qué pasa si tu pensión la supera"
-meta_descripcion: "La pensión máxima de 2026 es de 3.359,60 € al mes en 14 pagas. Qué hay que cotizar para cobrarla y qué pasa si te jubilas antes, después o con dos pensiones."
+titulo_seo: "Pensión máxima de jubilación 2027: cuantía y quién la cobra"
+h1: "Pensión máxima de jubilación en 2027: cuánto es, quién la cobra y qué pasa si tu pensión la supera"
+meta_descripcion: "La pensión máxima de 2027 es de 3.481 € al mes en 14 pagas. Qué hay que cotizar para cobrarla y qué pasa si te jubilas antes, después o con dos pensiones."
 url: /cuanto-cobrare/pension-maxima/
 categoria: Cuánto cobraré
 miga: Pensión máxima
-palabra_clave_principal: pensión máxima de jubilación 2026
+palabra_clave_principal: pensión máxima de jubilación 2027
 palabras_clave_secundarias:
-  - "pension maxima de jubilacion 2026 neta"
-  - "pension maxima jubilacion 2026 seguridad social"
-  - "pension maxima jubilacion 2026 clases pasivas"
-  - "pension maxima jubilacion 2026 retencion irpf"
-  - "pension maxima de jubilacion 2026 españa"
-  - "pension maxima de jubilacion 2026"
+  - "pension maxima de jubilacion 2027 neta"
+  - "pension maxima jubilacion 2027 seguridad social"
+  - "pension maxima jubilacion 2027 clases pasivas"
+  - "pension maxima jubilacion 2027 retencion irpf"
+  - "pension maxima de jubilacion 2027 españa"
+  - "pension maxima de jubilacion 2027"
   - "seguridad social pension de orfandad"
-  - "pension maxima 2026"
+  - "pension maxima 2027"
   - "pension de jubilacion maxima en españa"
-  - "pension de jubilacion maxima 2026"
+  - "pension de jubilacion maxima 2027"
   - "pension de jubilacion maxima"
 intencion: informativa
 fase_plan: F1 (artículo n.º 26)
@@ -29,7 +29,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724
 ---
 
-# Pensión máxima de jubilación en 2026: cuánto es, quién la cobra y qué pasa si tu pensión la supera
+# Pensión máxima de jubilación en 2027: cuánto es, quién la cobra y qué pasa si tu pensión la supera
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

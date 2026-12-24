@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Jubilación con 15 años cotizados: cuánto se cobra en 2026"
+titulo_seo: "Jubilación con 15 años cotizados: cuánto se cobra en 2027"
 h1: "Jubilación con 15 años cotizados: cuánto se cobra y ejemplos"
-meta_descripcion: "Con 15 años cotizados cobras el 50 % de tu base reguladora a los 67 años, y el complemento a mínimos puede subirla hasta 936,20 € al mes. Requisitos y casos."
+meta_descripcion: "Con 15 años cotizados cobras el 50 % de tu base reguladora a los 67 años, y el complemento a mínimos puede subirla hasta 1.019 € al mes. Requisitos y casos."
 url: /jubilacion/15-anos-cotizados/
 categoria: Jubilación
 miga: Jubilación con 15 años cotizados

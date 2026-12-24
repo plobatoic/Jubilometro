@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Incapacidad permanente absoluta 2026: cuánto se cobra"
-h1: "Incapacidad permanente absoluta en 2026: requisitos, cuánto se cobra, IRPF y si se puede trabajar"
-meta_descripcion: "La incapacidad permanente absoluta da el 100 % de tu base reguladora, sin IRPF, si no puedes trabajar en nada. Requisitos, cálculo, mínimas 2026 y trabajo."
+titulo_seo: "Incapacidad permanente absoluta 2027: cuánto se cobra"
+h1: "Incapacidad permanente absoluta en 2027: requisitos, cuánto se cobra, IRPF y si se puede trabajar"
+meta_descripcion: "La incapacidad permanente absoluta da el 100 % de tu base reguladora, sin IRPF, si no puedes trabajar en nada. Requisitos, cálculo, mínimas 2027 y trabajo."
 url: /incapacidad/incapacidad-absoluta/
 categoria: Incapacidad
 miga: Incapacidad absoluta
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Incapacidad permanente absoluta en 2026: requisitos, cuánto se cobra, IRPF y si se puede trabajar
+# Incapacidad permanente absoluta en 2027: requisitos, cuánto se cobra, IRPF y si se puede trabajar
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

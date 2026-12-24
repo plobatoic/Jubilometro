@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Ingreso mínimo vital para mayores de 65 en 2026: requisitos"
-h1: "Ingreso mínimo vital para mayores de 65 años en 2026: cuándo puedes cobrarlo, cuánto es y cómo se compatibiliza con la pensión"
-meta_descripcion: "El ingreso mínimo vital no tiene edad máxima: en 2026 garantiza 733,60 € al mes si vives solo. Cuándo lo cobra un mayor de 65 y cómo encaja con la pensión."
+titulo_seo: "Ingreso mínimo vital para mayores de 65 en 2027: requisitos"
+h1: "Ingreso mínimo vital para mayores de 65 años en 2027: cuándo puedes cobrarlo, cuánto es y cómo se compatibiliza con la pensión"
+meta_descripcion: "El ingreso mínimo vital no tiene edad máxima: en 2027 garantiza 837,08 € al mes si vives solo. Cuándo lo cobra un mayor de 65 y cómo encaja con la pensión."
 url: /ayudas/ingreso-minimo-vital-mayores/
 categoria: Ayudas
 miga: Ingreso mínimo vital para mayores
@@ -26,7 +26,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Ingreso mínimo vital para mayores de 65 años en 2026: cuándo puedes cobrarlo, cuánto es y cómo se compatibiliza con la pensión
+# Ingreso mínimo vital para mayores de 65 años en 2027: cuándo puedes cobrarlo, cuánto es y cómo se compatibiliza con la pensión
 
 *Actualizado el 21 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

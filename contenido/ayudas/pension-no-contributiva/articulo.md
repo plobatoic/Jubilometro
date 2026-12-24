@@ -1,17 +1,17 @@
 ---
-titulo_seo: "Pensión no contributiva de jubilación 2026: cuantía y límites"
-h1: "Pensión no contributiva de jubilación en 2026: requisitos, cuánto se cobra y cómo pedirla"
-meta_descripcion: "La pensión no contributiva de jubilación es de 628,80 € al mes en 2026, para mayores de 65 años sin ingresos suficientes. Requisitos, límites y cómo pedirla."
+titulo_seo: "Pensión no contributiva de jubilación 2027: cuantía y límites"
+h1: "Pensión no contributiva de jubilación en 2027: requisitos, cuánto se cobra y cómo pedirla"
+meta_descripcion: "La pensión no contributiva de jubilación es de 717,50 € al mes en 2027, para mayores de 65 años sin ingresos suficientes. Requisitos, límites y cómo pedirla."
 url: /ayudas/pension-no-contributiva/
 categoria: Ayudas
 miga: Pensión no contributiva
 palabra_clave_principal: pensión no contributiva jubilación
 palabras_clave_secundarias:
   - "pension no contributiva jubilacion cuantia"
-  - "pension no contributiva jubilacion 2026"
+  - "pension no contributiva jubilacion 2027"
   - "pensión no contributiva jubilación requisitos"
   - "como solicitar pension no contributiva por jubilacion"
-  - "pensión no contributiva jubilación 2026"
+  - "pensión no contributiva jubilación 2027"
   - "pension no contributiva jubilacion"
   - "pension no contributiva junta de andalucia"
   - "pension no contributiva galicia"
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Pensión no contributiva de jubilación en 2026: requisitos, cuánto se cobra y cómo pedirla
+# Pensión no contributiva de jubilación en 2027: requisitos, cuánto se cobra y cómo pedirla
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el Imserso*
 

@@ -1,7 +1,7 @@
 ---
 titulo_seo: "¿Cuánto cobra un maestro jubilado? Edad y pensión docente"
 h1: "Jubilación de los docentes: a qué edad se jubila un maestro o un profesor y cuánto cobra"
-meta_descripcion: "Una maestra con 35 años de servicio cobra unos 2.962 € al mes en 2026. Los docentes se jubilan a los 65 (en la universidad, a los 70) o desde los 60."
+meta_descripcion: "Una maestra con 35 años de servicio cobra unos 3.066 € al mes en 2027. Los docentes se jubilan a los 65 (en la universidad, a los 70) o desde los 60."
 url: /jubilacion/docentes/
 categoria: Jubilación
 miga: Jubilación de los docentes

@@ -1,15 +1,15 @@
 ---
-titulo_seo: "Complemento a mínimos 2026: requisitos, límites y cómo pedirlo"
-h1: "Complemento a mínimos en 2026: quién lo cobra, límite de ingresos, tope y cómo se pide"
-meta_descripcion: "El complemento a mínimos sube tu pensión hasta la mínima si vives en España y tus otros ingresos no pasan de 9.442 € al año (11.013 € con cónyuge a cargo)."
+titulo_seo: "Complemento a mínimos 2027: requisitos, límites y cómo pedirlo"
+h1: "Complemento a mínimos en 2027: quién lo cobra, límite de ingresos, tope y cómo se pide"
+meta_descripcion: "El complemento a mínimos sube tu pensión hasta la mínima si vives en España y tus otros ingresos no pasan de 9.773 € al año (11.399 € con cónyuge a cargo)."
 url: /cuanto-cobrare/complemento-a-minimos/
 categoria: Cuánto cobraré
 miga: Complemento a mínimos
 palabra_clave_principal: complemento a mínimos
 palabras_clave_secundarias:
-  - "complemento a minimos 2026"
+  - "complemento a minimos 2027"
   - "complemento a minimos pension"
-  - "complemento a minimos pension jubilacion 2026"
+  - "complemento a minimos pension jubilacion 2027"
   - "complemento a minimos pension viudedad"
   - "pensión de jubilación y otros ingresos"
   - "pensión de viudedad requisitos ingresos"
@@ -29,7 +29,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Complemento a mínimos en 2026: quién lo cobra, límite de ingresos, tope y cómo se pide
+# Complemento a mínimos en 2027: quién lo cobra, límite de ingresos, tope y cómo se pide
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

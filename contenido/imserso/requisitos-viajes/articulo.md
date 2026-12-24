@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Requisitos de los viajes del Imserso: quién puede ir (2026)"
+titulo_seo: "Viajes del Imserso 2026-2027: requisitos y quién puede ir"
 h1: "Requisitos para los viajes del Imserso: quién puede ir, con quién y cómo acreditarse"
-meta_descripcion: "Requisitos de los viajes del Imserso 2026: jubilados a cualquier edad, viudos desde los 55 y otros pensionistas o parados desde los 60. Con quién ir."
+meta_descripcion: "Requisitos de los viajes del Imserso 2026-2027: jubilados a cualquier edad, viudos desde los 55 y otros pensionistas o parados desde los 60."
 url: /imserso/requisitos-viajes/
 categoria: IMSERSO
 miga: Requisitos de los viajes

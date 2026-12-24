@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 define( 'JM_THEME', true );
-define( 'JM_THEME_VER', '2.11.62' );
+define( 'JM_THEME_VER', '2.11.63' );
 define( 'JM_THEME_DIR', get_stylesheet_directory() );
 define( 'JM_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -1297,3 +1297,8 @@ add_action( 'init', function () {
 	$ids = get_posts( array( 'post_type' => array( 'post', 'page' ), 'post_status' => 'publish', 'posts_per_page' => -1, 'fields' => 'ids', 'no_found_rows' => true ) );
 	jm_indexnow_add( array_map( 'get_permalink', $ids ) );
 }, 30 );
+
+/* Portada (24/12/2026): el título de Rank Math decía «calculadoras 2026»; con las cifras de 2027 ya en la web, pasa a 2027. */
+add_filter( 'rank_math/frontend/title', function ( $t ) {
+	return is_front_page() ? str_replace( 'calculadoras 2026', 'calculadoras 2027', $t ) : $t;
+}, 20 );

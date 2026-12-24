@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Gran incapacidad 2026: qué es, requisitos y cuánto se cobra"
-h1: "Gran incapacidad en 2026: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia"
-meta_descripcion: "La gran incapacidad da el 100 % de la base reguladora más un complemento para quien te cuida. Cálculo del complemento, mínima de 1.404,30 € y dependencia."
+titulo_seo: "Gran incapacidad 2027: qué es, requisitos y cuánto se cobra"
+h1: "Gran incapacidad en 2027: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia"
+meta_descripcion: "La gran incapacidad da el 100 % de la base reguladora más un complemento para quien te cuida. Cálculo del complemento, mínima de 1.528,50 € y dependencia."
 url: /incapacidad/gran-incapacidad/
 categoria: Incapacidad
 miga: Gran incapacidad
@@ -31,7 +31,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990
 ---
 
-# Gran incapacidad en 2026: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia
+# Gran incapacidad en 2027: qué es, cuánto se cobra con el complemento para el cuidador y cómo encaja con la dependencia
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

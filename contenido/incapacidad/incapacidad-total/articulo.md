@@ -1,6 +1,6 @@
 ---
-titulo_seo: "Incapacidad permanente total 2026: cuánto cobras y requisitos"
-h1: "Incapacidad permanente total en 2026: cuánto se cobra, requisitos, cómo trabajar con ella y la total cualificada"
+titulo_seo: "Incapacidad permanente total 2027: cuánto cobras y requisitos"
+h1: "Incapacidad permanente total en 2027: cuánto se cobra, requisitos, cómo trabajar con ella y la total cualificada"
 meta_descripcion: "Con la incapacidad permanente total cobras el 55 % de tu base reguladora, o el 75 % desde los 55 años sin trabajo, y puedes trabajar en otro puesto. Ejemplos."
 url: /incapacidad/incapacidad-total/
 categoria: Incapacidad
@@ -9,7 +9,7 @@ palabra_clave_principal: incapacidad permanente total
 palabras_clave_secundarias:
   - "incapacidad permanente total a partir de 60 años"
   - "incapacidad permanente total cualificada"
-  - "incapacidad permanente total a partir de 60 años 2026"
+  - "incapacidad permanente total a partir de 60 años 2027"
   - "incapacidad permanente total a partir de 65 años"
   - "trabajar con incapacidad permanente total"
   - "que es incapacidad permanente total"
@@ -30,7 +30,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-1972-1210
 ---
 
-# Incapacidad permanente total en 2026: cuánto se cobra, requisitos, cómo trabajar con ella y la total cualificada
+# Incapacidad permanente total en 2027: cuánto se cobra, requisitos, cómo trabajar con ella y la total cualificada
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

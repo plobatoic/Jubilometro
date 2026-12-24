@@ -1,7 +1,7 @@
 ---
-titulo_seo: "Cómo se calcula la pensión de jubilación 2026: sistema dual"
-h1: "Cómo se calcula la pensión de jubilación en 2026: el nuevo sistema dual de base reguladora"
-meta_descripcion: "Cómo se calcula la pensión de jubilación en 2026: base reguladora con el sistema dual, porcentaje por años cotizados y tope. Tres pasos con ejemplos."
+titulo_seo: "Cómo se calcula la pensión de jubilación 2027: sistema dual"
+h1: "Cómo se calcula la pensión de jubilación en 2027: el nuevo sistema dual de base reguladora"
+meta_descripcion: "Cómo se calcula la pensión de jubilación en 2027: base reguladora con el sistema dual, porcentaje por años cotizados y tope. Tres pasos con ejemplos."
 url: /cuanto-cobrare/como-se-calcula-la-pension/
 categoria: Cuánto cobraré
 miga: Cómo se calcula la pensión
@@ -13,7 +13,6 @@ palabras_clave_secundarias:
   - "como se calcula la pensión de jubilación en 2027"
   - "como se calcula la pension de jubilacion anticipada voluntaria"
   - "como se calcula la pensión de jubilación en españa"
-  - "como se calcula la pensión de jubilación en 2026"
   - "como se calcula la pensión de jubilación ejemplo"
   - "pension de jubilacion anticipada voluntaria"
   - "pension de jubilacion base reguladora"
@@ -29,7 +28,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6967
 ---
 
-# Cómo se calcula la pensión de jubilación en 2026: el nuevo sistema dual de base reguladora
+# Cómo se calcula la pensión de jubilación en 2027: el nuevo sistema dual de base reguladora
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

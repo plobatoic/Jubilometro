@@ -1,21 +1,21 @@
 ---
-titulo_seo: "Jubilación parcial y contrato de relevo en 2026: requisitos"
+titulo_seo: "Jubilación parcial y contrato de relevo en 2027: requisitos"
 h1: "Jubilación parcial con contrato de relevo: requisitos y quién puede pedirla"
-meta_descripcion: "Jubilación parcial 2026: hasta 3 años antes con 33 años cotizados y un contrato de relevo indefinido. Requisitos, reducción de jornada y ejemplos."
+meta_descripcion: "Jubilación parcial 2027: hasta 3 años antes con 33 años cotizados y un contrato de relevo indefinido. Requisitos, reducción de jornada y ejemplos."
 url: /jubilacion/parcial/
 categoria: Jubilación
 miga: Jubilación parcial
 palabra_clave_principal: jubilación parcial
 palabras_clave_secundarias:
-  - "jubilacion parcial 2026"
-  - "jubilacion parcial con contrato relevo 2026"
+  - "jubilacion parcial 2027"
+  - "jubilacion parcial con contrato relevo 2027"
   - "jubilacion parcial contrato relevo"
   - "jubilacion parcial a los 62 años"
   - "jubilacion parcial 2027 requisitos"
   - "que es jubilación parcial"
   - "jubilación parcial requisitos"
   - "jubilación parcial cuanto se cobra"
-  - "jubilación parcial con contrato relevo a partir de 2026"
+  - "jubilación parcial con contrato relevo a partir de 2027"
   - "jubilación parcial 2027"
   - "cuando puedo pedir jubilacion parcial"
 intencion: informativa

@@ -1,23 +1,23 @@
 ---
-titulo_seo: "Pensión mínima de jubilación 2026, con y sin cónyuge a cargo"
-h1: "Pensión mínima de jubilación en 2026: cuantías con y sin cónyuge a cargo y requisitos para cobrarla"
-meta_descripcion: "En 2026 la pensión mínima de jubilación es de 1.256,60 € con cónyuge a cargo y 936,20 € si vives solo, a partir de 65 años. Tablas, requisitos y ejemplos."
+titulo_seo: "Pensión mínima de jubilación 2027, con y sin cónyuge a cargo"
+h1: "Pensión mínima de jubilación en 2027: cuantías con y sin cónyuge a cargo y requisitos para cobrarla"
+meta_descripcion: "En 2027 la pensión mínima de jubilación es de 1.434,90 € con cónyuge a cargo y 1.019 € si vives solo, a partir de 65 años. Tablas, requisitos y ejemplos."
 url: /cuanto-cobrare/pension-minima/
 categoria: Cuánto cobraré
 miga: Pensión mínima
-palabra_clave_principal: pensión mínima de jubilación 2026
+palabra_clave_principal: pensión mínima de jubilación 2027
 palabras_clave_secundarias:
-  - "pensión mínima de jubilación 2026 con cónyuge no a cargo"
-  - "pensión mínima de jubilación 2026 en españa"
-  - "pension minima contributiva de jubilacion 2026"
-  - "cuantia pension minima de jubilacion 2026"
-  - "pension minima de jubilacion 2026"
+  - "pensión mínima de jubilación 2027 con cónyuge no a cargo"
+  - "pensión mínima de jubilación 2027 en españa"
+  - "pension minima contributiva de jubilacion 2027"
+  - "cuantia pension minima de jubilacion 2027"
+  - "pension minima de jubilacion 2027"
   - "pension minima contributiva"
-  - "pension minima 2026"
+  - "pension minima 2027"
   - "pension minima en españa"
-  - "pension minima jubilacion 2026 sin conyuge a cargo"
+  - "pension minima jubilacion 2027 sin conyuge a cargo"
   - "pension minima de jubilacion"
-  - "pension minima contributiva 2026 españa"
+  - "pension minima contributiva 2027 españa"
 intencion: informativa
 fase_plan: F1 (artículo n.º 27)
 fecha_actualizacion: 2026-12-16
@@ -29,7 +29,7 @@ fuentes_legales:
   - https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724
 ---
 
-# Pensión mínima de jubilación en 2026: cuantías con y sin cónyuge a cargo y requisitos para cobrarla
+# Pensión mínima de jubilación en 2027: cuantías con y sin cónyuge a cargo y requisitos para cobrarla
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 

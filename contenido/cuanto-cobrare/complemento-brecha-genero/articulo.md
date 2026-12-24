@@ -1,19 +1,19 @@
 ---
-titulo_seo: "Complemento de brecha de género 2026: 36,90 € por hijo"
-h1: "Complemento de brecha de género en 2026: 36,90 euros por hijo, quién lo cobra y cómo se pide"
-meta_descripcion: "El complemento de brecha de género suma 36,90 € al mes por hijo (hasta 4) a la jubilación, incapacidad o viudedad. Quién lo cobra, también padres, y ejemplos."
+titulo_seo: "Complemento de brecha de género 2027: 38,20 € por hijo"
+h1: "Complemento de brecha de género en 2027: 38,20 euros por hijo, quién lo cobra y cómo se pide"
+meta_descripcion: "El complemento de brecha de género suma 38,20 € al mes por hijo (hasta 4) a la jubilación, incapacidad o viudedad. Quién lo cobra, también padres, y ejemplos."
 url: /cuanto-cobrare/complemento-brecha-genero/
 categoria: Cuánto cobraré
 miga: Complemento de brecha de género
 palabra_clave_principal: complemento brecha de género
 palabras_clave_secundarias:
-  - "complemento brecha de genero 2026"
+  - "complemento brecha de genero 2027"
   - "complemento brecha de género hombres"
   - "complemento brecha de genero en jubilacion anticipada"
   - "complemento brecha de genero requisitos"
   - "complemento brecha de género carácter retroactivo"
   - "complemento brecha de género seguridad social"
-  - "complemento brecha de género 2026"
+  - "complemento brecha de género 2027"
   - "seguridad social complemento pension brecha de genero"
   - "cuanto cobra un jubilado por hijo"
   - "subida pensiones brecha de genero"
@@ -29,7 +29,7 @@ fuentes_legales:
   - https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977
 ---
 
-# Complemento de brecha de género en 2026: 36,90 euros por hijo, quién lo cobra y cómo se pide
+# Complemento de brecha de género en 2027: 38,20 euros por hijo, quién lo cobra y cómo se pide
 
 *Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
