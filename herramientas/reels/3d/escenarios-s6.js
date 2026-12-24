@@ -582,7 +582,7 @@ export function verbena() {
   // Cuerdas de farolillos de colores y banderines por encima de la plaza
   const colores = ["#ff6b6b", "#ffd166", "#06d6a0", "#4cc9f0", "#f28bb0", "#ff9f1c"];
   const faroles = [];
-  for (const [z, y0, x0, x1] of [[-3.0, 4.1, -8, 8]]) {
+  for (const [z, y0, x0, x1] of []) { // 24-12: sin farolillos (seguían detrás del titular); antes [[-3.0, 4.1, -8, 8]]
     const pts = []; for (let i = 0; i <= 20; i++) { const k = i / 20; pts.push(new THREE.Vector3(x0 + (x1 - x0) * k, y0 - 0.35 * 4 * k * (1 - k), z)); }
     g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.012, 4), mat("#2a2a2a", 0.6)));
     for (let i = 1; i < 14; i++) { const k = i / 14, f = farolillo(colores[(i + Math.round(z)) % colores.length]); f.position.set(x0 + (x1 - x0) * k, y0 - 0.35 * 4 * k * (1 - k) - 0.28, z); g.add(f); faroles.push(f); }
