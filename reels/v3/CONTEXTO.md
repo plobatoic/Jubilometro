@@ -161,3 +161,14 @@ Léelo al empezar. Actualízalo al terminar cada sesión (sección «Estado»).
 5. Incapacidad total del 55 al 75 %.
 
 Cada uno lleva gancho, cifras comprobadas, fuente y decorados, muñecos y atrezo nuevos. Se hacen uno a uno, con aprobación del usuario, igual que la semana del 21-12. El 6-01 (Reyes) no se publica.
+
+**24-12-2026 · semana s6 (4-11 ene 2027) en marcha** (el usuario pidió «hazlos de la mejor manera hoy»: los 5 a la vez, sin aprobación uno a uno).
+- Hecho: las escenas de los 5 reels (`s6/0N-*/reel.mjs`) con decorados nuevos en `herramientas/reels/3d/escenarios-s6.js` (peluquería, pizzería, presa, oficina del padrón, patio con verbena, fábrica, sala de juntas, barranco con puente de tablones, obra con montacargas, tribunal médico, río con escala) y Luis en todos. Las cámaras salen de `encuadre.py` y cada reel se revisa con previa.
+- Lecciones de encuadre:
+  - Los subtítulos caen a la altura de la cara (y ≈ 2,2–2,9), así que los carteles del atrezo van por debajo de ~2,1 o muy por encima.
+  - Nada colgado detrás de los titulares: lámparas, guirnaldas, toldos, barandillas o volantes.
+  - El muñeco de la derecha no señala hacia fuera: se le saca el brazo del encuadre.
+  - Para las escenas con atrezo grande: un solo muñeco y el atrezo (z ≈ 17–19).
+  - Las cámaras altas (mirando abajo) se probaron en el puente del reel 4 y quedaban peor.
+- Voz: `locutar_qwen.py s6` tarda más de 1 h por reel en CPU. Después, el montaje se hace con `final.sh` (scratchpad): copiar la voz, render, ebur128, compresión a 9,2 MB en `subir/2027-01-nuevos/` con los nombres de `s6/PUBLICACION.md`.
+- Calendario: el miércoles 6-01 no se publica (Reyes), así que el reel 5 pasa al lunes 11-01 (YouTube: martes 12-01) y choca con el reel 1 de la semana siguiente.
