@@ -21,6 +21,27 @@ Lo pidió el titular el 10/11/2026: «estoy gestionando la web con cada una una 
 
 ## Choques abiertos
 
+- **24/12/2026, la revisión web para la conversación de posicionamiento: lo subido desde el 21/12 y lo que queda (pedido por el titular).** Nota: `plan-seo-2027.md` dice «22-23/12», pero fue el 21/12 y el 24/12.
+  - **21/12, cambios para el lector:** 20 guías con cifras o plazos de 2027 con fuente (clases pasivas, SOVI, no contributiva, IMV y límites con el SMI de 2027, máxima, plazos de termalismo ya cerrados): fecha visible cambiada en las 20 y 1 descripción. Tema 2.11.61 (calculadoras con las cifras del RDL 46/2026). 6 páginas de calculadoras más la de la subida, con ejemplos de 2027 y fecha visible del 21/12.
+  - **21/12, cambio de cifras en bloque:** 22 guías de dependencia con los datos del Imserso a 30/11 (no son cifras de 2027): fecha visible cambiada en las 22 y 7 descripciones.
+  - **21/12, retoque menor:** tema 2.11.62 (ventana de cookies más baja en el móvil).
+  - **24/12, títulos sin cambio de contenido:** 25 guías con título, h1 y descripción en 2027 (23 títulos, 20 h1, 21 descripciones), todas con las cifras de 2027 ya dentro y sin cambio de fecha. En la de Castilla-La Mancha se corrigió además «21 %» por «20 %». Tema 2.11.63: portada con las cifras de 2027 y título «calculadoras 2027» (filtro de Rank Math). Cajas «Datos clave» de 2027 en 6 páginas (jubilación, cuánto cobraré, ayudas, incapacidad, viudedad y calculadoras), sin cambiar su fecha.
+  - **En total:** 56 guías distintas subidas. No se restaura nada.
+  - **Reglas del titular (24/12):**
+    - Las cifras de 2027 con fuente oficial se pueden seguir subiendo.
+    - Los retoques menores y los títulos a 2027 sin cambio de contenido quedan parados hasta el 2/1/2027.
+    - Desde el 2/1, como mucho 5 guías al día, en el orden de `plan-seo-2027.md`.
+    - `/jubilacion/agrarios/` no se sube sin traer antes lo que hay en vivo.
+    - Hasta que el titular diga «sigue», la revisión web no cambia nada: las revisiones del 25, 28 y 31/12 solo informan.
+  - **Pendiente «ahora» (cifras de 2027, cuando salgan en el BOE):** bases y tope de cotización de 2027, IPREM de 2027 (subsidio de mayores de 52, emigrantes retornados), mínimo y límites de la no contributiva, cuotas de empleadas de hogar, retenciones de IRPF de 2027 y Abono Único. Se cambia el cuerpo, la fecha y `verificacion-fuentes.md`; el título espera a su tanda.
+  - **Pendiente «desde el 2/1»:**
+    - Los 63 títulos que quedan con «2026», por las tandas del plan.
+    - Quitar el año en las guías que no dependen de él.
+    - Dependencia con el dato del Imserso de diciembre (tanda 3).
+    - `/jubilacion/agrarios/`, trayendo antes lo que hay en vivo.
+    - La caja de `parts/home-oficios.html` («escala de bases de 2026») y las portadas de dependencia y dinero.
+    - La tarea programada del 1/1 (trig_01EX6EJhM86GT1EkKNq2iqsv): se hará el 2/1 o después y con el límite de 5 guías al día.
+
 - **15/12/2026, segunda tanda: 13 correos más ENVIADOS** desde el Gmail del titular: Noticias de Álava, Noticias de Gipuzkoa, Faro de Vigo, El Periódico Extremadura, Diario Córdoba y Cadena SER de Bilbao, Ourense, Lugo, Pontevedra, A Coruña, Sevilla, Córdoba y Jaén. Lista en `publicacion/seo/correos/destinatarios-prensa-2026-12.md`. No volver a escribirles hasta enero.
 - **15/12/2026:** 11 correos ENVIADOS desde el Gmail del titular (a petición suya): prensa de Bizkaia (eldiario.es Euskadi), Ourense, Lugo, Pontevedra y A Coruña (La Voz de Galicia), Barcelona (La Vanguardia), Sevilla (Diario de Sevilla), Jaén (Diario Jaén) y Córdoba (Cordópolis), más Fundación Pilares y CEOMA. Para posicionamiento: apuntad aquí lo que conteste cada uno; no volver a escribir a estos medios hasta la nota de enero.
 - **15/12/2026, la revisión web hizo, a petición del titular, dos tareas de posicionamiento:** `publicacion/seo/correos/destinatarios-prensa-2026-12.md` (30 medios de 14 provincias, 22 con correo público comprobado) y `publicacion/seo/directorios-recursos-2026-12.md` (20 webs de recursos para mayores donde pedir que nos incluyan). No se ha enviado nada: los envía el titular. Para el chat de posicionamiento: seguid vosotros con esto (las demás provincias y el seguimiento de respuestas).
