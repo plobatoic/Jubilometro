@@ -1,0 +1,593 @@
+{
+ "duracion": 37.909,
+ "escenas": [
+  {
+   "ini": -1,
+   "fin": 9.204
+  },
+  {
+   "ini": 9.204,
+   "fin": 13.84
+  },
+  {
+   "ini": 13.84,
+   "fin": 20.699
+  },
+  {
+   "ini": 20.699,
+   "fin": 25.334
+  },
+  {
+   "ini": 25.334,
+   "fin": 30.14
+  },
+  {
+   "ini": 30.14,
+   "fin": 34.319
+  },
+  {
+   "ini": 34.319,
+   "fin": 38.909
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Si",
+   "ini": 0.1,
+   "fin": 0.261,
+   "tramo": 0
+  },
+  {
+   "texto": "te",
+   "ini": 0.261,
+   "fin": 0.423,
+   "tramo": 0
+  },
+  {
+   "texto": "despiden",
+   "ini": 0.423,
+   "fin": 0.907,
+   "tramo": 0
+  },
+  {
+   "texto": "en",
+   "ini": 0.907,
+   "fin": 1.068,
+   "tramo": 0
+  },
+  {
+   "texto": "un",
+   "ini": 1.068,
+   "fin": 1.229,
+   "tramo": 0
+  },
+  {
+   "texto": "ERE",
+   "ini": 1.229,
+   "fin": 1.444,
+   "tramo": 0
+  },
+  {
+   "texto": "con",
+   "ini": 1.444,
+   "fin": 1.659,
+   "tramo": 0
+  },
+  {
+   "texto": "55",
+   "ini": 1.659,
+   "fin": 2.52,
+   "tramo": 0
+  },
+  {
+   "texto": "años,",
+   "ini": 2.52,
+   "fin": 2.789,
+   "tramo": 0
+  },
+  {
+   "texto": "la",
+   "ini": 2.789,
+   "fin": 2.95,
+   "tramo": 0
+  },
+  {
+   "texto": "empresa",
+   "ini": 2.95,
+   "fin": 3.38,
+   "tramo": 0
+  },
+  {
+   "texto": "tiene",
+   "ini": 3.38,
+   "fin": 3.703,
+   "tramo": 0
+  },
+  {
+   "texto": "que",
+   "ini": 3.703,
+   "fin": 3.918,
+   "tramo": 0
+  },
+  {
+   "texto": "seguir",
+   "ini": 3.918,
+   "fin": 4.294,
+   "tramo": 0
+  },
+  {
+   "texto": "pagando",
+   "ini": 4.294,
+   "fin": 4.724,
+   "tramo": 0
+  },
+  {
+   "texto": "tu",
+   "ini": 4.724,
+   "fin": 4.886,
+   "tramo": 0
+  },
+  {
+   "texto": "cotización",
+   "ini": 4.886,
+   "fin": 5.477,
+   "tramo": 0
+  },
+  {
+   "texto": "hasta",
+   "ini": 5.477,
+   "fin": 5.8,
+   "tramo": 0
+  },
+  {
+   "texto": "los",
+   "ini": 5.8,
+   "fin": 6.015,
+   "tramo": 0
+  },
+  {
+   "texto": "63.",
+   "ini": 6.015,
+   "fin": 6.714,
+   "tramo": 0
+  },
+  {
+   "texto": "Pero",
+   "ini": 7.073,
+   "fin": 7.331,
+   "tramo": 1
+  },
+  {
+   "texto": "solo",
+   "ini": 7.331,
+   "fin": 7.589,
+   "tramo": 1
+  },
+  {
+   "texto": "en",
+   "ini": 7.589,
+   "fin": 7.744,
+   "tramo": 1
+  },
+  {
+   "texto": "un",
+   "ini": 7.744,
+   "fin": 7.898,
+   "tramo": 1
+  },
+  {
+   "texto": "tipo",
+   "ini": 7.898,
+   "fin": 8.156,
+   "tramo": 1
+  },
+  {
+   "texto": "de",
+   "ini": 8.156,
+   "fin": 8.311,
+   "tramo": 1
+  },
+  {
+   "texto": "despido.",
+   "ini": 8.311,
+   "fin": 8.724,
+   "tramo": 1
+  },
+  {
+   "texto": "Tiene",
+   "ini": 9.324,
+   "fin": 9.613,
+   "tramo": 2
+  },
+  {
+   "texto": "que",
+   "ini": 9.613,
+   "fin": 9.806,
+   "tramo": 2
+  },
+  {
+   "texto": "ser",
+   "ini": 9.806,
+   "fin": 9.999,
+   "tramo": 2
+  },
+  {
+   "texto": "un",
+   "ini": 9.999,
+   "fin": 10.144,
+   "tramo": 2
+  },
+  {
+   "texto": "despido",
+   "ini": 10.144,
+   "fin": 10.529,
+   "tramo": 2
+  },
+  {
+   "texto": "colectivo.",
+   "ini": 10.529,
+   "fin": 11.011,
+   "tramo": 2
+  },
+  {
+   "texto": "En",
+   "ini": 11.379,
+   "fin": 11.547,
+   "tramo": 3
+  },
+  {
+   "texto": "un",
+   "ini": 11.547,
+   "fin": 11.716,
+   "tramo": 3
+  },
+  {
+   "texto": "despido",
+   "ini": 11.716,
+   "fin": 12.165,
+   "tramo": 3
+  },
+  {
+   "texto": "individual,",
+   "ini": 12.165,
+   "fin": 12.784,
+   "tramo": 3
+  },
+  {
+   "texto": "no.",
+   "ini": 13.095,
+   "fin": 13.36,
+   "tramo": 4
+  },
+  {
+   "texto": "La",
+   "ini": 13.96,
+   "fin": 14.117,
+   "tramo": 5
+  },
+  {
+   "texto": "empresa",
+   "ini": 14.117,
+   "fin": 14.534,
+   "tramo": 5
+  },
+  {
+   "texto": "paga",
+   "ini": 14.534,
+   "fin": 14.795,
+   "tramo": 5
+  },
+  {
+   "texto": "un",
+   "ini": 14.795,
+   "fin": 14.951,
+   "tramo": 5
+  },
+  {
+   "texto": "convenio",
+   "ini": 14.951,
+   "fin": 15.421,
+   "tramo": 5
+  },
+  {
+   "texto": "especial",
+   "ini": 15.421,
+   "fin": 15.89,
+   "tramo": 5
+  },
+  {
+   "texto": "con",
+   "ini": 15.89,
+   "fin": 16.099,
+   "tramo": 5
+  },
+  {
+   "texto": "la",
+   "ini": 16.099,
+   "fin": 16.255,
+   "tramo": 5
+  },
+  {
+   "texto": "Seguridad",
+   "ini": 16.255,
+   "fin": 16.777,
+   "tramo": 5
+  },
+  {
+   "texto": "Social,",
+   "ini": 16.777,
+   "fin": 17.142,
+   "tramo": 5
+  },
+  {
+   "texto": "con",
+   "ini": 17.594,
+   "fin": 17.796,
+   "tramo": 6
+  },
+  {
+   "texto": "la",
+   "ini": 17.796,
+   "fin": 17.948,
+   "tramo": 6
+  },
+  {
+   "texto": "media",
+   "ini": 17.948,
+   "fin": 18.25,
+   "tramo": 6
+  },
+  {
+   "texto": "de",
+   "ini": 18.25,
+   "fin": 18.402,
+   "tramo": 6
+  },
+  {
+   "texto": "tus",
+   "ini": 18.402,
+   "fin": 18.604,
+   "tramo": 6
+  },
+  {
+   "texto": "bases",
+   "ini": 18.604,
+   "fin": 18.907,
+   "tramo": 6
+  },
+  {
+   "texto": "de",
+   "ini": 18.907,
+   "fin": 19.058,
+   "tramo": 6
+  },
+  {
+   "texto": "los",
+   "ini": 19.058,
+   "fin": 19.26,
+   "tramo": 6
+  },
+  {
+   "texto": "últimos",
+   "ini": 19.26,
+   "fin": 19.664,
+   "tramo": 6
+  },
+  {
+   "texto": "6",
+   "ini": 19.664,
+   "fin": 19.916,
+   "tramo": 6
+  },
+  {
+   "texto": "meses.",
+   "ini": 19.916,
+   "fin": 20.219,
+   "tramo": 6
+  },
+  {
+   "texto": "Si",
+   "ini": 20.819,
+   "fin": 20.993,
+   "tramo": 7
+  },
+  {
+   "texto": "el",
+   "ini": 20.993,
+   "fin": 21.167,
+   "tramo": 7
+  },
+  {
+   "texto": "despido",
+   "ini": 21.167,
+   "fin": 21.631,
+   "tramo": 7
+  },
+  {
+   "texto": "es",
+   "ini": 21.631,
+   "fin": 21.805,
+   "tramo": 7
+  },
+  {
+   "texto": "por",
+   "ini": 21.805,
+   "fin": 22.036,
+   "tramo": 7
+  },
+  {
+   "texto": "causas",
+   "ini": 22.036,
+   "fin": 22.442,
+   "tramo": 7
+  },
+  {
+   "texto": "económicas,",
+   "ini": 22.442,
+   "fin": 23.08,
+   "tramo": 7
+  },
+  {
+   "texto": "solo",
+   "ini": 23.33,
+   "fin": 23.612,
+   "tramo": 8
+  },
+  {
+   "texto": "hasta",
+   "ini": 23.612,
+   "fin": 23.951,
+   "tramo": 8
+  },
+  {
+   "texto": "los",
+   "ini": 23.951,
+   "fin": 24.177,
+   "tramo": 8
+  },
+  {
+   "texto": "61.",
+   "ini": 24.177,
+   "fin": 24.854,
+   "tramo": 8
+  },
+  {
+   "texto": "Desde",
+   "ini": 25.454,
+   "fin": 26.88,
+   "tramo": 9
+  },
+  {
+   "texto": "ahí,",
+   "ini": 26.88,
+   "fin": 27.83,
+   "tramo": 9
+  },
+  {
+   "texto": "lo",
+   "ini": 28.43,
+   "fin": 28.562,
+   "tramo": 10
+  },
+  {
+   "texto": "pagas",
+   "ini": 28.562,
+   "fin": 28.825,
+   "tramo": 10
+  },
+  {
+   "texto": "tú",
+   "ini": 28.825,
+   "fin": 28.957,
+   "tramo": 10
+  },
+  {
+   "texto": "hasta",
+   "ini": 28.957,
+   "fin": 29.221,
+   "tramo": 10
+  },
+  {
+   "texto": "jubilarte.",
+   "ini": 29.221,
+   "fin": 29.66,
+   "tramo": 10
+  },
+  {
+   "texto": "¿Tienes",
+   "ini": 30.26,
+   "fin": 30.663,
+   "tramo": 11
+  },
+  {
+   "texto": "dudas",
+   "ini": 30.663,
+   "fin": 31.009,
+   "tramo": 11
+  },
+  {
+   "texto": "con",
+   "ini": 31.009,
+   "fin": 31.239,
+   "tramo": 11
+  },
+  {
+   "texto": "tu",
+   "ini": 31.239,
+   "fin": 31.412,
+   "tramo": 11
+  },
+  {
+   "texto": "caso?",
+   "ini": 31.412,
+   "fin": 31.7,
+   "tramo": 11
+  },
+  {
+   "texto": "Déjalas",
+   "ini": 32.3,
+   "fin": 32.819,
+   "tramo": 12
+  },
+  {
+   "texto": "en",
+   "ini": 32.819,
+   "fin": 33.014,
+   "tramo": 12
+  },
+  {
+   "texto": "los",
+   "ini": 33.014,
+   "fin": 33.273,
+   "tramo": 12
+  },
+  {
+   "texto": "comentarios.",
+   "ini": 33.273,
+   "fin": 34.053,
+   "tramo": 12
+  },
+  {
+   "texto": "Calcula",
+   "ini": 34.439,
+   "fin": 34.616,
+   "tramo": 13
+  },
+  {
+   "texto": "tu",
+   "ini": 34.616,
+   "fin": 34.682,
+   "tramo": 13
+  },
+  {
+   "texto": "caso",
+   "ini": 34.682,
+   "fin": 34.792,
+   "tramo": 13
+  },
+  {
+   "texto": "en",
+   "ini": 34.792,
+   "fin": 34.859,
+   "tramo": 13
+  },
+  {
+   "texto": "jubilometro.com.",
+   "ini": 35.285,
+   "fin": 35.604,
+   "tramo": 14
+  },
+  {
+   "texto": "Y",
+   "ini": 36.204,
+   "fin": 36.328,
+   "tramo": 15
+  },
+  {
+   "texto": "guárdatelo.",
+   "ini": 36.328,
+   "fin": 37.009,
+   "tramo": 15
+  }
+ ]
+}

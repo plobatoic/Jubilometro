@@ -1,0 +1,549 @@
+{
+ "duracion": 41.346,
+ "escenas": [
+  {
+   "ini": -1,
+   "fin": 8.59
+  },
+  {
+   "ini": 8.59,
+   "fin": 13.11
+  },
+  {
+   "ini": 13.11,
+   "fin": 16.791
+  },
+  {
+   "ini": 16.791,
+   "fin": 21.361
+  },
+  {
+   "ini": 21.361,
+   "fin": 25.182
+  },
+  {
+   "ini": 25.182,
+   "fin": 31.755
+  },
+  {
+   "ini": 31.755,
+   "fin": 35.625
+  },
+  {
+   "ini": 35.625,
+   "fin": 42.346
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Si",
+   "ini": 0.1,
+   "fin": 0.274,
+   "tramo": 0
+  },
+  {
+   "texto": "cotizas",
+   "ini": 0.274,
+   "fin": 0.74,
+   "tramo": 0
+  },
+  {
+   "texto": "toda",
+   "ini": 0.74,
+   "fin": 1.031,
+   "tramo": 0
+  },
+  {
+   "texto": "tu",
+   "ini": 1.031,
+   "fin": 1.205,
+   "tramo": 0
+  },
+  {
+   "texto": "vida",
+   "ini": 1.205,
+   "fin": 1.496,
+   "tramo": 0
+  },
+  {
+   "texto": "por",
+   "ini": 1.496,
+   "fin": 1.729,
+   "tramo": 0
+  },
+  {
+   "texto": "2.000",
+   "ini": 1.729,
+   "fin": 2.136,
+   "tramo": 0
+  },
+  {
+   "texto": "euros",
+   "ini": 2.136,
+   "fin": 2.485,
+   "tramo": 0
+  },
+  {
+   "texto": "al",
+   "ini": 2.485,
+   "fin": 2.659,
+   "tramo": 0
+  },
+  {
+   "texto": "mes,",
+   "ini": 2.659,
+   "fin": 2.892,
+   "tramo": 0
+  },
+  {
+   "texto": "tu",
+   "ini": 3.181,
+   "fin": 3.351,
+   "tramo": 1
+  },
+  {
+   "texto": "pensión",
+   "ini": 3.351,
+   "fin": 3.806,
+   "tramo": 1
+  },
+  {
+   "texto": "será",
+   "ini": 3.806,
+   "fin": 4.091,
+   "tramo": 1
+  },
+  {
+   "texto": "de",
+   "ini": 4.091,
+   "fin": 4.261,
+   "tramo": 1
+  },
+  {
+   "texto": "unos",
+   "ini": 4.261,
+   "fin": 4.546,
+   "tramo": 1
+  },
+  {
+   "texto": "1.714.",
+   "ini": 4.546,
+   "fin": 5.797,
+   "tramo": 1
+  },
+  {
+   "texto": "Y",
+   "ini": 6.373,
+   "fin": 6.467,
+   "tramo": 2
+  },
+  {
+   "texto": "hay",
+   "ini": 6.467,
+   "fin": 6.655,
+   "tramo": 2
+  },
+  {
+   "texto": "una",
+   "ini": 6.655,
+   "fin": 6.842,
+   "tramo": 2
+  },
+  {
+   "texto": "cuenta",
+   "ini": 6.842,
+   "fin": 7.171,
+   "tramo": 2
+  },
+  {
+   "texto": "que",
+   "ini": 7.171,
+   "fin": 7.359,
+   "tramo": 2
+  },
+  {
+   "texto": "casi",
+   "ini": 7.359,
+   "fin": 7.594,
+   "tramo": 2
+  },
+  {
+   "texto": "nadie",
+   "ini": 7.594,
+   "fin": 7.875,
+   "tramo": 2
+  },
+  {
+   "texto": "hace.",
+   "ini": 7.875,
+   "fin": 8.11,
+   "tramo": 2
+  },
+  {
+   "texto": "Con",
+   "ini": 8.71,
+   "fin": 8.924,
+   "tramo": 3
+  },
+  {
+   "texto": "la",
+   "ini": 8.924,
+   "fin": 9.084,
+   "tramo": 3
+  },
+  {
+   "texto": "carrera",
+   "ini": 9.084,
+   "fin": 9.512,
+   "tramo": 3
+  },
+  {
+   "texto": "completa,",
+   "ini": 9.512,
+   "fin": 9.993,
+   "tramo": 3
+  },
+  {
+   "texto": "cobras",
+   "ini": 10.397,
+   "fin": 10.761,
+   "tramo": 4
+  },
+  {
+   "texto": "6",
+   "ini": 10.761,
+   "fin": 11.02,
+   "tramo": 4
+  },
+  {
+   "texto": "de",
+   "ini": 11.02,
+   "fin": 11.176,
+   "tramo": 4
+  },
+  {
+   "texto": "cada",
+   "ini": 11.176,
+   "fin": 11.436,
+   "tramo": 4
+  },
+  {
+   "texto": "7",
+   "ini": 11.436,
+   "fin": 11.747,
+   "tramo": 4
+  },
+  {
+   "texto": "euros",
+   "ini": 11.747,
+   "fin": 12.059,
+   "tramo": 4
+  },
+  {
+   "texto": "de",
+   "ini": 12.059,
+   "fin": 12.215,
+   "tramo": 4
+  },
+  {
+   "texto": "tu",
+   "ini": 12.215,
+   "fin": 12.371,
+   "tramo": 4
+  },
+  {
+   "texto": "base.",
+   "ini": 12.371,
+   "fin": 12.63,
+   "tramo": 4
+  },
+  {
+   "texto": "Pero",
+   "ini": 13.23,
+   "fin": 13.476,
+   "tramo": 5
+  },
+  {
+   "texto": "en",
+   "ini": 13.476,
+   "fin": 13.623,
+   "tramo": 5
+  },
+  {
+   "texto": "14",
+   "ini": 13.623,
+   "fin": 14.015,
+   "tramo": 5
+  },
+  {
+   "texto": "pagas:",
+   "ini": 14.015,
+   "fin": 14.309,
+   "tramo": 5
+  },
+  {
+   "texto": "al",
+   "ini": 14.516,
+   "fin": 14.695,
+   "tramo": 6
+  },
+  {
+   "texto": "año,",
+   "ini": 14.695,
+   "fin": 14.935,
+   "tramo": 6
+  },
+  {
+   "texto": "lo",
+   "ini": 14.935,
+   "fin": 15.114,
+   "tramo": 6
+  },
+  {
+   "texto": "mismo",
+   "ini": 15.114,
+   "fin": 15.473,
+   "tramo": 6
+  },
+  {
+   "texto": "que",
+   "ini": 15.473,
+   "fin": 15.712,
+   "tramo": 6
+  },
+  {
+   "texto": "tu",
+   "ini": 15.712,
+   "fin": 15.892,
+   "tramo": 6
+  },
+  {
+   "texto": "sueldo.",
+   "ini": 15.892,
+   "fin": 16.311,
+   "tramo": 6
+  },
+  {
+   "texto": "Con",
+   "ini": 16.911,
+   "fin": 17.156,
+   "tramo": 7
+  },
+  {
+   "texto": "1.500",
+   "ini": 17.156,
+   "fin": 18.014,
+   "tramo": 7
+  },
+  {
+   "texto": "de",
+   "ini": 18.014,
+   "fin": 18.198,
+   "tramo": 7
+  },
+  {
+   "texto": "base,",
+   "ini": 18.198,
+   "fin": 18.504,
+   "tramo": 7
+  },
+  {
+   "texto": "unos",
+   "ini": 18.817,
+   "fin": 19.15,
+   "tramo": 8
+  },
+  {
+   "texto": "1.286.",
+   "ini": 19.15,
+   "fin": 20.881,
+   "tramo": 8
+  },
+  {
+   "texto": "Con",
+   "ini": 21.481,
+   "fin": 21.727,
+   "tramo": 9
+  },
+  {
+   "texto": "3.000,",
+   "ini": 21.727,
+   "fin": 22.218,
+   "tramo": 9
+  },
+  {
+   "texto": "unos",
+   "ini": 22.634,
+   "fin": 22.948,
+   "tramo": 10
+  },
+  {
+   "texto": "2.571.",
+   "ini": 22.948,
+   "fin": 24.702,
+   "tramo": 10
+  },
+  {
+   "texto": "Pero",
+   "ini": 25.302,
+   "fin": 25.548,
+   "tramo": 11
+  },
+  {
+   "texto": "hay",
+   "ini": 25.548,
+   "fin": 25.745,
+   "tramo": 11
+  },
+  {
+   "texto": "un",
+   "ini": 25.745,
+   "fin": 25.892,
+   "tramo": 11
+  },
+  {
+   "texto": "techo:",
+   "ini": 25.892,
+   "fin": 26.187,
+   "tramo": 11
+  },
+  {
+   "texto": "en",
+   "ini": 26.505,
+   "fin": 26.681,
+   "tramo": 12
+  },
+  {
+   "texto": "2027,",
+   "ini": 26.681,
+   "fin": 27.738,
+   "tramo": 12
+  },
+  {
+   "texto": "la",
+   "ini": 28.174,
+   "fin": 28.353,
+   "tramo": 13
+  },
+  {
+   "texto": "máxima",
+   "ini": 28.353,
+   "fin": 28.771,
+   "tramo": 13
+  },
+  {
+   "texto": "es",
+   "ini": 28.771,
+   "fin": 28.949,
+   "tramo": 13
+  },
+  {
+   "texto": "de",
+   "ini": 28.949,
+   "fin": 29.128,
+   "tramo": 13
+  },
+  {
+   "texto": "3.481 euros.",
+   "ini": 29.128,
+   "fin": 31.275,
+   "tramo": 13
+  },
+  {
+   "texto": "¿Tienes",
+   "ini": 31.875,
+   "fin": 32.22,
+   "tramo": 14
+  },
+  {
+   "texto": "dudas",
+   "ini": 32.22,
+   "fin": 32.515,
+   "tramo": 14
+  },
+  {
+   "texto": "con",
+   "ini": 32.515,
+   "fin": 32.712,
+   "tramo": 14
+  },
+  {
+   "texto": "tu",
+   "ini": 32.712,
+   "fin": 32.86,
+   "tramo": 14
+  },
+  {
+   "texto": "caso?",
+   "ini": 32.86,
+   "fin": 33.106,
+   "tramo": 14
+  },
+  {
+   "texto": "Déjalas",
+   "ini": 33.706,
+   "fin": 34.132,
+   "tramo": 15
+  },
+  {
+   "texto": "en",
+   "ini": 34.132,
+   "fin": 34.292,
+   "tramo": 15
+  },
+  {
+   "texto": "los",
+   "ini": 34.292,
+   "fin": 34.505,
+   "tramo": 15
+  },
+  {
+   "texto": "comentarios.",
+   "ini": 34.505,
+   "fin": 35.145,
+   "tramo": 15
+  },
+  {
+   "texto": "Calcula",
+   "ini": 35.745,
+   "fin": 36.483,
+   "tramo": 16
+  },
+  {
+   "texto": "tu",
+   "ini": 36.483,
+   "fin": 36.76,
+   "tramo": 16
+  },
+  {
+   "texto": "caso",
+   "ini": 36.76,
+   "fin": 37.221,
+   "tramo": 16
+  },
+  {
+   "texto": "en",
+   "ini": 37.221,
+   "fin": 37.498,
+   "tramo": 16
+  },
+  {
+   "texto": "jubilometro.com.",
+   "ini": 37.885,
+   "fin": 38.304,
+   "tramo": 17
+  },
+  {
+   "texto": "Y",
+   "ini": 38.731,
+   "fin": 39.049,
+   "tramo": 18
+  },
+  {
+   "texto": "guárdatelo.",
+   "ini": 39.649,
+   "fin": 40.446,
+   "tramo": 19
+  }
+ ]
+}
