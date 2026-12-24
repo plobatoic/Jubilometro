@@ -20,7 +20,7 @@ palabras_clave_secundarias:
   - "subida pensiones orfandad 2027"
 intencion: informativa
 fase_plan: F1 (artículo n.º 33)
-fecha_actualizacion: 2026-12-16
+fecha_actualizacion: 2026-12-24
 publicacion: 2026-09-29
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -31,7 +31,7 @@ fuentes_legales:
 
 # Revalorización de las pensiones en 2027: cuánto suben, cómo se calcula y cuándo se cobra
 
-*Actualizado el 1 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el INE*
+*Actualizado el 24 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE y el INE*
 
 > **Respuesta rápida**
 >
@@ -119,7 +119,7 @@ El complemento por brecha de género queda en **38,20 euros al mes** por hijo.
 
 1. **27 de noviembre de 2026** (hecho): el INE publicó el dato adelantado del IPC de noviembre, el 4,1 %. Con él, la media de los doce meses daba un 3,5 %.
 2. **15 de diciembre** (hecho): el INE publicó el dato definitivo (4,0 %) y se confirmó la cifra.
-3. **15 y 16 de diciembre** (hecho): el Gobierno aprobó la subida por real decreto-ley, sin presupuestos nuevos, y el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) se publicó en el BOE el 16 de diciembre con las cuantías de 2027.
+3. **15 y 16 de diciembre** (hecho): el Gobierno aprobó la subida por real decreto-ley, sin presupuestos nuevos, y el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) se publicó en el BOE el 16 de diciembre con las cuantías de 2027. El Congreso lo convalidó el 22 de diciembre ([BOE del 24](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038)), así que la subida ya es firme.
 4. **1 de enero de 2027**: la subida tiene efectos desde ese día. No hay que pedirla: la Seguridad Social la aplica de oficio.
 5. **Pensión de enero**: es la primera que se cobra con la subida. La Seguridad Social envía una carta a cada pensionista con su nueva cuantía, y el certificado de revalorización se puede descargar con un SMS: te lo explicamos en [certificado de pensión](/cuanto-cobrare/certificado-pension/).
 
@@ -196,4 +196,4 @@ No: suben más, entre un 8,8 % y un 14,2 % según el tipo, como fija el decreto.
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS), que es quien revaloriza tu pensión. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, subida del 3,5 % confirmada por el Real Decreto-ley 46/2026 (BOE del 16/12) con el IPC definitivo de noviembre (4,0 %, INE); mínimas, no contributiva, máxima y brecha de género de 2027. 1 de diciembre de 2026, IPC adelantado de noviembre (4,1 %, INE): la media de los doce meses es del 3,525 % y la subida, del 3,5 % provisional, la misma que da la Seguridad Social; mínimas y no contributivas, entre el 8,8 % y el 14,2 %; ejemplos con el 3,5 %, qué haría falta para que cambie y pensión media de noviembre. 13 de noviembre de 2026, el IPC definitivo de octubre (4,9 %, INE) deja la media en el 3,47 % y la horquilla de la subida en el 3,4-3,6 % (antes 3,3-3,7 %); la estimación central sigue en el 3,6 %. 30 de octubre de 2026, enlace a la evolución de la pensión media desde 2010 (datos de la Seguridad Social). 14 de octubre de 2026, el IPC definitivo de septiembre confirma el 4,9 % y enlace a la pensión a favor de familiares. 12 de octubre de 2026, cuándo se aprueban las cuantías con las elecciones de por medio. 10 de octubre de 2026, qué pasa con la subida por las elecciones del 29 de noviembre. 5 de octubre de 2026, enlace a la nueva calculadora de la subida. 2 de octubre de 2026, añadido el IPC adelantado de septiembre (4,9 %): la media sube al 3,33 % y la horquilla pasa a 3,3-3,7 %; ejemplos recalculados. 28 de septiembre de 2026, primera versión con los datos del IPC hasta agosto.*
+*Historial de cambios: 24 de diciembre de 2026, el Congreso convalida el Real Decreto-ley 46/2026 (BOE del 24/12). 16 de diciembre de 2026, subida del 3,5 % confirmada por el Real Decreto-ley 46/2026 (BOE del 16/12) con el IPC definitivo de noviembre (4,0 %, INE); mínimas, no contributiva, máxima y brecha de género de 2027. 1 de diciembre de 2026, IPC adelantado de noviembre (4,1 %, INE): la media de los doce meses es del 3,525 % y la subida, del 3,5 % provisional, la misma que da la Seguridad Social; mínimas y no contributivas, entre el 8,8 % y el 14,2 %; ejemplos con el 3,5 %, qué haría falta para que cambie y pensión media de noviembre. 13 de noviembre de 2026, el IPC definitivo de octubre (4,9 %, INE) deja la media en el 3,47 % y la horquilla de la subida en el 3,4-3,6 % (antes 3,3-3,7 %); la estimación central sigue en el 3,6 %. 30 de octubre de 2026, enlace a la evolución de la pensión media desde 2010 (datos de la Seguridad Social). 14 de octubre de 2026, el IPC definitivo de septiembre confirma el 4,9 % y enlace a la pensión a favor de familiares. 12 de octubre de 2026, cuándo se aprueban las cuantías con las elecciones de por medio. 10 de octubre de 2026, qué pasa con la subida por las elecciones del 29 de noviembre. 5 de octubre de 2026, enlace a la nueva calculadora de la subida. 2 de octubre de 2026, añadido el IPC adelantado de septiembre (4,9 %): la media sube al 3,33 % y la horquilla pasa a 3,3-3,7 %; ejemplos recalculados. 28 de septiembre de 2026, primera versión con los datos del IPC hasta agosto.*

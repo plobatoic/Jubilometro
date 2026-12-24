@@ -74,3 +74,11 @@ Lo lee cada chat nuevo antes de hacer nada. Se mantiene al día: quien cambie al
 ## Títulos 2027 y pausa (24/12/2026)
 - El 24/12 se pasaron a 2027 los títulos de 25 guías con cifras 2027, la portada, las calculadoras y las cajas «Datos clave» de jubilación, cuánto cobraré, ayudas, incapacidad y viudedad. Siguen en 2026 las guías sin cifras 2027 publicadas (lista en la tarea del 1/1/2027).
 - Pau puede pasar al plan gratuito hasta el 25/1/2027: si al volver no se hizo la tarea del 1/1, hacerla entonces y repasar el BOE de enero.
+
+## Ritmo de cambios (acordado con posicionamiento el 24/12/2026)
+- Se sube una guía y cambia su fecha solo si cambia algo que importa al lector: una cifra, una norma o un plazo, con fuente oficial.
+- Si un dato del BOE toca más de 5 guías, se reparte en varios días, de 5 en 5, empezando por las más visitadas.
+- Dependencia: nunca las 22 guías el mismo día. El dato de diciembre se sube de 5 en 5 al día (tanda 3 de `publicacion/seo/plan-seo-2027.md`). Después, cada 3 meses, salvo que la espera cambie más de un mes.
+- Títulos a 2027 y retoques menores: no antes del 2/1/2027, como mucho 5 guías al día, en el orden del plan. «2027» solo si la guía ya tiene las cifras de 2027.
+- Tema: ningún cambio hasta que acabe la actualización de Google de diciembre, salvo arreglos o cifras de 2027.
+- `/jubilacion/agrarios/`: antes de subirla, traer al repositorio lo que hay en vivo.

@@ -39,3 +39,7 @@
 - Pensión no contributiva: 10.045,00 €/año (art. 2.5); mensual 10.045 / 14 = 717,50 €.
 - Cifras de 2026 que se mantienen como 2026: 936,20 € y 628,80 € al mes.
 - Vigencia: disposición final tercera (entra en vigor el día de su publicación, efectos económicos desde el 1/1/2027). Aprobado por el Gobierno en funciones (Consejo de Ministros de 15/12/2026, según el preámbulo).
+
+
+## 24/12/2026
+- Convalidación del Real Decreto-ley 46/2026 por el Congreso de los Diputados el 22/12/2026: Resolución de 22 de diciembre de 2026, BOE-A-2026-27038, BOE del 24/12/2026.

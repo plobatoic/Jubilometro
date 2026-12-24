@@ -13,7 +13,7 @@ palabras_clave_secundarias:
   - "subida pensiones noviembre"
 intencion: informativa
 fase_plan: Actualidad (elecciones generales de 2026)
-fecha_actualizacion: 2026-12-16
+fecha_actualizacion: 2026-12-24
 publicacion: 2026-10-10
 autor: "Pau Lobato (editor de Jubilómetro)"
 estado: publicado
@@ -25,7 +25,7 @@ fuentes_legales:
 
 # Elecciones generales del 29 de noviembre de 2026: qué pasa con tu pensión y con la subida de 2027
 
-*Actualizado el 16 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
+*Actualizado el 24 de diciembre de 2026 · Por Pau Lobato, editor de Jubilómetro · Fuentes verificadas en el BOE*
 
 > **Respuesta rápida**
 >
@@ -106,6 +106,7 @@ La ley marca la fórmula, pero cada año hace falta una norma que la aplique y f
 
 - **En 2020**, tras las elecciones de noviembre de 2019, el Gobierno en funciones no aprobó la subida en diciembre. Lo hizo el nuevo Gobierno el 14 de enero, con el [Real Decreto-ley 1/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-501): la subida contó desde el 1 de enero y lo de enero se pagó como atrasos en la nómina de febrero ([Seguridad Social](https://revista.seg-social.es/2020/01/14/el-gobierno-aprueba-la-revalorizacion-de-mas-de-111-millones-de-pensiones-publicas/)).
 - **En 2026**, el Congreso no convalidó en enero el primer real decreto-ley de la subida. El Gobierno aprobó otro, el [Real Decreto-ley 3/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2548), el 3 de febrero, y la subida se aplicó igualmente con efectos desde el 1 de enero.
+- **En 2027 no ha pasado:** el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), con la subida del 3,5 %, fue [convalidado por el Congreso el 22 de diciembre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038) (BOE del 24), así que la subida es firme y llega con la pensión de enero.
 
 **Qué significa para ti:** en los dos casos la subida contó desde el 1 de enero aunque la norma llegara tarde. Lo que puede cambiar es **cuándo la ves en el banco**: si el decreto se retrasa, la pensión de enero puede llegar sin la subida y la diferencia pagarse después, como atrasos. No tienes que pedir nada.
 
@@ -182,4 +183,4 @@ La proposición de ley decae con la disolución de las Cortes. Para que salga ad
 
 *Este artículo es informativo y no sustituye el asesoramiento profesional ni la resolución del Instituto Nacional de la Seguridad Social (INSS). No recoge opiniones políticas: solo lo que dicen las normas y los organismos oficiales. Si detectas un error, escríbenos a [plobatoic@gmail.com](mailto:plobatoic@gmail.com).*
 
-*Historial de cambios: 16 de diciembre de 2026, la subida del 3,5 % y las cuantías de 2027 ya están aprobadas por el Real Decreto-ley 46/2026 (BOE del 16/12); IPC definitivo de noviembre (4,0 %). 2 de diciembre de 2026, solo lo que propone el PP, el partido ganador. 1 de diciembre de 2026, resultado del 29N (resultados provisionales del Ministerio del Interior), qué cambia para tu pensión y qué propone el PP; quitado lo del voto por correo, que ya no sirve; subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20); cerrado el plazo para pedir el voto por correo. 19 de noviembre de 2026, programa de EH Bildu. 17 de noviembre de 2026, los partidos ya han publicado sus programas: enlace a la comparativa y a la guía de cada uno. 13 de noviembre de 2026, estimación de la subida con el IPC definitivo de octubre (3,4 % a 3,6 %; antes 3,3 % a 3,7 %). 24 de octubre de 2026, situación de los programas electorales revisada en las webs oficiales de los partidos. 22 de octubre de 2026, situación de los programas a 22 de octubre y criterios de la comparativa. 21 de octubre de 2026, ejemplo del Real Decreto-ley 31/2026, aprobado con las Cortes disueltas. 10 de octubre de 2026, primera versión.*
+*Historial de cambios: 24 de diciembre de 2026, el Congreso convalida el Real Decreto-ley 46/2026 (BOE del 24/12). 16 de diciembre de 2026, la subida del 3,5 % y las cuantías de 2027 ya están aprobadas por el Real Decreto-ley 46/2026 (BOE del 16/12); IPC definitivo de noviembre (4,0 %). 2 de diciembre de 2026, solo lo que propone el PP, el partido ganador. 1 de diciembre de 2026, resultado del 29N (resultados provisionales del Ministerio del Interior), qué cambia para tu pensión y qué propone el PP; quitado lo del voto por correo, que ya no sirve; subida de 2027 del 3,5 % provisional con el IPC adelantado de noviembre (INE, 27/11/2026). 20 de noviembre de 2026, decreto-ley convalidado por la Diputación Permanente el 18 de noviembre (BOE del 20); cerrado el plazo para pedir el voto por correo. 19 de noviembre de 2026, programa de EH Bildu. 17 de noviembre de 2026, los partidos ya han publicado sus programas: enlace a la comparativa y a la guía de cada uno. 13 de noviembre de 2026, estimación de la subida con el IPC definitivo de octubre (3,4 % a 3,6 %; antes 3,3 % a 3,7 %). 24 de octubre de 2026, situación de los programas electorales revisada en las webs oficiales de los partidos. 22 de octubre de 2026, situación de los programas a 22 de octubre y criterios de la comparativa. 21 de octubre de 2026, ejemplo del Real Decreto-ley 31/2026, aprobado con las Cortes disueltas. 10 de octubre de 2026, primera versión.*
