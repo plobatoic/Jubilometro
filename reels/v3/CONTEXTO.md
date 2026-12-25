@@ -174,4 +174,4 @@ Cada uno lleva gancho, cifras comprobadas, fuente y decorados, muñecos y atrezo
 - Pausas entre cifras seguidas: `alarga_pausas.py` (scratchpad, dentro de `final.sh`) las alarga a 0,45 s. Volúmenes: efectos 0,035 y música 0,1 en cada `reel.mjs`.
 - Hecho (24-12, tarde): los 5 finales están en `subir/2027-01-nuevos/` (≈ −14 LUFS, < 10 MB, 35–41 s). Se quitaron los banderines de la pizzería, los farolillos de la verbena y el cartel REGISTRO del padrón porque quedaban detrás de los titulares o tapaban la cara de Maite.
 - Montaje: se hace con `final.sh` (scratchpad): copiar la voz, render, ebur128, compresión a 9,2 MB en `subir/2027-01-nuevos/` con los nombres de `s6/PUBLICACION.md`.
-- Calendario: el miércoles 6-01 no se publica (Reyes), así que el reel 5 pasa al lunes 11-01 (YouTube: martes 12-01) y choca con el reel 1 de la semana siguiente.
+- Calendario: los finales se llaman `2027-01-04-reel-N-*.mp4`. Los días y horas de cada red están en `PROMPT-EXTENSION-semana-04-01.md`, según `PLAN-SEMANAL.md`. El miércoles 6 (Reyes) no sale nada: cada red que publicaba ese día usa su sexto mejor día, y la semana se cierra el domingo 10, sin pisar la siguiente.

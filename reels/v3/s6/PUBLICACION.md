@@ -1,8 +1,10 @@
 # Textos para publicar · semana del 4 al 10 de enero de 2027 (s6)
 
+Días y horas de cada red: `reels/v3/PROMPT-EXTENSION-semana-04-01.md`.
+
 Se copian tal cual. El «COMENTARIO FIJADO» lo fija el usuario a mano. Las cifras están comprobadas en los artículos de la web (rama `claude/keen-mccarthy-i7kn75`).
 
-## Reel 1 · Tu pensión según tu sueldo (`2027-01-04-lunes-pension-sueldo.mp4`)
+## Reel 1 · Tu pensión según tu sueldo (`2027-01-04-reel-1-pension-sueldo.mp4`)
 **TIKTOK:**
 Cotizas por 2.000 € al mes y tu pensión será de unos 1.714 €. Parece menos… pero en 14 pagas cobras al año lo mismo que tu sueldo 🍕 ¿Cuánto cotizas tú? #pension #jubilacion #seguridadsocial #cotizar #pensiones2027
 
@@ -39,11 +41,11 @@ Con la carrera completa (37 años en 2027) y siempre la misma base, la pensión 
 Calcula tu caso gratis en jubilometro.com
 #shorts #pension #jubilacion #seguridadsocial
 
-**X:** Cotizas por 2.000 € al mes → pensión de unos 1.714 €. Con la carrera completa cobras 6 de cada 7 euros de tu base, pero en 14 pagas: al año, igual que tu sueldo. Techo 2027: 3.481 €/mes. #pensiones
+**X:** Cotizas por 2.000 € al mes → pensión de unos 1.714 €. Con la carrera completa cobras 6 de cada 7 euros de tu base, pero en 14 pagas: al año, igual que tu sueldo. Techo 2027: 3.481 €/mes. ¿Cuánto cotizas tú? #pensiones
 
 **COMENTARIO FIJADO:** ¿Por cuánto cotizas tú? Dime tu base y te digo tu pensión aproximada 👇
 
-## Reel 2 · El plan de pensiones y el 40 % (`2027-01-05-martes-plan-pensiones.mp4`)
+## Reel 2 · El plan de pensiones y el 40 % (`2027-01-04-reel-2-plan-pensiones.mp4`)
 **TIKTOK:**
 Si metiste dinero en tu plan de pensiones antes de 2007, Hacienda te rebaja un 40 % de esa parte. Pero tiene plazo ⏳ ¿Tienes plan de pensiones? #plandepensiones #hacienda #irpf #jubilacion #ahorro
 
@@ -68,7 +70,7 @@ Si metiste dinero en un plan de pensiones antes de 2007, Hacienda te rebaja un 4
 Calcula tu caso en jubilometro.com
 #hacienda #jubilacion
 
-**TÍTULO YT:** Plan de pensiones: la rebaja del 40 % que pierdes si te pasas de plazo
+**TÍTULO YT:** Plan de pensiones: la rebaja del 40 % que pierdes si tardas
 
 **DESCRIPCIÓN YT:**
 Lo aportado a un plan de pensiones antes de 2007 tiene una reducción del 40 % en el IRPF si se cobra en forma de capital (de una vez) el año de la jubilación o en los 2 siguientes. Pasado ese plazo, se pierde. Todo lo que se cobra del plan tributa como rendimiento del trabajo, sumado a la pensión, así que el resto conviene repartirlo en varios años (Ley del IRPF, disposición transitoria 12.ª).
@@ -79,7 +81,7 @@ Calcula tu caso gratis en jubilometro.com
 
 **COMENTARIO FIJADO:** ¿Lo vas a sacar de golpe o poco a poco? Te leo 👇
 
-## Reel 3 · Viudedad sin estar casados (`2027-01-07-jueves-viudedad-pareja.mp4`)
+## Reel 3 · Viudedad sin estar casados (`2027-01-04-reel-3-viudedad-pareja.mp4`)
 **TIKTOK:**
 30 años juntos sin casarse… y sin viudedad. Desde octubre, eso puede cambiar 💛 ¿Conoces a alguien en este caso? #viudedad #parejadehecho #pension #seguridadsocial #jubilacion
 
@@ -101,11 +103,11 @@ Calcula tu caso gratis en jubilometro.com
 
 **FACEBOOK:**
 Vivió 30 años con su pareja sin casarse y se quedó sin viudedad. Desde el 21 de octubre de 2026 eso puede cambiar: con hijos en común bastan 2 años de convivencia en el padrón, sin registro. Si tu pareja falleció antes, puedes pedirla hasta el 21 de octubre de 2027. Es el 52 % de su base reguladora.
-Compártelo con quien le pueda servir.
+¿Conoces a alguien en este caso? Compártelo.
 Calcula tu caso en jubilometro.com
 #viudedad #pensiones
 
-**TÍTULO YT:** Viudedad sin estar casados: lo que cambió en octubre
+**TÍTULO YT:** Pensión de viudedad sin estar casados: qué cambió en 2026
 
 **DESCRIPCIÓN YT:**
 Desde el 21-10-2026, las parejas con hijos en común solo necesitan 2 años de convivencia acreditada en el padrón para la pensión de viudedad, sin registro de parejas. Sin hijos en común: inscripción como pareja 2 años antes del fallecimiento y 5 años de convivencia. Si el fallecimiento fue anterior, se puede pedir hasta el 21-10-2027. La pensión es el 52 % de la base reguladora del fallecido (LGSS, art. 221; RDL 31/2026).
@@ -116,7 +118,7 @@ Calcula tu caso gratis en jubilometro.com
 
 **COMENTARIO FIJADO:** ¿Conoces a alguien a quien le negaron la viudedad por no estar casado? Pásaselo 👇
 
-## Reel 4 · Despido en un ERE a los 55 (`2027-01-08-viernes-prejubilacion-ere.mp4`)
+## Reel 4 · Despido en un ERE a los 55 (`2027-01-04-reel-4-prejubilacion-ere.mp4`)
 **TIKTOK:**
 Si te despiden en un ERE con 55 años, la empresa tiene que seguir cotizando por ti hasta los 63 🏭 Pero solo en un tipo de despido. #ere #despido #prejubilacion #jubilacion #seguridadsocial
 
@@ -154,7 +156,7 @@ Calcula tu caso gratis en jubilometro.com
 
 **COMENTARIO FIJADO:** ¿Te ofrecieron una prejubilación? Cuéntame tu caso 👇
 
-## Reel 5 · Incapacidad total: del 55 al 75 % (`2027-01-11-lunes-incapacidad-total.mp4`)
+## Reel 5 · Incapacidad total: del 55 al 75 % (`2027-01-04-reel-5-incapacidad-total.mp4`)
 **TIKTOK:**
 Con la incapacidad total, a los 55 años tu pensión puede pasar del 55 al 75 % 🏗️ Pero hay una condición. #incapacidad #incapacidadpermanente #pension #seguridadsocial #jubilacion
 
@@ -175,7 +177,7 @@ Calcula tu caso gratis en jubilometro.com
 
 **FACEBOOK:**
 Con la incapacidad permanente total cobras el 55 % de tu base. Desde los 55 años, si no trabajas, sube al 75 %: es la total cualificada. Si vuelves a trabajar, cobras sueldo y pensión, pero ese 20 % extra se para mientras trabajes.
-Compártelo con quien le pueda servir.
+¿Te han reconocido la incapacidad total?
 Calcula tu caso en jubilometro.com
 #pensiones #incapacidad
 
@@ -186,6 +188,6 @@ La incapacidad permanente total (no poder hacer tu profesión habitual, pero sí
 Calcula tu caso gratis en jubilometro.com
 #shorts #incapacidad #pension #seguridadsocial
 
-**X:** Incapacidad total: cobras el 55 % de tu base. Desde los 55 años, si no trabajas, sube al 75 % (total cualificada). Si vuelves a trabajar, cobras sueldo y pensión, pero el 20 % extra se para. #pensiones
+**X:** Incapacidad total: cobras el 55 % de tu base. Desde los 55 años, si no trabajas, sube al 75 % (total cualificada). Si vuelves a trabajar, cobras sueldo y pensión, pero el 20 % extra se para. ¿Lo sabías? #pensiones
 
 **COMENTARIO FIJADO:** ¿Te han reconocido la incapacidad total? ¿Te han aplicado el 20 %? Te leo 👇
