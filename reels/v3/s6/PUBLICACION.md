@@ -6,7 +6,7 @@ Se copian tal cual. El «COMENTARIO FIJADO» lo fija el usuario a mano. Las cifr
 
 ## Reel 1 · Tu pensión según tu sueldo (`2027-01-04-reel-1-pension-sueldo.mp4`)
 **TIKTOK:**
-Cotizas por 2.000 € al mes y tu pensión será de unos 1.714 €. Parece menos… pero en 14 pagas cobras al año lo mismo que tu sueldo 🍕 ¿Cuánto cotizas tú? #pension #jubilacion #seguridadsocial #cotizar #pensiones2027
+Cotizas por 2.000 € al mes y tu pensión será de unos 1.714 €. Parece menos… pero en 14 pagas cobras al año lo mismo que tu sueldo 🍕 ¿Cuánto cotizas tú? Envíaselo a quien le pueda servir 📩 #pension #jubilacion #seguridadsocial #cotizar #pensiones2027
 
 **INSTAGRAM:**
 ¿Cuánto cobrarás de pensión según lo que cotizas? 🍕
@@ -45,82 +45,9 @@ Calcula tu caso gratis en jubilometro.com
 
 **COMENTARIO FIJADO:** ¿Por cuánto cotizas tú? Dime tu base y te digo tu pensión aproximada 👇
 
-## Reel 2 · El plan de pensiones y el 40 % (`2027-01-04-reel-2-plan-pensiones.mp4`)
+## Reel 2 · Despido en un ERE a los 55 (`2027-01-04-reel-2-prejubilacion-ere.mp4`)
 **TIKTOK:**
-Si metiste dinero en tu plan de pensiones antes de 2007, Hacienda te rebaja un 40 % de esa parte. Pero tiene plazo ⏳ ¿Tienes plan de pensiones? #plandepensiones #hacienda #irpf #jubilacion #ahorro
-
-**INSTAGRAM:**
-El 40 % de rebaja de tu plan de pensiones… si lo sacas a tiempo ⏳
-
-Lo que aportaste antes de 2007 puede tributar solo por el 60 %. Requisitos:
-1️⃣ Cobrar esa parte de una vez (en forma de capital).
-2️⃣ Hacerlo el año en que te jubilas o en los 2 siguientes. Si te pasas, pierdes la rebaja.
-
-⚠️ Todo lo que cobras del plan tributa como un sueldo, sumado a tu pensión. Por eso, el resto conviene sacarlo poco a poco, en varios años, para que no suba tanto tu IRPF.
-
-💬 ¿Tienes dudas con tu caso? Déjalas en los comentarios.
-🔖 Guárdatelo y pásaselo a quien tenga un plan de pensiones.
-Calcula tu caso gratis en jubilometro.com
-
-#plandepensiones #hacienda #irpf #jubilacion #ahorro
-
-**FACEBOOK:**
-Si metiste dinero en un plan de pensiones antes de 2007, Hacienda te rebaja un 40 % de esa parte, pero solo si la cobras de una vez el año en que te jubilas o en los 2 siguientes. Ojo: todo lo que cobras tributa como un sueldo, sumado a tu pensión. El resto, mejor poco a poco.
-¿Tienes plan de pensiones?
-Calcula tu caso en jubilometro.com
-#hacienda #jubilacion
-
-**TÍTULO YT:** Plan de pensiones: la rebaja del 40 % que pierdes si tardas
-
-**DESCRIPCIÓN YT:**
-Lo aportado a un plan de pensiones antes de 2007 tiene una reducción del 40 % en el IRPF si se cobra en forma de capital (de una vez) el año de la jubilación o en los 2 siguientes. Pasado ese plazo, se pierde. Todo lo que se cobra del plan tributa como rendimiento del trabajo, sumado a la pensión, así que el resto conviene repartirlo en varios años (Ley del IRPF, disposición transitoria 12.ª).
-Calcula tu caso gratis en jubilometro.com
-#shorts #plandepensiones #hacienda #irpf
-
-**X:** Plan de pensiones: lo aportado antes de 2007 tiene un 40 % de rebaja en el IRPF si lo cobras de una vez el año en que te jubilas o en los 2 siguientes. Si te pasas, la pierdes. El resto, mejor en varios años. #hacienda
-
-**COMENTARIO FIJADO:** ¿Lo vas a sacar de golpe o poco a poco? Te leo 👇
-
-## Reel 3 · Viudedad sin estar casados (`2027-01-04-reel-3-viudedad-pareja.mp4`)
-**TIKTOK:**
-30 años juntos sin casarse… y sin viudedad. Desde octubre, eso puede cambiar 💛 ¿Conoces a alguien en este caso? #viudedad #parejadehecho #pension #seguridadsocial #jubilacion
-
-**INSTAGRAM:**
-Pareja de hecho y viudedad: lo que cambió en octubre de 2026 💛
-
-👨‍👩‍👧 Con hijos en común: bastan 2 años de convivencia en el padrón. Sin registro de parejas.
-👫 Sin hijos en común: hay que estar inscritos como pareja 2 años antes y llevar 5 años de convivencia.
-
-📅 Si tu pareja falleció antes del 21 de octubre de 2026, puedes pedirla hasta el 21 de octubre de 2027.
-
-💶 La pensión es el 52 % de la base reguladora de tu pareja.
-
-💬 ¿Tienes dudas con tu caso? Déjalas en los comentarios.
-🔖 Guárdatelo y pásaselo a quien viva en pareja sin casarse.
-Calcula tu caso gratis en jubilometro.com
-
-#viudedad #parejadehecho #pension #seguridadsocial #jubilacion
-
-**FACEBOOK:**
-Vivió 30 años con su pareja sin casarse y se quedó sin viudedad. Desde el 21 de octubre de 2026 eso puede cambiar: con hijos en común bastan 2 años de convivencia en el padrón, sin registro. Si tu pareja falleció antes, puedes pedirla hasta el 21 de octubre de 2027. Es el 52 % de su base reguladora.
-¿Conoces a alguien en este caso? Compártelo.
-Calcula tu caso en jubilometro.com
-#viudedad #pensiones
-
-**TÍTULO YT:** Pensión de viudedad sin estar casados: qué cambió en 2026
-
-**DESCRIPCIÓN YT:**
-Desde el 21-10-2026, las parejas con hijos en común solo necesitan 2 años de convivencia acreditada en el padrón para la pensión de viudedad, sin registro de parejas. Sin hijos en común: inscripción como pareja 2 años antes del fallecimiento y 5 años de convivencia. Si el fallecimiento fue anterior, se puede pedir hasta el 21-10-2027. La pensión es el 52 % de la base reguladora del fallecido (LGSS, art. 221; RDL 31/2026).
-Calcula tu caso gratis en jubilometro.com
-#shorts #viudedad #parejadehecho #pension
-
-**X:** Viudedad sin estar casados: desde el 21-10-2026, con hijos en común bastan 2 años de convivencia en el padrón, sin registro. Si tu pareja falleció antes, puedes pedirla hasta el 21-10-2027. Es el 52 % de su base. #pensiones
-
-**COMENTARIO FIJADO:** ¿Conoces a alguien a quien le negaron la viudedad por no estar casado? Pásaselo 👇
-
-## Reel 4 · Despido en un ERE a los 55 (`2027-01-04-reel-4-prejubilacion-ere.mp4`)
-**TIKTOK:**
-Si te despiden en un ERE con 55 años, la empresa tiene que seguir cotizando por ti hasta los 63 🏭 Pero solo en un tipo de despido. #ere #despido #prejubilacion #jubilacion #seguridadsocial
+Si te despiden en un ERE con 55 años, la empresa tiene que seguir cotizando por ti hasta los 63 🏭 Pero solo en un tipo de despido. Envíaselo a quien le pueda servir 📩 #ere #despido #prejubilacion #jubilacion #seguridadsocial
 
 **INSTAGRAM:**
 Despido en un ERE con 55 años o más: cotizan por ti hasta los 63 🏭
@@ -156,9 +83,82 @@ Calcula tu caso gratis en jubilometro.com
 
 **COMENTARIO FIJADO:** ¿Te ofrecieron una prejubilación? Cuéntame tu caso 👇
 
+## Reel 3 · Viudedad sin estar casados (`2027-01-04-reel-3-viudedad-pareja.mp4`)
+**TIKTOK:**
+30 años juntos sin casarse… y sin viudedad. Desde octubre, eso puede cambiar 💛 ¿Conoces a alguien en este caso? Envíaselo a quien le pueda servir 📩 #viudedad #parejadehecho #pension #seguridadsocial #jubilacion
+
+**INSTAGRAM:**
+Pareja de hecho y viudedad: lo que cambió en octubre de 2026 💛
+
+👨‍👩‍👧 Con hijos en común: bastan 2 años de convivencia en el padrón. Sin registro de parejas.
+👫 Sin hijos en común: hay que estar inscritos como pareja 2 años antes y llevar 5 años de convivencia.
+
+📅 Si tu pareja falleció antes del 21 de octubre de 2026, puedes pedirla hasta el 21 de octubre de 2027.
+
+💶 La pensión es el 52 % de la base reguladora de tu pareja.
+
+💬 ¿Tienes dudas con tu caso? Déjalas en los comentarios.
+🔖 Guárdatelo y pásaselo a quien viva en pareja sin casarse.
+Calcula tu caso gratis en jubilometro.com
+
+#viudedad #parejadehecho #pension #seguridadsocial #jubilacion
+
+**FACEBOOK:**
+Vivió 30 años con su pareja sin casarse y se quedó sin viudedad. Desde el 21 de octubre de 2026 eso puede cambiar: con hijos en común bastan 2 años de convivencia en el padrón, sin registro. Si tu pareja falleció antes, puedes pedirla hasta el 21 de octubre de 2027. Es el 52 % de su base reguladora.
+¿Conoces a alguien en este caso? Compártelo.
+Calcula tu caso en jubilometro.com
+#viudedad #pensiones
+
+**TÍTULO YT:** Pensión de viudedad sin estar casados: qué cambió en 2026
+
+**DESCRIPCIÓN YT:**
+Desde el 21-10-2026, las parejas con hijos en común solo necesitan 2 años de convivencia acreditada en el padrón para la pensión de viudedad, sin registro de parejas. Sin hijos en común: inscripción como pareja 2 años antes del fallecimiento y 5 años de convivencia. Si el fallecimiento fue anterior, se puede pedir hasta el 21-10-2027. La pensión es el 52 % de la base reguladora del fallecido (LGSS, art. 221; RDL 31/2026).
+Calcula tu caso gratis en jubilometro.com
+#shorts #viudedad #parejadehecho #pension
+
+**X:** Viudedad sin estar casados: desde el 21-10-2026, con hijos en común bastan 2 años de convivencia en el padrón, sin registro. Si tu pareja falleció antes, puedes pedirla hasta el 21-10-2027. Es el 52 % de su base. #pensiones
+
+**COMENTARIO FIJADO:** ¿Conoces a alguien a quien le negaron la viudedad por no estar casado? Pásaselo 👇
+
+## Reel 4 · El plan de pensiones y el 40 % (`2027-01-04-reel-4-plan-pensiones.mp4`)
+**TIKTOK:**
+Si metiste dinero en tu plan de pensiones antes de 2007, Hacienda te rebaja un 40 % de esa parte. Pero tiene plazo ⏳ ¿Tienes plan de pensiones? Envíaselo a quien le pueda servir 📩 #plandepensiones #hacienda #irpf #jubilacion #ahorro
+
+**INSTAGRAM:**
+El 40 % de rebaja de tu plan de pensiones… si lo sacas a tiempo ⏳
+
+Lo que aportaste antes de 2007 puede tributar solo por el 60 %. Requisitos:
+1️⃣ Cobrar esa parte de una vez (en forma de capital).
+2️⃣ Hacerlo el año en que te jubilas o en los 2 siguientes. Si te pasas, pierdes la rebaja.
+
+⚠️ Todo lo que cobras del plan tributa como un sueldo, sumado a tu pensión. Por eso, el resto conviene sacarlo poco a poco, en varios años, para que no suba tanto tu IRPF.
+
+💬 ¿Tienes dudas con tu caso? Déjalas en los comentarios.
+🔖 Guárdatelo y pásaselo a quien tenga un plan de pensiones.
+Calcula tu caso gratis en jubilometro.com
+
+#plandepensiones #hacienda #irpf #jubilacion #ahorro
+
+**FACEBOOK:**
+Si metiste dinero en un plan de pensiones antes de 2007, Hacienda te rebaja un 40 % de esa parte, pero solo si la cobras de una vez el año en que te jubilas o en los 2 siguientes. Ojo: todo lo que cobras tributa como un sueldo, sumado a tu pensión. El resto, mejor poco a poco.
+¿Tienes plan de pensiones?
+Calcula tu caso en jubilometro.com
+#hacienda #jubilacion
+
+**TÍTULO YT:** Plan de pensiones: la rebaja del 40 % que pierdes si tardas
+
+**DESCRIPCIÓN YT:**
+Lo aportado a un plan de pensiones antes de 2007 tiene una reducción del 40 % en el IRPF si se cobra en forma de capital (de una vez) el año de la jubilación o en los 2 siguientes. Pasado ese plazo, se pierde. Todo lo que se cobra del plan tributa como rendimiento del trabajo, sumado a la pensión, así que el resto conviene repartirlo en varios años (Ley del IRPF, disposición transitoria 12.ª).
+Calcula tu caso gratis en jubilometro.com
+#shorts #plandepensiones #hacienda #irpf
+
+**X:** Plan de pensiones: lo aportado antes de 2007 tiene un 40 % de rebaja en el IRPF si lo cobras de una vez el año en que te jubilas o en los 2 siguientes. Si te pasas, la pierdes. El resto, mejor en varios años. #hacienda
+
+**COMENTARIO FIJADO:** ¿Lo vas a sacar de golpe o poco a poco? Te leo 👇
+
 ## Reel 5 · Incapacidad total: del 55 al 75 % (`2027-01-04-reel-5-incapacidad-total.mp4`)
 **TIKTOK:**
-Con la incapacidad total, a los 55 años tu pensión puede pasar del 55 al 75 % 🏗️ Pero hay una condición. #incapacidad #incapacidadpermanente #pension #seguridadsocial #jubilacion
+Con la incapacidad total, a los 55 años tu pensión puede pasar del 55 al 75 % 🏗️ Pero hay una condición. Envíaselo a quien le pueda servir 📩 #incapacidad #incapacidadpermanente #pension #seguridadsocial #jubilacion
 
 **INSTAGRAM:**
 Incapacidad total: del 55 % al 75 % a los 55 años 🏗️
