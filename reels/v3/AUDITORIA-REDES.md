@@ -110,3 +110,40 @@ Los requisitos cambian a menudo, así que hay que comprobarlos en cada app. **Lo
 ## 6. Qué se cambió en la semana del 4 al 10 de enero por esta auditoría
 - El ERE pasa a ser el **reel 2** (martes), porque el despido es un tema ganador. El plan de pensiones pasa al **reel 4**, porque Hacienda es un tema flojo.
 - Todos los textos de TikTok llevan «Envíaselo a quien le pueda servir 📩».
+
+## 7. Revisión de perfiles · 29-12-2026
+Revisado desde fuera: perfiles públicos, la web y vidIQ. Facebook pide iniciar sesión y X no dejó leer el perfil, así que de esas dos solo queda la lista de lo que hay que comprobar.
+
+**Aviso de calendario:** el reel 1 de la semana s6 (pensión según tu sueldo) ya salió el lunes 28-12. Lleva 3.700 visitas en TikTok y 7.900 en Instagram, y salió con el texto antiguo. Si la s6 se está publicando esta semana, el prompt del 4 al 10 de enero no hay que pasarlo tal cual, porque duplicaría los reels.
+
+**La web (enlaces de las biografías):**
+- Los 7 enlaces `jubilometro.com/web/*` funcionan y llevan su seguimiento (UTM).
+- ❌ `jubilometro.com/enlaces/` es donde lleva el enlace de Instagram, y se quedó en el 7-12. No aparece ninguna guía de los reels que más funcionan: la mili, el subsidio de mayores de 52, los años cotizados, el complemento por hijos… Hay que ponerla al día con los reels publicados.
+- Conviene que los enlaces de TikTok, YouTube, Facebook y X lleven también a `/enlaces/`, no a la portada.
+
+**TikTok:**
+- El nombre «JUBILÓMETRO», en mayúsculas y sin palabra clave, debería pasar a «Jubilómetro | Pensiones». El nombre cuenta en el buscador de TikTok.
+- Hay que pasar a cuenta de empresa para poner el enlace `jubilometro.com/web/tt`.
+- Hay que fijar arriba los 3 mejores: la mili (102.000), el subsidio de mayores de 52 (85.500) y Rosa (55.800).
+- Hay que reconectarlo a vidIQ con el permiso de estadísticas.
+
+**Instagram:**
+- ✅ Nombre con palabras clave, biografía y enlace.
+- ❌ No hay ningún reel fijado. Hay que fijar Rosa (58.600), «15 años y la mitad» (13.700) y «Con 30 años no cobras el 100 %» (11.300).
+- Hay que comprobar que ya no se ve la dirección postal (estaba pendiente desde noviembre).
+- Hay que conectarlo a vidIQ con estadísticas.
+
+**YouTube (15 suscriptores, 43 Shorts, 17.700 visitas):**
+- ✅ Nombre, descripción y palabras clave del canal, banner, enlace `/web/yt` y país.
+- ❌ Ningún Short tiene etiquetas. Hay que ponerles 5-8, por ejemplo: pensión, jubilación, Seguridad Social y el tema del vídeo.
+- ❌ No hay listas de reproducción. Hay que crear 3: Paro y despido, Años cotizados y Cuánto cobraré.
+- Hay que poner el idioma del canal y el de subida en español, y la categoría «Educación».
+- En cada Short nuevo, hay que usar «Vídeo relacionado» para llevar a uno de los mejores.
+- vidIQ está conectado a otra cuenta de Google y hay que cambiarlo.
+
+**Facebook (sin acceso):**
+- Hay que comprobar el nombre con tilde («Jubilómetro»), la categoría «Sitio web educativo», la biografía y el botón «Más información» → `jubilometro.com/web/fb`. Los textos están en `publicacion/redes/kit/biografias.md` (rama de la web).
+- Hay que conectarlo a vidIQ para ver qué reels funcionan.
+
+**X (sin acceso):**
+- En noviembre faltaban la foto, la biografía, la ubicación, la cabecera y el enlace `jubilometro.com/web/x`. Hay que comprobar que ya están y fijar arriba el mejor reel.
