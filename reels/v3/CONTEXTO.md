@@ -176,3 +176,16 @@ Cada uno lleva gancho, cifras comprobadas, fuente y decorados, muñecos y atrezo
 - Montaje: se hace con `final.sh` (scratchpad): copiar la voz, render, ebur128, compresión a 9,2 MB en `subir/2027-01-nuevos/` con los nombres de `s6/PUBLICACION.md`.
 - Calendario: los finales se llaman `2027-01-04-reel-N-*.mp4` (el 2 es el ERE y el 4 el plan de pensiones). Los días y horas de cada red están en `PROMPT-EXTENSION-semana-04-01.md`, según `PLAN-SEMANAL.md`. El miércoles 6 (Reyes) no sale nada: cada red que publicaba ese día usa su sexto mejor día, y la semana se cierra el domingo 10, sin pisar la siguiente.
 - **Auditoría de redes del 26-12** (`AUDITORIA-REDES.md`): hay que leerla antes de preparar la lista de cada semana. Ahí están el patrón de gancho que funciona, los temas ganadores y flojos, lo que falta en cada red y la monetización.
+
+**2-1-2027 · semana s7 (4-10 ene 2027):** el usuario pidió analizar todos los vídeos, sacar ganchos nuevos «a la altura de los más vistos» y reels muy ambientados, como el de la mili.
+- Análisis y lista en `s7/LISTA.md`, con un resumen en `AUDITORIA-REDES.md`, sección 8.
+- Clave: la ambientación tiene que ser un **recuerdo del espectador**, no un decorado bonito. Cada escena lleva algo que se mueve.
+- Los 5 reels, **pendientes de aprobar:**
+  1. Empezaste a trabajar con 16.
+  2. 15 o 25 años, la misma pensión.
+  3. 112 días por parto (el más fuerte).
+  4. Cumplir 65 tiene premio.
+  5. Pensión en favor de familiares.
+- Hay 4 temas de reserva.
+- Se hacen uno a uno tras la aprobación.
+- La s6 ya se publicó del 28-12 al 3-1, así que `PROMPT-EXTENSION-semana-04-01.md` ya no sirve para la s6. El calendario del 4 al 10-1, con Reyes, se usará para la s7.

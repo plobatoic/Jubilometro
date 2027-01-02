@@ -147,3 +147,13 @@ Revisado desde fuera: perfiles públicos, la web y vidIQ. Facebook pide iniciar 
 
 **X (sin acceso):**
 - En noviembre faltaban la foto, la biografía, la ubicación, la cabecera y el enlace `jubilometro.com/web/x`. Hay que comprobar que ya están y fijar arriba el mejor reel.
+
+## 8. Análisis de ganchos y ambientación · 2-1-2027
+El análisis completo, con tablas y las cuentas de referencia, está en `reels/v3/s7/LISTA.md`.
+- **Lo que funciona:**
+  - Un gancho que nombra lo que el espectador vive o vivió, con una cifra: la mili, los 52 años y en paro, el despido a los 60, los 15 años cotizados.
+  - Los temas de paro y despido tienen una mediana de 48.000 visitas en TikTok.
+  - Duración de 40-46 s.
+- **Lo que no funciona:** noticias, fechas, trámites, Hacienda, ayudas pequeñas y viudedad de parejas de hecho (medianas de 470 a 3.400).
+- **La ambientación solo ayuda si es un recuerdo del espectador.** El cuartel de la mili le devolvía su juventud: 102.600 visitas. Los decorados bonitos que no son un recuerdo (pizzería, presa, verbena, notaría, playa) no mueven las visitas.
+- La semana s6 se publicó del 28-12 al 3-1. La semana del 4 al 10-1 es la s7.
