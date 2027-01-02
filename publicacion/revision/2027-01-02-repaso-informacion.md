@@ -13,7 +13,7 @@ Lo que cuenta el vídeo coincide con la web: 67 años, o 65 con 38 años y 6 mes
 Desde el 1/1 rigen las cifras de 2027. Unas 40 guías ya tienen las cifras de 2027 más abajo (se añadieron el 16 y el 21/12), pero el resumen del principio, los ejemplos o las preguntas frecuentes siguen contando las de 2026 como actuales. Por ejemplo, «La pensión máxima en 2026 es de 3.359,60 euros», en una guía que ya se titula «2027». Aparecen la máxima de 2026 (3.359,60), el límite de ingresos (9.442), la no contributiva (628,80), la viudedad mínima de menores de 60 años (709,40) y el límite del 70 % (19.373,60).
 Las bases de cotización de 2026 (1.424,40 y 5.101,20) siguen valiendo hasta que salga la orden de cotización de 2027. Donde salgan, basta con decir eso.
 
-Propuesta (pendiente del sí de Pau): 5 guías al día, las más visitadas primero, en días sin grupo del calendario. Las que ya están en el calendario se arreglan su día.
+**Aprobado por Pau el 2/1 y programado** en `calendario-enero-2027.md`, en los días 3, 6, 9, 15, 17, 23, 24 y 29/1, que no coinciden con ninguna otra tarea. La propuesta de abajo tenía otros días: 5 guías al día, las más visitadas primero, en días sin grupo del calendario. Las que ya están en el calendario se arreglan su día.
 - 3/1: edad-de-jubilacion (ejemplos y preguntas frecuentes), calendario-pago-pensiones, pension-minima, como-se-calcula-la-pension, ingreso-minimo-vital-mayores
 - 6/1: pension-segun-sueldo, complemento-a-minimos, trabajado-en-otro-pais, revalorizacion-pensiones, pension-no-contributiva
 - 9/1: viajes-imserso, demorada, docentes, 15-anos-cotizados, pension-sovi

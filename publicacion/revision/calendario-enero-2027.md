@@ -34,6 +34,25 @@ Solo cuando el Imserso lo haya publicado; si no ha salido, no se hace nada y se 
 - [ ] 26/1: baleares, castilla-y-leon, centro-de-dia, la-rioja, murcia
 - [ ] 27/1: navarra
 
+## Cifras de 2026 que aún salen como actuales (aprobado por Pau el 2/1/2027)
+Detalle en `publicacion/revision/2027-01-02-repaso-informacion.md`. Son días sin ninguna otra tarea que toque la web: ni grupo del calendario, ni revisión de cada 3 días, ni auditoría de SEO, ni la tarea de AdSense de los lunes.
+Cómo se hace cada guía:
+- Las cifras de 2027 pasan a ser las actuales en el resumen del principio, los ejemplos, las tablas y las preguntas frecuentes. La de 2026 se deja solo como «en 2026 era…» donde ayude.
+- Hay que buscar las cifras viejas (3.359,60; 9.442; 11.013; 628,80; 709,40; 9.931,60; 19.373,60; 13.106,80…) y las frases tipo «en 2026 es».
+- Las cifras de 2027 salen del Real Decreto-ley 46/2026 (BOE-A-2026-26373) u otra fuente oficial, y se apuntan en verificacion-fuentes.md. Una suma de dos cifras oficiales se explica con las dos.
+- Las bases de cotización de 2026 (1.424,40 y 5.101,20) siguen valiendo hasta la orden de cotización de 2027: se deja dicho así, sin inventar las de 2027.
+- Es un cambio para el lector: cambia la fecha visible y se añade una línea al historial. El título no se toca, salvo que le falte el año 2027 y ya tenga las cifras.
+- Si una guía no necesita nada, se deja sin subir y se dice en el informe.
+- [ ] 3/1: jubilacion/edad-de-jubilacion (ejemplos y preguntas frecuentes), cuanto-cobrare/calendario-pago-pensiones, cuanto-cobrare/pension-minima, cuanto-cobrare/como-se-calcula-la-pension, ayudas/ingreso-minimo-vital-mayores
+- [ ] 6/1: cuanto-cobrare/pension-segun-sueldo, cuanto-cobrare/complemento-a-minimos, jubilacion/trabajado-en-otro-pais, cuanto-cobrare/revalorizacion-pensiones, ayudas/pension-no-contributiva
+- [ ] 9/1: imserso/viajes-imserso, jubilacion/demorada, jubilacion/docentes, jubilacion/15-anos-cotizados, jubilacion/pension-sovi
+- [ ] 15/1: cuanto-cobrare/pension-maxima, viudedad/cuantia, incapacidad/incapacidad-y-jubilacion, cuanto-cobrare/mei-cuota-solidaridad (solidaridad de 2027: 1,38 %, 1,50 % y 1,75 %, disposición transitoria 42.ª de la LGSS; MEI del 1 %), jubilacion/militares
+- [ ] 17/1: cuanto-cobrare/informe-vida-laboral, jubilacion/guardia-civil, incapacidad/grados-incapacidad, cuanto-cobrare/complemento-brecha-genero, jubilacion/funcionarios
+- [ ] 23/1: jubilacion/empleadas-de-hogar, jubilacion/policia-nacional, viudedad/compatibilidad-trabajo, imserso/termalismo, incapacidad/incapacidad-total
+- [ ] 24/1: viudedad/requisitos, incapacidad/incapacidad-absoluta, ayudas/pnc-invalidez, viudedad/pension-orfandad, incapacidad/gran-incapacidad
+- [ ] 29/1: calculadora de la edad de jubilación (preguntas frecuentes escritas desde 2026)
+- Se arreglan el mismo día de su grupo, con el contenido además del título: viudedad-y-jubilacion e incapacidad-parcial (5/1), lagunas-de-cotizacion y convenio-especial (8/1), agrarios (12/1), prestacion-cuidados-familiares (20/1) y convenio-cuidador (25/1).
+
 ## Pendientes de cifras (se hacen cuando salgan, en un día libre, contando en el cupo de 5)
 - subsidio-mayores-52: la cuantía (80 % del IPREM) y la base por la que cotiza (125 % de la base mínima). Espera al IPREM de 2027 y a la orden de cotización de 2027.
 - pension-bruta-y-neta: la tabla de retenciones de IRPF de 2027 (Agencia Tributaria o BOE). Si se confirma que no cambia, basta con citar esa fuente y poner el título en 2027.
