@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Jubilación de autónomos 2026: requisitos y cuánto cobran"
+titulo_seo: "Jubilación de autónomos 2027: requisitos y cuánto cobran"
 h1: "Jubilación de autónomos: requisitos, cuánto cobran y cómo mejorar su pensión"
 meta_descripcion: "Jubilación de autónomos: la misma edad que los asalariados, al corriente de cuotas y 674 € menos de pensión media. Cómo mejorar la pensión de un autónomo."
 url: /jubilacion/autonomos/
@@ -7,16 +7,14 @@ categoria: Jubilación
 miga: Jubilación de autónomos
 palabra_clave_principal: jubilación autónomos
 palabras_clave_secundarias:
-  - "jubilacion autonomos 2026"
+  - "jubilacion autonomos 2027"
   - "jubilacion autonomos anticipada"
   - "jubilación autónomos 2027"
   - "jubilacion autonomos cuanto se cobra"
   - "jubilación autónomos cuánto cobra"
   - "jubilación autonomos requisitos"
   - "jubilación anticipada autonomos"
-  - "jubilación autónomos 2026"
   - "jubilacion anticipada autonomos 2027"
-  - "jubilacion anticipada autonomos 2026"
   - "pension de jubilacion autonomos"
 intencion: informativa
 fase_plan: F2 (artículo n.º 10)

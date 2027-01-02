@@ -10,7 +10,7 @@ Sigue `publicacion/seo/plan-seo-2027.md` y «Ritmo de cambios» de `CONTEXTO-WEB
 - El cupo de 5 es para toda la web: si otra conversación (posicionamiento, auditoría) ya subió guías ese día, se restan. Se mira en git log y en COORDINACION.md.
 
 ## Tanda 1: cifras que cambian en enero
-- [ ] 2/1: subsidio-mayores-52, pension-bruta-y-neta, autonomos, cuanto-se-cobra-de-baja, activa
+- [x] 2/1: autonomos, activa y cuanto-se-cobra-de-baja con título de 2027, solo metadatos y sin cambio de fecha. subsidio-mayores-52 y pension-bruta-y-neta esperan cifras (ver «Pendientes de cifras»).
 
 ## Tanda 2
 - [ ] 5/1: viudedad-y-jubilacion, descuentos-transporte, incapacidad-parcial, bono-social-electrico, divorcio-separacion
@@ -34,5 +34,9 @@ Solo cuando el Imserso lo haya publicado; si no ha salido, no se hace nada y se 
 - [ ] 26/1: baleares, castilla-y-leon, centro-de-dia, la-rioja, murcia
 - [ ] 27/1: navarra
 
+## Pendientes de cifras (se hacen cuando salgan, en un día libre, contando en el cupo de 5)
+- subsidio-mayores-52: la cuantía (80 % del IPREM) y la base por la que cotiza (125 % de la base mínima). Espera al IPREM de 2027 y a la orden de cotización de 2027.
+- pension-bruta-y-neta: la tabla de retenciones de IRPF de 2027 (Agencia Tributaria o BOE). Si se confirma que no cambia, basta con citar esa fuente y poner el título en 2027.
+
 ## Cifras del BOE (cuando salgan)
-Bases y tope de cotización de 2027, IPREM, mínimo y límites de la no contributiva, retenciones de IRPF, cuotas de empleadas de hogar y Abono Único. Las mete la revisión de cada 3 días. Si tocan más de 5 guías, se reparten de 5 en 5, empezando por las más visitadas.
+Bases y tope de cotización de 2027 (las reglas ya están en el artículo 3 del Real Decreto-ley 46/2026: las bases mínimas suben como el salario mínimo; para los autónomos, las tablas de 2025, la tarifa plana de 80 euros y el reintegro por pluriactividad por encima de 18.138,72 euros; los importes en euros llegan con la orden de cotización), IPREM, mínimo y límites de la no contributiva, retenciones de IRPF, cuotas de empleadas de hogar y Abono Único. Las mete la revisión de cada 3 días. Si tocan más de 5 guías, se reparten de 5 en 5, empezando por las más visitadas.

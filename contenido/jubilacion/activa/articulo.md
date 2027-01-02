@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Jubilación activa 2026: requisitos y cuánta pensión cobras"
+titulo_seo: "Jubilación activa 2027: requisitos y cuánta pensión cobras"
 h1: "Jubilación activa: requisitos y qué parte de la pensión cobras si sigues trabajando"
 meta_descripcion: "Con la jubilación activa cobras entre el 45 % y el 100 % de tu pensión mientras trabajas, según cuánto hayas retrasado la jubilación. Requisitos y ejemplos."
 url: /jubilacion/activa/
@@ -7,10 +7,10 @@ categoria: Jubilación
 miga: Jubilación activa
 palabra_clave_principal: jubilación activa
 palabras_clave_secundarias:
-  - "jubilacion activa 2026"
+  - "jubilacion activa 2027"
   - "jubilacion activa requisitos"
   - "jubilación activa autónomos"
-  - "jubilación activa autónomos 2026"
+  - "jubilación activa autónomos 2027"
   - "que es la jubilación activa para autónomos"
   - "jubilacion activa"
   - "jubilación activa requisitos"

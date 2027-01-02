@@ -1,5 +1,5 @@
 ---
-titulo_seo: "Cuánto se cobra de baja en 2026: 60 % y 75 %, día a día"
+titulo_seo: "Cuánto se cobra de baja en 2027: 60 % y 75 %, día a día"
 h1: "Cuánto se cobra de baja: el 60 % y el 75 % día a día, quién te lo paga y cómo calcularlo"
 meta_descripcion: "De baja por enfermedad cobras el 60 % de tu base del día 4 al 20 y el 75 % desde el 21; por accidente laboral, el 75 % desde el día siguiente. Con ejemplo."
 url: /incapacidad/cuanto-se-cobra-de-baja/
